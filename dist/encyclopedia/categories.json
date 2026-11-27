@@ -21,37 +21,49 @@
       "id": "composers",
       "name_zh": "作曲家",
       "name_en": "Composers",
-      "description": "从生平、创作阶段和代表作品了解作曲家。"
+      "description": "从生平、创作阶段和代表作品了解作曲家。",
+      "directory_label": "作曲家浏览入口",
+      "directory_note": "各入口将使用同一份作曲家资料，按不同维度组织浏览。"
     },
     {
       "id": "techniques",
       "name_zh": "音乐语言与作曲技法",
       "name_en": "Musical Language & Techniques",
-      "description": "查阅和声、节奏、曲式、织体与配器等音乐语言。"
+      "description": "查阅和声、节奏、曲式、织体与配器等音乐语言。",
+      "directory_label": "音乐语言与作曲技法分类",
+      "directory_note": "音乐语言的不同研究维度之间存在交叉关系。同一种作曲技法可能同时涉及和声、旋律、节奏、曲式、织体、配器及声乐写作等多个方面。"
     },
     {
       "id": "genres",
       "name_zh": "音乐体裁",
       "name_en": "Musical Genres",
-      "description": "了解音乐体裁的形式、编制与用途。"
+      "description": "了解音乐体裁的形式、编制与用途。",
+      "directory_label": "音乐体裁分类",
+      "directory_note": "音乐体裁可以根据演出形式、演奏编制、作品结构、创作目的及文化功能等不同维度进行研究。本目录为方便浏览而设置，各分类之间允许交叉。同一种体裁或音乐作品可以与多个分类建立关联。"
     },
     {
       "id": "aesthetics",
       "name_zh": "音乐美学",
       "name_en": "Musical Aesthetics",
-      "description": "查阅关于音乐表达、聆听和审美经验的思想与论述。"
+      "description": "查阅关于音乐表达、聆听和审美经验的思想与论述。",
+      "directory_label": "音乐美学分类",
+      "directory_note": "音乐美学涉及哲学、文学、宗教、文化、社会及艺术理论等多个研究领域。各分类之间允许交叉，同一美学概念可以与多个音乐流派、作曲家、作品及作曲技法建立关联。"
     },
     {
       "id": "works",
       "name_zh": "音乐作品",
       "name_en": "Musical Works",
-      "description": "按作品查阅创作背景、结构与版本。"
+      "description": "按作品查阅创作背景、结构与版本。",
+      "directory_label": "音乐作品浏览入口",
+      "directory_note": "各入口将使用同一份作品资料，按不同维度组织浏览。"
     },
     {
       "id": "studies",
       "name_zh": "专题研究",
       "name_en": "Musical Studies",
-      "description": "围绕具体题目汇集比较研究与参考资料。"
+      "description": "围绕具体题目汇集比较研究与参考资料。",
+      "directory_label": "专题研究分类",
+      "directory_note": "专题研究旨在整合音乐历史、音乐风格、作曲家、音乐作品、作曲技法及音乐美学等知识，通过系统聆听、比较分析、历史研究及演奏诠释，形成跨词条的综合研究。"
     },
     {
       "id": "medieval",
@@ -199,6 +211,426 @@
       "description": "研究在特定音乐体裁中形成并发展的音乐语言与风格传统。",
       "icon": "genre-specific-styles",
       "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "pitch-harmony",
+      "parent_id": "techniques",
+      "name_zh": "音高体系与和声",
+      "name_en": "Pitch Systems & Harmony",
+      "description": "研究音阶、调式、调性、和弦及音高材料的组织方式，以及和声语言的发展与运用。",
+      "icon": "pitch-harmony",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "melody-syntax",
+      "parent_id": "techniques",
+      "name_zh": "旋律与音乐句法",
+      "name_en": "Melody & Musical Syntax",
+      "description": "研究旋律材料、乐句结构、音乐句法、旋律发展及音乐语言的表达方式。",
+      "icon": "melody-syntax",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "rhythm-time",
+      "parent_id": "techniques",
+      "name_zh": "节奏与音乐时间",
+      "name_en": "Rhythm & Musical Time",
+      "description": "研究节奏、节拍、重音、速度以及音乐时间的组织与表现。",
+      "icon": "rhythm-time",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "form-motivic-development",
+      "parent_id": "techniques",
+      "name_zh": "曲式与动机发展",
+      "name_en": "Musical Form & Motivic Development",
+      "description": "研究音乐作品的整体结构、主题组织、动机发展及音乐材料的变化方式。",
+      "icon": "form-motivic-development",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "texture-counterpoint",
+      "parent_id": "techniques",
+      "name_zh": "织体与对位",
+      "name_en": "Texture & Counterpoint",
+      "description": "研究音乐声部之间的关系、织体类型、对位技法及多声部音乐的组织方式。",
+      "icon": "texture-counterpoint",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "orchestration-timbre",
+      "parent_id": "techniques",
+      "name_zh": "配器与音色",
+      "name_en": "Orchestration & Timbre",
+      "description": "研究乐器组合、管弦乐写作、音色组织、音响结构及相关作曲技法。",
+      "icon": "orchestration-timbre",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "vocal-writing",
+      "parent_id": "techniques",
+      "name_zh": "声乐写作",
+      "name_en": "Vocal Writing",
+      "description": "研究作曲家对人声、歌词、诗歌韵律、语言重音、声乐旋律及戏剧表达的处理方式。本分类聚焦作曲家的声乐创作语言，不等同于声乐发声技术或演唱教学。",
+      "icon": "vocal-writing",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "solo-ensemble-vocal",
+      "parent_id": "genres",
+      "name_zh": "独唱与重唱音乐",
+      "name_en": "Solo & Ensemble Vocal Music",
+      "description": "研究以独唱或少量独立声乐声部为主要表现形式的音乐体裁及其创作传统。",
+      "icon": "solo-ensemble-vocal",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "opera-music-theatre",
+      "parent_id": "genres",
+      "name_zh": "歌剧与音乐剧场",
+      "name_en": "Opera & Music Theatre",
+      "description": "研究音乐与戏剧、舞台表演、文学文本及视觉艺术相结合的音乐体裁。",
+      "icon": "opera-music-theatre",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "choral-music",
+      "parent_id": "genres",
+      "name_zh": "合唱音乐",
+      "name_en": "Choral Music",
+      "description": "研究以合唱团及多声部集体歌唱为主要表现形式的音乐体裁。",
+      "icon": "choral-music",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "sacred-liturgical-music",
+      "parent_id": "genres",
+      "name_zh": "宗教与礼仪音乐",
+      "name_en": "Sacred & Liturgical Music",
+      "description": "研究与宗教信仰、宗教仪式、礼仪传统及宗教文本相关的音乐体裁，包括为音乐会创作的宗教题材作品。",
+      "icon": "sacred-liturgical-music",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "orchestral-music",
+      "parent_id": "genres",
+      "name_zh": "管弦乐音乐",
+      "name_en": "Orchestral Music",
+      "description": "研究以管弦乐队为主要演奏编制的音乐体裁及其发展传统。",
+      "icon": "orchestral-music",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "chamber-music",
+      "parent_id": "genres",
+      "name_zh": "室内乐",
+      "name_en": "Chamber Music",
+      "description": "研究以较小规模演奏编制、独立声部及演奏者之间的音乐互动为主要特征的音乐体裁。",
+      "icon": "chamber-music",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "solo-instrumental",
+      "parent_id": "genres",
+      "name_zh": "独奏器乐音乐",
+      "name_en": "Solo Instrumental Music",
+      "description": "研究以单件乐器独奏为主要表现形式的音乐体裁及其创作传统。",
+      "icon": "solo-instrumental",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "electronic-experimental-genres",
+      "parent_id": "genres",
+      "name_zh": "电子与实验音乐体裁",
+      "name_en": "Electronic & Experimental Genres",
+      "description": "研究以电子媒介、技术手段、声音实验及非传统演出形式为基础的音乐体裁与艺术实践。",
+      "icon": "electronic-experimental-genres",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "philosophy-aesthetic-theory",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐哲学与美学理论",
+      "name_en": "Philosophy of Music & Aesthetic Theory",
+      "description": "研究音乐的本质、审美价值、音乐美学理论及相关哲学思想。",
+      "icon": "philosophy-aesthetic-theory",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "emotional-expression",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与情感表达",
+      "name_en": "Music & Emotional Expression",
+      "description": "研究音乐与情感、心理体验、审美感受及情感表现方式之间的关系。",
+      "icon": "emotional-expression",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "literature-arts",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与文学艺术",
+      "name_en": "Music, Literature & the Arts",
+      "description": "研究文学、诗歌、绘画及其他艺术形式与音乐创作、音乐思想和审美观念之间的关系。",
+      "icon": "literature-arts",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "religion-spirituality",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与宗教精神",
+      "name_en": "Music, Religion & Spirituality",
+      "description": "研究宗教信仰、神秘主义、神圣性、精神体验及超越性在音乐中的体现。",
+      "icon": "religion-spirituality",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "cultural-identity",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与民族文化",
+      "name_en": "Music & Cultural Identity",
+      "description": "研究民族文化、地域传统、文化认同、乡土审美及跨文化交流对音乐创作与审美的影响。",
+      "icon": "cultural-identity",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "form-meaning",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐的形式与意义",
+      "name_en": "Musical Form & Meaning",
+      "description": "研究音乐形式、音乐内容、音乐叙事、音乐符号及音乐意义之间的关系。本分类关注形式的美学意义，不等同于音乐语言与作曲技法板块中的曲式分析。",
+      "icon": "form-meaning",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "dramatic-aesthetics",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与戏剧美学",
+      "name_en": "Music & Dramatic Aesthetics",
+      "description": "研究音乐与戏剧叙事、人物塑造、舞台表现及综合艺术之间的关系。",
+      "icon": "dramatic-aesthetics",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "social-thought",
+      "parent_id": "aesthetics",
+      "name_zh": "音乐与社会思想",
+      "name_en": "Music & Social Thought",
+      "description": "研究音乐与社会历史、文化制度、政治思想、意识形态及艺术自主性之间的关系。",
+      "icon": "social-thought",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "composer-index",
+      "parent_id": "composers",
+      "name_zh": "作曲家总索引",
+      "name_en": "Composer Index",
+      "description": "按常用姓名、原文姓名与异名查找作曲家。",
+      "icon": "studies",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "composers-by-period",
+      "parent_id": "composers",
+      "name_zh": "按历史时期浏览",
+      "name_en": "By Historical Period",
+      "description": "从作曲家活跃的历史时期及跨时期经历查找人物。",
+      "icon": "history",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "composers-by-region",
+      "parent_id": "composers",
+      "name_zh": "按国家与地区浏览",
+      "name_en": "By Country & Region",
+      "description": "从出生地、主要活动地和文化联系查找作曲家。",
+      "icon": "national-regional-traditions",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "composers-by-style",
+      "parent_id": "composers",
+      "name_zh": "按风格与流派浏览",
+      "name_en": "By Style & Movement",
+      "description": "从作曲家参与或关联的音乐风格与流派查找人物。",
+      "icon": "styles",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "composers-by-field",
+      "parent_id": "composers",
+      "name_zh": "按创作领域浏览",
+      "name_en": "By Compositional Field",
+      "description": "按声乐、器乐等创作领域查找作曲家。",
+      "icon": "compositional-styles",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "work-index",
+      "parent_id": "works",
+      "name_zh": "音乐作品总索引",
+      "name_en": "Work Index",
+      "description": "按作品标题、别名与目录号查找音乐作品。",
+      "icon": "works",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "works-by-composer",
+      "parent_id": "works",
+      "name_zh": "按作曲家浏览",
+      "name_en": "By Composer",
+      "description": "从作曲家及共同署名查找音乐作品。",
+      "icon": "composers",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "works-by-genre",
+      "parent_id": "works",
+      "name_zh": "按音乐体裁浏览",
+      "name_en": "By Genre",
+      "description": "从音乐体裁与演出编制查找相关作品。",
+      "icon": "genres",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "works-by-period",
+      "parent_id": "works",
+      "name_zh": "按历史时期浏览",
+      "name_en": "By Historical Period",
+      "description": "从音乐作品的创作时期与历史语境查找作品。",
+      "icon": "history",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "works-by-style",
+      "parent_id": "works",
+      "name_zh": "按风格与流派浏览",
+      "name_en": "By Style & Movement",
+      "description": "从音乐风格与流派查找相关作品。",
+      "icon": "styles",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "works-by-technique",
+      "parent_id": "works",
+      "name_zh": "按音乐语言与技法浏览",
+      "name_en": "By Musical Language & Technique",
+      "description": "从作品采用的音乐语言与作曲技法查找相关作品。",
+      "icon": "techniques",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "guided-listening",
+      "parent_id": "studies",
+      "name_zh": "专题聆听",
+      "name_en": "Guided Listening",
+      "description": "围绕特定历史时期、音乐流派、作曲家、音乐作品或作曲技法，组织具有明确学习目标的系统性聆听研究。",
+      "icon": "orchestration-timbre",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "comparative-stylistic-studies",
+      "parent_id": "studies",
+      "name_zh": "音乐风格比较",
+      "name_en": "Comparative Stylistic Studies",
+      "description": "从旋律、和声、节奏、曲式、织体、配器及音乐美学等角度，研究不同音乐风格之间的共性与差异。",
+      "icon": "styles",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "comparative-composer-studies",
+      "parent_id": "studies",
+      "name_zh": "作曲家比较研究",
+      "name_en": "Comparative Composer Studies",
+      "description": "研究不同作曲家的个人音乐语言、创作理念、艺术特征及表达方式。",
+      "icon": "composer-groups-schools",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "evolution-musical-language",
+      "parent_id": "studies",
+      "name_zh": "音乐语言的历史演变",
+      "name_en": "Historical Evolution of Musical Language",
+      "description": "研究特定音乐语言、作曲技法及音乐表现手段在不同历史时期的形成、发展与变化。",
+      "icon": "history",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "musical-influence-reception",
+      "parent_id": "studies",
+      "name_zh": "音乐影响与传承",
+      "name_en": "Musical Influence & Reception",
+      "description": "研究作曲家、音乐流派、作品及艺术思潮之间的影响、继承、接受、复兴与重新诠释。未来应区分具有文献依据的历史影响关系与仅具有音乐语言相似性的比较关系。",
+      "icon": "social-thought",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "historical-performance-practice",
+      "parent_id": "studies",
+      "name_zh": "历史演奏实践",
+      "name_en": "Historical Performance Practice",
+      "description": "结合历史文献、乐谱、乐器发展、演奏传统及音乐史研究，探讨不同时期音乐作品的演奏与演唱实践。",
+      "icon": "historical-styles",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "vocal-operatic-interpretation",
+      "parent_id": "studies",
+      "name_zh": "声乐与歌剧诠释",
+      "name_en": "Vocal & Operatic Interpretation",
+      "description": "结合音乐分析、语言、文学、戏剧及音乐美学，研究艺术歌曲、歌剧、声乐套曲及其他声乐作品的演唱诠释。本分类主要研究作品诠释及音乐风格实践，不以基础发声技术教学为主要目标。",
+      "icon": "opera-music-theatre",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "bibliographic-musicological-studies",
+      "parent_id": "studies",
+      "name_zh": "专题文献与学术研究",
+      "name_en": "Bibliographic & Musicological Studies",
+      "description": "围绕特定音乐学问题组织学术文献、研究综述、理论讨论及专题研究成果。本分类应与现有音乐文献库保持未来的关联能力，但不重复建立独立的文献文件库。",
+      "icon": "studies",
+      "sort_order": 8,
       "status": "planned"
     }
   ]

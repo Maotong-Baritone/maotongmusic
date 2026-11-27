@@ -4,7 +4,7 @@
     const categoryId = new URLSearchParams(window.location.search).get('category');
     const grid = document.getElementById('encyclopedia-categories');
     const categoryPanel = document.getElementById('encyclopedia-category');
-    const iconSprite = 'icons.svg?v=0.3';
+    const iconSprite = 'icons.svg?v=0.6';
 
     function applyTheme(theme) {
         const isDark = theme === 'dark';
@@ -162,7 +162,7 @@
 
     async function loadCategories() {
         try {
-            const response = await fetch('categories.json?v=0.3');
+            const response = await fetch('categories.json?v=0.8');
             if (!response.ok) throw new Error(`Category request failed (${response.status})`);
             const {schema_version: version, categories} = await response.json();
             if (version !== 1 || !Array.isArray(categories)) throw new Error('Invalid category data');
