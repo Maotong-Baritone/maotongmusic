@@ -19,9 +19,12 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       contents: read
       pages: write
       id-token: write
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -79,10 +82,52 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Upload public website
+        id: upload
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+
+      - name: Wait for Pages artifact metadata
+        timeout-minutes: 2
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import time
+          from urllib.error import URLError
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+
+          artifact_id = int(os.environ['PAGES_ARTIFACT_ID'])
+          query = urlencode({'name': os.environ['PAGES_ARTIFACT_NAME']})
+          url = (f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}"
+                 f"/actions/runs/{os.environ['GITHUB_RUN_ID']}/artifacts?{query}")
+          request = Request(url, headers={
+              'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}",
+              'Accept': 'application/vnd.github+json',
+              'Cache-Control': 'no-cache',
+          })
+          for delay in (5, 5, 10, 15, 20):
+              time.sleep(delay)
+              try:
+                  with urlopen(request, timeout=8) as response:
+                      artifacts = json.load(response)['artifacts']
+              except URLError as error:
+                  print(f'Artifact metadata request failed: {error.reason}', flush=True)
+                  continue
+              if len(artifacts) == 1 and artifacts[0]['id'] == artifact_id and not artifacts[0]['expired']:
+                  print(f'Pages artifact {artifact_id} is ready')
+                  break
+          else:
+              raise SystemExit(f'Pages artifact {artifact_id} did not become available in time')
+          PY
 
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
