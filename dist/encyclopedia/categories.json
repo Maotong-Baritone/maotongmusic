@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "history",
+      "name_zh": "音乐历史",
+      "name_en": "Music History",
+      "description": "按历史时期了解音乐传统及其演变。",
+      "directory_label": "历史时期",
+      "directory_note": "本目录目前以西方艺术音乐史为主要范围。各历史时期的年代划分为近似范围，允许相互重叠；世纪之交音乐为便于研究而设置的过渡性专题。"
+    },
+    {
+      "id": "styles",
+      "name_zh": "音乐风格与流派",
+      "name_en": "Styles & Movements",
+      "description": "查阅音乐风格、流派及其代表特征。",
+      "directory_label": "风格与流派分类",
+      "directory_note": "本分类体系为音乐风格研究与知识检索提供不同的浏览入口。各类别之间允许交叉，同一个音乐流派可能同时具有历史性、地域性、美学性及技法性等多重属性。"
+    },
+    {
+      "id": "composers",
+      "name_zh": "作曲家",
+      "name_en": "Composers",
+      "description": "从生平、创作阶段和代表作品了解作曲家。"
+    },
+    {
+      "id": "techniques",
+      "name_zh": "音乐语言与作曲技法",
+      "name_en": "Musical Language & Techniques",
+      "description": "查阅和声、节奏、曲式、织体与配器等音乐语言。"
+    },
+    {
+      "id": "genres",
+      "name_zh": "音乐体裁",
+      "name_en": "Musical Genres",
+      "description": "了解音乐体裁的形式、编制与用途。"
+    },
+    {
+      "id": "aesthetics",
+      "name_zh": "音乐美学",
+      "name_en": "Musical Aesthetics",
+      "description": "查阅关于音乐表达、聆听和审美经验的思想与论述。"
+    },
+    {
+      "id": "works",
+      "name_zh": "音乐作品",
+      "name_en": "Musical Works",
+      "description": "按作品查阅创作背景、结构与版本。"
+    },
+    {
+      "id": "studies",
+      "name_zh": "专题研究",
+      "name_en": "Musical Studies",
+      "description": "围绕具体题目汇集比较研究与参考资料。"
+    },
+    {
+      "id": "medieval",
+      "parent_id": "history",
+      "name_zh": "中世纪音乐",
+      "name_en": "Medieval Music",
+      "start_year": 500,
+      "end_year": 1400,
+      "date_label": "约500–1400",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "renaissance",
+      "parent_id": "history",
+      "name_zh": "文艺复兴音乐",
+      "name_en": "Renaissance Music",
+      "start_year": 1400,
+      "end_year": 1600,
+      "date_label": "约1400–1600",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "baroque",
+      "parent_id": "history",
+      "name_zh": "巴洛克音乐",
+      "name_en": "Baroque Music",
+      "start_year": 1600,
+      "end_year": 1750,
+      "date_label": "约1600–1750",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "classical",
+      "parent_id": "history",
+      "name_zh": "古典主义音乐",
+      "name_en": "Classical Period",
+      "start_year": 1750,
+      "end_year": 1820,
+      "date_label": "约1750–1820",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "romantic",
+      "parent_id": "history",
+      "name_zh": "浪漫主义音乐",
+      "name_en": "Romantic Period",
+      "start_year": 1800,
+      "end_year": 1910,
+      "date_label": "约1800–1910",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "fin-de-siecle",
+      "parent_id": "history",
+      "name_zh": "世纪之交音乐",
+      "name_en": "Fin-de-siècle Music",
+      "start_year": 1880,
+      "end_year": 1920,
+      "date_label": "约1880–1920",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "early-20th-century",
+      "parent_id": "history",
+      "name_zh": "20世纪上半叶音乐",
+      "name_en": "Early Twentieth-Century Music",
+      "start_year": 1900,
+      "end_year": 1945,
+      "date_label": "约1900–1945",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "postwar-contemporary",
+      "parent_id": "history",
+      "name_zh": "战后与当代音乐",
+      "name_en": "Post-war and Contemporary Music",
+      "start_year": 1945,
+      "end_year": null,
+      "date_label": "1945年至今",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "historical-styles",
+      "parent_id": "styles",
+      "name_zh": "历史性音乐风格",
+      "name_en": "Historical Styles",
+      "description": "研究特定历史阶段形成的音乐风格及其发展。",
+      "icon": "historical-styles",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "aesthetic-movements",
+      "parent_id": "styles",
+      "name_zh": "艺术思潮与审美运动",
+      "name_en": "Artistic & Aesthetic Movements",
+      "description": "研究由共同艺术思想、文学背景及审美追求形成的音乐流派。",
+      "icon": "aesthetic-movements",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "national-regional-traditions",
+      "parent_id": "styles",
+      "name_zh": "民族与地域音乐传统",
+      "name_en": "National & Regional Traditions",
+      "description": "研究民族文化、地域传统及民间音乐对艺术音乐创作的影响。",
+      "icon": "national-regional-traditions",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "composer-groups-schools",
+      "parent_id": "styles",
+      "name_zh": "作曲家群体与乐派",
+      "name_en": "Composer Groups & Schools",
+      "description": "研究具有历史联系、共同创作背景或相近艺术理念的作曲家群体。",
+      "icon": "composer-groups-schools",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "compositional-styles",
+      "parent_id": "styles",
+      "name_zh": "作曲风格与创作倾向",
+      "name_en": "Compositional Styles & Tendencies",
+      "description": "研究由音乐材料组织方式、作曲理念及创作方法形成的音乐风格。",
+      "icon": "compositional-styles",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "genre-specific-styles",
+      "parent_id": "styles",
+      "name_zh": "体裁相关风格传统",
+      "name_en": "Genre-specific Stylistic Traditions",
+      "description": "研究在特定音乐体裁中形成并发展的音乐语言与风格传统。",
+      "icon": "genre-specific-styles",
+      "sort_order": 6,
+      "status": "planned"
+    }
+  ]
+}

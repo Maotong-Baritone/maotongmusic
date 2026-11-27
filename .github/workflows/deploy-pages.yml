@@ -40,17 +40,20 @@ jobs:
           from pathlib import Path
 
           root = Path('dist')
+          encyclopedia_files = {'encyclopedia/index.html', 'encyclopedia/categories.json',
+                                'encyclopedia/encyclopedia.css', 'encyclopedia/encyclopedia.js',
+                                'encyclopedia/icons.svg'}
           required = {'index.html', 'contact.html', 'resources.html', 'data.json',
                       'literature.html', 'literature.json', 'css/literature.css', 'js/literature.js',
                       'logs.json', 'site-config.json', 'css/style.css', 'js/app.js',
-                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js'}
+                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js'} | encyclopedia_files
           missing = [name for name in sorted(required) if not (root / name).is_file()]
           if missing:
               raise SystemExit(f'Missing public files: {missing}')
           allowed_files = {'index.html', 'contact.html', 'resources.html',
                            'literature.html', 'literature.json', 'data.json', 'logs.json', 'site-config.json',
                            'score-comment.html'}
-          allowed_directories = {'css', 'js', 'img', 'lyrics'}
+          allowed_directories = {'css', 'js', 'img', 'lyrics', 'encyclopedia'}
           paths = list(root.rglob('*'))
           for path in paths:
               relative = path.relative_to(root)
@@ -60,6 +63,8 @@ jobs:
                   allowed = allowed_directories if path.is_dir() else allowed_files
                   if path.name not in allowed:
                       raise SystemExit(f'Unexpected public path: {relative}')
+              elif relative.parts[0] == 'encyclopedia' and relative.as_posix() not in encyclopedia_files:
+                  raise SystemExit(f'Unexpected encyclopedia path: {relative}')
               if path.is_file() and (path.suffix.lower() == '.pdf' or path.stat().st_size > 25 * 1024**2):
                   raise SystemExit(f'PDF or oversized public file: {relative}')
           files = [path for path in paths if path.is_file()]

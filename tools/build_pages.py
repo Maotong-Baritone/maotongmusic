@@ -22,6 +22,11 @@ PUBLIC_FILES = (
     "data.json",
     "logs.json",
     "site-config.json",
+    "encyclopedia/index.html",
+    "encyclopedia/categories.json",
+    "encyclopedia/encyclopedia.css",
+    "encyclopedia/encyclopedia.js",
+    "encyclopedia/icons.svg",
 )
 PUBLIC_DIRECTORIES = ("css", "js", "img", "lyrics")
 PAGES_FILE_SIZE_LIMIT = 25 * 1024 * 1024
@@ -36,7 +41,9 @@ def build() -> None:
         source = ROOT / relative_path
         if not source.is_file():
             raise FileNotFoundError(f"Required public file is missing: {relative_path}")
-        shutil.copy2(source, OUTPUT / relative_path)
+        destination = OUTPUT / relative_path
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
 
     for relative_path in PUBLIC_DIRECTORIES:
         source = ROOT / relative_path
