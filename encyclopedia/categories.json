@@ -126,7 +126,9 @@
       "end_year": 1910,
       "date_label": "约1800–1910",
       "sort_order": 5,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "浪漫主义音乐分类",
+      "directory_note": "本目录同时采用历史阶段、音乐风格、地域传统、作曲家群体、音乐体裁及创作思想等研究维度。各分类之间允许交叉，并非相互排斥的严格历史分期。"
     },
     {
       "id": "fin-de-siecle",
@@ -137,7 +139,9 @@
       "end_year": 1920,
       "date_label": "约1880–1920",
       "sort_order": 6,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "世纪之交音乐分类",
+      "directory_note": "世纪之交音乐是为方便研究约1880—1920年音乐语言转型而设置的历史专题。该时期与晚期浪漫主义及20世纪上半叶音乐存在时间和风格上的交叉，并不代表统一的时代音乐风格。"
     },
     {
       "id": "early-20th-century",
@@ -148,7 +152,9 @@
       "end_year": 1945,
       "date_label": "约1900–1945",
       "sort_order": 7,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "20世纪上半叶音乐分类",
+      "directory_note": "20世纪上半叶音乐具有多元化的历史特征。现代主义、民族音乐传统、新古典主义、调性音乐及其他创作倾向长期并存。本目录从音乐语言、美学思潮、作曲家群体、地域传统及社会文化等多个角度组织知识，各分类之间允许交叉。"
     },
     {
       "id": "postwar-contemporary",
@@ -159,7 +165,9 @@
       "end_year": null,
       "date_label": "1945年至今",
       "sort_order": 8,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "战后与当代音乐分类",
+      "directory_note": "战后与当代音乐具有多元化、跨文化及不断发展的历史特征。不同音乐风格、作曲技法、美学思潮及艺术实践长期并存。本目录属于开放性的研究导航体系，各分类允许交叉，未来可以根据音乐学研究进展继续扩展。"
     },
     {
       "id": "medieval-sacred-monophony",
@@ -560,9 +568,9 @@
     {
       "id": "french-revolutionary-opera",
       "parent_id": "classical",
-      "name_zh": "法国革命时期歌剧与救援题材",
+      "name_zh": "法国革命时期歌剧与拯救歌剧",
       "name_en": "French Revolutionary Opera & Rescue Plots",
-      "description": "研究法国大革命前后及其相关时期的歌剧发展、救援情节、英雄主义、自由观念和戏剧语言。",
+      "description": "研究法国大革命前后及其相关时期的歌剧发展、拯救情节、英雄主义、自由观念和戏剧语言。",
       "sort_order": 13,
       "status": "planned"
     },
@@ -591,6 +599,762 @@
       "name_en": "Transition to Romanticism",
       "description": "研究18世纪末至19世纪初的音乐风格转变，包括音乐形式的扩张、个性化表达、和声语言及早期浪漫主义音乐特征。",
       "sort_order": 16,
+      "status": "planned"
+    },
+    {
+      "id": "early-romanticism",
+      "parent_id": "romantic",
+      "name_zh": "早期浪漫主义",
+      "name_en": "Early Romanticism",
+      "description": "研究19世纪初浪漫主义音乐的形成、古典主义传统的继承、文学性、个性表达及早期浪漫主义音乐语言。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "middle-romanticism",
+      "parent_id": "romantic",
+      "name_zh": "中期浪漫主义",
+      "name_en": "Middle Romanticism",
+      "description": "研究19世纪中叶浪漫主义音乐的发展，包括音乐与文学的结合、演奏技巧的发展、标题性音乐及个性化创作语言。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "late-romanticism",
+      "parent_id": "romantic",
+      "name_zh": "晚期浪漫主义",
+      "name_en": "Late Romanticism",
+      "description": "研究19世纪后半叶至20世纪初浪漫主义音乐的延续与发展，包括调性扩张、音乐形式、管弦乐音响及复杂的情感表达。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "new-german-school",
+      "parent_id": "romantic",
+      "name_zh": "新德意志乐派",
+      "name_en": "New German School",
+      "description": "研究以李斯特、瓦格纳等为重要代表的音乐革新思想、标题音乐、音乐戏剧及其与19世纪音乐美学的关系。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "brahms-classical-tradition",
+      "parent_id": "romantic",
+      "name_zh": "勃拉姆斯与古典主义传统",
+      "name_en": "Brahms & the Classical Tradition",
+      "description": "研究勃拉姆斯及相关作曲家对历史音乐传统、古典曲式、对位、动机发展与发展性变奏的继承和创新。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "german-romantic-opera",
+      "parent_id": "romantic",
+      "name_zh": "德国浪漫主义歌剧",
+      "name_en": "German Romantic Opera",
+      "description": "研究德国浪漫主义歌剧的形成与发展，包括民间传说、超自然题材、民族文化及管弦乐的戏剧功能。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "wagner-music-drama",
+      "parent_id": "romantic",
+      "name_zh": "瓦格纳与音乐戏剧",
+      "name_en": "Wagner & Music Drama",
+      "description": "研究瓦格纳的音乐戏剧理论与创作实践，包括综合艺术、主导动机、半音化和声、无终旋律及管弦乐的戏剧功能。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "italian-bel-canto-opera",
+      "parent_id": "romantic",
+      "name_zh": "意大利美声歌剧传统",
+      "name_en": "Italian Bel Canto Opera",
+      "description": "研究19世纪上半叶意大利歌剧的声乐写作、歌唱性旋律、装饰性技巧、咏叹调与戏剧结构。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "verdi-italian-opera",
+      "parent_id": "romantic",
+      "name_zh": "威尔第与意大利歌剧传统",
+      "name_en": "Verdi & Italian Opera",
+      "description": "研究威尔第及19世纪意大利相关歌剧传统的发展，包括声乐语言、戏剧结构、人物塑造及管弦乐写作。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "french-grand-opera",
+      "parent_id": "romantic",
+      "name_zh": "法国大歌剧",
+      "name_en": "French Grand Opéra",
+      "description": "研究19世纪法国 Grand opéra 的历史形成、历史题材、大型戏剧结构、合唱、芭蕾及舞台表现。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "french-lyric-opera",
+      "parent_id": "romantic",
+      "name_zh": "法国抒情歌剧",
+      "name_en": "French Lyric Opera",
+      "description": "研究法国 Opéra lyrique 及相关歌剧传统中的抒情表达、人物心理、法语声乐写作及文学题材。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "nineteenth-century-operetta",
+      "parent_id": "romantic",
+      "name_zh": "19世纪轻歌剧传统",
+      "name_en": "19th-Century Operetta",
+      "description": "研究19世纪法国、维也纳及其他地区轻歌剧的发展，以及喜剧、讽刺、舞蹈、娱乐文化与音乐剧场之间的关系。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "german-lied",
+      "parent_id": "romantic",
+      "name_zh": "德国艺术歌曲",
+      "name_en": "German Lied",
+      "description": "研究19世纪德语 Lied 的发展，包括诗歌与音乐、声乐旋律、钢琴伴奏、声乐套曲及不同作曲家的个人音乐语言。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "french-melodie",
+      "parent_id": "romantic",
+      "name_zh": "法国艺术歌曲",
+      "name_en": "French Mélodie",
+      "description": "研究19世纪法国 Mélodie 的发展，包括诗歌韵律、法语文本处理、声乐与钢琴的关系、和声语言及文学美学。",
+      "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "romantic-piano-music",
+      "parent_id": "romantic",
+      "name_zh": "浪漫主义钢琴音乐",
+      "name_en": "Romantic Piano Music",
+      "description": "研究19世纪钢琴音乐的发展，包括性格小品、奏鸣曲、练习曲、演奏技巧、音色及音乐表现。",
+      "sort_order": 15,
+      "status": "planned"
+    },
+    {
+      "id": "program-music-symphonic-poem",
+      "parent_id": "romantic",
+      "name_zh": "标题音乐与交响诗",
+      "name_en": "Program Music & Symphonic Poem",
+      "description": "研究19世纪音乐与文学、绘画、戏剧及叙事内容之间的关系，以及标题交响曲、交响诗和相关音乐语言。",
+      "sort_order": 16,
+      "status": "planned"
+    },
+    {
+      "id": "franck-school-french-revival",
+      "parent_id": "romantic",
+      "name_zh": "弗兰克乐派与法国器乐复兴",
+      "name_en": "Franck School & French Instrumental Revival",
+      "description": "研究弗兰克及其相关作曲家的音乐传统，以及19世纪后半叶法国器乐音乐的发展、循环曲式、室内乐与交响音乐创作。",
+      "sort_order": 17,
+      "status": "planned"
+    },
+    {
+      "id": "nineteenth-century-nationalism",
+      "parent_id": "romantic",
+      "name_zh": "19世纪民族主义音乐",
+      "name_en": "19th-Century Musical Nationalism",
+      "description": "研究19世纪音乐创作中的民族文化、民间音乐、地域传统、历史叙事及文化认同。",
+      "sort_order": 18,
+      "status": "planned"
+    },
+    {
+      "id": "russian-romanticism-conservatory",
+      "parent_id": "romantic",
+      "name_zh": "俄罗斯浪漫主义与学院传统",
+      "name_en": "Russian Romanticism & Conservatory Traditions",
+      "description": "研究19世纪至20世纪初俄罗斯浪漫主义音乐、音乐学院传统、欧洲音乐语言与俄罗斯文化之间的交流及融合。",
+      "sort_order": 19,
+      "status": "planned"
+    },
+    {
+      "id": "romantic-sacred-choral",
+      "parent_id": "romantic",
+      "name_zh": "浪漫主义宗教与合唱音乐",
+      "name_en": "Romantic Sacred & Choral Music",
+      "description": "研究19世纪宗教音乐、清唱剧、安魂曲、合唱音乐及相关声乐与管弦乐创作传统。",
+      "sort_order": 20,
+      "status": "planned"
+    },
+    {
+      "id": "romantic-ballet",
+      "parent_id": "romantic",
+      "name_zh": "浪漫主义芭蕾音乐",
+      "name_en": "Romantic Ballet Music",
+      "description": "研究19世纪芭蕾音乐的发展，包括舞蹈节奏、戏剧叙事、管弦乐色彩及舞台音乐传统。",
+      "sort_order": 21,
+      "status": "planned"
+    },
+    {
+      "id": "post-wagnerianism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "后瓦格纳主义",
+      "name_en": "Post-Wagnerianism",
+      "description": "研究瓦格纳音乐语言与音乐戏剧思想在19世纪末至20世纪初的接受、继承、发展与转化，包括半音化和声、主导动机、音乐结构及管弦乐的戏剧功能。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "fin-de-siecle-symphonic",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "世纪末交响音乐传统",
+      "name_en": "Fin-de-siècle Symphonic Traditions",
+      "description": "研究19世纪末至20世纪初交响曲、交响诗及大型管弦乐作品的发展，包括扩展调性、形式扩张、管弦乐音响及复杂的音乐叙事。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "fin-de-siecle-decadence",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "世纪末颓废主义与唯美主义",
+      "name_en": "Fin-de-siècle Decadence & Aestheticism",
+      "description": "研究世纪末文化背景下的颓废主义、唯美主义及相关艺术倾向，以及感官性、心理描绘、文学意象与音乐表达之间的关系。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "giovane-scuola",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "意大利青年乐派",
+      "name_en": "Giovane Scuola",
+      "description": "研究19世纪末至20世纪初意大利新一代歌剧作曲家的历史背景、创作实践及意大利歌剧传统的革新。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "operatic-verismo",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "真实主义歌剧",
+      "name_en": "Operatic Verismo",
+      "description": "研究与现实主义、自然主义及真实主义文学美学相关的歌剧创作倾向，包括现实题材、普通人物、戏剧冲突及声乐表达。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "musical-impressionism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "法国印象主义音乐",
+      "name_en": "Musical Impressionism",
+      "description": "研究世纪之交法国音乐中的印象主义相关创作倾向，包括音响色彩、调式、音高组织、和声语言、织体及配器。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "musical-symbolism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "音乐中的象征主义",
+      "name_en": "Musical Symbolism",
+      "description": "研究象征主义文学、诗歌、美学及戏剧思想在音乐中的体现，包括暗示性、象征性叙事、文学意象及音乐表达。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "fin-de-siecle-french-melodie",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "法国世纪末艺术歌曲",
+      "name_en": "Fin-de-siècle French Mélodie",
+      "description": "研究19世纪末至20世纪初法国 Mélodie 的发展，包括诗歌韵律、法语文本处理、和声色彩、声乐与钢琴的关系及文学美学。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "russian-musical-mysticism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "俄罗斯音乐神秘主义",
+      "name_en": "Russian Musical Mysticism",
+      "description": "研究世纪之交俄罗斯音乐中与神秘主义、宗教哲学、精神体验及超越性相关的创作倾向，以及相应的和声与音高组织方式。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "russian-late-romantic-traditions",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "俄罗斯晚期浪漫主义的延续",
+      "name_en": "Russian Late Romantic Traditions",
+      "description": "研究19世纪末至20世纪初俄罗斯浪漫主义音乐语言的延续、发展与变化，包括旋律、调性、和声、钢琴音乐及大型音乐结构。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "early-expressionism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "早期表现主义",
+      "name_en": "Early Expressionism",
+      "description": "研究20世纪初音乐中的表现主义美学，包括心理体验、强烈情感、戏剧冲突及非传统音乐表达。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "free-atonality",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "自由无调性音乐",
+      "name_en": "Free Atonality",
+      "description": "研究20世纪初脱离传统功能调性组织的音乐创作，以及相关音高结构、动机发展、织体与音色组织。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "young-poland-music",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "青年波兰音乐",
+      "name_en": "Young Poland in Music",
+      "description": "研究世纪之交波兰青年作曲家群体及相关音乐文化运动，包括晚期浪漫主义、民族文化、欧洲音乐交流及现代主义创作倾向。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "english-musical-renaissance",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "英国音乐复兴",
+      "name_en": "English Musical Renaissance",
+      "description": "研究19世纪末至20世纪初英国艺术音乐文化的复兴与发展，包括音乐教育、民族文化、民歌复兴、历史音乐复兴及作曲传统。",
+      "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "emergence-english-pastoralism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "英国田园乐派的形成",
+      "name_en": "Emergence of English Pastoralism",
+      "description": "研究20世纪初英国田园音乐的形成，包括民歌传统、历史音乐语言、调式、自然意象及田园审美。",
+      "sort_order": 15,
+      "status": "planned"
+    },
+    {
+      "id": "nordic-national-romanticism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "北欧民族浪漫主义的发展",
+      "name_en": "Nordic National Romanticism",
+      "description": "研究世纪之交北欧地区的民族浪漫主义音乐，以及民族文化、民间音乐、自然意象与个人音乐语言的发展。",
+      "sort_order": 16,
+      "status": "planned"
+    },
+    {
+      "id": "emergence-folk-modernism",
+      "parent_id": "fin-de-siecle",
+      "name_zh": "中东欧民俗现代主义的兴起",
+      "name_en": "Emergence of Central and Eastern European Folk Modernism",
+      "description": "研究世纪之交中东欧作曲家对民间音乐、语言旋律、调式、节奏及传统音乐材料的重新理解和运用，以及民族主义音乐向现代主义语言发展的部分历史路径。",
+      "sort_order": 17,
+      "status": "planned"
+    },
+    {
+      "id": "modern-musical-nationalism",
+      "parent_id": "early-20th-century",
+      "name_zh": "现代民族主义音乐",
+      "name_en": "Modern Musical Nationalism",
+      "description": "研究20世纪上半叶民族文化、民间音乐、地域传统及文化认同与现代音乐语言之间的关系。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "english-pastoral-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "英国田园音乐的发展",
+      "name_en": "English Pastoral Music",
+      "description": "研究20世纪上半叶英国田园音乐的发展，包括民歌、历史音乐复兴、调式语言、诗歌、自然意象及田园美学。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "central-eastern-european-folk-modernism",
+      "parent_id": "early-20th-century",
+      "name_zh": "中东欧民俗现代主义",
+      "name_en": "Central & Eastern European Folk Modernism",
+      "description": "研究中东欧作曲家对民间音乐、语言旋律、音高材料、节奏结构及现代作曲技法的综合运用。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "modern-spanish-national-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "西班牙现代民族音乐",
+      "name_en": "Modern Spanish National Traditions",
+      "description": "研究20世纪上半叶西班牙艺术音乐中的民间音乐、舞蹈节奏、地域文化、历史音乐传统及现代作曲语言。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "american-national-vernacular-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "美国民族与本土音乐传统",
+      "name_en": "American National & Vernacular Traditions",
+      "description": "研究美国作曲家对本土音乐文化、民间歌曲、宗教音乐、爵士乐及其他音乐资源的运用，以及美国音乐身份的形成。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "latin-american-national-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "拉丁美洲民族音乐传统",
+      "name_en": "Latin American National Traditions",
+      "description": "研究拉丁美洲不同国家和地区的音乐文化、本土音乐材料、民族认同及现代艺术音乐创作。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "second-viennese-school",
+      "parent_id": "early-20th-century",
+      "name_zh": "第二维也纳乐派",
+      "name_en": "Second Viennese School",
+      "description": "研究以勋伯格、贝尔格、韦伯恩等为重要代表的作曲家群体及相关音乐传统，包括调性、自由无调性、十二音音乐及现代主义创作思想。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "twelve-tone-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "十二音音乐",
+      "name_en": "Twelve-tone Music",
+      "description": "研究20世纪上半叶十二音作曲方法的形成与发展，包括音列组织、音列变形、音乐结构及不同作曲家的创作实践。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "neoclassicism",
+      "parent_id": "early-20th-century",
+      "name_zh": "新古典主义",
+      "name_en": "Neoclassicism",
+      "description": "研究20世纪作曲家对历史音乐形式、体裁、对位技法及音乐美学的重新解释，以及传统音乐语言与现代作曲技法的结合。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "les-six",
+      "parent_id": "early-20th-century",
+      "name_zh": "法国六人团",
+      "name_en": "Les Six",
+      "description": "研究法国六人团的历史背景、艺术思想、音乐文化活动及各成员不同的个人音乐语言。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "generazione-dell-ottanta",
+      "parent_id": "early-20th-century",
+      "name_zh": "意大利八零年代作曲家群体",
+      "name_en": "Generazione dell'Ottanta",
+      "description": "研究大致出生于19世纪80年代的意大利作曲家及相关音乐革新活动，包括器乐音乐复兴、历史音乐传统、现代主义与音乐文化建设。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "neue-sachlichkeit",
+      "parent_id": "early-20th-century",
+      "name_zh": "新客观主义",
+      "name_en": "Neue Sachlichkeit",
+      "description": "研究20世纪上半叶尤其是魏玛共和国时期音乐中的新客观主义倾向，以及清晰性、客观性、现代社会、戏剧和音乐功能等问题。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "gebrauchsmusik",
+      "parent_id": "early-20th-century",
+      "name_zh": "实用音乐",
+      "name_en": "Gebrauchsmusik",
+      "description": "研究音乐与教育、业余演奏、社会活动及实际音乐需求之间的关系，以及 Gebrauchsmusik 相关历史实践与理论讨论。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "musical-primitivism",
+      "parent_id": "early-20th-century",
+      "name_zh": "原始主义音乐",
+      "name_en": "Musical Primitivism",
+      "description": "研究20世纪初被音乐史归纳为原始主义的部分音乐创作倾向，包括强烈节奏、重音、仪式性、重复及音响组织。",
+      "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "musical-futurism",
+      "parent_id": "early-20th-century",
+      "name_zh": "未来主义音乐",
+      "name_en": "Musical Futurism",
+      "description": "研究20世纪初未来主义艺术运动中的音乐实践，包括工业文明、机械音响、噪音艺术及非传统声音材料。",
+      "sort_order": 15,
+      "status": "planned"
+    },
+    {
+      "id": "microtonal-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "微分音音乐",
+      "name_en": "Microtonal Music",
+      "description": "研究20世纪上半叶微分音体系及相关作曲实践，包括四分音、不同音律体系及非传统音高组织方式。",
+      "sort_order": 16,
+      "status": "planned"
+    },
+    {
+      "id": "early-experimental-electronic-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "早期实验音乐与电子音乐",
+      "name_en": "Early Experimental & Electronic Music",
+      "description": "研究1945年以前的声音实验、音簇、特殊演奏技法、打击乐音乐、早期电子乐器及相关作曲探索。",
+      "sort_order": 17,
+      "status": "planned"
+    },
+    {
+      "id": "jazz-art-music-interaction",
+      "parent_id": "early-20th-century",
+      "name_zh": "爵士乐与艺术音乐的交汇",
+      "name_en": "Jazz & Art Music Interaction",
+      "description": "研究爵士乐、布鲁斯、切分节奏、流行音乐文化及相关音乐语言与20世纪上半叶艺术音乐之间的交流。",
+      "sort_order": 18,
+      "status": "planned"
+    },
+    {
+      "id": "soviet-musical-avant-garde",
+      "parent_id": "early-20th-century",
+      "name_zh": "苏联先锋派音乐",
+      "name_en": "Soviet Musical Avant-garde",
+      "description": "研究俄国革命及苏联早期文化背景下的先锋音乐、构成主义、声音实验、现代主义创作及相关音乐文化活动。",
+      "sort_order": 19,
+      "status": "planned"
+    },
+    {
+      "id": "socialist-realism-music",
+      "parent_id": "early-20th-century",
+      "name_zh": "社会主义现实主义音乐",
+      "name_en": "Socialist Realism in Music",
+      "description": "研究苏联文化政策、社会主义现实主义艺术准则及其与音乐创作、音乐接受、社会功能和作曲家实践之间的关系。",
+      "sort_order": 20,
+      "status": "planned"
+    },
+    {
+      "id": "early-20th-century-tonal-traditions",
+      "parent_id": "early-20th-century",
+      "name_zh": "调性音乐与浪漫主义的延续",
+      "name_en": "Continuing Tonal & Romantic Traditions",
+      "description": "研究20世纪上半叶调性音乐、浪漫主义音乐语言及其他传统创作方式的延续、发展与创新。",
+      "sort_order": 21,
+      "status": "planned"
+    },
+    {
+      "id": "early-20th-century-modernist-opera",
+      "parent_id": "early-20th-century",
+      "name_zh": "现代主义歌剧与音乐剧场",
+      "name_en": "Modernist Opera & Music Theatre",
+      "description": "研究20世纪上半叶歌剧与音乐剧场中的现代主义创作，包括新的声乐语言、戏剧结构、舞台实践、社会批判及管弦乐写作。",
+      "sort_order": 22,
+      "status": "planned"
+    },
+    {
+      "id": "postwar-serialism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "战后序列主义与整体序列主义",
+      "name_en": "Post-war & Total Serialism",
+      "description": "研究战后序列作曲方法的发展，以及音高、节奏、力度和其他音乐参数的序列组织。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "darmstadt-traditions",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "达姆施塔特音乐传统",
+      "name_en": "Darmstadt Musical Traditions",
+      "description": "研究达姆施塔特现代音乐活动、战后先锋派、音乐教育及国际创作交流。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "aleatoric-indeterminacy",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "偶然音乐与不确定性音乐",
+      "name_en": "Aleatoric Music & Indeterminacy",
+      "description": "研究偶然程序、开放形式、演奏者选择及音乐创作中的不确定性。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "american-experimental-music",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "美国实验音乐传统",
+      "name_en": "American Experimental Music",
+      "description": "研究美国实验音乐中的声音、沉默、时间、非传统记谱及创作观念。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "polish-sonorism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "波兰音响主义",
+      "name_en": "Polish Sonorism",
+      "description": "研究波兰战后音乐中的音响材料、音簇、织体、特殊演奏技法及声音结构。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "sound-mass-micropolyphony",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "音响块与微复调音乐",
+      "name_en": "Sound Mass & Micropolyphony",
+      "description": "研究密集复调、群体音响、音响块、织体及其随时间的变化。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "spectral-music",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "频谱音乐",
+      "name_en": "Spectral Music",
+      "description": "研究声音频谱、声学、心理声学、音色、和声及音乐时间之间的关系。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "musique-concrete",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "具体音乐",
+      "name_en": "Musique concrète",
+      "description": "研究以录制声音为重要创作材料的历史传统，以及声音对象、剪辑和声音重组。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "electronic-electroacoustic-music",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "电子音乐与电声音乐",
+      "name_en": "Electronic & Electroacoustic Music",
+      "description": "研究电子声音生成、声音处理、固定媒介、现场电子音乐及空间音响。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "computer-music",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "计算机音乐",
+      "name_en": "Computer Music",
+      "description": "研究数字声音合成、算法作曲、计算机辅助作曲及交互式音乐技术。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "american-minimalism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "美国极简主义",
+      "name_en": "American Minimalism",
+      "description": "研究重复、持续音、相位移动、渐变过程及美国极简音乐传统。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "postminimalism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "后极简主义",
+      "name_en": "Postminimalism",
+      "description": "研究极简主义之后相关创作语言的发展，以及重复性结构与其他音乐风格的结合。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "holy-minimalism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "神圣极简主义",
+      "name_en": "Holy Minimalism",
+      "description": "研究宗教精神、简约音响、静默、重复及相关音乐创作倾向。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "polystylism-collage",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "多风格主义与拼贴音乐",
+      "name_en": "Polystylism & Musical Collage",
+      "description": "研究多种音乐风格的并置、互动、引用、暗示与片段化组合。",
+      "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "musical-eclecticism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "音乐折衷主义",
+      "name_en": "Musical Eclecticism",
+      "description": "研究不同历史、地域及音乐传统的选择、吸收与整合，以及多元音乐语言的形成。",
+      "sort_order": 15,
+      "status": "planned"
+    },
+    {
+      "id": "neo-romanticism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "新浪漫主义",
+      "name_en": "Neo-Romanticism",
+      "description": "研究战后作曲家对浪漫主义音乐语言、历史传统及表现性创作方式的重新运用。",
+      "sort_order": 16,
+      "status": "planned"
+    },
+    {
+      "id": "new-tonality",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "新调性音乐",
+      "name_en": "New Tonality",
+      "description": "研究战后及当代音乐中的调性中心、调式、三和弦及非传统调性组织。",
+      "sort_order": 17,
+      "status": "planned"
+    },
+    {
+      "id": "new-simplicity",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "新简洁主义",
+      "name_en": "New Simplicity",
+      "description": "研究与表现直接性、个人情感及对战后先锋派反思相关的历史创作倾向。",
+      "sort_order": 18,
+      "status": "planned"
+    },
+    {
+      "id": "new-complexity",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "新复杂主义",
+      "name_en": "New Complexity",
+      "description": "研究多层次音乐结构、复杂节奏、精细记谱、演奏实践及相关创作传统。",
+      "sort_order": 19,
+      "status": "planned"
+    },
+    {
+      "id": "messiaen-religious-modernism",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "梅西安与宗教现代主义",
+      "name_en": "Messiaen & Religious Modernism",
+      "description": "研究梅西安的音乐语言、宗教思想、有限移位调式、节奏组织及其对后世的影响。",
+      "sort_order": 20,
+      "status": "planned"
+    },
+    {
+      "id": "modern-british-opera",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "英国现代歌剧",
+      "name_en": "Modern British Opera",
+      "description": "研究英国现代歌剧、室内歌剧、英语声乐写作、戏剧结构及人物塑造。",
+      "sort_order": 21,
+      "status": "planned"
+    },
+    {
+      "id": "contemporary-opera-music-theatre",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "当代歌剧与音乐剧场",
+      "name_en": "Contemporary Opera & Music Theatre",
+      "description": "研究战后及当代歌剧的新型声乐语言、戏剧叙事、舞台表现与音乐技术。",
+      "sort_order": 22,
+      "status": "planned"
+    },
+    {
+      "id": "intercultural-music-globalization",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "跨文化音乐与全球化",
+      "name_en": "Intercultural Music & Globalization",
+      "description": "研究不同文化传统、音乐材料、乐器、文化身份及全球交流背景下的艺术音乐创作。",
+      "sort_order": 23,
+      "status": "planned"
+    },
+    {
+      "id": "sound-art-intermedia",
+      "parent_id": "postwar-contemporary",
+      "name_zh": "声音艺术与跨媒介音乐",
+      "name_en": "Sound Art & Intermedia",
+      "description": "研究声音装置、空间音响、行为艺术、视觉媒介及跨媒介音乐实践。",
+      "sort_order": 24,
       "status": "planned"
     },
     {
