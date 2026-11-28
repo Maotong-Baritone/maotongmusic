@@ -9,6 +9,11 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
+if __package__:
+    from .encyclopedia_snapshot import validate_public_directory
+else:
+    from encyclopedia_snapshot import validate_public_directory
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist"
@@ -24,8 +29,12 @@ PUBLIC_FILES = (
     "site-config.json",
     "encyclopedia/index.html",
     "encyclopedia/categories.json",
+    "encyclopedia/entries.json",
     "encyclopedia/encyclopedia.css",
     "encyclopedia/encyclopedia.js",
+    "encyclopedia/entry-view.js",
+    "encyclopedia/mind-map.js",
+    "encyclopedia/mind-map.css",
     "encyclopedia/icons.svg",
 )
 PUBLIC_DIRECTORIES = ("css", "js", "img", "lyrics")
@@ -33,6 +42,12 @@ PAGES_FILE_SIZE_LIMIT = 25 * 1024 * 1024
 
 
 def build() -> None:
+    for relative_path in PUBLIC_FILES:
+        source = ROOT / relative_path
+        if not source.is_file() or source.is_symlink():
+            raise FileNotFoundError(f"Required regular public file is missing: {relative_path}")
+    validate_public_directory(ROOT / "encyclopedia")
+
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()

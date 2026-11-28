@@ -44,7 +44,9 @@ jobs:
 
           root = Path('dist')
           encyclopedia_files = {'encyclopedia/index.html', 'encyclopedia/categories.json',
+                                'encyclopedia/entries.json', 'encyclopedia/entry-view.js',
                                 'encyclopedia/encyclopedia.css', 'encyclopedia/encyclopedia.js',
+                                'encyclopedia/mind-map.js', 'encyclopedia/mind-map.css',
                                 'encyclopedia/icons.svg'}
           required = {'index.html', 'contact.html', 'resources.html', 'data.json',
                       'literature.html', 'literature.json', 'css/literature.css', 'js/literature.js',
@@ -74,6 +76,16 @@ jobs:
           total = sum(path.stat().st_size for path in files)
           if total > 1_000_000_000:
               raise SystemExit('Public artifact exceeds the supported Pages site size')
+          snapshot = json.loads((root / 'encyclopedia/entries.json').read_text(encoding='utf-8'))
+          if snapshot.get('schema_version') != 1 or not isinstance(snapshot.get('entries'), list):
+              raise SystemExit('Invalid encyclopedia snapshot')
+          listing_fields = {'id', 'type', 'title_zh', 'title_en', 'category_ids', 'status'}
+          for entry in snapshot['entries']:
+              if entry.get('status') == 'published':
+                  if not entry.get('reviewer') or not entry.get('published_at') or 'body' in entry:
+                      raise SystemExit('Unapproved or raw encyclopedia content')
+              elif entry.keys() != listing_fields:
+                  raise SystemExit('Editorial fields in public encyclopedia listing')
           print(json.dumps({'directory': 'dist', 'files': len(files), 'pdfs': 0,
                             'total_bytes': total, 'largest_file_bytes': max(path.stat().st_size for path in files)}))
           PY

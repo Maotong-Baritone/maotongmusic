@@ -1,7 +1,10 @@
 (function () {
     const root = document.documentElement;
     const themeButton = document.getElementById('encyclopedia-theme');
-    const categoryId = new URLSearchParams(window.location.search).get('category');
+    const route = new URLSearchParams(window.location.search);
+    const categoryId = route.get('category');
+    const entryId = route.get('entry');
+    const view = route.get('view');
     const grid = document.getElementById('encyclopedia-categories');
     const categoryPanel = document.getElementById('encyclopedia-category');
     const iconSprite = 'icons.svg?v=0.6';
@@ -35,6 +38,48 @@
 
     function categoryUrl(id) {
         return `index.html?${new URLSearchParams({category: id})}`;
+    }
+
+    function mapUrl(id) {
+        const params = new URLSearchParams({view: 'map'});
+        if (id) params.set('category', id);
+        return `index.html?${params}`;
+    }
+
+    function renderBrowseHome(categories, useMap) {
+        const modes = document.getElementById('encyclopedia-browse-modes');
+        const panel = document.getElementById('encyclopedia-mind-map');
+        const directoryLink = modes.querySelector('[data-directory-mode]');
+        if (useMap && window.EncyclopediaMindMap) {
+            const category = categories.find(item => item.id === categoryId);
+            if (category) directoryLink.href = categoryUrl(category.id);
+            const mapLink = modes.querySelector('[data-map-mode]');
+            mapLink.href = mapUrl(category?.id);
+            panel.hidden = false;
+            root.classList.add('encyclopedia-map-view');
+            try {
+                window.EncyclopediaMindMap(panel, categories, {
+                    categoryUrl,
+                    locate: category?.id,
+                    resetLocation() {
+                        window.history.replaceState(window.history.state, '', mapUrl());
+                        mapLink.href = mapUrl();
+                        directoryLink.href = 'index.html?view=directory';
+                    },
+                });
+                mapLink.setAttribute('aria-current', 'page');
+                modes.hidden = false;
+                return;
+            } catch (error) {
+                panel.hidden = true;
+                root.classList.remove('encyclopedia-map-view');
+                directoryLink.href = 'index.html?view=directory';
+                console.error(error);
+            }
+        }
+        directoryLink.setAttribute('aria-current', 'page');
+        modes.hidden = false;
+        renderHome(categories.filter(category => !category.parent_id));
     }
 
     function renderHome(categories) {
@@ -162,15 +207,39 @@
 
     async function loadCategories() {
         try {
-            const response = await fetch('categories.json?v=0.8');
+            const response = await fetch('categories.json?v=1.3');
             if (!response.ok) throw new Error(`Category request failed (${response.status})`);
             const {schema_version: version, categories} = await response.json();
             if (version !== 1 || !Array.isArray(categories)) throw new Error('Invalid category data');
 
-            if (categoryId === null) renderHome(categories.filter(category => !category.parent_id));
-            else renderCategory(categories.find(category => category.id === categoryId), categories);
+            const entryView = window.EncyclopediaEntries;
+            if (entryId !== null) {
+                const entries = await entryView.load();
+                const entry = entries.find(item => item.id === entryId && item.status === 'published');
+                entryView.renderEntry(entry, categories, categoryUrl, renderBreadcrumb);
+            } else if (categoryId === null || view === 'map') {
+                renderBrowseHome(categories, view !== 'directory');
+            } else {
+                const category = categories.find(item => item.id === categoryId);
+                renderCategory(category, categories);
+                if (!category) return;
+                const mapLocation = document.getElementById('encyclopedia-map-location');
+                mapLocation.querySelector('a').href = mapUrl(category.id);
+                mapLocation.hidden = false;
+                try {
+                    const entries = await entryView.load();
+                    if (entryView.renderCategoryEntries(entries, category.id)) {
+                        document.getElementById('encyclopedia-status-title').hidden = true;
+                        categoryPanel.removeAttribute('aria-labelledby');
+                    }
+                } catch (error) {
+                    console.error(error);
+                }
+            }
         } catch (error) {
-            document.getElementById('encyclopedia-load-error').hidden = false;
+            const message = document.getElementById('encyclopedia-load-error');
+            if (entryId !== null) message.textContent = '暂时无法加载词条，请刷新页面重试。';
+            message.hidden = false;
             console.error(error);
         }
     }

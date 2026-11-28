@@ -74,7 +74,9 @@
       "end_year": 1400,
       "date_label": "约500–1400",
       "sort_order": 1,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "中世纪音乐分类",
+      "directory_note": "本目录从音乐功能、织体、历史阶段及地域传统等角度组织中世纪音乐知识。各分类之间存在历史交叉，并非相互排斥的严格分期。"
     },
     {
       "id": "renaissance",
@@ -85,7 +87,9 @@
       "end_year": 1600,
       "date_label": "约1400–1600",
       "sort_order": 2,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "文艺复兴音乐分类",
+      "directory_note": "本目录从地域传统、作曲家群体及音乐体裁等角度组织文艺复兴音乐知识。各分类的年代与研究范围可以交叉。"
     },
     {
       "id": "baroque",
@@ -96,7 +100,9 @@
       "end_year": 1750,
       "date_label": "约1600–1750",
       "sort_order": 3,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "巴洛克音乐分类",
+      "directory_note": "本目录以地域传统为主，也涵盖音乐体裁及历史发展。各分类的年代和研究范围可以交叉。"
     },
     {
       "id": "classical",
@@ -151,6 +157,294 @@
       "end_year": null,
       "date_label": "1945年至今",
       "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "medieval-sacred-monophony",
+      "parent_id": "medieval",
+      "name_zh": "宗教单声音乐传统",
+      "name_en": "Sacred Monophonic Traditions",
+      "description": "研究中世纪宗教礼仪及精神文化背景下形成的单声部音乐传统。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "medieval-secular-monophony",
+      "parent_id": "medieval",
+      "name_zh": "世俗单声音乐传统",
+      "name_en": "Secular Monophonic Traditions",
+      "description": "研究中世纪宫廷、社会生活及民间文化背景下形成的世俗单声部歌曲传统。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "early-polyphony",
+      "parent_id": "medieval",
+      "name_zh": "早期复调音乐",
+      "name_en": "Early Polyphony",
+      "description": "研究中世纪多声部音乐的早期形成、发展及音乐组织方式。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "ars-antiqua",
+      "parent_id": "medieval",
+      "name_zh": "古艺术",
+      "name_en": "Ars Antiqua",
+      "description": "研究主要形成于12至13世纪、延续至14世纪初的欧洲复调音乐传统，以及相关音乐体裁与节奏记谱的发展。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "ars-nova",
+      "parent_id": "medieval",
+      "name_zh": "新艺术",
+      "name_en": "Ars Nova",
+      "description": "研究14世纪以法国为核心的新艺术音乐传统，以及其在节奏、记谱、复调和音乐结构方面的发展。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "italian-trecento",
+      "parent_id": "medieval",
+      "name_zh": "意大利十四世纪音乐",
+      "name_en": "Italian Trecento Music",
+      "description": "研究14世纪意大利独特的世俗及宗教音乐传统、复调歌曲与音乐语言。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "ars-subtilior",
+      "parent_id": "medieval",
+      "name_zh": "精细艺术",
+      "name_en": "Ars Subtilior",
+      "description": "研究14世纪末至15世纪初发展起来的复杂复调音乐传统，以及其精细化的节奏组织与记谱方式。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "early-english-renaissance",
+      "parent_id": "renaissance",
+      "name_zh": "15世纪英国音乐",
+      "name_en": "Early English Renaissance Music",
+      "description": "研究15世纪英国复调音乐、英国式音响（Contenance angloise）及其与欧洲大陆音乐发展的关系。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "burgundian-school",
+      "parent_id": "renaissance",
+      "name_zh": "勃艮第乐派",
+      "name_en": "Burgundian School",
+      "description": "研究15世纪勃艮第宫廷及相关文化中心的宗教音乐、世俗歌曲与复调传统。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "franco-flemish-school",
+      "parent_id": "renaissance",
+      "name_zh": "法兰德斯乐派",
+      "name_en": "Franco-Flemish School",
+      "description": "研究15至16世纪法兰德斯及法国北部等地区作曲家的复调音乐传统、对位技法及其在欧洲的传播。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "roman-school",
+      "parent_id": "renaissance",
+      "name_zh": "罗马乐派",
+      "name_en": "Roman School",
+      "description": "研究以罗马为重要中心的宗教复调音乐、对位写作及宗教文本处理传统。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "venetian-school",
+      "parent_id": "renaissance",
+      "name_zh": "威尼斯乐派",
+      "name_en": "Venetian School",
+      "description": "研究威尼斯的宗教与世俗音乐、多合唱队写作、空间音响组织以及声乐与器乐相结合的创作传统。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "italian-madrigal-tradition",
+      "parent_id": "renaissance",
+      "name_zh": "意大利牧歌传统",
+      "name_en": "Italian Madrigal Tradition",
+      "description": "研究文艺复兴时期意大利牧歌的历史发展、诗歌与音乐的关系、歌词描绘及表现性音乐语言。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "french-chanson-tradition",
+      "parent_id": "renaissance",
+      "name_zh": "法国尚松传统",
+      "name_en": "French Chanson Tradition",
+      "description": "研究文艺复兴时期法国世俗歌曲的发展、法语文本处理、复调语言及地域风格。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "iberian-renaissance",
+      "parent_id": "renaissance",
+      "name_zh": "伊比利亚音乐传统",
+      "name_en": "Iberian Renaissance Music",
+      "description": "研究文艺复兴时期西班牙、葡萄牙及相关文化地区的宗教复调、世俗歌曲与器乐音乐传统。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "tudor-music",
+      "parent_id": "renaissance",
+      "name_zh": "英国都铎音乐",
+      "name_en": "Tudor Music",
+      "description": "研究都铎时期英国的宗教音乐、宫廷音乐、牧歌、鲁特琴歌曲及器乐传统。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "german-renaissance",
+      "parent_id": "renaissance",
+      "name_zh": "德语地区音乐传统",
+      "name_en": "German-speaking Renaissance Traditions",
+      "description": "研究文艺复兴时期德语地区的宗教音乐、世俗歌曲、复调传统及宗教改革背景下的音乐发展。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "renaissance-instrumental",
+      "parent_id": "renaissance",
+      "name_zh": "文艺复兴器乐传统",
+      "name_en": "Renaissance Instrumental Traditions",
+      "description": "研究文艺复兴时期键盘音乐、鲁特琴音乐、器乐合奏、舞曲及相关演奏传统的发展。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "early-italian-baroque",
+      "parent_id": "baroque",
+      "name_zh": "意大利早期巴洛克与歌剧起源",
+      "name_en": "Early Italian Baroque & Origins of Opera",
+      "description": "研究文艺复兴晚期向巴洛克早期的音乐转型、佛罗伦萨卡梅拉塔、单声歌曲、第二实践、协奏风格及早期歌剧的形成。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "venetian-opera",
+      "parent_id": "baroque",
+      "name_zh": "威尼斯歌剧传统",
+      "name_en": "Venetian Opera Tradition",
+      "description": "研究威尼斯公共歌剧院的发展、歌剧商业化、音乐戏剧结构、宣叙调及咏叹调等声乐写作传统。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "roman-baroque-sacred",
+      "parent_id": "baroque",
+      "name_zh": "罗马宗教音乐与清唱剧",
+      "name_en": "Roman Sacred Music & Oratorio",
+      "description": "研究罗马及其相关音乐中心的宗教音乐、清唱剧、宗教协奏风格及声乐与器乐相结合的创作传统。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "neapolitan-opera-school",
+      "parent_id": "baroque",
+      "name_zh": "那不勒斯歌剧乐派",
+      "name_en": "Neapolitan Opera School",
+      "description": "研究那不勒斯歌剧传统及其在欧洲的传播，以及正歌剧、喜歌剧、返始咏叹调和声乐技巧的发展。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "italian-baroque-instrumental",
+      "parent_id": "baroque",
+      "name_zh": "意大利巴洛克器乐传统",
+      "name_en": "Italian Baroque Instrumental Traditions",
+      "description": "研究意大利巴洛克时期的奏鸣曲、协奏曲、大协奏曲、弦乐及键盘音乐创作传统。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "french-baroque-court-opera",
+      "parent_id": "baroque",
+      "name_zh": "法国宫廷音乐与歌剧",
+      "name_en": "French Court Music & Opera",
+      "description": "研究法国宫廷文化背景下形成的音乐传统，包括抒情悲剧、歌剧芭蕾、宫廷舞蹈及法语戏剧音乐。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "french-baroque-sacred",
+      "parent_id": "baroque",
+      "name_zh": "法国巴洛克宗教音乐",
+      "name_en": "French Baroque Sacred Music",
+      "description": "研究法国巴洛克时期的宗教音乐、大小经文歌、礼仪音乐及相关声乐与器乐写作。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "french-baroque-instrumental",
+      "parent_id": "baroque",
+      "name_zh": "法国巴洛克器乐传统",
+      "name_en": "French Baroque Instrumental Traditions",
+      "description": "研究法国巴洛克时期的羽管键琴音乐、维奥尔琴音乐、舞曲组曲、装饰音体系及室内乐传统。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "lutheran-baroque",
+      "parent_id": "baroque",
+      "name_zh": "德语地区路德宗音乐",
+      "name_en": "Lutheran Musical Traditions",
+      "description": "研究路德宗文化背景下的众赞歌、宗教康塔塔、受难曲、宗教协奏曲及其他教会音乐传统。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "central-european-catholic-baroque",
+      "parent_id": "baroque",
+      "name_zh": "中欧天主教音乐传统",
+      "name_en": "Central European Catholic Traditions",
+      "description": "研究中欧天主教宫廷及宗教机构中的弥撒曲、经文歌、宗教复调及大型宗教音乐传统。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "german-baroque-instrumental",
+      "parent_id": "baroque",
+      "name_zh": "德语地区巴洛克器乐传统",
+      "name_en": "German-speaking Baroque Instrumental Traditions",
+      "description": "研究德语地区的管风琴音乐、键盘音乐、赋格、奏鸣曲、组曲、协奏曲及不同地域风格的融合。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "english-baroque",
+      "parent_id": "baroque",
+      "name_zh": "英国巴洛克音乐",
+      "name_en": "English Baroque Music",
+      "description": "研究英国巴洛克时期的宫廷音乐、歌剧、半歌剧、圣公会教会音乐、英语清唱剧及器乐传统。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "iberian-baroque",
+      "parent_id": "baroque",
+      "name_zh": "伊比利亚巴洛克音乐",
+      "name_en": "Iberian Baroque Music",
+      "description": "研究西班牙、葡萄牙及相关文化地区的宗教音乐、世俗声乐、音乐剧场及器乐音乐传统。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "baroque-classical-transition",
+      "parent_id": "baroque",
+      "name_zh": "巴洛克向古典主义的过渡",
+      "name_en": "Transition to the Classical Period",
+      "description": "研究晚期巴洛克至早期古典主义之间的音乐风格转变，包括华丽风格、感伤风格及新的旋律、织体与音乐结构。",
+      "sort_order": 14,
       "status": "planned"
     },
     {
