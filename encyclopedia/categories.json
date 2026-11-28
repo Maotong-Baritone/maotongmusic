@@ -113,7 +113,9 @@
       "end_year": 1820,
       "date_label": "约1750–1820",
       "sort_order": 4,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "古典主义音乐分类",
+      "directory_note": "本目录从音乐风格、地域传统、音乐体裁及历史发展等角度组织古典主义音乐知识。各分类的年代与研究范围可以交叉。"
     },
     {
       "id": "romantic",
@@ -445,6 +447,150 @@
       "name_en": "Transition to the Classical Period",
       "description": "研究晚期巴洛克至早期古典主义之间的音乐风格转变，包括华丽风格、感伤风格及新的旋律、织体与音乐结构。",
       "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "galant-style",
+      "parent_id": "classical",
+      "name_zh": "华丽风格",
+      "name_en": "Galant Style",
+      "description": "研究18世纪华丽风格的形成与发展，以及歌唱性旋律、乐句组织、伴奏织体与和声语言等特征。",
+      "sort_order": 1,
+      "status": "planned"
+    },
+    {
+      "id": "empfindsamer-stil",
+      "parent_id": "classical",
+      "name_zh": "感伤风格",
+      "name_en": "Empfindsamer Stil",
+      "description": "研究18世纪感伤风格及其细腻、灵活的情感表达，包括旋律、节奏、力度、和声及音乐句法的变化。",
+      "sort_order": 2,
+      "status": "planned"
+    },
+    {
+      "id": "mannheim-school",
+      "parent_id": "classical",
+      "name_zh": "曼海姆乐派",
+      "name_en": "Mannheim School",
+      "description": "研究曼海姆宫廷乐队及相关作曲家的交响曲创作、管弦乐写作、力度组织和音乐发展方式。",
+      "sort_order": 3,
+      "status": "planned"
+    },
+    {
+      "id": "berlin-school-north-german",
+      "parent_id": "classical",
+      "name_zh": "柏林乐派与北德音乐传统",
+      "name_en": "Berlin School & North German Traditions",
+      "description": "研究18世纪柏林及北德地区的宫廷音乐、键盘音乐、室内乐、歌曲及相关创作传统。",
+      "sort_order": 4,
+      "status": "planned"
+    },
+    {
+      "id": "viennese-classicism",
+      "parent_id": "classical",
+      "name_zh": "维也纳古典主义",
+      "name_en": "Viennese Classicism",
+      "description": "研究以海顿、莫扎特、贝多芬等作曲家为重要代表的古典主义音乐传统，以及音乐形式、主题发展、调性组织和音乐句法。",
+      "sort_order": 5,
+      "status": "planned"
+    },
+    {
+      "id": "sturm-und-drang",
+      "parent_id": "classical",
+      "name_zh": "狂飙突进风格",
+      "name_en": "Sturm und Drang",
+      "description": "研究18世纪音乐中具有强烈情感表达、戏剧冲突及紧张感的创作倾向，以及该风格标签与文学运动之间的关系。",
+      "sort_order": 6,
+      "status": "planned"
+    },
+    {
+      "id": "european-classical-instrumental",
+      "parent_id": "classical",
+      "name_zh": "欧洲古典主义器乐传统",
+      "name_en": "European Classical Instrumental Traditions",
+      "description": "研究维也纳之外欧洲各音乐中心的交响曲、协奏曲、室内乐、键盘音乐及跨地域风格交流。",
+      "sort_order": 7,
+      "status": "planned"
+    },
+    {
+      "id": "classical-opera-seria",
+      "parent_id": "classical",
+      "name_zh": "意大利正歌剧",
+      "name_en": "Opera Seria",
+      "description": "研究古典主义时期意大利正歌剧的发展、戏剧结构、宣叙调、咏叹调及声乐写作传统。",
+      "sort_order": 8,
+      "status": "planned"
+    },
+    {
+      "id": "classical-opera-buffa",
+      "parent_id": "classical",
+      "name_zh": "意大利喜歌剧",
+      "name_en": "Opera Buffa",
+      "description": "研究古典主义时期意大利喜歌剧及相关戏剧传统，包括人物塑造、重唱写作、终场结构及社会生活题材。",
+      "sort_order": 9,
+      "status": "planned"
+    },
+    {
+      "id": "classical-opera-comique",
+      "parent_id": "classical",
+      "name_zh": "法国喜歌剧",
+      "name_en": "Opéra-comique",
+      "description": "研究18世纪至19世纪初法国 Opéra-comique 的发展、法语文本、对白与音乐的结合及戏剧表达。",
+      "sort_order": 10,
+      "status": "planned"
+    },
+    {
+      "id": "classical-singspiel",
+      "parent_id": "classical",
+      "name_zh": "德语歌唱剧",
+      "name_en": "Singspiel",
+      "description": "研究德语歌唱剧的历史发展、对白与音乐的组织、民歌式语言及戏剧传统。",
+      "sort_order": 11,
+      "status": "planned"
+    },
+    {
+      "id": "gluck-operatic-reform",
+      "parent_id": "classical",
+      "name_zh": "格鲁克与歌剧改革",
+      "name_en": "Gluck & Operatic Reform",
+      "description": "研究格鲁克及相关作曲家的歌剧改革实践，以及音乐、文学文本、戏剧、合唱、舞蹈和管弦乐之间的关系。",
+      "sort_order": 12,
+      "status": "planned"
+    },
+    {
+      "id": "french-revolutionary-opera",
+      "parent_id": "classical",
+      "name_zh": "法国革命时期歌剧与救援题材",
+      "name_en": "French Revolutionary Opera & Rescue Plots",
+      "description": "研究法国大革命前后及其相关时期的歌剧发展、救援情节、英雄主义、自由观念和戏剧语言。",
+      "sort_order": 13,
+      "status": "planned"
+    },
+    {
+      "id": "classical-sacred-oratorio",
+      "parent_id": "classical",
+      "name_zh": "古典主义宗教音乐与清唱剧",
+      "name_en": "Classical Sacred Music & Oratorio",
+      "description": "研究古典主义时期的弥撒曲、安魂曲、清唱剧、宗教合唱及相关声乐与器乐传统。",
+      "sort_order": 14,
+      "status": "planned"
+    },
+    {
+      "id": "classical-song-traditions",
+      "parent_id": "classical",
+      "name_zh": "古典主义歌曲传统",
+      "name_en": "Classical Song Traditions",
+      "description": "研究18世纪至19世纪初欧洲歌曲的发展，包括德语 Lied、法语 Romance、诗歌与音乐的关系，以及向浪漫主义艺术歌曲的过渡。",
+      "sort_order": 15,
+      "status": "planned"
+    },
+    {
+      "id": "classical-romantic-transition",
+      "parent_id": "classical",
+      "name_zh": "古典主义向浪漫主义的过渡",
+      "name_en": "Transition to Romanticism",
+      "description": "研究18世纪末至19世纪初的音乐风格转变，包括音乐形式的扩张、个性化表达、和声语言及早期浪漫主义音乐特征。",
+      "sort_order": 16,
       "status": "planned"
     },
     {

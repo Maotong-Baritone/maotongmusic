@@ -207,7 +207,7 @@
 
     async function loadCategories() {
         try {
-            const response = await fetch('categories.json?v=1.3');
+            const response = await fetch('categories.json?v=1.4');
             if (!response.ok) throw new Error(`Category request failed (${response.status})`);
             const {schema_version: version, categories} = await response.json();
             if (version !== 1 || !Array.isArray(categories)) throw new Error('Invalid category data');
