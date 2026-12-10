@@ -2,11 +2,11 @@
   "schema_version": 1,
   "key_strategy": "public_id_sharded",
   "object_prefix": "scores",
-  "entry_count": 5470,
-  "unique_content_count": 5448,
+  "entry_count": 5474,
+  "unique_content_count": 5452,
   "duplicate_content_groups": 22,
   "duplicate_file_count": 22,
-  "total_size": 11089536756,
+  "total_size": 11099388711,
   "entries": [
     {
       "public_id": "001caf65-b47b-5774-980a-9d7241121678",
@@ -12236,6 +12236,13 @@
       "storage_key": "scores/52/5224d087-3dad-4c13-8c05-c97592b32332.pdf",
       "file_size": 361513,
       "sha256": "b591295cae0810b9c0bb11b81fca4b47d014915ea8e5474d558c2f4ed53f267b"
+    },
+    {
+      "public_id": "522c4b2e-1a22-4207-80b3-49dd716b9ccb",
+      "source_path": "scores/合唱作品/522c4b2e-1a22-4207-80b3-49dd716b9ccb.pdf",
+      "storage_key": "scores/52/522c4b2e-1a22-4207-80b3-49dd716b9ccb.pdf",
+      "file_size": 1711528,
+      "sha256": "2f2817e93f27f5f12f84a6f9b1f65e098b7eafcb5eab73bdc779ee39932d0b43"
     },
     {
       "public_id": "522f427e-c6e5-5c3a-8a8c-1eef5485dfc6",
@@ -28968,6 +28975,13 @@
       "sha256": "82e555875d2e3825cd202c78588d2c7912c9f95104de8efd4357e92911536188"
     },
     {
+      "public_id": "c1201d93-56ee-472e-a229-879c8aeb4603",
+      "source_path": "scores/宗教声乐作品/c1201d93-56ee-472e-a229-879c8aeb4603.pdf",
+      "storage_key": "scores/c1/c1201d93-56ee-472e-a229-879c8aeb4603.pdf",
+      "file_size": 1242563,
+      "sha256": "ada28828152e4e7b6db9ac6f10248b2dcd49a3371097327c16663cb7f4c1a9b6"
+    },
+    {
       "public_id": "c1459184-bab1-5d76-9fe2-1abc1a2b4ac6",
       "source_path": "scores/歌剧咏叹调/1766007802559_Ho_perduto_il_caro_sposo.pdf",
       "storage_key": "scores/c1/c1459184-bab1-5d76-9fe2-1abc1a2b4ac6.pdf",
@@ -30807,6 +30821,13 @@
       "storage_key": "scores/cc/ccb8b599-1d07-4e34-b514-b9d33af707c9.pdf",
       "file_size": 651694,
       "sha256": "3c9396a3ee737784f95ce4922e830e813ee3ff79d54012f13b8e1daea76c674b"
+    },
+    {
+      "public_id": "ccbc5f2b-817d-4108-92ef-4e5358bd1f7a",
+      "source_path": "scores/宗教声乐作品/ccbc5f2b-817d-4108-92ef-4e5358bd1f7a.pdf",
+      "storage_key": "scores/cc/ccbc5f2b-817d-4108-92ef-4e5358bd1f7a.pdf",
+      "file_size": 3938321,
+      "sha256": "0b26dfa9f65df76e7a9d93ebc48f79116c2ee13ca5bce9344a413fc8dbf5bb6b"
     },
     {
       "public_id": "ccbebdf2-3be8-4d20-8ed5-5c1a5f7d85c2",
@@ -32697,6 +32718,13 @@
       "storage_key": "scores/d9/d979ab78-0d34-5572-ac0d-53a0c2490c13.pdf",
       "file_size": 1583746,
       "sha256": "e0c9447e9bd78361905f1639ba4bb30719ef76bde17ad09f153c118930675cf0"
+    },
+    {
+      "public_id": "d983ea81-058f-4c8e-be69-93ba60c72ed7",
+      "source_path": "scores/合唱作品/d983ea81-058f-4c8e-be69-93ba60c72ed7.pdf",
+      "storage_key": "scores/d9/d983ea81-058f-4c8e-be69-93ba60c72ed7.pdf",
+      "file_size": 2959543,
+      "sha256": "716a4ff7b87d71d6c4389abb9af6ee00d1e6b918d6ca5a07f50a2c2c98919537"
     },
     {
       "public_id": "d98549d8-50c1-5573-81fb-03009a03733b",
