@@ -2,11 +2,11 @@
   "schema_version": 1,
   "key_strategy": "public_id_sharded",
   "object_prefix": "scores",
-  "entry_count": 5474,
-  "unique_content_count": 5452,
+  "entry_count": 5483,
+  "unique_content_count": 5461,
   "duplicate_content_groups": 22,
   "duplicate_file_count": 22,
-  "total_size": 11099388711,
+  "total_size": 11120674988,
   "entries": [
     {
       "public_id": "001caf65-b47b-5774-980a-9d7241121678",
@@ -2690,6 +2690,13 @@
       "sha256": "a5595e8da413bc70e7b64a1949a47facca800c0f870058fdaaadc360cd1dd039"
     },
     {
+      "public_id": "11d3426b-2832-4a89-ab74-ea9b93133cc5",
+      "source_path": "scores/合唱作品/11d3426b-2832-4a89-ab74-ea9b93133cc5.pdf",
+      "storage_key": "scores/11/11d3426b-2832-4a89-ab74-ea9b93133cc5.pdf",
+      "file_size": 1561624,
+      "sha256": "6165df6e50c7412ba270078a7c431559c1bbb0340a171128138fd837b5da8048"
+    },
+    {
       "public_id": "11daec7b-f232-5dc8-813e-905edebe5234",
       "source_path": "scores/声乐作品/艺术歌曲/1766372531688_Der_Jungling_am_Bache_-_D638_or_30_or_192_Medium_Original.pdf",
       "storage_key": "scores/11/11daec7b-f232-5dc8-813e-905edebe5234.pdf",
@@ -3283,6 +3290,13 @@
       "storage_key": "scores/15/15715754-7c65-5101-8996-3f15f99fc263.pdf",
       "file_size": 160496,
       "sha256": "c5c828246bc9bbeafeaee3ef6d186bdf98429349b1c16b22791a154a00087d8d"
+    },
+    {
+      "public_id": "15717b4a-821d-44c4-b7ef-378fcccc80f3",
+      "source_path": "scores/合唱作品/15717b4a-821d-44c4-b7ef-378fcccc80f3.pdf",
+      "storage_key": "scores/15/15717b4a-821d-44c4-b7ef-378fcccc80f3.pdf",
+      "file_size": 2614300,
+      "sha256": "d63cf1d18ab9743afb8b211e46f35c61fed1a32d10b8529a303cd6c193c4426d"
     },
     {
       "public_id": "1576def3-e101-530a-8ed9-cdc555e51814",
@@ -4648,6 +4662,13 @@
       "storage_key": "scores/1e/1e7c57db-e4c7-5f92-9922-52f9ffef2324.pdf",
       "file_size": 857039,
       "sha256": "d93467746b8de84abf37cbb38ad6fc58cfe8dd974e7784b7ba811ce2243dd7df"
+    },
+    {
+      "public_id": "1e84c940-44ca-46c5-9465-71d2eb4f3f49",
+      "source_path": "scores/合唱作品/1e84c940-44ca-46c5-9465-71d2eb4f3f49.pdf",
+      "storage_key": "scores/1e/1e84c940-44ca-46c5-9465-71d2eb4f3f49.pdf",
+      "file_size": 1457453,
+      "sha256": "d0a28d6830511caf540498ee964a938f26dd3cd8e1df9528e545e8e7dedf6cc4"
     },
     {
       "public_id": "1e8f3bfd-5d78-5b0c-b6b3-78e786843e5d",
@@ -8143,6 +8164,13 @@
       "sha256": "4e6aae6707eea4433403e72fc192ce886715ea75d14b18362a106de7364cd566"
     },
     {
+      "public_id": "3797c549-2084-432b-96f0-7b4d9d399ce9",
+      "source_path": "scores/合唱作品/3797c549-2084-432b-96f0-7b4d9d399ce9.pdf",
+      "storage_key": "scores/37/3797c549-2084-432b-96f0-7b4d9d399ce9.pdf",
+      "file_size": 4901724,
+      "sha256": "cf6b7fdba14c03d752a26a942922e06cc1cf09a7940ebbb13baf5ba64b06b322"
+    },
+    {
       "public_id": "3798baa5-7025-56e2-956e-c0804409036d",
       "source_path": "scores/歌剧咏叹调/1766098162041_Ciel_pietoso_ciel_clemente.pdf",
       "storage_key": "scores/37/3798baa5-7025-56e2-956e-c0804409036d.pdf",
@@ -9177,6 +9205,13 @@
       "storage_key": "scores/3d/3ddc168d-2ef8-5288-bced-1e68c5960c21.pdf",
       "file_size": 331292,
       "sha256": "6f50f3d26f7391b6a7e484c88ab98955bf40e6dec6fe259e69ee95b800829dbd"
+    },
+    {
+      "public_id": "3dde9bd1-3f47-4140-a0a2-9fbe5274fa74",
+      "source_path": "scores/宗教声乐作品总谱/3dde9bd1-3f47-4140-a0a2-9fbe5274fa74.pdf",
+      "storage_key": "scores/3d/3dde9bd1-3f47-4140-a0a2-9fbe5274fa74.pdf",
+      "file_size": 1071310,
+      "sha256": "b973af992c3e5459ada4f543817f72c4eefe893992920ae2e13c7197e539263e"
     },
     {
       "public_id": "3de35b5b-5ea8-5f9a-af27-892acb40e865",
@@ -10577,6 +10612,13 @@
       "storage_key": "scores/46/46fff30e-2245-5155-8629-3052c2b5960e.pdf",
       "file_size": 620854,
       "sha256": "11e5bd3ae4d74c88e92c4f1340810d744908234ac85b5a1e8bd287692e2da60f"
+    },
+    {
+      "public_id": "470304ae-edc8-4c70-9d09-6f53ca129c34",
+      "source_path": "scores/合唱作品/470304ae-edc8-4c70-9d09-6f53ca129c34.pdf",
+      "storage_key": "scores/47/470304ae-edc8-4c70-9d09-6f53ca129c34.pdf",
+      "file_size": 1967790,
+      "sha256": "6e71c2225e4b865f528f57066f56943b4f1c025376375eb8ed4e0a738dac1bd8"
     },
     {
       "public_id": "47091e8c-6de1-4780-8b51-ea017d8d3b4b",
@@ -21644,6 +21686,13 @@
       "storage_key": "scores/91/9143b4c8-d9de-5bb1-bdc1-a5ec90c46f0b.pdf",
       "file_size": 224502,
       "sha256": "f1dbcf03ab63b075a8ce379015327e0be99cd9503513c8f097597fc83c8af382"
+    },
+    {
+      "public_id": "915f7c42-6746-46a4-a28b-3ee42a7168f8",
+      "source_path": "scores/艺术歌曲/915f7c42-6746-46a4-a28b-3ee42a7168f8.pdf",
+      "storage_key": "scores/91/915f7c42-6746-46a4-a28b-3ee42a7168f8.pdf",
+      "file_size": 2755834,
+      "sha256": "eb416985e97743265a634f4f4b6b4ff391d01bac8e78fad01c302f7265d1b404"
     },
     {
       "public_id": "917111e4-c6f0-52bf-90f6-0795c08b9ed7",
@@ -33294,6 +33343,13 @@
       "sha256": "f5742b844795a124fcf9bd9ed9af887348bd27dacce4e229b47e2838867d3ac9"
     },
     {
+      "public_id": "dd2c47ce-5aa2-419e-a3e4-641d2c672507",
+      "source_path": "scores/合唱作品/dd2c47ce-5aa2-419e-a3e4-641d2c672507.pdf",
+      "storage_key": "scores/dd/dd2c47ce-5aa2-419e-a3e4-641d2c672507.pdf",
+      "file_size": 1484537,
+      "sha256": "d2875d74e2ec42fa3558aa8f265fac2272387289318501d22ffc6bb7f03c61d3"
+    },
+    {
       "public_id": "dd4ae6d4-b6d1-46ca-808d-d4e1a6440cc3",
       "source_path": "scores/宗教声乐作品/dd4ae6d4-b6d1-46ca-808d-d4e1a6440cc3.pdf",
       "storage_key": "scores/dd/dd4ae6d4-b6d1-46ca-808d-d4e1a6440cc3.pdf",
@@ -35161,6 +35217,13 @@
       "storage_key": "scores/ea/ea2fdbb9-fe52-5bf0-a213-a023637bf195.pdf",
       "file_size": 1159642,
       "sha256": "ac8eec9e2ef39d315adddda151036bb9cf2362669fc5c3f8cea9bf3a0eb5e9e8"
+    },
+    {
+      "public_id": "ea411834-75fd-4e98-941f-c5ec3ec35b26",
+      "source_path": "scores/艺术歌曲/ea411834-75fd-4e98-941f-c5ec3ec35b26.pdf",
+      "storage_key": "scores/ea/ea411834-75fd-4e98-941f-c5ec3ec35b26.pdf",
+      "file_size": 3471705,
+      "sha256": "d9655732ba9dab0038a7bbdaa3d73c8216066ffdc454a26fd40de246c9f01c97"
     },
     {
       "public_id": "ea4c54e3-6f54-52f2-b562-e8154ef2ff48",
