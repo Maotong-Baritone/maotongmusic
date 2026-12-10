@@ -2,11 +2,11 @@
   "schema_version": 1,
   "key_strategy": "public_id_sharded",
   "object_prefix": "scores",
-  "entry_count": 5459,
-  "unique_content_count": 5437,
+  "entry_count": 5470,
+  "unique_content_count": 5448,
   "duplicate_content_groups": 22,
   "duplicate_file_count": 22,
-  "total_size": 11032382278,
+  "total_size": 11089536756,
   "entries": [
     {
       "public_id": "001caf65-b47b-5774-980a-9d7241121678",
@@ -2492,6 +2492,13 @@
       "storage_key": "scores/10/10d92af4-39e8-4c7a-89c0-3eb6085ec13c.pdf",
       "file_size": 341124,
       "sha256": "903c61304985be34df8268b605a2ff7283e72d88fd37da98e78dc66c78ecaee1"
+    },
+    {
+      "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+      "source_path": "scores/声乐套曲/10db81cc-c140-4d78-9603-df4caa243b3c.pdf",
+      "storage_key": "scores/10/10db81cc-c140-4d78-9603-df4caa243b3c.pdf",
+      "file_size": 1651372,
+      "sha256": "580791e688ab388edca1c8e06a360c1b1032bb6d148985e9affe5824bc610e4b"
     },
     {
       "public_id": "10e43c9a-0346-5e6b-9057-325412b82536",
@@ -5840,6 +5847,13 @@
       "sha256": "783131dd2633569451acbd907f59d8033176f7f35e9471ca4865f2a24a94a0bd"
     },
     {
+      "public_id": "274e20d7-1a8e-4ed4-ae43-f315a85d8125",
+      "source_path": "scores/艺术歌曲/274e20d7-1a8e-4ed4-ae43-f315a85d8125.pdf",
+      "storage_key": "scores/27/274e20d7-1a8e-4ed4-ae43-f315a85d8125.pdf",
+      "file_size": 4391024,
+      "sha256": "9bc58a456ad742cd87d5ac27e1d993505e31b68edb4380dd3326db6fe8613d77"
+    },
+    {
       "public_id": "2756ca65-6665-5e15-9cf0-09cdb116b657",
       "source_path": "scores/歌剧咏叹调/1766038804706_Ma_quando_un_suon_terrible.pdf",
       "storage_key": "scores/27/2756ca65-6665-5e15-9cf0-09cdb116b657.pdf",
@@ -7875,6 +7889,13 @@
       "storage_key": "scores/36/363775f6-4e06-557e-81c8-8424fb7e6b52.pdf",
       "file_size": 913763,
       "sha256": "9b891a080c80a5de978ced334f01b677c1f716d358ac144fc50b707d9389f9c6"
+    },
+    {
+      "public_id": "363d9088-4ddd-4385-9551-ec12438f625d",
+      "source_path": "scores/宗教声乐作品/363d9088-4ddd-4385-9551-ec12438f625d.pdf",
+      "storage_key": "scores/36/363d9088-4ddd-4385-9551-ec12438f625d.pdf",
+      "file_size": 9048660,
+      "sha256": "b91c91e1c2f2fcb9018b4f176374f17a221ec8317c857b5ec911ddf839181537"
     },
     {
       "public_id": "363ff7c3-a342-5b62-9b5c-6a932757f6b4",
@@ -12322,6 +12343,13 @@
       "sha256": "120acbaeedf62d81ce1213d8944f2ff1a5437e11a97c6a839df5de3af3e2b6ea"
     },
     {
+      "public_id": "52fb2d44-6aa3-4697-be82-986a305fba6f",
+      "source_path": "scores/艺术歌曲/52fb2d44-6aa3-4697-be82-986a305fba6f.pdf",
+      "storage_key": "scores/52/52fb2d44-6aa3-4697-be82-986a305fba6f.pdf",
+      "file_size": 4269280,
+      "sha256": "4709371a3a29a03b18f461788007ecde301ddd4b2423a9ad085422539c5d57c8"
+    },
+    {
       "public_id": "530af543-9a03-5ebb-b09a-37f7db892635",
       "source_path": "scores/声乐作品/艺术歌曲/1766372654211_Winterreise_-_05._Der_Lindenbaum_-_D911_High_Original.pdf",
       "storage_key": "scores/53/530af543-9a03-5ebb-b09a-37f7db892635.pdf",
@@ -14051,6 +14079,13 @@
       "sha256": "e0186a21644f20b3fa75e3cdff798902b00d41ca09f6aa92be970167833b5327"
     },
     {
+      "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+      "source_path": "scores/声乐套曲/5e6fb99f-f821-453d-9737-4d3920a29df8.pdf",
+      "storage_key": "scores/5e/5e6fb99f-f821-453d-9737-4d3920a29df8.pdf",
+      "file_size": 1705052,
+      "sha256": "6173cd9ce4c44845d835ba0796a3e51ada60a278e5bab04d5e9f6e971cfe417c"
+    },
+    {
       "public_id": "5e727154-2e76-5bc8-b32b-ce2ddfcc1c7e",
       "source_path": "scores/歌剧咏叹调/1766007761691_Fato_tiranno_e_crudo_ohn_or_a_danni_miei.pdf",
       "storage_key": "scores/5e/5e727154-2e76-5bc8-b32b-ce2ddfcc1c7e.pdf",
@@ -14539,6 +14574,13 @@
       "storage_key": "scores/61/6161456b-f0eb-415d-874f-c70ece719fff.pdf",
       "file_size": 231475,
       "sha256": "3a8017134369638eea83a18d1bcb30d662f300b8c46a1e9ad119d391ef5a739f"
+    },
+    {
+      "public_id": "6165997c-2e93-41a4-8850-97794e96321b",
+      "source_path": "scores/宗教声乐作品总谱/6165997c-2e93-41a4-8850-97794e96321b.pdf",
+      "storage_key": "scores/61/6165997c-2e93-41a4-8850-97794e96321b.pdf",
+      "file_size": 21180270,
+      "sha256": "2f026c01a40e93bfff206974ac1ddddf909d3a12f96427655ae23eb4d5184786"
     },
     {
       "public_id": "616bb29c-fd44-5196-a249-add9de27e52c",
@@ -21611,6 +21653,13 @@
       "sha256": "5170519c921126ccc6afdaf3557113d3e6e2e3614ff457f1b68a749bc2efd883"
     },
     {
+      "public_id": "91782ee1-ad8e-4f1c-a25b-c556e10ce363",
+      "source_path": "scores/宗教声乐作品/91782ee1-ad8e-4f1c-a25b-c556e10ce363.pdf",
+      "storage_key": "scores/91/91782ee1-ad8e-4f1c-a25b-c556e10ce363.pdf",
+      "file_size": 1338808,
+      "sha256": "7a25b3b232cc7fa834e107448ab222f3423b6e94ea1dbf2dd66403c24684812d"
+    },
+    {
       "public_id": "9181e9ee-598e-5175-893c-202c4b94d6f7",
       "source_path": "scores/声乐作品/艺术歌曲/1766372560791_Die_schone_Mullerin_-_14._Der_Jager_-_D795_High_Original.pdf",
       "storage_key": "scores/91/9181e9ee-598e-5175-893c-202c4b94d6f7.pdf",
@@ -22813,6 +22862,13 @@
       "storage_key": "scores/99/991f631a-6a1a-5fd7-bc27-09b1c6bd4669.pdf",
       "file_size": 2566589,
       "sha256": "242ddc004732c7d93fb03a1a191c21eb7c1d0c6fb990baa49d8771ff76052972"
+    },
+    {
+      "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+      "source_path": "scores/声乐套曲/992997b9-7c22-4b6c-bd80-eb8607bf17f5.pdf",
+      "storage_key": "scores/99/992997b9-7c22-4b6c-bd80-eb8607bf17f5.pdf",
+      "file_size": 1012137,
+      "sha256": "197592e9652b5384f8bde102d0d77c9c8325733f3acf268e7b82626ac8b3f3ed"
     },
     {
       "public_id": "992ca6ad-64ec-5aa6-89ae-9fd9a7789012",
@@ -24598,6 +24654,13 @@
       "storage_key": "scores/a5/a5106cb5-e44b-5cfb-93ad-76a2b9ffe9ba.pdf",
       "file_size": 4257207,
       "sha256": "f92fce1a2ba0e8aad5652a02549d55aa1a626922e8710709ada9a4c527a5a13b"
+    },
+    {
+      "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+      "source_path": "scores/声乐套曲/a51322cf-b009-4684-9dea-ee70b506a89b.pdf",
+      "storage_key": "scores/a5/a51322cf-b009-4684-9dea-ee70b506a89b.pdf",
+      "file_size": 9084359,
+      "sha256": "f692f5695e0cdb86b17b56229c0faf08366a8e7ddc9950b777f28c93c7830b92"
     },
     {
       "public_id": "a517d01b-b01c-53ec-a7fa-59d0967ac580",
@@ -34309,6 +34372,13 @@
       "sha256": "a883887c32077fe5d3d94ff4a3691211945b4838e824557b5dd69d920e1b5fb1"
     },
     {
+      "public_id": "e42d840f-f1df-4a55-8dce-b31a10c45f89",
+      "source_path": "scores/合唱作品/e42d840f-f1df-4a55-8dce-b31a10c45f89.pdf",
+      "storage_key": "scores/e4/e42d840f-f1df-4a55-8dce-b31a10c45f89.pdf",
+      "file_size": 2220328,
+      "sha256": "8f627cfd10fb293d058654ea5e85b69205341890e63413d8d5cf030222241061"
+    },
+    {
       "public_id": "e435a56b-f5ea-5160-9681-a2240ec6fcc4",
       "source_path": "scores/歌剧咏叹调/1766007756114_Se_un_bellardire_puo_innamorarti.pdf",
       "storage_key": "scores/e4/e435a56b-f5ea-5160-9681-a2240ec6fcc4.pdf",
@@ -35595,6 +35665,13 @@
       "storage_key": "scores/ed/ed4626cd-1dcb-5341-9708-cf8bba4a81ef.pdf",
       "file_size": 708915,
       "sha256": "485012da56a2b58bfa39cb14fde993bc7b94a59aeba591338d6dfe3e51ee63b5"
+    },
+    {
+      "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+      "source_path": "scores/声乐套曲/ed5f40db-cba0-4da2-9e23-71b5409b9370.pdf",
+      "storage_key": "scores/ed/ed5f40db-cba0-4da2-9e23-71b5409b9370.pdf",
+      "file_size": 1253188,
+      "sha256": "3a56246be8478c052812ddaef9e6d03af1b74509d87cbb1a118df8c158163e7d"
     },
     {
       "public_id": "ed6aaf4c-8238-589f-a37d-de028070f675",
