@@ -1,0 +1,47 @@
+{
+  "name": "maotongmusic-comments",
+  "account_id": "c39a72e22fe5b715ecdd73b7eaf9c6ce",
+  "main": "src/worker.mjs",
+  "no_bundle": true,
+  "compatibility_date": "2026-08-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "comments.maotong.me",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "PUBLIC_ORIGIN": "https://maotong.me",
+    "SERVICE_ORIGIN": "https://comments.maotong.me",
+    "CATALOG_POINTER": "https://scores.maotong.me/website/current.json",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAF1FFrYWqH1wXoJ4"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "maotongmusic-comments",
+      "database_id": "03cb1e1b-2a8a-4ecb-99e7-1faea51e418d",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "WRITE_BURST",
+      "namespace_id": "842176",
+      "simple": {
+        "limit": 12,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "23 5 * * *"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  }
+}

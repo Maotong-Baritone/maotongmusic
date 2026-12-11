@@ -1,0 +1,51 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "maotongmusic-submissions",
+  "account_id": "c39a72e22fe5b715ecdd73b7eaf9c6ce",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "upload.maotong.me",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "vars": {
+    "PUBLIC_ORIGIN": "https://upload.maotong.me",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAFzwTWGEnqqc73a8",
+    "UPLOAD_MAX_MB": "95",
+    "DAILY_UPLOAD_LIMIT": "100",
+    "IP_DAILY_LIMIT": "5"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "maotongmusic-submissions",
+      "database_id": "474ccd9f-c364-4e83-9142-9c1d3c4532fa",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "PENDING",
+      "bucket_name": "maotongmusic-submissions-private"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "17 5 * * *"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  }
+}

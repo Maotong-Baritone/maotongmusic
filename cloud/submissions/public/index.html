@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="分享你珍藏的乐谱。上传 PDF、填写来源，审核后收录到乐谱库。">
+  <meta name="referrer" content="no-referrer">
+  <title>分享乐谱 | 征集网站名字中</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="https://maotong.me/maotongmusic/"><span class="monogram">m</span>征集网站名字中</a><a class="back" href="https://maotong.me/maotongmusic/">返回乐谱库 <span aria-hidden="true">↗</span></a></header>
+  <main class="layout">
+    <aside class="intro">
+      <p class="eyebrow">SHARE A SCORE</p>
+      <h1>让一份好乐谱，<br>遇见更多人。</h1>
+      <p class="lead">谢谢你愿意分享。无论是珍贵的老版本，还是你亲自创作、整理的作品，都欢迎投稿。</p>
+      <ol class="steps"><li><span>01</span><div><strong>上传与说明</strong><p>选择 PDF，留下作品和来源信息。</p></div></li><li><span>02</span><div><strong>我们来核对</strong><p>文件与资料审核通过后才会公开。</p></div></li><li><span>03</span><div><strong>与大家分享</strong><p>收录后，读者可以在乐谱库找到它。</p></div></li></ol>
+      <div class="aside-note"><span aria-hidden="true">♩</span><p>不确定分类或语言？可以先留空，审核时会一起整理。</p></div>
+      <p class="contact-note">需要补充资料或撤回投稿？<a href="https://maotong.me/maotongmusic/contact.html">联系我</a>，附上投稿编号即可。</p>
+    </aside>
+    <section class="paper" aria-labelledby="form-heading">
+      <noscript><p class="alert">投稿需要启用 JavaScript。你也可以通过“联系我”分享乐谱。</p></noscript>
+      <div id="startup" class="message" role="status">正在准备投稿入口…</div>
+      <div id="error" class="alert" role="alert" hidden></div>
+      <form id="submission-form" hidden>
+        <div class="section-heading"><div><p class="eyebrow">YOUR CONTRIBUTION</p><h2 id="form-heading">分享一份乐谱</h2></div><span class="tag">审核后收录</span></div>
+        <p class="subtle">标有 * 的为必填项。无需注册，收录后会显示你的公开署名，联系邮箱仅供管理员联系。</p>
+        <fieldset><legend>01 / 乐谱文件</legend>
+          <label class="file-picker" for="file"><span class="file-icon" aria-hidden="true">＋</span><strong>选择乐谱 PDF *</strong><span id="file-hint">单份最大 95 MiB（约 100 MB）</span><input id="file" type="file" accept="application/pdf,.pdf" required></label>
+          <p id="file-summary" class="help" aria-live="polite">建议上传页面完整、方向正确、清晰可读的版本。</p>
+        </fieldset>
+        <fieldset><legend>02 / 作品与来源</legend><div class="grid">
+          <div><label for="title">曲名 *</label><input id="title" name="title" maxlength="200" required autocomplete="off" placeholder="保留原文标题即可"></div>
+          <div><label for="composer">作曲家 *</label><input id="composer" name="composer" maxlength="200" required autocomplete="off" placeholder="姓名；无法确认可填“不详”"></div>
+          <div class="full"><label for="source">来源与版本说明 *</label><textarea id="source" name="source" maxlength="1000" rows="3" required placeholder="例如：出版社、出版年份、来源链接；或说明是本人创作、整理，并已获得分享授权。"></textarea></div>
+        </div>
+        <details><summary>补充作品资料 <span>可选</span></summary><div class="grid more-fields">
+          <div><label for="work">所属作品／曲集</label><input id="work" name="work" maxlength="200"></div>
+          <div><label for="category">分类</label><select id="category" name="category"><option value="">暂不确定</option></select></div>
+          <div><label for="language">原文演唱语言</label><input id="language" name="language" maxlength="100" list="languages" aria-describedby="language-help"><datalist id="languages"><option value="意大利语"><option value="德语"><option value="法语"><option value="英语"><option value="汉语"><option value="俄语"><option value="拉丁语"><option value="无词"></datalist></div>
+          <div><label for="voice_types">声部／乐器</label><input id="voice_types" name="voice_types" maxlength="150" placeholder="例如：女高音、钢琴"></div>
+          <p id="language-help" class="help full">按作品原文演唱语言填写。附有中文或英文译词，不因此标记为“多语种”；纯器乐可填“无词”。</p>
+          <div><label for="tonality">调性</label><input id="tonality" name="tonality" maxlength="80"></div>
+          <div><label for="sub_category">体裁</label><input id="sub_category" name="sub_category" maxlength="120"></div>
+          <div class="full"><label for="description">其他说明</label><textarea id="description" name="description" maxlength="2000" rows="3"></textarea></div>
+        </div></details></fieldset>
+        <fieldset><legend>03 / 联系方式</legend><div class="grid">
+          <div><label for="submitter_name">公开署名（姓名或昵称） *</label><input id="submitter_name" name="submitter_name" maxlength="100" autocomplete="nickname" required><p class="help">审核收录后将在乐谱页面展示，请填写愿意公开的名字。</p></div>
+          <div><label for="submitter_email">联系邮箱 *</label><input id="submitter_email" name="submitter_email" type="email" maxlength="254" autocomplete="email" required></div>
+        </div></fieldset>
+        <div class="trap" aria-hidden="true"><label>你的网站<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check"><input name="copyright_confirmed" id="copyright_confirmed" type="checkbox" required><span>我确认该文件属于允许分享的公版资料、本人作品，或已获得必要授权，并同意管理员整理资料和审核收录。</span></label>
+        <p class="help retention">待审文件及联系资料最多保留 90 天，请自行保留原件。</p>
+        <div id="verification" aria-label="投稿验证"></div>
+        <div id="upload-progress" hidden><label for="progress">正在上传，请保持页面开启</label><progress id="progress" max="100" value="0"></progress><p id="progress-label" class="help" role="status"></p></div>
+        <button id="submit-button" class="primary" type="submit" disabled>提交审核 <span aria-hidden="true">↗</span></button>
+        <p class="help centered">提交后会得到私密查询链接，请保存以便查看审核状态。</p>
+      </form>
+      <section id="receipt" hidden aria-labelledby="receipt-heading">
+        <p class="eyebrow">SUBMISSION RECEIPT</p><div class="receipt-icon" aria-hidden="true">✓</div><h2 id="receipt-heading">乐谱已收到</h2><p id="receipt-description" class="subtle">谢谢你的分享。文件审核通过后，才会收录到乐谱库。</p>
+        <dl class="receipt-details"><dt>投稿编号</dt><dd id="receipt-id"></dd><dt>当前状态</dt><dd id="receipt-status" aria-live="polite">正在查询…</dd></dl>
+        <p id="review-note" class="review-note" hidden></p>
+        <label for="receipt-link">私密查询链接</label><input id="receipt-link" type="url" readonly><p class="help">此链接仅供你查询本次投稿，请勿公开分享。邮箱不会在查询结果中显示。</p>
+        <div class="receipt-actions"><button id="copy-link" class="primary" type="button">复制查询链接</button><button id="refresh-status" class="secondary" type="button">刷新状态</button></div>
+        <p id="copy-status" class="help" role="status"></p><button id="another" class="text-button" type="button">继续分享另一份乐谱 →</button>
+      </section>
+    </section>
+  </main>
+  <footer>征集网站名字中 <span>·</span> 乐谱与文献，在学习中相遇。</footer>
+</body>
+</html>
