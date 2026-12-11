@@ -32,5 +32,10 @@ backup/import_publications/
 # Score originals are retained locally and served from R2
 /scores/
 
-# Local database backups (contain submitter details)
-/backup/test_db_cleanup/
+# Local backups, run outputs and rendered checks stay on this machine.
+# They hold catalog snapshots, score PDFs and submitter details (submissions.before.db).
+# Files already in Git keep being tracked.
+/backup/
+/output/
+/outputs/
+/imports/johannes_brahms/backup/
