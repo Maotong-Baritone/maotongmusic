@@ -19,9 +19,12 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       contents: read
       pages: write
       id-token: write
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -40,17 +43,22 @@ jobs:
           from pathlib import Path
 
           root = Path('dist')
+          encyclopedia_files = {'encyclopedia/index.html', 'encyclopedia/categories.json',
+                                'encyclopedia/entries.json', 'encyclopedia/entry-view.js',
+                                'encyclopedia/encyclopedia.css', 'encyclopedia/encyclopedia.js',
+                                'encyclopedia/mind-map.js', 'encyclopedia/mind-map.css',
+                                'encyclopedia/icons.svg'}
           required = {'index.html', 'contact.html', 'resources.html', 'data.json',
                       'literature.html', 'literature.json', 'css/literature.css', 'js/literature.js',
                       'logs.json', 'site-config.json', 'css/style.css', 'js/app.js',
-                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js'}
+                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js'} | encyclopedia_files
           missing = [name for name in sorted(required) if not (root / name).is_file()]
           if missing:
               raise SystemExit(f'Missing public files: {missing}')
           allowed_files = {'index.html', 'contact.html', 'resources.html',
                            'literature.html', 'literature.json', 'data.json', 'logs.json', 'site-config.json',
                            'score-comment.html'}
-          allowed_directories = {'css', 'js', 'img', 'lyrics'}
+          allowed_directories = {'css', 'js', 'img', 'lyrics', 'encyclopedia'}
           paths = list(root.rglob('*'))
           for path in paths:
               relative = path.relative_to(root)
@@ -60,12 +68,24 @@ jobs:
                   allowed = allowed_directories if path.is_dir() else allowed_files
                   if path.name not in allowed:
                       raise SystemExit(f'Unexpected public path: {relative}')
+              elif relative.parts[0] == 'encyclopedia' and relative.as_posix() not in encyclopedia_files:
+                  raise SystemExit(f'Unexpected encyclopedia path: {relative}')
               if path.is_file() and (path.suffix.lower() == '.pdf' or path.stat().st_size > 25 * 1024**2):
                   raise SystemExit(f'PDF or oversized public file: {relative}')
           files = [path for path in paths if path.is_file()]
           total = sum(path.stat().st_size for path in files)
           if total > 1_000_000_000:
               raise SystemExit('Public artifact exceeds the supported Pages site size')
+          snapshot = json.loads((root / 'encyclopedia/entries.json').read_text(encoding='utf-8'))
+          if snapshot.get('schema_version') != 1 or not isinstance(snapshot.get('entries'), list):
+              raise SystemExit('Invalid encyclopedia snapshot')
+          listing_fields = {'id', 'type', 'title_zh', 'title_en', 'category_ids', 'status'}
+          for entry in snapshot['entries']:
+              if entry.get('status') == 'published':
+                  if not entry.get('reviewer') or not entry.get('published_at') or 'body' in entry:
+                      raise SystemExit('Unapproved or raw encyclopedia content')
+              elif entry.keys() != listing_fields:
+                  raise SystemExit('Editorial fields in public encyclopedia listing')
           print(json.dumps({'directory': 'dist', 'files': len(files), 'pdfs': 0,
                             'total_bytes': total, 'largest_file_bytes': max(path.stat().st_size for path in files)}))
           PY
@@ -74,10 +94,52 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Upload public website
+        id: upload
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+
+      - name: Wait for Pages artifact metadata
+        timeout-minutes: 2
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import time
+          from urllib.error import URLError
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+
+          artifact_id = int(os.environ['PAGES_ARTIFACT_ID'])
+          query = urlencode({'name': os.environ['PAGES_ARTIFACT_NAME']})
+          url = (f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}"
+                 f"/actions/runs/{os.environ['GITHUB_RUN_ID']}/artifacts?{query}")
+          request = Request(url, headers={
+              'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}",
+              'Accept': 'application/vnd.github+json',
+              'Cache-Control': 'no-cache',
+          })
+          for delay in (5, 5, 10, 15, 20):
+              time.sleep(delay)
+              try:
+                  with urlopen(request, timeout=8) as response:
+                      artifacts = json.load(response)['artifacts']
+              except URLError as error:
+                  print(f'Artifact metadata request failed: {error.reason}', flush=True)
+                  continue
+              if len(artifacts) == 1 and artifacts[0]['id'] == artifact_id and not artifacts[0]['expired']:
+                  print(f'Pages artifact {artifact_id} is ready')
+                  break
+          else:
+              raise SystemExit(f'Pages artifact {artifact_id} did not become available in time')
+          PY
 
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}

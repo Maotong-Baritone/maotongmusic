@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <symbol id="history" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5"/>
+        <path d="M12 7.5v5l3 2M5.5 3.5l-2 2m15-2 2 2"/>
+    </symbol>
+    <symbol id="styles" viewBox="0 0 24 24">
+        <path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/>
+    </symbol>
+    <symbol id="composers" viewBox="0 0 24 24">
+        <circle cx="10" cy="7.5" r="3.4"/>
+        <path d="M3.5 20v-2a4.5 4.5 0 0 1 4.5-4.5h3.5m7 3.5V6.5l3-1"/>
+        <ellipse cx="16.3" cy="17.8" rx="2.3" ry="1.7"/>
+    </symbol>
+    <symbol id="techniques" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+        <circle cx="9" cy="6" r="2" fill="var(--card-bg, white)"/>
+        <circle cx="15" cy="12" r="2" fill="var(--card-bg, white)"/>
+        <circle cx="10" cy="18" r="2" fill="var(--card-bg, white)"/>
+    </symbol>
+    <symbol id="genres" viewBox="0 0 24 24">
+        <rect x="8.5" y="3" width="7" height="5" rx="1"/>
+        <rect x="2.5" y="16" width="7" height="5" rx="1"/>
+        <rect x="14.5" y="16" width="7" height="5" rx="1"/>
+        <path d="M12 8v4m-6 4v-4h12v4"/>
+    </symbol>
+    <symbol id="aesthetics" viewBox="0 0 24 24">
+        <path d="M12 2.5c0 5.6 3.9 9.5 9.5 9.5-5.6 0-9.5 3.9-9.5 9.5 0-5.6-3.9-9.5-9.5-9.5 5.6 0 9.5-3.9 9.5-9.5Z"/>
+        <circle cx="12" cy="12" r="2"/>
+    </symbol>
+    <symbol id="works" viewBox="0 0 24 24">
+        <path d="M5 3.5h10l4 4v13H5v-17Zm14 4h-4v-4M8.5 11h7m-7 3h7m-7 3h4"/>
+    </symbol>
+    <symbol id="studies" viewBox="0 0 24 24">
+        <path d="M12 6a8.8 8.8 0 0 0-8.5-1.5v13.8a8.8 8.8 0 0 1 8.5 1.2m0-13.5a8.8 8.8 0 0 1 8.5-1.5v5M12 6v13.5m0 0a8 8 0 0 1 2.4-1.2"/>
+        <circle cx="17.7" cy="14.2" r="2.8"/>
+        <path d="m19.7 16.2 2.3 2.3"/>
+    </symbol>
+    <symbol id="historical-styles" viewBox="0 0 24 24">
+        <path d="M6 3.5h12M6 20.5h12M7.5 3.5v2.7A4.5 4.5 0 0 0 12 10.7a4.5 4.5 0 0 0 4.5-4.5V3.5m0 17v-2.7a4.5 4.5 0 0 0-9 0v2.7M8.5 17.4h7"/>
+    </symbol>
+    <symbol id="aesthetic-movements" viewBox="0 0 24 24">
+        <path d="M2.5 12s3.5-5.5 9.5-5.5S21.5 12 21.5 12s-3.5 5.5-9.5 5.5S2.5 12 2.5 12ZM12 2.8v1.5m0 15.4v1.5"/>
+        <circle cx="12" cy="12" r="2.5"/>
+    </symbol>
+    <symbol id="national-regional-traditions" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5"/>
+        <ellipse cx="12" cy="12" rx="4" ry="8.5"/>
+        <path d="M3.5 12h17M5.5 7.2h13M5.5 16.8h13"/>
+    </symbol>
+    <symbol id="composer-groups-schools" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="3"/>
+        <path d="M6.5 20v-1.4a4.6 4.6 0 0 1 4.6-4.6h1.8a4.6 4.6 0 0 1 4.6 4.6V20M5.7 6.6a2.4 2.4 0 0 0 0 4.7m12.6-4.7a2.4 2.4 0 0 1 0 4.7M2.5 18.6v-1.1a3.9 3.9 0 0 1 3.2-3.8m15.8 4.9v-1.1a3.9 3.9 0 0 0-3.2-3.8"/>
+    </symbol>
+    <symbol id="compositional-styles" viewBox="0 0 24 24">
+        <path d="m4.2 15.8 11.9-11.9a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L8.2 19.8l-4.7.7.7-4.7Zm10.5-10.5 4 4M4.2 15.8l4 4M13 20.5h7.5"/>
+    </symbol>
+    <symbol id="genre-specific-styles" viewBox="0 0 24 24">
+        <path d="M5 3.5h10l4 4v13H5v-17Zm14 4h-4v-4M13.3 15.2v-4.7l3-.8"/>
+        <ellipse cx="11.5" cy="15.7" rx="1.8" ry="1.35"/>
+    </symbol>
+    <symbol id="pitch-harmony" viewBox="0 0 24 24">
+        <path d="M14.5 17.5V3.5M5 7.5h2m-2 5h2m-2 5h2"/>
+        <ellipse cx="12" cy="7.5" rx="2.5" ry="1.5"/>
+        <ellipse cx="12" cy="12.5" rx="2.5" ry="1.5"/>
+        <ellipse cx="12" cy="17.5" rx="2.5" ry="1.5"/>
+    </symbol>
+    <symbol id="melody-syntax" viewBox="0 0 24 24">
+        <path d="M4 16c4-1.7 4.5-7.5 8-7.5s4.3 5.2 7.6 5.2"/>
+        <path d="M5 20h14"/>
+        <circle cx="20" cy="13.7" r="1.6"/>
+    </symbol>
+    <symbol id="rhythm-time" viewBox="0 0 24 24">
+        <path d="M8 4h8l4 16H4L8 4Zm4 12 7-8m-9 9h4"/>
+        <circle cx="19.8" cy="7.1" r="1"/>
+    </symbol>
+    <symbol id="form-motivic-development" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="5" height="5" rx="1"/>
+        <rect x="10" y="5" width="11" height="5" rx="1"/>
+        <rect x="3" y="14" width="5" height="5" rx="1"/>
+        <rect x="10" y="14" width="5" height="5" rx="1"/>
+        <rect x="17" y="14" width="4" height="5" rx="1"/>
+    </symbol>
+    <symbol id="texture-counterpoint" viewBox="0 0 24 24">
+        <path d="M3 7c4.5 0 5.5 10 9 10s4.5-10 9-10M3 17c2.2 0 3.7-2.8 5-5.2M11.5 7.1l.5-.1c3.5 0 4.5 10 9 10"/>
+    </symbol>
+    <symbol id="orchestration-timbre" viewBox="0 0 24 24">
+        <path d="M4 10v4m4-7v10m4-14v18m4-15v12m4-9v6"/>
+    </symbol>
+    <symbol id="vocal-writing" viewBox="0 0 24 24">
+        <path d="M20.5 11a8.5 7 0 0 1-8.5 7 10 10 0 0 1-2.5-.3L5 20l1-4a6.3 6.3 0 0 1-2.5-5A8.5 7 0 0 1 12 4a8.5 7 0 0 1 8.5 7Zm-7 .9V8l2.8-.6"/>
+        <ellipse cx="11.6" cy="12.4" rx="1.9" ry="1.25"/>
+    </symbol>
+    <symbol id="solo-ensemble-vocal" viewBox="0 0 24 24">
+        <circle cx="8" cy="8" r="2.7"/>
+        <path d="M3 19v-1.2A4.8 4.8 0 0 1 7.8 13h.4a4.8 4.8 0 0 1 4.8 4.8V19m5.2-3V6.5L21 6"/>
+        <ellipse cx="16.5" cy="16.5" rx="1.7" ry="1.3"/>
+    </symbol>
+    <symbol id="opera-music-theatre" viewBox="0 0 24 24">
+        <path d="M3.5 20V4h17v16m-18 0h19M9 4c0 5-1.7 7.5-5.5 9.5M15 4c0 5 1.7 7.5 5.5 9.5m-14 0H3.5m17 0h-3"/>
+    </symbol>
+    <symbol id="choral-music" viewBox="0 0 24 24">
+        <circle cx="5.5" cy="8" r="2.2"/>
+        <circle cx="12" cy="6.5" r="2.2"/>
+        <circle cx="18.5" cy="8" r="2.2"/>
+        <path d="M2 18v-1.3a3.4 3.4 0 0 1 4.6-3.2M22 18v-1.3a3.4 3.4 0 0 0-4.6-3.2M7.5 20v-3.5a4.5 4.5 0 0 1 9 0V20Z"/>
+    </symbol>
+    <symbol id="sacred-liturgical-music" viewBox="0 0 24 24">
+        <path d="M12 11a8.4 8.4 0 0 0-8.5-1.5v9A8.4 8.4 0 0 1 12 20a8.4 8.4 0 0 1 8.5-1.5v-9A8.4 8.4 0 0 0 12 11Zm0 0v9m0-17v3m-5.5-1 1.4 1.6m9.6-1.6-1.4 1.6"/>
+    </symbol>
+    <symbol id="orchestral-music" viewBox="0 0 24 24">
+        <path d="M3 13a9 9 0 0 1 18 0M6.5 13a5.5 5.5 0 0 1 11 0m-5.5 6v2m-3 0h6"/>
+        <circle cx="12" cy="16.2" r="1.35"/>
+    </symbol>
+    <symbol id="chamber-music" viewBox="0 0 24 24">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="2"/>
+        <circle cx="8.4" cy="8.4" r="1.4"/>
+        <circle cx="15.6" cy="8.4" r="1.4"/>
+        <circle cx="8.4" cy="15.6" r="1.4"/>
+        <circle cx="15.6" cy="15.6" r="1.4"/>
+    </symbol>
+    <symbol id="solo-instrumental" viewBox="0 0 24 24">
+        <rect x="3.5" y="5" width="17" height="14" rx="1.5"/>
+        <path d="M8 5v14m4-14v14m4-14v14M7 5v7h2V5m6 0v7h2V5"/>
+    </symbol>
+    <symbol id="electronic-experimental-genres" viewBox="0 0 24 24">
+        <rect x="3" y="4.5" width="18" height="15" rx="2"/>
+        <path d="M5.5 12h2.6l2.1-4 3.1 8 2.3-4h2.9"/>
+    </symbol>
+    <symbol id="philosophy-aesthetic-theory" viewBox="0 0 24 24">
+        <path d="m3 7 9-3.5L21 7H3Zm1.5 3h15M7 10v7m5-7v7m5-7v7M5 17h14m-15.5 3h17"/>
+    </symbol>
+    <symbol id="emotional-expression" viewBox="0 0 24 24">
+        <path d="M12 20 4.8 13.2a4.5 4.5 0 0 1 6.4-6.4l.8.8.8-.8a4.5 4.5 0 0 1 6.4 6.4L12 20Z"/>
+    </symbol>
+    <symbol id="literature-arts" viewBox="0 0 24 24">
+        <rect x="3" y="4.5" width="18" height="15" rx="1.8"/>
+        <path d="m3.5 16 4.8-4.3 3 2.6 4.4-4.1 5 4.8M6 7.5h4"/>
+        <circle cx="16.5" cy="7.6" r=".8"/>
+    </symbol>
+    <symbol id="religion-spirituality" viewBox="0 0 24 24">
+        <path d="M7.5 16a4.5 4.5 0 0 1 9 0M4 16h16M7 19.5h10M12 5v2.4m-6.6.2 1.9 1.9m11.3-1.9-1.9 1.9"/>
+    </symbol>
+    <symbol id="cultural-identity" viewBox="0 0 24 24">
+        <path d="m12 3 9 9-9 9-9-9 9-9Zm0 5 4 4-4 4-4-4 4-4Zm-4.5-.5 2 2m5 5 2 2m0-9-2 2m-5 5-2 2"/>
+    </symbol>
+    <symbol id="form-meaning" viewBox="0 0 24 24">
+        <rect x="3.5" y="4.5" width="6" height="6" rx="1"/>
+        <path d="M12 7.5h8M4 16.5h7m5.8-3.7 3.7 3.7-3.7 3.7-3.7-3.7 3.7-3.7Z"/>
+    </symbol>
+    <symbol id="dramatic-aesthetics" viewBox="0 0 24 24">
+        <path d="M5 5.5c4.5 1.8 9.5 1.8 14 0v6.6c0 4.1-3 7.2-7 8.2-4-1-7-4.1-7-8.2V5.5Zm3.2 5.1h1.6m4.4 0h1.6m-6.4 3.9c.6 1 1.6 1.5 2.6 1.5s2-.5 2.6-1.5"/>
+    </symbol>
+    <symbol id="social-thought" viewBox="0 0 24 24">
+        <path d="M15 10v-3a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h1v3l3.5-3H12m2 4h4.3l2.7 2.5V12a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2Z"/>
+    </symbol>
+</svg>

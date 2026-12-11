@@ -1,0 +1,26 @@
+{
+  "entry": {
+    "id": null,
+    "slug": "",
+    "type": "",
+    "title_zh": "",
+    "title_en": "",
+    "title_original": "",
+    "aliases": [],
+    "summary": "",
+    "category_ids": [],
+    "tags": [],
+    "status": "planned",
+    "author": "",
+    "reviewer": null,
+    "created_at": null,
+    "updated_at": null,
+    "published_at": null,
+    "revision": null,
+    "references": [],
+    "relations": [],
+    "resources": [],
+    "body": ""
+  },
+  "bibliography": []
+}
