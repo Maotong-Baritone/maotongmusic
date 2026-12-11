@@ -523,6 +523,60 @@ class EncyclopediaTests(unittest.TestCase):
                 self.assertEqual(row["status"], "planned")
                 self.assertIn(row["id"], self.store.categories)
 
+    def test_composer_groups_reuse_history_categories_and_identify_group_types(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent_id = "composer-groups-schools"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        self.assertEqual([(row["id"], row.get("target_id")) for row in children], [
+            ("groups-ref-burgundian-school", "burgundian-school"),
+            ("groups-ref-franco-flemish-school", "franco-flemish-school"),
+            ("groups-ref-roman-school", "roman-school"),
+            ("groups-ref-venetian-school", "venetian-school"),
+            ("groups-ref-neapolitan-opera-school", "neapolitan-opera-school"),
+            ("groups-ref-mannheim-school", "mannheim-school"),
+            ("groups-ref-new-german-school", "new-german-school"),
+            ("balakirev-circle", None),
+            ("societe-nationale-de-musique", None),
+            ("groups-ref-franck-school-french-revival", "franck-school-french-revival"),
+            ("groups-ref-giovane-scuola", "giovane-scuola"),
+            ("groups-ref-young-poland-music", "young-poland-music"),
+            ("groups-ref-second-viennese-school", "second-viennese-school"),
+            ("groups-ref-generazione-dell-ottanta", "generazione-dell-ottanta"),
+            ("groups-ref-les-six", "les-six"),
+            ("la-jeune-france", None),
+            ("groups-ref-darmstadt-traditions", "darmstadt-traditions"),
+        ])
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 18)))
+        labels = {
+            "groups-ref-franco-flemish-school": "后世史学归纳",
+            "groups-ref-new-german-school": "同时代评论与美学阵营",
+            "groups-ref-second-viennese-school": "师承网络与后世称谓",
+            "balakirev-circle": "非正式作曲家圈子",
+            "societe-nationale-de-musique": "正式音乐协会",
+            "la-jeune-france": "有组织的作曲家团体",
+        }
+        index = {row["id"]: row for row in rows}
+        category_ids = validate_category_rows(rows)
+        parents = {row.get("parent_id") for row in rows}
+        self.assertEqual(index[parent_id]["parent_id"], "styles")
+        self.assertTrue(index[parent_id]["sources"])
+        for row in children:
+            self.assertNotIn(row["id"], parents)
+            self.assertTrue(row["sources"])
+            self.assertTrue(row["description"].partition("。")[2])
+            if row["id"] in labels:
+                self.assertEqual(row["description"].partition("。")[0], labels[row["id"]])
+            if "target_id" in row:
+                self.assertNotIn(row["id"], category_ids)
+                target = index[row["target_id"]]
+                self.assertEqual(index[target["parent_id"]]["parent_id"], "history")
+            else:
+                self.assertIn(row["id"], category_ids)
+                self.assertEqual(row["status"], "planned")
+
     def test_category_source_validation(self):
         source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
         category = {"id": "history", "sources": [source]}

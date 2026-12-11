@@ -1409,7 +1409,19 @@
       "description": "研究具有历史联系、共同创作背景或相近艺术理念的作曲家群体。",
       "icon": "composer-groups-schools",
       "sort_order": 4,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "作曲家群体与乐派分类",
+      "directory_note": "本目录区分有组织记录的协会与作曲家团体、围绕机构或师承形成的网络、同时代评论所用的称谓，以及后世按地域、代际或风格归纳的乐派。各入口注明其性质与分类依据。所属机构、合作或师承可以交叉，成员的创作取向也可能不同。",
+      "sources": [
+        {
+          "citation": "Michel Duchesneau. « 1871 – La Société Nationale de musique ». Nouvelle Histoire de la musique en France (1870–1950), ÉMF/OICRM, 2020.",
+          "url": "https://emf.regroupement-rcms.org/nhmf-1871/"
+        },
+        {
+          "citation": "Martin Iddon. New Music at Darmstadt: Nono, Stockhausen, Cage, and Boulez. Cambridge University Press, 2013.",
+          "url": "https://doi.org/10.1017/CBO9781139519571"
+        }
+      ]
     },
     {
       "id": "compositional-styles",
@@ -1781,6 +1793,261 @@
         {
           "citation": "Christian Utz. Musical Composition in the Context of Globalization: New Perspectives on Music History of the 20th and 21st Century. transcript Verlag, 2021.",
           "url": "https://www.transcript-open.de/isbn/5095"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-burgundian-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "burgundian-school",
+      "description": "宫廷任职与赞助网络。考察15世纪勃艮第宫廷礼拜堂的任职和赞助记录，区分宫廷雇员、临时合作者和作品传播所涉及的作曲家。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "David Fiala. “Music and Musicians at the Burgundian Court in the Fifteenth Century.” In The Cambridge History of Fifteenth-Century Music, edited by Anna Maria Busse Berger and Jesse Rodin, 427–445. Cambridge University Press, 2015.",
+          "url": "https://doi.org/10.1017/CHO9781139057813.031"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-franco-flemish-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "franco-flemish-school",
+      "description": "后世史学归纳。这个称谓涵盖多代法兰德斯和法国北部等地出身的复调作曲家，可从不同宫廷、教会机构和乐谱的流通比较其联系。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "Tim Carter. “Renaissance, Mannerism, Baroque.” In The Cambridge History of Seventeenth-Century Music, edited by Tim Carter and John Butt, 1–26. Cambridge University Press, 2005.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-seventeenthcentury-music/renaissance-mannerism-baroque/3482F1BCF236D69A708BBD6FFC6CB587"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-roman-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "roman-school",
+      "description": "后世史学归纳。以帕莱斯特里纳及罗马不同教会机构的复调实践为入口，区分任职关系、作品传播和后世树立的风格典范。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "Richard Sherr, ed. Papal Music and Musicians in Late Medieval and Renaissance Rome. Clarendon Press, 1998.",
+          "url": "https://academic.oup.com/book/49317"
+        },
+        {
+          "citation": "Noel O’Regan. Sacred Polychoral Music in Rome, 1575–1621. Doctoral thesis, University of Oxford, 1988.",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3Adaa9a67e-cf31-4a1b-8d74-4b814acb6957"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-venetian-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "venetian-school",
+      "description": "教会机构网络与风格称谓。以圣马可大教堂音乐机构为线索，比较维拉尔特、加布里埃利家族等作曲家的任职与创作语境。",
+      "sort_order": 4,
+      "sources": [
+        {
+          "citation": "Denis Arnold. “Ceremonial Music in Venice at the Time of the Gabrielis.” Proceedings of the Royal Musical Association 82 (1955): 47–59.",
+          "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-musical-association/article/abs/ceremonial-music-in-venice-at-the-time-of-the-gabrielis/2ED8657F12E4B6E49C55828C3EEC52E5"
+        },
+        {
+          "citation": "Basilica di San Marco. « Tradizione musicale ». 圣马可大教堂音乐机构史资料。",
+          "url": "https://www.basilicasanmarco.it/basilica/tradizione-musicale/"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-neapolitan-opera-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "neapolitan-opera-school",
+      "description": "后世史学归纳。区分18世纪那不勒斯的音乐教育、歌剧演出网络，以及后来用来描述作品风格的“那不勒斯乐派”。",
+      "sort_order": 5,
+      "sources": [
+        {
+          "citation": "Anthony R. DelDonna. “Opera in Naples.” In The Cambridge Companion to Eighteenth-Century Opera, edited by Anthony R. DelDonna and Pierpaolo Polzonetti, 214–232. Cambridge University Press, 2009.",
+          "url": "https://doi.org/10.1017/CCOL9780521873581.013"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-mannheim-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "mannheim-school",
+      "description": "宫廷机构与风格称谓。依据18世纪普法尔茨选侯宫廷乐队的史料，区分乐队任职、演奏训练与后世所谓“曼海姆乐派”的作曲特征。",
+      "sort_order": 6,
+      "sources": [
+        {
+          "citation": "Bärbel Pelker. “Die kurpfälzische Hofmusik in Mannheim und Schwetzingen (1720–1778).” In Süddeutsche Hofkapellen im 18. Jahrhundert: Eine Bestandsaufnahme, edited by Silke Leopold and Bärbel Pelker. Heidelberg University Publishing, 2018.",
+          "url": "https://heiup.uni-heidelberg.de/catalog/view/347/479/80326"
+        },
+        {
+          "citation": "« Mannheimer Schule, Mannheimer Hofkapelle, Mannheimer Crescendo ». DVVLIO 专业术语表，维尔茨堡音乐学院。",
+          "url": "https://innovation-orgellehre.digital/glossar/mannheimer-schule-mannheimer-hofkapelle-mannheimer-crescendo"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-new-german-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "new-german-school",
+      "description": "同时代评论与美学阵营。考察布伦德尔在1859年提出的称谓、音乐刊物和围绕李斯特等人的美学论争，区分阵营称谓与相关音乐协会。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "James Deaville. “The New German School.” In Liszt in Context, edited by Joanne Cormac, 48–57. Cambridge University Press, 2021.",
+          "url": "https://doi.org/10.1017/9781108378253.008"
+        }
+      ]
+    },
+    {
+      "id": "balakirev-circle",
+      "parent_id": "composer-groups-schools",
+      "name_zh": "俄罗斯强力集团",
+      "name_en": "The Five (Balakirev Circle)",
+      "description": "非正式作曲家圈子。以19世纪圣彼得堡巴拉基列夫周围的合作、评论与音乐会活动为线索，考察“强力集团”的成员联系及其与其他俄罗斯音乐机构的往来。",
+      "status": "planned",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Kirill Zikanov. “Rubinstein’s Programme Music and the Balakirev Circle.” Nineteenth-Century Music Review 23, no. 1 (2026): 186–215.",
+          "url": "https://doi.org/10.1017/S1479409825100578"
+        }
+      ]
+    },
+    {
+      "id": "societe-nationale-de-musique",
+      "parent_id": "composer-groups-schools",
+      "name_zh": "法国国家音乐协会",
+      "name_en": "Société nationale de musique",
+      "description": "正式音乐协会。考察1871年创立的协会如何通过音乐会推广法国新作，以及作曲家、演奏家和评论家在协会活动中扮演的角色。",
+      "status": "planned",
+      "sort_order": 9,
+      "sources": [
+        {
+          "citation": "Michel Duchesneau. « 1871 – La Société Nationale de musique ». Nouvelle Histoire de la musique en France (1870–1950), ÉMF/OICRM, 2020.",
+          "url": "https://emf.regroupement-rcms.org/nhmf-1871/"
+        },
+        {
+          "citation": "Michael Strasser. “The Société Nationale and Its Adversaries: The Musical Politics of L’Invasion germanique in the 1870s.” 19th-Century Music 24, no. 3 (2001): 225–251.",
+          "url": "https://www.jstor.org/stable/10.1525/ncm.2001.24.3.225"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-franck-school-french-revival",
+      "parent_id": "composer-groups-schools",
+      "target_id": "franck-school-french-revival",
+      "description": "师承与倡导网络。考察弗兰克的学生及以丹第为代表的倡导者，区分教学传承、协会任职和对弗兰克美学的后续阐释。",
+      "sort_order": 10,
+      "sources": [
+        {
+          "citation": "Brian Hart. “César Franck.” Oxford Bibliographies in Music, 2012.",
+          "url": "https://doi.org/10.1093/obo/9780199757824-0086"
+        },
+        {
+          "citation": "Michel Duchesneau. « 1871 – La Société Nationale de musique ». Nouvelle Histoire de la musique en France (1870–1950), ÉMF/OICRM, 2020.",
+          "url": "https://emf.regroupement-rcms.org/nhmf-1871/"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-giovane-scuola",
+      "parent_id": "composer-groups-schools",
+      "target_id": "giovane-scuola",
+      "description": "代际称谓。以世纪之交意大利青年歌剧作曲家的创作与竞争为入口，考察剧院和出版商的作用，以及各作曲家的不同风格取向。",
+      "sort_order": 11,
+      "sources": [
+        {
+          "citation": "Richard Erkens. “Contemporaries and Competitors.” In Puccini in Context, edited by Alexandra Wilson, 10–18. Cambridge University Press, 2023.",
+          "url": "https://doi.org/10.1017/9781108891028.003"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-young-poland-music",
+      "parent_id": "composer-groups-schools",
+      "target_id": "young-poland-music",
+      "description": "出版合作与文化运动。以1905年成立的青年波兰作曲家出版公司为线索，辨明实际合作者，并考察“青年波兰”在更广泛文化运动中的用法。",
+      "sort_order": 12,
+      "sources": [
+        {
+          "citation": "Paul Thomas Hebda. Spółka Nakładowa Młodych Kompozytorów Polskich (1905–1912) and the Myth of Young Poland in Music. PhD dissertation, North Texas State University, 1987.",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc331366/"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-second-viennese-school",
+      "parent_id": "composer-groups-schools",
+      "target_id": "second-viennese-school",
+      "description": "师承网络与后世称谓。以勋伯格与贝尔格、韦伯恩的师生关系及通信为线索，比较三位作曲家各自的创作实践。",
+      "sort_order": 13,
+      "sources": [
+        {
+          "citation": "Alexander Carpenter. “Alban Berg and Anton Webern.” In Schoenberg in Context, edited by Alexander Carpenter, 221–230. Cambridge University Press, 2025.",
+          "url": "https://doi.org/10.1017/9781009075114.023"
+        },
+        {
+          "citation": "Paul Sommerfeld. “Schoenberg, Berg, and Webern – Oh My!” In the Muse, Library of Congress, 2021. 馆藏通信介绍。",
+          "url": "https://blogs.loc.gov/music/2021/07/schoenberg-berg-and-webern-oh-my/"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-generazione-dell-ottanta",
+      "parent_id": "composer-groups-schools",
+      "target_id": "generazione-dell-ottanta",
+      "description": "代际归纳。用以考察卡塞拉、马利皮耶罗、皮采蒂等同辈作曲家的不同革新方案，包括如何重新理解意大利旧有曲目与艺术传统。",
+      "sort_order": 14,
+      "sources": [
+        {
+          "citation": "Giovanna Casali. “Ancient Tragedy, Yet Modern Music: Musical Compositions in the Classical Performances (1921–39).” Classical Receptions Journal 16, no. 1 (2024): 73–90, 尤见注2。",
+          "url": "https://cris.unibo.it/handle/11585/1027208"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-les-six",
+      "parent_id": "composer-groups-schools",
+      "target_id": "les-six",
+      "description": "同时代命名的合作群体。以科莱在1920年的命名和成员的合作项目为线索，区分新闻评论塑造的群体形象及各自的创作取向。",
+      "sort_order": 15,
+      "sources": [
+        {
+          "citation": "“Les Six.” RILM Music Encyclopedias.",
+          "url": "https://rme.rilm.org/articles/emt00436/1.0/emt00436"
+        },
+        {
+          "citation": "Caroline Potter. Germaine Tailleferre. Cambridge University Press, 2026.",
+          "url": "https://doi.org/10.1017/9781009439008"
+        }
+      ]
+    },
+    {
+      "id": "la-jeune-france",
+      "parent_id": "composer-groups-schools",
+      "name_zh": "青年法兰西作曲家小组",
+      "name_en": "La Jeune France (Composers’ Group)",
+      "description": "有组织的作曲家团体。以鲍德里、达尼埃尔-勒絮尔、若利韦和梅西安在1936年组成的小组为限，考察其音乐会计划、共同主张和个别创作差异。",
+      "status": "planned",
+      "sort_order": 16,
+      "sources": [
+        {
+          "citation": "Caroline Rae. “Revitalising the Spiritual: Messiaen and La Jeune France.” In Messiaen in Context, edited by Robert Sholl, 103–118. Cambridge University Press, 2023.",
+          "url": "https://doi.org/10.1017/9781108768290.012"
+        }
+      ]
+    },
+    {
+      "id": "groups-ref-darmstadt-traditions",
+      "parent_id": "composer-groups-schools",
+      "target_id": "darmstadt-traditions",
+      "description": "交流平台与乐派称谓。区分达姆施塔特新音乐暑期课程这一组织平台、不同参与者的创作实践，以及评论形成的“达姆施塔特乐派”概念。",
+      "sort_order": 17,
+      "sources": [
+        {
+          "citation": "Martin Iddon. New Music at Darmstadt: Nono, Stockhausen, Cage, and Boulez. Cambridge University Press, 2013.",
+          "url": "https://doi.org/10.1017/CBO9781139519571"
         }
       ]
     },
