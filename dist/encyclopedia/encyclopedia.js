@@ -229,9 +229,40 @@
         }
     }
 
+    function renderCategorySources(category, reference) {
+        const citedNode = reference?.sources ? reference : category;
+        if (!citedNode.sources?.length) return;
+
+        const panel = document.getElementById('encyclopedia-category-sources');
+        const list = panel.querySelector('ul');
+        for (const source of citedNode.sources) {
+            let url;
+            try {
+                url = new URL(source.url);
+            } catch {
+                continue;
+            }
+            if (url.protocol !== 'https:' || url.username || url.password) continue;
+
+            const item = document.createElement('li');
+            const link = document.createElement('a');
+            link.href = url.href;
+            link.textContent = source.citation;
+            item.append(link);
+            list.append(item);
+        }
+        if (!list.childElementCount) return;
+        if (citedNode === reference && reference.description) {
+            const context = panel.querySelector('[data-source-context]');
+            context.textContent = reference.description;
+            context.hidden = false;
+        }
+        panel.hidden = false;
+    }
+
     async function loadCategories() {
         try {
-            const response = await fetch('categories.json?v=2.2');
+            const response = await fetch('categories.json?v=2.3');
             if (!response.ok) throw new Error(`Category request failed (${response.status})`);
             const {schema_version: version, categories: rows} = await response.json();
             if (version !== 1 || !Array.isArray(rows)) throw new Error('Invalid category data');
@@ -251,6 +282,7 @@
                 const category = reference ? categories.find(item => item.id === reference.target_id) : requested;
                 renderCategory(category, categories);
                 if (!category) return;
+                renderCategorySources(category, reference);
                 if (reference) {
                     if (reference === requested) window.history.replaceState(window.history.state, '', browseUrl(reference));
                     const origin = categories.find(item => item.id === reference.parent_id);

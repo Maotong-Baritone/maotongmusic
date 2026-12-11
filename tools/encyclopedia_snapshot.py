@@ -3,6 +3,7 @@
 import json
 from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 
 EMPTY_SNAPSHOT = {"schema_version": 1, "entries": []}
@@ -12,6 +13,26 @@ DETAIL_FIELDS = {
     "updated_at", "published_at", "revision", "references", "relations", "reverse_relations",
     "resources", "body_html", "toc",
 }
+
+
+def validate_category_sources(sources, identifier):
+    if not isinstance(sources, list) or not sources:
+        raise ValueError(f"分类依据必须是非空列表 {identifier}")
+    for source in sources:
+        if not isinstance(source, dict) or source.keys() != {"citation", "url"}:
+            raise ValueError(f"分类依据缺少引文或链接 {identifier}")
+        citation, url = source["citation"], source["url"]
+        if not isinstance(citation, str) or not citation.strip():
+            raise ValueError(f"分类依据引文为空 {identifier}")
+        if (not isinstance(url, str) or not url.startswith("https://")
+                or any(character.isspace() or character == "\\" for character in url)):
+            raise ValueError(f"分类依据必须使用有效的 HTTPS 链接 {identifier}")
+        try:
+            parsed = urlsplit(url)
+        except ValueError as error:
+            raise ValueError(f"分类依据必须使用有效的 HTTPS 链接 {identifier}") from error
+        if not parsed.hostname or parsed.username is not None or parsed.password is not None:
+            raise ValueError(f"分类依据必须使用有效的 HTTPS 链接 {identifier}")
 
 
 def validate_category_rows(rows):
@@ -30,6 +51,8 @@ def validate_category_rows(rows):
         parent = row.get("parent_id")
         if parent is not None and (not isinstance(parent, str) or parent not in categories):
             raise ValueError(f"分类父级不存在或为引用入口 {identifier}")
+        if "sources" in row:
+            validate_category_sources(row["sources"], identifier)
         if identifier in categories:
             children[parent].add(identifier)
             continue
@@ -37,7 +60,7 @@ def validate_category_rows(rows):
         target = row["target_id"]
         if parent is None or not isinstance(target, str) or target not in categories:
             raise ValueError(f"引用必须指向实际分类 {identifier}")
-        if row.keys() - {"id", "parent_id", "target_id", "sort_order", "name_zh", "name_en", "description"}:
+        if row.keys() - {"id", "parent_id", "target_id", "sort_order", "name_zh", "name_en", "description", "sources"}:
             raise ValueError(f"引用只能包含导航字段 {identifier}")
         if type(row.get("sort_order")) is not int or row["sort_order"] < 1:
             raise ValueError(f"引用排序无效 {identifier}")

@@ -483,6 +483,63 @@ class EncyclopediaTests(unittest.TestCase):
             self.store.import_entry(bundle(A, "alias-fixture", category_ids=["aesthetic-ref-verismo"]))
         self.store.import_entry(bundle(A, "category-fixture", category_ids=["operatic-verismo", "artistic-realism"]))
 
+    def test_regional_traditions_reuse_existing_categories_and_have_sources(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent_id = "national-regional-traditions"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        self.assertEqual([(row["id"], row.get("target_id")) for row in children], [
+            ("regional-ref-nineteenth-century-nationalism", "nineteenth-century-nationalism"),
+            ("regional-ref-iberian-renaissance", "iberian-renaissance"),
+            ("regional-ref-iberian-baroque", "iberian-baroque"),
+            ("regional-ref-russian-romanticism", "russian-romanticism-conservatory"),
+            ("regional-ref-nordic-national-romanticism", "nordic-national-romanticism"),
+            ("regional-ref-english-musical-renaissance", "english-musical-renaissance"),
+            ("regional-ref-english-pastoral-music", "english-pastoral-music"),
+            ("regional-ref-central-eastern-european-folk-modernism", "central-eastern-european-folk-modernism"),
+            ("regional-ref-modern-spanish-national-music", "modern-spanish-national-music"),
+            ("regional-ref-american-national-vernacular-music", "american-national-vernacular-music"),
+            ("regional-ref-latin-american-national-music", "latin-american-national-music"),
+            ("twentieth-century-chinese-art-music", None),
+            ("twentieth-century-japanese-art-music", None),
+            ("regional-ref-intercultural-music-globalization", "intercultural-music-globalization"),
+        ])
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 15)))
+        index = {row["id"]: row for row in rows}
+        self.assertEqual(index[parent_id]["parent_id"], "styles")
+        self.assertTrue(index[parent_id]["sources"])
+        parent_ids = {row.get("parent_id") for row in rows}
+        for row in children:
+            self.assertNotIn(row["id"], parent_ids)
+            self.assertTrue(row["description"])
+            self.assertTrue(row["sources"])
+            if "target_id" in row:
+                target = index[row["target_id"]]
+                self.assertEqual(index[target["parent_id"]]["parent_id"], "history")
+                self.assertNotIn(row["id"], self.store.categories)
+            else:
+                self.assertEqual(row["status"], "planned")
+                self.assertIn(row["id"], self.store.categories)
+
+    def test_category_source_validation(self):
+        source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
+        category = {"id": "history", "sources": [source]}
+        self.assertEqual(validate_category_rows([category]), {"history"})
+        cases = [
+            [],
+            [{"citation": "", "url": source["url"]}],
+            [{"citation": source["citation"]}],
+            [{**source, "url": "javascript:alert(1)"}],
+            [{**source, "url": "http://example.org"}],
+            [{**source, "url": "https://user:password@example.org"}],
+            [{**source, "url": "https:///source"}],
+        ]
+        for invalid in cases:
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, "分类依据"):
+                validate_category_rows([{**category, "sources": invalid}])
+
     def test_category_reference_validation(self):
         roots = [{"id": "history"}, {"id": "styles"}, {"id": "topics"}]
         ref = {"id": "reference", "parent_id": "styles", "target_id": "history", "sort_order": 1}

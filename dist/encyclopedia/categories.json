@@ -1387,7 +1387,19 @@
       "description": "研究民族文化、地域传统及民间音乐对艺术音乐创作的影响。",
       "icon": "national-regional-traditions",
       "sort_order": 3,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "民族与地域音乐传统分类",
+      "directory_note": "本目录选取有文献依据的艺术音乐研究入口。地域与国别用于定位历史语境，各入口可以交叉。讨论音乐民族主义时，需考察特定时期的文化认同与政治语境，并区分作品中的民间音乐材料、作曲实践及其接受史。各入口的分类依据见对应页面。",
+      "sources": [
+        {
+          "citation": "Jonathan Gentry. “Nationalism in Western Art Music.” Oxford Bibliographies in Music, 2011.",
+          "url": "https://doi.org/10.1093/obo/9780199757824-0056"
+        },
+        {
+          "citation": "Christian Utz. Musical Composition in the Context of Globalization: New Perspectives on Music History of the 20th and 21st Century. transcript Verlag, 2021.",
+          "url": "https://doi.org/10.14361/9783839450956"
+        }
+      ]
     },
     {
       "id": "composer-groups-schools",
@@ -1554,6 +1566,223 @@
       "description": "研究音乐中的后现代主义思想，包括历史观念、艺术多元性、风格引用、反讽、文化边界及对现代主义的反思。",
       "sort_order": 17,
       "status": "planned"
+    },
+    {
+      "id": "regional-ref-nineteenth-century-nationalism",
+      "parent_id": "national-regional-traditions",
+      "target_id": "nineteenth-century-nationalism",
+      "description": "比较19世纪艺术音乐中的民族认同、民间音乐与历史叙事，关注作曲家、乐评和文化机构分别如何赋予作品民族意义。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "Jonathan Gentry. “Nationalism in Western Art Music.” Oxford Bibliographies in Music, 2011.",
+          "url": "https://doi.org/10.1093/obo/9780199757824-0056"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-iberian-renaissance",
+      "parent_id": "national-regional-traditions",
+      "target_id": "iberian-renaissance",
+      "name_zh": "文艺复兴时期伊比利亚音乐传统",
+      "description": "从西班牙与葡萄牙的宗教复调入手，考察礼仪、音乐机构与乐谱传播。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "Owen Rees. The Requiem of Tomás Luis de Victoria (1603). Cambridge University Press, 2019.",
+          "url": "https://doi.org/10.1017/9781107294301"
+        },
+        {
+          "citation": "Owen Rees. Polyphony in Portugal c. 1530–c. 1620: Sources from the Monastery of Santa Cruz, Coimbra. Garland, 1995.",
+          "url": "https://ge.nii.ac.jp/ncid/BA26280970"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-iberian-baroque",
+      "parent_id": "national-regional-traditions",
+      "target_id": "iberian-baroque",
+      "description": "以17世纪初西班牙音乐和18世纪初葡萄牙礼仪音乐为切入点，考察宫廷、教会及跨地域交流。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "Louise K. Stein. “Spain, ii: 1600–1640.” In European Music, 1520–1640, edited by James Haar, 455–471. Boydell Press, 2006.",
+          "url": "https://doi.org/10.1017/9781846154645.023"
+        },
+        {
+          "citation": "João Pedro d’Alvarenga. “‘To Make of Lisbon a New Rome’: The Repertory of the Patriarchal Church in the 1720s and 1730s.” Eighteenth-Century Music 8, no. 2 (2011): 179–214.",
+          "url": "https://doi.org/10.1017/S1478570611000042"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-russian-romanticism",
+      "parent_id": "national-regional-traditions",
+      "target_id": "russian-romanticism-conservatory",
+      "description": "从19世纪俄罗斯的作曲教育、音乐机构和评论出发，考察浪漫主义创作与民族身份叙述的交集。",
+      "sort_order": 4,
+      "sources": [
+        {
+          "citation": "Francis Maes. A History of Russian Music: From Kamarinskaya to Babi Yar. Translated by Arnold J. Pomerans and Erica Pomerans. University of California Press, 2006 paperback.",
+          "url": "https://www.ucpress.edu/books/a-history-of-russian-music"
+        },
+        {
+          "citation": "Marina Frolova-Walker. Russian Music and Nationalism: From Glinka to Stalin. Yale University Press, 2018 paperback.",
+          "url": "https://yalebooks.co.uk/book/9780300246452/russian-music-and-nationalism/"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-nordic-national-romanticism",
+      "parent_id": "national-regional-traditions",
+      "target_id": "nordic-national-romanticism",
+      "description": "以格里格与西贝柳斯为比较个案，考察挪威与芬兰不同的文化语境，以及民间音乐和民族形象在创作与接受中的作用。",
+      "sort_order": 5,
+      "sources": [
+        {
+          "citation": "Daniel M. Grimley. “National Contexts: Grieg and Folklorism in Nineteenth-Century Norway.” In Grieg: Music, Landscape and Norwegian Identity, 11–54. Boydell Press, 2006.",
+          "url": "https://www.cambridge.org/core/books/abs/grieg/national-contexts-grieg-and-folklorism-in-nineteenthcentury-norway/612071A3A2136F8E0EF10ACC6DA0FC26"
+        },
+        {
+          "citation": "Matti Huttunen. “The National Composer and the Idea of Finnishness: Sibelius and the Formation of Finnish Musical Style.” In The Cambridge Companion to Sibelius, 5–21. Cambridge University Press, 2004.",
+          "url": "https://doi.org/10.1017/CCOL9780521815529.003"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-english-musical-renaissance",
+      "parent_id": "national-regional-traditions",
+      "target_id": "english-musical-renaissance",
+      "description": "考察19世纪后半叶至20世纪初英格兰的音乐教育、音乐机构和评论如何参与建构“英国音乐复兴”的历史叙述。",
+      "sort_order": 6,
+      "sources": [
+        {
+          "citation": "Meirion Hughes and Robert Stradling. The English Musical Renaissance, 1840–1940: Constructing a National Music. 2nd ed. Manchester University Press, 2001.",
+          "url": "https://manchesteruniversitypress.co.uk/9780719058301/"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-english-pastoral-music",
+      "parent_id": "national-regional-traditions",
+      "target_id": "english-pastoral-music",
+      "description": "研究20世纪前半叶英格兰田园音乐的创作与接受，比较民歌、田园意象及不同作品对现代经验的表达。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "Eric Saylor. English Pastoral Music: From Arcadia to Utopia, 1900–1955. University of Illinois Press, 2017.",
+          "url": "https://doi.org/10.5406/illinois/9780252041099.001.0001"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-central-eastern-european-folk-modernism",
+      "parent_id": "national-regional-traditions",
+      "target_id": "central-eastern-european-folk-modernism",
+      "description": "以20世纪前半叶巴托克的采集与创作为切入点，区分不同语言社群的曲调来源、改编和作曲转化。",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Vera Lampert. Folk Music in Bartók’s Compositions: A Source Catalog. Helikon, 2008. 导论节录由布达佩斯巴托克档案馆提供。",
+          "url": "https://bartok-nepzene.zti.hu/en/introduction/"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-modern-spanish-national-music",
+      "parent_id": "national-regional-traditions",
+      "target_id": "modern-spanish-national-music",
+      "description": "以世纪之交至西班牙内战前的创作为切入点，考察法雅等人的作品与地方传统、现代主义和文化身份建构之间的关系。",
+      "sort_order": 9,
+      "sources": [
+        {
+          "citation": "Carol A. Hess. Manuel de Falla and Modernism in Spain, 1898–1936. University of Chicago Press, 2001.",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3640799.html"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-american-national-vernacular-music",
+      "parent_id": "national-regional-traditions",
+      "target_id": "american-national-vernacular-music",
+      "name_zh": "美国艺术音乐与本土音乐传统",
+      "name_en": "U.S. Art Music & Vernacular Traditions",
+      "description": "以20世纪前半叶的创作和评论为切入点，考察美国艺术音乐如何运用地方乐汇，以及评论者如何阐释作品的美国身份。",
+      "sort_order": 10,
+      "sources": [
+        {
+          "citation": "David C. Paul. “From American Ethnographer to Cold War Icon: Charles Ives through the Eyes of Henry and Sidney Cowell.” Journal of the American Musicological Society 59, no. 2 (2006): 399–457.",
+          "url": "https://doi.org/10.1525/jams.2006.59.2.399"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-latin-american-national-music",
+      "parent_id": "national-regional-traditions",
+      "target_id": "latin-american-national-music",
+      "description": "比较20世纪前半叶拉丁美洲不同国家的艺术音乐，关注地方音乐实践、国别认同与泛美交流在作品及其接受中的作用。",
+      "sort_order": 11,
+      "sources": [
+        {
+          "citation": "Carol A. Hess. Representing the Good Neighbor: Music, Difference, and the Pan American Dream. Oxford University Press, 2013.",
+          "url": "https://doi.org/10.1093/acprof:oso/9780199919994.001.0001"
+        }
+      ]
+    },
+    {
+      "id": "twentieth-century-chinese-art-music",
+      "parent_id": "national-regional-traditions",
+      "name_zh": "20世纪中国艺术音乐创作",
+      "name_en": "Twentieth-Century Art Music Composition in China",
+      "description": "从专业作曲、音乐教育与城市演出实践出发，考察20世纪中国艺术音乐中本土音乐资源与外来创作观念的交流。",
+      "status": "planned",
+      "sort_order": 12,
+      "sources": [
+        {
+          "citation": "Cheungkong Frederick Lau. “Chinese Music Modernities.” In The Oxford Handbook of Music in China and the Chinese Diaspora, edited by Yu Hui and Jonathan Stock, 155–176. Oxford University Press, 2023.",
+          "url": "https://doi.org/10.1093/oxfordhb/9780190661960.013.7"
+        },
+        {
+          "citation": "Hon-Lun Helan Yang. “Colonialism, Cosmopolitanism, and Nationalism: The Performativity of Western Music Endeavours in Interwar Shanghai.” Twentieth-Century Music 18, no. 3 (2021): 363–393.",
+          "url": "https://doi.org/10.1017/S1478572221000177"
+        },
+        {
+          "citation": "Christian Utz. “The Travels of a Jasmine Flower: A Chinese Folk Song, Its Prehistory, and Tan Dun’s Symphony 1997.” In Musical Composition in the Context of Globalization, 194–205. transcript Verlag, 2021.",
+          "url": "https://doi.org/10.14361/9783839450956-016"
+        }
+      ]
+    },
+    {
+      "id": "twentieth-century-japanese-art-music",
+      "parent_id": "national-regional-traditions",
+      "name_zh": "20世纪日本艺术音乐创作",
+      "name_en": "Twentieth-Century Art Music Composition in Japan",
+      "description": "考察20世纪日本的专业作曲、音乐制度与跨国交流，并关注西式艺术音乐（洋乐）和日本传统音乐实践之间的互动。",
+      "status": "planned",
+      "sort_order": 13,
+      "sources": [
+        {
+          "citation": "Bonnie C. Wade. Composing Japanese Musical Modernity. University of Chicago Press, 2014.",
+          "url": "https://doi.org/10.7208/chicago/9780226085494.001.0001"
+        },
+        {
+          "citation": "Christian Utz. “The Reception of Western Modernism in the Music of China and Japan Since the Late Nineteenth Century.” In Musical Composition in the Context of Globalization, 155–167. transcript Verlag, 2021.",
+          "url": "https://doi.org/10.14361/9783839450956-014"
+        }
+      ]
+    },
+    {
+      "id": "regional-ref-intercultural-music-globalization",
+      "parent_id": "national-regional-traditions",
+      "target_id": "intercultural-music-globalization",
+      "description": "考察战后与当代艺术音乐中的跨文化创作、迁移和交流，关注音乐观念与实践在不同语境中的再解释。",
+      "sort_order": 14,
+      "sources": [
+        {
+          "citation": "Christian Utz. Musical Composition in the Context of Globalization: New Perspectives on Music History of the 20th and 21st Century. transcript Verlag, 2021.",
+          "url": "https://doi.org/10.14361/9783839450956"
+        }
+      ]
     },
     {
       "id": "pitch-harmony",
