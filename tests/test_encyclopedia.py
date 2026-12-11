@@ -676,6 +676,53 @@ class EncyclopediaTests(unittest.TestCase):
         self.assertIn("体裁", index["genre-style-ref-program-music-symphonic-poem"]["description"])
         self.assertIn("聚焦性格小品", index["genre-style-ref-romantic-piano-music"]["description"])
 
+    def test_historical_styles_reference_style_traditions_with_sources(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        index = {row["id"]: row for row in rows}
+        parent_id = "historical-styles"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        self.assertEqual([row["target_id"] for row in children], [
+            "ars-antiqua",
+            "ars-nova",
+            "ars-subtilior",
+            "franco-flemish-school",
+            "venetian-school",
+            "early-italian-baroque",
+            "french-baroque-instrumental",
+            "galant-style",
+            "empfindsamer-stil",
+            "viennese-classicism",
+            "german-romantic-opera",
+            "brahms-classical-tradition",
+            "post-wagnerianism",
+            "musical-impressionism",
+            "early-expressionism",
+            "neoclassicism",
+            "central-eastern-european-folk-modernism",
+            "early-20th-century-tonal-traditions",
+            "polish-sonorism",
+            "american-minimalism",
+            "polystylism-collage",
+            "spectral-music",
+        ])
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 23)))
+        category_ids = validate_category_rows(rows)
+        self.assertEqual(index[parent_id]["parent_id"], "styles")
+        self.assertIn("历史时期主要按年代组织材料", index[parent_id]["directory_note"])
+        self.assertTrue(index[parent_id]["sources"])
+        for row in children:
+            self.assertEqual(row["id"], f"historical-ref-{row['target_id']}")
+            self.assertNotIn(row["id"], category_ids)
+            self.assertTrue(row["description"])
+            self.assertTrue(row["sources"])
+            target = index[row["target_id"]]
+            self.assertEqual(index[target["parent_id"]]["parent_id"], "history")
+            for key in ("name_zh", "name_en", "status", "start_year", "end_year"):
+                self.assertNotIn(key, row)
+
     def test_category_source_validation(self):
         source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
         category = {"id": "history", "sources": [source]}

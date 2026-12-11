@@ -1365,7 +1365,15 @@
       "description": "研究特定历史阶段形成的音乐风格及其发展。",
       "icon": "historical-styles",
       "sort_order": 1,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "历史性音乐风格分类",
+      "directory_note": "历史时期主要按年代组织材料，音乐风格从作品中反复出现的写作特征及其历史语境辨识。同一时期可以并存多种风格，同一种风格也可跨越分期、地域和体裁。本目录选取西方艺术音乐中的风格传统及比较个案，并逐项列出研究角度与书目。",
+      "sources": [
+        {
+          "citation": "Tim Carter. “Renaissance, Mannerism, Baroque.” In The Cambridge History of Seventeenth-Century Music, edited by Tim Carter and John Butt, 1–26. Cambridge University Press, 2005.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-seventeenthcentury-music/renaissance-mannerism-baroque/3482F1BCF236D69A708BBD6FFC6CB587"
+        }
+      ]
     },
     {
       "id": "aesthetic-movements",
@@ -2662,6 +2670,304 @@
         {
           "citation": "David Larkin. “The Symphony, 1870–1911.” In Mahler in Context, edited by Charles Youmans, 127–135. Cambridge University Press, 2020.",
           "url": "https://doi.org/10.1017/9781108529365.019"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-ars-antiqua",
+      "parent_id": "historical-styles",
+      "target_id": "ars-antiqua",
+      "description": "以12至13世纪的奥尔加农、孔杜克图斯和经文歌为例，比较复调织体及有量节奏记谱在不同曲目中的运用。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "Edward H. Roesner, ed. Ars antiqua: Organum, Conductus, Motet. Ashgate, 2009.",
+          "url": "https://www.routledge.com/Ars-antiqua-Organum-Conductus-Motet/Roesner/p/book/9780754626664"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-ars-nova",
+      "parent_id": "historical-styles",
+      "target_id": "ars-nova",
+      "description": "结合14世纪法国的音乐理论与复调曲目，考察节奏细分、记谱变化与声部组织在实际作品中的关系。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "Karen Desmond. Music and the moderni, 1300–1350: The ars nova in Theory and Practice. Cambridge University Press, 2018.",
+          "url": "https://www.cambridge.org/core/books/music-and-the-moderni-13001350/F6E726DAFB8179DEB3510FCF73B98F53"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-ars-subtilior",
+      "parent_id": "historical-styles",
+      "target_id": "ars-subtilior",
+      "description": "以尚蒂伊抄本中的晚期中世纪复调歌曲为例，研究复杂的节奏组织、特殊量记号及其不同诠释。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "Yolanda Plumley and Anne Stone, eds. A Late Medieval Songbook and its Context: New Perspectives on the Chantilly Codex. Brepols, 2010. 参见第二部分 “Reading the Notation”。",
+          "url": "https://www.brepols.net/products/IS-9782503515984-1"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-franco-flemish-school",
+      "parent_id": "historical-styles",
+      "target_id": "franco-flemish-school",
+      "description": "以若斯坎、穆东等作曲家的经文歌为例，比较模仿对位在不同声部间的组织方式，并关注写作实践在欧洲不同音乐中心之间的传播。",
+      "sort_order": 4,
+      "sources": [
+        {
+          "citation": "Paul Walker. “Fugue in the Renaissance Motet.” In Fugue in the Sixteenth Century, chap. 2. Oxford University Press, 2020.",
+          "url": "https://books.google.com/books?id=ZYYEEAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-venetian-school",
+      "parent_id": "historical-styles",
+      "target_id": "venetian-school",
+      "description": "以威尼斯圣马可教堂的部分礼仪曲目为例，研究分组合唱及各声部组之间的应答，结合演出空间与礼仪情境理解这些写作选择。",
+      "sort_order": 5,
+      "sources": [
+        {
+          "citation": "Laura Moretti. “Architectural Spaces for Music: Jacopo Sansovino and Adrian Willaert at St Mark’s.” Early Music History 23 (2004): 153–184.",
+          "url": "https://www.cambridge.org/core/journals/early-music-history/article/abs/architectural-spaces-for-music-jacopo-sansovino-and-adrian-willaert-at-st-marks/EA6691D6BD8EEF3F6813ECAA82927FDA"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-early-italian-baroque",
+      "parent_id": "historical-styles",
+      "target_id": "early-italian-baroque",
+      "description": "从早期意大利音乐戏剧的文本处理入手，比较独唱、通奏低音及宣叙性写作如何参与戏剧表达，并考察文艺复兴晚期以来不同写作传统的延续。",
+      "sort_order": 6,
+      "sources": [
+        {
+          "citation": "Tim Carter. Monteverdi’s Musical Theatre. Yale University Press, 2002. 参见《奥菲欧》相关论述。",
+          "url": "https://books.google.com/books/about/Monteverdi_s_Musical_Theatre.html?id=4_nEq6qfm3kC"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-french-baroque-instrumental",
+      "parent_id": "historical-styles",
+      "target_id": "french-baroque-instrumental",
+      "description": "以法国羽管键琴与维奥尔琴曲目为例，比较舞曲节奏、装饰音和演奏惯例如何塑造器乐风格。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "David Tunley. François Couperin and ‘The Perfection of Music’. Ashgate, 2004.",
+          "url": "https://www.routledge.com/link/link/p/book/9781138270442"
+        },
+        {
+          "citation": "Centre de musique baroque de Versailles. “French Baroque Music.” 参见法国器乐传统部分。",
+          "url": "https://cmbv.fr/en/introducing-baroque/french-baroque-music"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-galant-style",
+      "parent_id": "historical-styles",
+      "target_id": "galant-style",
+      "description": "从18世纪曲目的常见旋律与低音模式入手，研究乐句如何开合、终止，以及这些写作惯例如何在不同作品中变形。",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Robert O. Gjerdingen. Music in the Galant Style. Oxford University Press, 2007.",
+          "url": "https://books.google.com/books/about/Music_in_the_Galant_Style.html?id=yyJnDAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-empfindsamer-stil",
+      "parent_id": "historical-styles",
+      "target_id": "empfindsamer-stil",
+      "description": "以卡尔·菲利普·埃马努埃尔·巴赫的部分作品为例，研究乐句停顿、节奏和力度的变化及其表达作用。",
+      "sort_order": 9,
+      "sources": [
+        {
+          "citation": "David Schulenberg. The Music of Carl Philipp Emanuel Bach. University of Rochester Press, 2014. 参见作者关于 Empfindsamkeit 的补充分析。",
+          "url": "https://faculty.wagner.edu/david-schulenberg/the-music-of-c-p-e-bach-supplementary-text-and-tables/"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-viennese-classicism",
+      "parent_id": "historical-styles",
+      "target_id": "viennese-classicism",
+      "description": "比较海顿、莫扎特和贝多芬作品中的主题发展、形式组织与调性布局，说明维也纳传统在古典主义时期的具体风格范围。",
+      "sort_order": 10,
+      "sources": [
+        {
+          "citation": "Charles Rosen. The Classical Style: Haydn, Mozart, Beethoven. Expanded ed. W. W. Norton, 1997.",
+          "url": "https://books.google.com/books/about/The_Classical_Style.html?id=aAFUOreO-nMC"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-german-romantic-opera",
+      "parent_id": "historical-styles",
+      "target_id": "german-romantic-opera",
+      "description": "以韦伯《自由射手》和《欧丽安特》为例，比较管弦乐、声乐和戏剧情境之间的关系，并考察德国浪漫主义歌剧传统内部的差异。",
+      "sort_order": 11,
+      "sources": [
+        {
+          "citation": "Stephen C. Meyer. Carl Maria von Weber and the Search for a German Opera. Indiana University Press, 2003.",
+          "url": "https://iupress.org/9780253109620/carl-maria-von-weber-and-the-search-for-a-german-opera/"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-brahms-classical-tradition",
+      "parent_id": "historical-styles",
+      "target_id": "brahms-classical-tradition",
+      "description": "以勃拉姆斯的协奏曲为例，研究古典形式惯例、主题发展和管弦乐写作在19世纪创作中的结合。",
+      "sort_order": 12,
+      "sources": [
+        {
+          "citation": "Malcolm MacDonald. “‘Veiled Symphonies’? The Concertos.” In The Cambridge Companion to Brahms, edited by Michael Musgrave, 156–170. Cambridge University Press, 1999.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-brahms/veiled-symphonies-the-concertos/60A1B80A238D9451B8FE935A1C6F0E2C"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-post-wagnerianism",
+      "parent_id": "historical-styles",
+      "target_id": "post-wagnerianism",
+      "description": "以理查·施特劳斯的歌剧为例，研究瓦格纳之后主题、和声与管弦乐戏剧功能的延续和改变。",
+      "sort_order": 13,
+      "sources": [
+        {
+          "citation": "Bryan Gilliam. Rounding Wagner’s Mountain: Richard Strauss and Modern German Opera. Cambridge University Press, 2014.",
+          "url": "https://www.cambridge.org/core/books/rounding-wagners-mountain/90AED36013BBC518FA9A36B62C7529ED"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-musical-impressionism",
+      "parent_id": "historical-styles",
+      "target_id": "musical-impressionism",
+      "description": "以德彪西的部分作品及其接受史为例，考察音色、和声和织体如何成为风格分析线索，同时关注「印象主义」这一标签的适用范围。",
+      "sort_order": 14,
+      "sources": [
+        {
+          "citation": "Richard Langham Smith. “Debussy’s Impressionism Interrogated.” In Debussy in Context, edited by Simon Trezise, 59–68. Cambridge University Press, 2024.",
+          "url": "https://doi.org/10.1017/9781108560986.007"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-early-expressionism",
+      "parent_id": "historical-styles",
+      "target_id": "early-expressionism",
+      "description": "从勋伯格《期待》的文本、音乐戏剧和早期接受入手，考察心理冲突如何得到表现，并区分审美取向与音高组织方法。",
+      "sort_order": 15,
+      "sources": [
+        {
+          "citation": "Elizabeth L. Keathley. “Interpreting Erwartung: Collaborative Process and Early Reception.” In The Cambridge Companion to Schoenberg, edited by Jennifer Shaw and Joseph Auner, 79–93. Cambridge University Press, 2010.",
+          "url": "https://doi.org/10.1017/CCOL9780521870498.007"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-neoclassicism",
+      "parent_id": "historical-styles",
+      "target_id": "neoclassicism",
+      "description": "结合20世纪对「新古典主义」的不同理解，比较历史形式和体裁如何被重新运用，并区分创作实践、批评标签及历史分期。",
+      "sort_order": 16,
+      "sources": [
+        {
+          "citation": "Scott Messing. Neoclassicism in Music: From the Genesis of the Concept through the Schoenberg/Stravinsky Polemic. UMI Research Press, 1988.",
+          "url": "https://ci.nii.ac.jp/ncid/BA10611718"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-central-eastern-european-folk-modernism",
+      "parent_id": "historical-styles",
+      "target_id": "central-eastern-european-folk-modernism",
+      "description": "以巴托克作品与采录的民间曲调为比较个案，研究曲调材料如何进入现代作曲，并保留各地区及不同作曲家之间的差异。",
+      "sort_order": 17,
+      "sources": [
+        {
+          "citation": "Vera Lampert. Folk Music in Bartók’s Compositions: A Source Catalog. Helikon, 2008. 布达佩斯巴托克档案馆数字目录导论。",
+          "url": "https://bartok-nepzene.zti.hu/en/introduction/"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-early-20th-century-tonal-traditions",
+      "parent_id": "historical-styles",
+      "target_id": "early-20th-century-tonal-traditions",
+      "description": "比较20世纪上半叶不同作品中调性中心、和声功能与形式组织的延续和变化，关注这些传统与同时代现代主义实践的并存。",
+      "sort_order": 18,
+      "sources": [
+        {
+          "citation": "Felix Wörner, Ullrich Scheideler, and Philip Rupprecht, eds. Tonality 1900–1950: Concept and Practice. Franz Steiner Verlag, 2012.",
+          "url": "https://iucat.iu.edu/iun/11995254"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-polish-sonorism",
+      "parent_id": "historical-styles",
+      "target_id": "polish-sonorism",
+      "description": "以潘德列茨基的部分作品为例，研究声音材料、织体与音响对比如何组织音乐结构，并将个案置于波兰战后实验音乐语境中。",
+      "sort_order": 19,
+      "sources": [
+        {
+          "citation": "Adrian Thomas. “Sonorism and Experimentalism.” In Polish Music since Szymanowski, 159–207. Cambridge University Press, 2005.",
+          "url": "https://www.cambridge.org/core/books/abs/polish-music-since-szymanowski/sonorism-and-experimentalism/93C5F89E93E1CB881ACF4694571FBF2A"
+        },
+        {
+          "citation": "Danuta Mirka. “Texture in Penderecki’s Sonoristic Style.” Music Theory Online 6, no. 1 (2000).",
+          "url": "https://mtosmt.org/issues/mto.00.6.1/mto.00.6.1.mirka_essay.html"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-american-minimalism",
+      "parent_id": "historical-styles",
+      "target_id": "american-minimalism",
+      "description": "以扬、赖利、赖希和格拉斯的作品为例，比较持续音、重复及渐变过程在各自创作中的不同作用。",
+      "sort_order": 20,
+      "sources": [
+        {
+          "citation": "Keith Potter. Four Musical Minimalists: La Monte Young, Terry Riley, Steve Reich, Philip Glass. Cambridge University Press, 2000.",
+          "url": "https://discover.library.unt.edu/catalog/b2217979"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-polystylism-collage",
+      "parent_id": "historical-styles",
+      "target_id": "polystylism-collage",
+      "description": "以施尼特凯的作品为例，区分多种风格的并置与对话，以及引用片段的拼贴手法，考察二者在具体作品中如何交叉。",
+      "sort_order": 21,
+      "sources": [
+        {
+          "citation": "Peter J. Schmelz. Sonic Overload: Alfred Schnittke, Valentin Silvestrov, and Polystylism in the Late USSR. Oxford University Press, 2021. 参见第2章。链接为美国国家人文基金会项目出版记录。",
+          "url": "https://awardsearch.neh.gov/AwardDetail.aspx?gn=FA-56562-12"
+        },
+        {
+          "citation": "Grégoire Tosser. “Survey of Works by Alfred Schnittke.” Translated by Tadhg Sauvey. IRCAM–Centre Pompidou, 2017. 参见 “The Turn to Polystylism: Prose and Drama”。",
+          "url": "https://brahms.ircam.fr/en/composer/alfred-schnittke/workcourse"
+        }
+      ]
+    },
+    {
+      "id": "historical-ref-spectral-music",
+      "parent_id": "historical-styles",
+      "target_id": "spectral-music",
+      "description": "研究频谱分析、对声音的感知和音色的时间变化如何影响和声及结构，并从不同作曲实践中辨识频谱思维的范围。",
+      "sort_order": 22,
+      "sources": [
+        {
+          "citation": "Jonathan Cross. “Introduction: Spectral Thinking.” Twentieth-Century Music 15, no. 1 (2018): 3–9.",
+          "url": "https://doi.org/10.1017/S1478572218000038"
         }
       ]
     },
