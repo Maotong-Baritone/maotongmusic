@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="音乐史、风格流派、作曲语言与作品研究。">
+    <title>音乐百科全书 | Maotong's Music Encyclopedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css?v=20261104-comments-pilot" rel="stylesheet">
+    <link href="encyclopedia.css?v=2.2" rel="stylesheet">
+    <link href="mind-map.css?v=1.1.1" rel="stylesheet">
+</head>
+<body class="encyclopedia-page">
+    <a class="skip-link" href="#encyclopedia-main">跳到音乐百科</a>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top site-navbar" aria-label="主导航">
+        <div class="container">
+            <a class="navbar-brand fw-bold font-serif" href="../index.html"><span class="brand-monogram" aria-hidden="true">m</span>征集网站名字中</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#encyclopedia-navbar" aria-controls="encyclopedia-navbar" aria-expanded="false" aria-label="展开导航"><span class="navbar-toggler-icon"></span></button>
+            <div id="encyclopedia-navbar" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html#mainContentArea">乐谱库</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../index.html?view=submissions#mainContentArea">用户投稿</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../literature.html">音乐文献</a></li>
+                    <li class="nav-item"><a id="encyclopedia-nav-link" class="nav-link active" aria-current="page" href="index.html">音乐百科</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../resources.html">专业资源</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://upload.maotong.me/">分享乐谱</a></li>
+                    <li class="nav-item"><a class="nav-link nav-contact" href="../contact.html">联系我</a></li>
+                    <li class="nav-item"><button id="encyclopedia-theme" class="nav-link btn border-0" type="button" aria-label="切换深色模式" title="切换深色模式">🌙</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="encyclopedia-main" tabindex="-1">
+        <header class="encyclopedia-hero" aria-labelledby="encyclopedia-title">
+            <div class="container">
+                <nav id="encyclopedia-breadcrumb" class="encyclopedia-breadcrumb" aria-label="面包屑" hidden>
+                    <ol><li><a href="index.html">音乐百科全书</a></li><li id="encyclopedia-current" aria-current="page"></li></ol>
+                </nav>
+                <svg id="encyclopedia-category-icon" class="encyclopedia-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" hidden><use></use></svg>
+                <h1 id="encyclopedia-title" class="font-serif">音乐百科全书</h1>
+                <p id="encyclopedia-title-en" class="encyclopedia-title-en" lang="en">Maotong's Music Encyclopedia</p>
+                <p id="encyclopedia-entry-original" class="encyclopedia-title-en" hidden></p>
+                <p id="encyclopedia-intro" class="encyclopedia-intro">音乐史、风格流派、作曲语言与作品研究</p>
+                <p id="encyclopedia-period-date" class="encyclopedia-intro encyclopedia-period-date" hidden></p>
+            </div>
+        </header>
+
+        <div class="container encyclopedia-content">
+            <nav id="encyclopedia-browse-modes" class="encyclopedia-browse-modes" aria-label="百科浏览方式" hidden>
+                <a href="index.html?view=map" data-map-mode>思维导图</a>
+                <a href="index.html?view=directory" data-directory-mode>传统目录</a>
+            </nav>
+            <p id="encyclopedia-map-location" hidden><a class="encyclopedia-back-link" href="index.html?view=map">在思维导图中查看</a></p>
+            <p id="encyclopedia-reference-origin" class="encyclopedia-reference-origin" hidden>从「<a class="encyclopedia-back-link"></a>」浏览</p>
+            <section id="encyclopedia-mind-map" aria-label="音乐百科思维导图" hidden>
+                <div class="mind-map-stage">
+                    <div class="mind-map-toolbar" role="group" aria-label="画布操作">
+                        <div class="mind-map-zoom">
+                            <button type="button" data-map-action="out" aria-label="缩小">−</button>
+                            <span data-map-scale aria-hidden="true">100%</span>
+                            <button type="button" data-map-action="in" aria-label="放大">+</button>
+                        </div>
+                        <button type="button" data-map-action="fit">适应画布</button>
+                        <button type="button" data-map-action="center">返回中心</button>
+                        <button type="button" data-map-action="reset">恢复初始</button>
+                        <button type="button" data-map-action="expand" aria-expanded="false">大画布</button>
+                    </div>
+                    <div class="mind-map-viewport" role="region" tabindex="0" aria-label="思维导图画布" aria-describedby="mind-map-help">
+                        <div class="mind-map-world">
+                            <svg class="mind-map-links" aria-hidden="true" focusable="false"></svg>
+                            <div class="mind-map-nodes"></div>
+                        </div>
+                    </div>
+                    <p id="mind-map-help" class="mind-map-help">按 + 展开分支，选标题进入分类。拖动画布，按住 Ctrl 滚动或用双指缩放。</p>
+                </div>
+                <dialog class="mind-map-dialog" aria-label="大画布思维导图"></dialog>
+                <p class="visually-hidden" data-map-status role="status"></p>
+            </section>
+            <ul id="encyclopedia-categories" class="encyclopedia-grid" aria-label="一级分类" hidden></ul>
+            <section id="encyclopedia-directory" aria-labelledby="encyclopedia-title" hidden>
+                <p id="encyclopedia-directory-note" class="encyclopedia-directory-note" hidden></p>
+                <ol id="encyclopedia-subcategories" class="encyclopedia-directory-list" aria-label="下级分类" role="list"></ol>
+                <a id="encyclopedia-directory-back" class="encyclopedia-back-link" href="index.html">返回百科首页</a>
+            </section>
+            <section id="encyclopedia-category-entries" class="encyclopedia-entry-panel" aria-labelledby="encyclopedia-category-entries-title" hidden>
+                <h2 id="encyclopedia-category-entries-title" class="font-serif">百科词条</h2>
+                <ul></ul>
+            </section>
+            <section id="encyclopedia-category" class="encyclopedia-placeholder" aria-labelledby="encyclopedia-status-title" hidden>
+                <h2 id="encyclopedia-status-title" class="font-serif">内容建设中</h2>
+                <a id="encyclopedia-category-back" class="encyclopedia-back-link" href="index.html">返回百科首页</a>
+            </section>
+            <article id="encyclopedia-entry" aria-labelledby="encyclopedia-title" hidden>
+                <div class="encyclopedia-entry-panel">
+                    <section id="encyclopedia-entry-aliases" hidden><h2 class="font-serif">别名</h2><ul></ul></section>
+                    <section id="encyclopedia-entry-categories" hidden><h2 class="font-serif">所属分类</h2><ul></ul></section>
+                    <nav id="encyclopedia-entry-toc" aria-label="文章目录" hidden><h2 class="font-serif">文章目录</h2><ol></ol></nav>
+                    <div id="encyclopedia-entry-body" class="encyclopedia-entry-body"></div>
+                    <p id="encyclopedia-entry-credits" class="encyclopedia-entry-credits" hidden></p>
+                </div>
+                <section class="encyclopedia-entry-panel" id="encyclopedia-entry-relations" hidden><h2 class="font-serif">关联词条</h2><ul></ul></section>
+                <section class="encyclopedia-entry-panel" id="encyclopedia-entry-reverse" hidden><h2 class="font-serif">反向关联</h2><ul></ul></section>
+                <section class="encyclopedia-entry-panel" id="encyclopedia-entry-references" hidden><h2 class="font-serif">参考文献</h2><ul></ul></section>
+                <section class="encyclopedia-entry-panel" id="encyclopedia-entry-resources" hidden><h2 class="font-serif">相关资源</h2><ul></ul></section>
+            </article>
+            <p id="encyclopedia-load-error" class="encyclopedia-error" role="status" hidden>暂时无法加载分类，请刷新页面重试。</p>
+            <noscript><p class="encyclopedia-error">请启用 JavaScript 浏览百科分类。</p></noscript>
+        </div>
+    </main>
+
+    <footer class="encyclopedia-footer">
+        <div class="container">
+            <a href="../index.html">征集网站名字中</a>
+            <a href="../contact.html">联系与反馈</a>
+        </div>
+    </footer>
+
+    <template id="encyclopedia-card-template">
+        <li>
+            <a class="encyclopedia-card" href="index.html">
+                <span class="encyclopedia-card-icon"><svg class="encyclopedia-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use></use></svg></span>
+                <h2 class="font-serif" data-name-zh></h2>
+                <p class="encyclopedia-card-en" lang="en" data-name-en></p>
+                <p class="encyclopedia-card-description" data-description></p>
+            </a>
+        </li>
+    </template>
+
+    <template id="encyclopedia-directory-template">
+        <li>
+            <a class="encyclopedia-directory-card" href="index.html">
+                <div class="encyclopedia-directory-heading">
+                    <span class="encyclopedia-card-icon" data-icon hidden><svg class="encyclopedia-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use></use></svg></span>
+                    <div>
+                        <h2 class="font-serif" data-name-zh></h2>
+                        <p class="encyclopedia-card-en" lang="en" data-name-en></p>
+                        <span class="encyclopedia-reference-mark" data-category-reference hidden>引用 ↗</span>
+                        <p class="encyclopedia-card-description" data-description hidden></p>
+                    </div>
+                </div>
+                <p class="encyclopedia-directory-date" data-date-label hidden></p>
+            </a>
+        </li>
+    </template>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="entry-view.js?v=0.9" defer></script>
+    <script src="mind-map.js?v=2.2" defer></script>
+    <script src="encyclopedia.js?v=2.2" defer></script>
+</body>
+</html>
