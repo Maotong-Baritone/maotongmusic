@@ -16,12 +16,17 @@ SCHEMA_FILE = ROOT / "db" / "schema.sql"
 DB_PATH = ROOT / os.environ.get("SUBMISSIONS_DB", "submissions.db")
 
 
+def default_db_path() -> Path:
+    """Read SUBMISSIONS_DB on every call, so a later environment change is honoured."""
+    return ROOT / os.environ.get("SUBMISSIONS_DB", "submissions.db")
+
+
 def now_utc() -> str:
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
 
-def connect(db_path: Path | str = DB_PATH) -> sqlite3.Connection:
-    connection = sqlite3.connect(db_path, timeout=15)
+def connect(db_path: Path | str | None = None) -> sqlite3.Connection:
+    connection = sqlite3.connect(db_path if db_path is not None else default_db_path(), timeout=15)
     connection.row_factory = sqlite3.Row
     connection.execute("PRAGMA foreign_keys = ON")
     connection.execute("PRAGMA busy_timeout = 15000")
@@ -29,7 +34,7 @@ def connect(db_path: Path | str = DB_PATH) -> sqlite3.Connection:
 
 
 @contextmanager
-def database(db_path: Path | str = DB_PATH):
+def database(db_path: Path | str | None = None):
     connection = connect(db_path)
     try:
         yield connection
@@ -41,14 +46,14 @@ def database(db_path: Path | str = DB_PATH):
         connection.close()
 
 
-def init_database(db_path: Path | str = DB_PATH) -> None:
+def init_database(db_path: Path | str | None = None) -> None:
     schema = SCHEMA_FILE.read_text(encoding="utf-8")
     with database(db_path) as connection:
         connection.executescript(schema)
         connection.execute("PRAGMA optimize")
 
 
-def sync_catalog(items: Iterable[Mapping[str, object]], db_path: Path | str = DB_PATH) -> None:
+def sync_catalog(items: Iterable[Mapping[str, object]], db_path: Path | str | None = None) -> None:
     """Mirror the currently published JSON catalog as approved records."""
     synced_at = now_utc()
     rows = [
@@ -87,7 +92,7 @@ def sync_catalog(items: Iterable[Mapping[str, object]], db_path: Path | str = DB
         connection.execute("PRAGMA optimize")
 
 
-def create_submission(values: Mapping[str, object], db_path: Path | str = DB_PATH, *, cloud_id: str | None = None) -> int:
+def create_submission(values: Mapping[str, object], db_path: Path | str | None = None, *, cloud_id: str | None = None) -> int:
     columns = (
         "public_id", "status", "submitter_name", "submitter_email", "title",
         "composer", "work", "language", "category", "sub_category",
@@ -108,19 +113,19 @@ def create_submission(values: Mapping[str, object], db_path: Path | str = DB_PAT
         return submission_id
 
 
-def get_submission_by_public_id(public_id: str, db_path: Path | str = DB_PATH) -> dict | None:
+def get_submission_by_public_id(public_id: str, db_path: Path | str | None = None) -> dict | None:
     with database(db_path) as connection:
         row = connection.execute('SELECT * FROM submissions WHERE public_id=?', (public_id,)).fetchone()
     return dict(row) if row else None
 
 
-def get_cloud_link(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
+def get_cloud_link(submission_id: int, db_path: Path | str | None = None) -> dict | None:
     with database(db_path) as connection:
         row = connection.execute('SELECT * FROM cloud_submission_links WHERE submission_id=?', (submission_id,)).fetchone()
     return dict(row) if row else None
 
 
-def cloud_sync_queue(db_path: Path | str = DB_PATH) -> list[dict]:
+def cloud_sync_queue(db_path: Path | str | None = None) -> list[dict]:
     with database(db_path) as connection:
         rows = connection.execute('''SELECT l.*,s.status,s.review_note FROM cloud_submission_links l
             JOIN submissions s ON s.id=l.submission_id
@@ -131,7 +136,7 @@ def cloud_sync_queue(db_path: Path | str = DB_PATH) -> list[dict]:
 
 def update_cloud_link(submission_id: int, *, acknowledged: bool | None = None,
                       status: str | None = None, note: str = '', error: str = '',
-                      db_path: Path | str = DB_PATH) -> None:
+                      db_path: Path | str | None = None) -> None:
     with database(db_path) as connection:
         connection.execute('UPDATE cloud_submission_links SET sync_error=? WHERE submission_id=?', (error, submission_id))
         if acknowledged is not None:
@@ -140,7 +145,7 @@ def update_cloud_link(submission_id: int, *, acknowledged: bool | None = None,
             connection.execute('UPDATE cloud_submission_links SET synced_status=?,synced_note=? WHERE submission_id=?', (status, note, submission_id))
 
 
-def update_pending_submission(submission_id: int, values: Mapping[str, object], db_path: Path | str = DB_PATH) -> None:
+def update_pending_submission(submission_id: int, values: Mapping[str, object], db_path: Path | str | None = None) -> None:
     columns = ('title','composer','work','language','category','sub_category','voice_count','voice_types','tonality','description')
     with database(db_path) as connection:
         cursor = connection.execute('UPDATE submissions SET ' + ','.join(f'{key}=?' for key in columns)
@@ -149,7 +154,7 @@ def update_pending_submission(submission_id: int, values: Mapping[str, object], 
             raise ValueError('只有待审核的投稿可以修改资料')
 
 
-def get_submission(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
+def get_submission(submission_id: int, db_path: Path | str | None = None) -> dict | None:
     with database(db_path) as connection:
         row = connection.execute(
             "SELECT * FROM submissions WHERE id = ?",
@@ -158,7 +163,7 @@ def get_submission(submission_id: int, db_path: Path | str = DB_PATH) -> dict | 
     return dict(row) if row else None
 
 
-def pending_pre_review_ids(limit: int = 20, db_path: Path | str = DB_PATH) -> list[int]:
+def pending_pre_review_ids(limit: int = 20, db_path: Path | str | None = None) -> list[int]:
     with database(db_path) as connection:
         rows = connection.execute('''
             SELECT s.id FROM submissions s
@@ -169,7 +174,7 @@ def pending_pre_review_ids(limit: int = 20, db_path: Path | str = DB_PATH) -> li
     return [row['id'] for row in rows]
 
 
-def get_submission_pre_review(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
+def get_submission_pre_review(submission_id: int, db_path: Path | str | None = None) -> dict | None:
     with database(db_path) as connection:
         row = connection.execute('''
             SELECT r.result_json FROM submission_pre_reviews r
@@ -180,7 +185,7 @@ def get_submission_pre_review(submission_id: int, db_path: Path | str = DB_PATH)
 
 
 def save_submission_pre_review(submission_id: int, sha256: str, result: dict,
-                               db_path: Path | str = DB_PATH) -> None:
+                               db_path: Path | str | None = None) -> None:
     with database(db_path) as connection:
         connection.execute('''
             INSERT INTO submission_pre_reviews (submission_id, sha256, result_json)
@@ -189,7 +194,7 @@ def save_submission_pre_review(submission_id: int, sha256: str, result: dict,
         ''', (json.dumps(result, ensure_ascii=False), submission_id, sha256))
 
 
-def find_active_duplicate(sha256: str, db_path: Path | str = DB_PATH) -> dict | None:
+def find_active_duplicate(sha256: str, db_path: Path | str | None = None) -> dict | None:
     with database(db_path) as connection:
         row = connection.execute(
             """
@@ -204,7 +209,7 @@ def find_active_duplicate(sha256: str, db_path: Path | str = DB_PATH) -> dict | 
     return dict(row) if row else None
 
 
-def list_submissions(status: str = "pending", db_path: Path | str = DB_PATH) -> list[dict]:
+def list_submissions(status: str = "pending", db_path: Path | str | None = None) -> list[dict]:
     query = "SELECT * FROM submissions"
     params: tuple[object, ...] = ()
     if status in {"pending", "approved", "rejected"}:
@@ -216,7 +221,7 @@ def list_submissions(status: str = "pending", db_path: Path | str = DB_PATH) -> 
     return [dict(row) for row in rows]
 
 
-def submission_counts(db_path: Path | str = DB_PATH) -> dict[str, int]:
+def submission_counts(db_path: Path | str | None = None) -> dict[str, int]:
     counts = {"pending": 0, "approved": 0, "rejected": 0}
     with database(db_path) as connection:
         rows = connection.execute(
@@ -232,7 +237,7 @@ def mark_approved(
     item_id: int,
     filename: str,
     review_note: str,
-    db_path: Path | str = DB_PATH,
+    db_path: Path | str | None = None,
 ) -> None:
     reviewed_at = now_utc()
     with database(db_path) as connection:
@@ -273,7 +278,7 @@ def mark_approved(
 def mark_rejected(
     submission_id: int,
     review_note: str,
-    db_path: Path | str = DB_PATH,
+    db_path: Path | str | None = None,
 ) -> None:
     with database(db_path) as connection:
         cursor = connection.execute(
@@ -288,7 +293,7 @@ def mark_rejected(
             raise ValueError("投稿状态已变化，请刷新后重试")
 
 
-def restore_pending(submission_id: int, db_path: Path | str = DB_PATH) -> None:
+def restore_pending(submission_id: int, db_path: Path | str | None = None) -> None:
     with database(db_path) as connection:
         cursor = connection.execute(
             """

@@ -36,11 +36,20 @@ class SubmissionFlowTest(unittest.TestCase):
         os.environ["SCORE_STORAGE_AUTO_SYNC"] = "0"
         os.environ["SUBMISSION_CLOUD_URL"] = ""
         os.environ["SUBMISSION_CLOUD_ADMIN_TOKEN"] = ""
+        # admin_tool calls load_dotenv(); blank values keep the real comments service and R2 keys out.
+        os.environ["COMMENTS_CLOUD_URL"] = ""
+        os.environ["COMMENTS_CLOUD_ADMIN_TOKEN"] = ""
+        os.environ["SCORE_STORAGE_ACCESS_KEY_ID"] = ""
+        os.environ["SCORE_STORAGE_SECRET_ACCESS_KEY"] = ""
 
         cls.original_cwd = Path.cwd()
         os.chdir(cls.temp_root)
         cls.admin = importlib.import_module("admin_tool")
         cls.admin.app.config.update(TESTING=True)
+        # Another test may have imported submission_store first; the real database must stay untouched.
+        store = importlib.import_module("submission_store")
+        if store.default_db_path() != cls.temp_root / "submissions.db":
+            raise RuntimeError(f"submission tests would use {store.default_db_path()}")
 
     def setUp(self):
         for folder_name in ("scores", "lyrics", "backup", "private_uploads", "imports"):
@@ -1579,7 +1588,7 @@ class SubmissionFlowTest(unittest.TestCase):
         self.assertEqual(response.status_code, 302)
         self.assertIn('/literature/uploads/', response.location)
         self.assertIn('核对'.encode('utf-8'), self.client.get(response.location).data)
-        self.assertEqual(json.loads((self.temp_root/'data.json').read_text()), [])
+        self.assertEqual(json.loads((self.temp_root/'data.json').read_text(encoding='utf-8')), [])
         response.request.input_stream.close()
 
 

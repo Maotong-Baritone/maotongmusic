@@ -31,3 +31,6 @@ backup/import_publications/
 
 # Score originals are retained locally and served from R2
 /scores/
+
+# Local database backups (contain submitter details)
+/backup/test_db_cleanup/
