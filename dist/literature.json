@@ -62,6 +62,285 @@
   ],
   "documents": [
     {
+      "title": "布里顿的诸神（导论与第一章）",
+      "original_title": "Britten’s Gods: Purcell, Bach, Mozart, Schubert, Verdi, Mahler",
+      "document_type": "book",
+      "subjects": [
+        "composer-studies",
+        "musicology"
+      ],
+      "tags": [
+        "布里顿",
+        "珀塞尔",
+        "奥尔德堡音乐节",
+        "恰空",
+        "作品分析"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "is_translation": true,
+      "publisher": null,
+      "edition": "中文译稿 · 导论与第一章合并版",
+      "isbn": "",
+      "purpose": "音乐学专著节译",
+      "summary": "导论介绍布里顿作为作曲家和演奏家的双重身份，以及奥尔德堡音乐节的节目策划。第一章《恰空——珀塞尔》以珀塞尔的《G 小调恰空》和布里顿的《第二弦乐四重奏》为中心，考察布里顿演绎珀塞尔作品的经验如何进入他的创作。",
+      "notes": "于茂同译。合并版共 49 个 PDF 页，导论起于第 1 页，第一章起于第 11 页。英语原著由 Clemson University Press 于 2024 年出版。书目信息见 https://libraries.clemson.edu/press/books/brittens-gods/ 。",
+      "text_status": "前几页有可检索文字",
+      "year": null,
+      "authors": [
+        {
+          "id": "sterling-lambert",
+          "name": "Sterling Lambert",
+          "role": "原著作者"
+        }
+      ],
+      "translators": [
+        {
+          "id": "于茂同",
+          "name": "于茂同",
+          "role": "译者"
+        }
+      ],
+      "related_composers": [
+        {
+          "id": "benjamin-britten",
+          "name": "Benjamin Britten/布里顿",
+          "has_scores": true
+        },
+        {
+          "id": "henry-purcell",
+          "name": "Henry Purcell/珀塞尔",
+          "has_scores": true
+        }
+      ],
+      "contents": [
+        {
+          "title": "导论",
+          "pdf_page": 1
+        },
+        {
+          "title": "第一章　恰空——珀塞尔",
+          "pdf_page": 11
+        }
+      ],
+      "cover_page": 1,
+      "id": "3b816a77-0763-571f-bede-d0aee9b22713",
+      "work_id": "work-a6f9b182-efb0-5878-879b-693a0eea9936",
+      "page_count": 49,
+      "file_size": 5779875,
+      "sha256": "a80a41b40caf8a5f0283926a8eb25ec0889ca161f2ab0722f0c74698c3991a75",
+      "storage_key": "literature/3b/3b816a77-0763-571f-bede-d0aee9b22713.pdf",
+      "cover": "img/literature/3b816a77-0763-571f-bede-d0aee9b22713.jpg",
+      "source": "用户上传的PDF文件",
+      "added_at": "2026-12-06"
+    },
+    {
+      "title": "Guillaume Tell / 威廉·退尔（Castel音标与逐词英译）",
+      "original_title": "Guillaume Tell",
+      "document_type": "libretto",
+      "subjects": [
+        "language",
+        "performance",
+        "composer-studies"
+      ],
+      "tags": [
+        "台本",
+        "歌剧",
+        "国际音标",
+        "逐词英译",
+        "法语咬字",
+        "Castel译释"
+      ],
+      "languages": [
+        "法语",
+        "英语"
+      ],
+      "is_translation": false,
+      "publisher": "Leyerle Publications",
+      "edition": "Italian/French Belcanto Opera Libretti, Volume III 单剧目扫描摘录。确切印次与出版年份未核。",
+      "isbn": "1-878617-35-4（所属文集）",
+      "purpose": "法语歌剧台本、音标与逐词英译参考",
+      "summary": "罗西尼的四幕歌剧《威廉·退尔》（Guillaume Tell，英文别题 William Tell）。剧本据席勒的 Wilhelm Tell 改编。附人物表、剧情简介、法语原文、国际音标和逐词英译。",
+      "notes": "PDF共100页，含剧目插图及连续的印刷第3至101页。四幕台本均收录，第三幕后附热米（Jemmy）的咏叹调。歌剧原文为法语，附英语译释。",
+      "text_status": "扫描版（无可检索正文文本）",
+      "year": null,
+      "authors": [
+        {
+          "id": "nico-castel",
+          "name": "Nico Castel",
+          "role": "编著、国际音标与译释"
+        },
+        {
+          "id": "etienne-de-jouy",
+          "name": "Étienne de Jouy",
+          "role": "原剧本作者"
+        },
+        {
+          "id": "hippolyte-louis-florent-bis",
+          "name": "Hippolyte-Louis-Florent Bis",
+          "role": "原剧本作者"
+        },
+        {
+          "id": "armand-marrast",
+          "name": "Armand Marrast",
+          "role": "协助编写原剧本"
+        },
+        {
+          "id": "adolphe-cremieux",
+          "name": "Adolphe Crémieux",
+          "role": "协助编写原剧本"
+        }
+      ],
+      "translators": [
+        {
+          "id": "nico-castel",
+          "name": "Nico Castel",
+          "role": "逐词英译与国际音标"
+        }
+      ],
+      "related_composers": [
+        {
+          "id": "gioachino-rossini",
+          "name": "Gioachino Rossini/罗西尼",
+          "has_scores": true
+        }
+      ],
+      "contents": [
+        {
+          "title": "剧目插图",
+          "pdf_page": 1
+        },
+        {
+          "title": "人物与剧情",
+          "pdf_page": 2
+        },
+        {
+          "title": "第一幕（印刷第5页）",
+          "pdf_page": 4
+        },
+        {
+          "title": "第二幕（印刷第35页）",
+          "pdf_page": 34
+        },
+        {
+          "title": "第三幕（印刷第61页）",
+          "pdf_page": 60
+        },
+        {
+          "title": "第三幕附录：热米咏叹调（印刷第85页）",
+          "pdf_page": 84
+        },
+        {
+          "title": "第四幕（印刷第87页）",
+          "pdf_page": 86
+        }
+      ],
+      "cover_page": 1,
+      "id": "2d5d1518-17bd-5347-844b-bb34eae29686",
+      "work_id": "work-2d5d1518-17bd-5347-844b-bb34eae29686",
+      "page_count": 100,
+      "file_size": 10891195,
+      "sha256": "78a02a3943ea46437014294eafaddd5cd6ce8a8fa14ef791592138bb599386fb",
+      "storage_key": "literature/2d/2d5d1518-17bd-5347-844b-bb34eae29686.pdf",
+      "cover": "img/literature/2d5d1518-17bd-5347-844b-bb34eae29686.jpg",
+      "source": "用户上传的PDF文件",
+      "added_at": "2026-11-13"
+    },
+    {
+      "title": "Cendrillon / 灰姑娘（Castel音标与逐词英译）",
+      "original_title": "Cendrillon",
+      "document_type": "libretto",
+      "subjects": [
+        "language",
+        "performance",
+        "composer-studies"
+      ],
+      "tags": [
+        "台本",
+        "歌剧",
+        "国际音标",
+        "逐词英译",
+        "法语咬字",
+        "Castel译释"
+      ],
+      "languages": [
+        "法语",
+        "英语"
+      ],
+      "is_translation": false,
+      "publisher": "Leyerle Publications",
+      "edition": "French Opera Libretti, Volume III 单剧目扫描摘录。确切印次与出版年份未核。",
+      "isbn": "1-878617-44-3（所属文集）",
+      "purpose": "法语歌剧台本、音标与逐词英译参考",
+      "summary": "朱尔·马斯奈的四幕歌剧《灰姑娘》（Cendrillon，英文别题 Cinderella）。Henri Cain 据 Charles Perrault 的童话编写剧本。附人物表、剧情简介、法语原文、国际音标和逐词英译。",
+      "notes": "全件85页，含剧目插图及原书第111–112、115–196页。现有扫描未收印刷第113–114页。第一幕至第四幕均可定位，末页为全剧结束。歌剧原文为法语，附英语译释。",
+      "text_status": "扫描版（无可检索正文文本）",
+      "year": null,
+      "authors": [
+        {
+          "id": "nico-castel",
+          "name": "Nico Castel",
+          "role": "编著、国际音标与译释"
+        },
+        {
+          "id": "henri-cain",
+          "name": "Henri Cain",
+          "role": "原剧本作者"
+        }
+      ],
+      "translators": [
+        {
+          "id": "nico-castel",
+          "name": "Nico Castel",
+          "role": "逐词英译与国际音标"
+        }
+      ],
+      "related_composers": [
+        {
+          "id": "jules-massenet",
+          "name": "Jules Massenet/马斯奈",
+          "has_scores": true
+        }
+      ],
+      "contents": [
+        {
+          "title": "剧目插图",
+          "pdf_page": 1
+        },
+        {
+          "title": "剧目介绍、人物与剧情",
+          "pdf_page": 2
+        },
+        {
+          "title": "第一幕（印刷第115页）",
+          "pdf_page": 4
+        },
+        {
+          "title": "第二幕（印刷第142页）",
+          "pdf_page": 31
+        },
+        {
+          "title": "第三幕（印刷第157页）",
+          "pdf_page": 46
+        },
+        {
+          "title": "第四幕（印刷第182页）",
+          "pdf_page": 71
+        }
+      ],
+      "cover_page": 1,
+      "id": "db147a5f-6802-5210-93c5-fdebe4dd794a",
+      "work_id": "work-db147a5f-6802-5210-93c5-fdebe4dd794a",
+      "page_count": 85,
+      "file_size": 9092512,
+      "sha256": "11c215aad23e9d13519f428b92f91b8ab8734c2407ef5bf97e7a0b4f58b2be93",
+      "storage_key": "literature/db/db147a5f-6802-5210-93c5-fdebe4dd794a.pdf",
+      "cover": "img/literature/db147a5f-6802-5210-93c5-fdebe4dd794a.jpg",
+      "source": "用户上传的PDF文件",
+      "added_at": "2026-11-13"
+    },
+    {
       "title": "巴赫手稿：按年代排列的影印（BGA第44卷）",
       "original_title": "Joh. Seb. Bach’s Handschrift in zeitlich geordneten Nachbildungen",
       "work_id": "bga-44-facsimiles",

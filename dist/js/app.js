@@ -171,10 +171,17 @@ function initComposerDirectory(data) {
         const name = canonicalNames.get(normalizeComposerName(rawName)) || rawName.trim().replace(/\s*\/\s*/g, '/');
         const englishName = name.split('/')[0];
         const id = normalizeStr(englishName).replace(/ß/g, 'ss').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
-        if (!composerDirectory.has(id)) composerDirectory.set(id, { id, name, aliases: new Set([name, ...name.split('/')]) });
+        if (!composerDirectory.has(id)) composerDirectory.set(id, { id, name, aliases: new Set() });
         const entry = composerDirectory.get(id);
-        entry.aliases.add(rawName);
+        // A bare spelling may be seen before the bilingual one; keep the fuller display name either way.
         const group = COMPOSER_NAME_GROUPS.find(g => g[0] === name);
+        if (group) {
+            entry.name = name;
+            entry.fromGroup = true;
+        } else if (!entry.fromGroup && !entry.name.includes('/') && name.includes('/')) {
+            entry.name = name;
+        }
+        [name, ...name.split('/'), rawName].forEach(alias => entry.aliases.add(alias));
         if (group) group.forEach(alias => entry.aliases.add(alias));
         return { person: entry };
     }
