@@ -577,6 +577,58 @@ class EncyclopediaTests(unittest.TestCase):
                 self.assertIn(row["id"], category_ids)
                 self.assertEqual(row["status"], "planned")
 
+    def test_compositional_styles_reuse_history_and_distinguish_techniques(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent_id = "compositional-styles"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        self.assertEqual([row["target_id"] for row in children], [
+            "galant-style",
+            "empfindsamer-stil",
+            "sturm-und-drang",
+            "program-music-symphonic-poem",
+            "musical-impressionism",
+            "early-expressionism",
+            "free-atonality",
+            "central-eastern-european-folk-modernism",
+            "twelve-tone-music",
+            "neoclassicism",
+            "postwar-serialism",
+            "aleatoric-indeterminacy",
+            "polish-sonorism",
+            "american-minimalism",
+            "polystylism-collage",
+            "spectral-music",
+            "postminimalism",
+            "new-tonality",
+            "new-simplicity",
+            "new-complexity",
+        ])
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 21)))
+        kinds = {
+            "galant-style": "作曲风格",
+            "program-music-symphonic-poem": "创作倾向与体裁",
+            "free-atonality": "创作倾向（音高组织）",
+            "twelve-tone-music": "具体作曲技法",
+            "postwar-serialism": "技法实践与创作倾向",
+            "aleatoric-indeterminacy": "作曲与演奏方法",
+            "new-tonality": "创作倾向",
+        }
+        index = {row["id"]: row for row in rows}
+        category_ids = validate_category_rows(rows)
+        self.assertEqual(index[parent_id]["parent_id"], "styles")
+        self.assertTrue(index[parent_id]["sources"])
+        for row in children:
+            self.assertEqual(row["id"], f"compositional-ref-{row['target_id']}")
+            self.assertNotIn(row["id"], category_ids)
+            self.assertTrue(row["sources"])
+            target = index[row["target_id"]]
+            self.assertEqual(index[target["parent_id"]]["parent_id"], "history")
+            if row["target_id"] in kinds:
+                self.assertEqual(row["description"].partition("。")[0], kinds[row["target_id"]])
+
     def test_category_source_validation(self):
         source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
         category = {"id": "history", "sources": [source]}

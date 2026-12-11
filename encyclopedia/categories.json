@@ -1431,7 +1431,19 @@
       "description": "研究由音乐材料组织方式、作曲理念及创作方法形成的音乐风格。",
       "icon": "compositional-styles",
       "sort_order": 5,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "作曲风格与创作倾向分类",
+      "directory_note": "作曲风格可通过一组作品反复出现的音乐语言特征来辨识。创作倾向是若干作品或作曲家共享的审美取向与实践方向。具体技法是组织材料或结构的操作方法，可见于不同风格。每个入口标明讨论层面与分类依据。复合标题沿用已有历史分类，并在简介中区分相关概念。",
+      "sources": [
+        {
+          "citation": "Miguel A. Roig-Francolí. Understanding Post-Tonal Music. 2nd ed. Routledge, 2021. 尤见绪论及关于新调性、新浪漫主义与极简主义的章节。",
+          "url": "https://www.routledge.com/link/link/p/book/9780367355357"
+        },
+        {
+          "citation": "Arnold Whittall. The Cambridge Introduction to Serialism. Cambridge University Press, 2008. 出版社节选。",
+          "url": "https://assets.cambridge.org/97805218/63414/excerpt/9780521863414_excerpt.htm"
+        }
+      ]
     },
     {
       "id": "genre-specific-styles",
@@ -2048,6 +2060,294 @@
         {
           "citation": "Martin Iddon. New Music at Darmstadt: Nono, Stockhausen, Cage, and Boulez. Cambridge University Press, 2013.",
           "url": "https://doi.org/10.1017/CBO9781139519571"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-galant-style",
+      "parent_id": "compositional-styles",
+      "target_id": "galant-style",
+      "description": "作曲风格。考察18世纪华丽风格中可反复辨认的句法、伴奏织体与声部进行，区分整体风格和作品中运用的单个惯用模式。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "Robert O. Gjerdingen. Music in the Galant Style. Oxford University Press, 2007.",
+          "url": "https://books.google.com/books/about/Music_in_the_Galant_Style.html?id=yyJnDAAAQBAJ"
+        },
+        {
+          "citation": "Markus Neuwirth. 《Music in the Galant Style》学术书评. Zeitschrift der Gesellschaft für Musiktheorie 5, no. 2–3 (2008): 401–409.",
+          "url": "https://doi.org/10.31751/293"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-empfindsamer-stil",
+      "parent_id": "compositional-styles",
+      "target_id": "empfindsamer-stil",
+      "description": "作曲风格。以卡尔·菲利普·埃马努埃尔·巴赫的键盘音乐为例，考察情绪表达如何由乐句、停顿、和声转折和节奏变化共同形成。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "David Schulenberg. The Music of Carl Philipp Emanuel Bach. University of Rochester Press, 2014. 作者附有 Empfindsamkeit 的补充分析。",
+          "url": "https://faculty.wagner.edu/david-schulenberg/the-music-of-c-p-e-bach-supplementary-text-and-tables/"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-sturm-und-drang",
+      "parent_id": "compositional-styles",
+      "target_id": "sturm-und-drang",
+      "description": "作曲风格称谓。以海顿部分交响曲为线索，比较小调语境、节奏推进及戏剧对比，并区分音乐史使用的这一称谓与同时期文学运动。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "James Webster. “Haydn’s Symphonies between Sturm und Drang and ‘Classical Style’: Art and Entertainment.” In Haydn Studies, edited by W. Dean Sutcliffe, 218–245. Cambridge University Press, 1998.",
+          "url": "https://doi.org/10.1017/CBO9780511481888.009"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-program-music-symphonic-poem",
+      "parent_id": "compositional-styles",
+      "target_id": "program-music-symphonic-poem",
+      "description": "创作倾向与体裁。标题性创作考察文学、图像或叙事构想与音乐结构的关系。交响诗是这种关系可见于其中的一种体裁。",
+      "sort_order": 4,
+      "sources": [
+        {
+          "citation": "Joanne Cormac. Liszt and the Symphonic Poem. Cambridge University Press, 2017.",
+          "url": "https://doi.org/10.1017/9781316850374"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-musical-impressionism",
+      "parent_id": "compositional-styles",
+      "target_id": "musical-impressionism",
+      "description": "作曲风格称谓。考察德彪西部分作品中的音色、织体和和声色彩，同时说明“印象主义”作为批评用语的来源与适用范围。",
+      "sort_order": 5,
+      "sources": [
+        {
+          "citation": "Richard Langham Smith. “Debussy’s Impressionism Interrogated.” In Debussy in Context, edited by Simon Trezise, 59–68. Cambridge University Press, 2024.",
+          "url": "https://doi.org/10.1017/9781108560986.007"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-early-expressionism",
+      "parent_id": "compositional-styles",
+      "target_id": "early-expressionism",
+      "description": "创作倾向（美学）。以勋伯格的《期待》为个案，考察戏剧、文本和声音如何表现心理紧张，并把这种表现目标与作品的音高组织分开讨论。",
+      "sort_order": 6,
+      "sources": [
+        {
+          "citation": "Elizabeth L. Keathley. “Interpreting Erwartung: Collaborative Process and Early Reception.” In The Cambridge Companion to Schoenberg, edited by Jennifer Shaw and Joseph Auner, 79–93. Cambridge University Press, 2010.",
+          "url": "https://doi.org/10.1017/CCOL9780521870498.007"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-free-atonality",
+      "parent_id": "compositional-styles",
+      "target_id": "free-atonality",
+      "description": "创作倾向（音高组织）。以勋伯格的早期无调性作品为例，考察音程、动机和音集合如何维系结构，并区分这些组织方式与后来形成的十二音技法。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "Jack Boss. Schoenberg’s Atonal Music: Musical Idea, Basic Image, and Specters of Tonal Function. Cambridge University Press, 2019.",
+          "url": "https://doi.org/10.1017/9781108296991"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-central-eastern-european-folk-modernism",
+      "parent_id": "compositional-styles",
+      "target_id": "central-eastern-european-folk-modernism",
+      "description": "创作倾向。以巴托克为切入点，比较可核对来源的民间曲调改编，以及从节奏、调式和旋律组织中发展的现代作曲语言。",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Vera Lampert. Folk Music in Bartók’s Compositions: A Source Catalog. Helikon, 2008. 布达佩斯巴托克档案馆数字目录。",
+          "url": "https://bartok-nepzene.zti.hu/en/introduction/"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-twelve-tone-music",
+      "parent_id": "compositional-styles",
+      "target_id": "twelve-tone-music",
+      "description": "具体作曲技法。以勋伯格的十二音作曲法为例，考察十二个音级的有序音列及其变形如何组织作品材料，并比较作曲家各自的运用方式。",
+      "sort_order": 9,
+      "sources": [
+        {
+          "citation": "Jack Boss. “The Twelve-Tone Style.” In Schoenberg in Context, edited by Alexander Carpenter, 122–132. Cambridge University Press, 2025.",
+          "url": "https://doi.org/10.1017/9781009075114.013"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-neoclassicism",
+      "parent_id": "compositional-styles",
+      "target_id": "neoclassicism",
+      "description": "创作倾向。考察20世纪作曲家如何重释早期音乐的体裁、形式与写作习惯，并关注同一称谓在不同创作语境中的用法。",
+      "sort_order": 10,
+      "sources": [
+        {
+          "citation": "Scott Messing. Neoclassicism in Music: From the Genesis of the Concept through the Schoenberg/Stravinsky Polemic. UMI Research Press, 1988.",
+          "url": "https://ci.nii.ac.jp/ncid/BA10611718"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-postwar-serialism",
+      "parent_id": "compositional-styles",
+      "target_id": "postwar-serialism",
+      "description": "技法实践与创作倾向。比较战后作曲家如何将序列原则用于音高、时值、力度等参数，并区分十二音技法的应用与多个参数的序列化。",
+      "sort_order": 11,
+      "sources": [
+        {
+          "citation": "Arnold Whittall. The Cambridge Introduction to Serialism. Cambridge University Press, 2008. 出版社节选。",
+          "url": "https://assets.cambridge.org/97805218/63414/excerpt/9780521863414_excerpt.htm"
+        },
+        {
+          "citation": "Martin Iddon. New Music at Darmstadt: Nono, Stockhausen, Cage, and Boulez. Cambridge University Press, 2013.",
+          "url": "https://doi.org/10.1017/CBO9781139519571"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-aleatoric-indeterminacy",
+      "parent_id": "compositional-styles",
+      "target_id": "aleatoric-indeterminacy",
+      "description": "作曲与演奏方法。以约翰·凯奇为例，区分谱面定稿前使用的偶然程序与在演出中保留选择空间的不确定性。",
+      "sort_order": 12,
+      "sources": [
+        {
+          "citation": "James Pritchett. The Music of John Cage. Cambridge University Press, 1993. 出版社节选来自1996年平装版。",
+          "url": "https://assets.cambridge.org/97805215/65448/excerpt/9780521565448_excerpt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-polish-sonorism",
+      "parent_id": "compositional-styles",
+      "target_id": "polish-sonorism",
+      "description": "作曲风格称谓。以潘德列茨基1960年代部分作品为例，考察作曲家如何用音响材料、织体及音色变化组织作品。",
+      "sort_order": 13,
+      "sources": [
+        {
+          "citation": "Adrian Thomas. “Sonorism and Experimentalism.” In Polish Music since Szymanowski, 159–207. Cambridge University Press, 2005.",
+          "url": "https://www.cambridge.org/core/books/abs/polish-music-since-szymanowski/sonorism-and-experimentalism/93C5F89E93E1CB881ACF4694571FBF2A"
+        },
+        {
+          "citation": "Danuta Mirka. “Texture in Penderecki’s Sonoristic Style.” Music Theory Online 6, no. 1 (2000).",
+          "url": "https://mtosmt.org/issues/mto.00.6.1/mto.00.6.1.mirka_essay.html"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-american-minimalism",
+      "parent_id": "compositional-styles",
+      "target_id": "american-minimalism",
+      "description": "作曲风格。比较扬、赖利、赖希和格拉斯早期作品中的持续音、重复与渐变过程。相位移动是其中可以单独分析的一种写作方法。",
+      "sort_order": 14,
+      "sources": [
+        {
+          "citation": "Keith Potter. Four Musical Minimalists: La Monte Young, Terry Riley, Steve Reich, Philip Glass. Cambridge University Press, 2000.",
+          "url": "https://discover.library.unt.edu/catalog/b2217979"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-polystylism-collage",
+      "parent_id": "compositional-styles",
+      "target_id": "polystylism-collage",
+      "description": "创作倾向与作曲手法。以施尼特凯为例，区分一部作品中不同风格的共存、引用与暗示，以及将异质片段并置的拼贴手法。",
+      "sort_order": 15,
+      "sources": [
+        {
+          "citation": "Peter J. Schmelz. Sonic Overload: Alfred Schnittke, Valentin Silvestrov, and Polystylism in the Late USSR. Oxford University Press, 2021. 尤见第2章。链接为美国国家人文基金会项目出版记录。",
+          "url": "https://awardsearch.neh.gov/AwardDetail.aspx?gn=FA-56562-12"
+        },
+        {
+          "citation": "Grégoire Tosser. “Survey of Works by Alfred Schnittke.” IRCAM–Centre Pompidou, 2017. 英译 Tadhg Sauvey，参见 “The Turn to Polystylism: Prose and Drama”。",
+          "url": "https://brahms.ircam.fr/en/composer/alfred-schnittke/workcourse"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-spectral-music",
+      "parent_id": "compositional-styles",
+      "target_id": "spectral-music",
+      "description": "创作倾向。考察声音频谱、音色、时间与听觉经验如何共同影响材料组织，频谱分析是相关的作曲手段之一。",
+      "sort_order": 16,
+      "sources": [
+        {
+          "citation": "Jonathan Cross. “Introduction: Spectral Thinking.” Twentieth-Century Music 15, no. 1 (2018): 3–9.",
+          "url": "https://doi.org/10.1017/S1478572218000038"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-postminimalism",
+      "parent_id": "compositional-styles",
+      "target_id": "postminimalism",
+      "description": "创作倾向。考察部分作曲家如何延续极简主义的重复材料或持续脉动，并将这些做法与不同句法及风格结合。",
+      "sort_order": 17,
+      "sources": [
+        {
+          "citation": "Kyle Gann. “A Technically Definable Stream of Postminimalism, Its Characteristics and Its Meaning.” In The Ashgate Research Companion to Minimalist and Postminimalist Music, edited by Keith Potter, Kyle Gann and Pwyll ap Siôn. Ashgate, 2013.",
+          "url": "https://www.routledge.com/The-Ashgate-Research-Companion-to-Minimalist-and-Postminimalist-Music/Potter-Gann-apSion/p/book/9781409435495"
+        },
+        {
+          "citation": "Kyle Gann. “A Course in Postminimalism.” 上述书章的作者扩展稿。",
+          "url": "https://www.kylegann.com/AshgatePostminimalism.html"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-new-tonality",
+      "parent_id": "compositional-styles",
+      "target_id": "new-tonality",
+      "description": "创作倾向。考察战后作品中以调式、三和弦、反复音型或其他方式建立中心感的写法，并比较这些写法与传统功能和声的关系。",
+      "sort_order": 18,
+      "sources": [
+        {
+          "citation": "Miguel A. Roig-Francolí. Understanding Post-Tonal Music. 2nd ed. Routledge, 2021. 尤见绪论及关于新调性、新浪漫主义与极简主义的章节。",
+          "url": "https://www.routledge.com/link/link/p/book/9780367355357"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-new-simplicity",
+      "parent_id": "compositional-styles",
+      "target_id": "new-simplicity",
+      "description": "作曲风格称谓。以20世纪70年代后期德语语境中的讨论为线索，考察具表现性的手势以及部分作曲家对历史音乐语言的重新运用。",
+      "sort_order": 19,
+      "sources": [
+        {
+          "citation": "Frank Hentschel. “Wie neu war die ‘Neue Einfachheit’?” Acta Musicologica 78 (2006): 111–131. 科隆大学存档全文。",
+          "url": "https://musikwissenschaft.phil-fak.uni-koeln.de/sites/muwi/user_upload/Wie_neu_war_die_neue_Einfachheit_in_Act.pdf"
+        },
+        {
+          "citation": "Ed Cooper. “What Can Reading Do? On Postcritique and ‘The New Discipline’.” Tempo 79, no. 313 (2025): 21–32. 尤见讨论新简洁主义和新复杂主义命名的部分。",
+          "url": "https://doi.org/10.1017/S0040298225000142"
+        }
+      ]
+    },
+    {
+      "id": "compositional-ref-new-complexity",
+      "parent_id": "compositional-styles",
+      "target_id": "new-complexity",
+      "description": "作曲风格称谓。以20世纪后期英国相关创作为线索，比较复杂节奏、记谱和演奏要求，也关注被归为同一称谓的作曲家之间的差异。",
+      "sort_order": 20,
+      "sources": [
+        {
+          "citation": "Richard Toop. “Four Facets of ‘The New Complexity’.” Contact 32 (1988): 4–50. 金史密斯学院期刊档案。",
+          "url": "https://journals.gold.ac.uk/index.php/contactjournal/article/download/contactjournal32_p4-50/1413/1518"
+        },
+        {
+          "citation": "Ed Cooper. “What Can Reading Do? On Postcritique and ‘The New Discipline’.” Tempo 79, no. 313 (2025): 21–32. 尤见讨论新简洁主义和新复杂主义命名的部分。",
+          "url": "https://doi.org/10.1017/S0040298225000142"
         }
       ]
     },
