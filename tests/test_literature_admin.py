@@ -330,7 +330,7 @@ class LiteratureAdminTest(unittest.TestCase):
         response=client.get('/literature')
         self.assertEqual(response.status_code,404)
         self.assertIn('目录无法读取'.encode(),response.data)
-        self.assertEqual((self.root/'literature.json').read_text(),'broken json')
+        self.assertEqual((self.root/'literature.json').read_text(encoding='utf-8'),'broken json')
 
     def test_http_review_save_edit_delete_and_restore(self):
         client = self.client_app()

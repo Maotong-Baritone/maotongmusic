@@ -83,7 +83,7 @@ const local = new URL(context.buildScorePreviewUrl({filename: '艺术歌曲/a b.
 assert.equal(decodeURI(local.pathname), '/maotongmusic/scores/艺术歌曲/a b.pdf');
 assert.equal(local.origin, 'https://maotong.me');
 """
-        subprocess.run(['node', '-e', script], cwd=ROOT, check=True, capture_output=True, text=True)
+        subprocess.run(['node', '-e', script], cwd=ROOT, check=True, capture_output=True, text=True, encoding='utf-8')
 
     def test_no_lyrics_is_not_offered_as_a_language_filter(self):
         self.assertIn("l && l !== '无歌词'", self.app_js)
@@ -105,14 +105,18 @@ assert.equal(local.origin, 'https://maotong.me');
     def test_catalog_uses_only_supported_language_labels(self):
         deprecated = {"无歌词", "俄语/法语", "俄语/德语", "法语/俄语", "法语/英语"}
         self.assertFalse(deprecated & {item.get("language", "") for item in self.catalog})
-        multilingual = [
+        # Combined labels are reserved for works whose original text mixes languages.
+        multilingual = sorted(
             (item.get("composer"), item.get("title"), item.get("language"))
             for item in self.catalog
             if "/" in item.get("language", "")
-        ]
+        )
         self.assertEqual(
             multilingual,
-            [("Reynaldo Hahn/哈恩", "La pastorale de Noël", "法语/拉丁语")],
+            [
+                ("Reynaldo Hahn/哈恩", "La Carmélite / 加尔默罗会修女（全剧钢琴声乐谱）", "法语/拉丁语"),
+                ("Reynaldo Hahn/哈恩", "Pastorale de Noël / 圣诞牧歌剧（钢琴声乐谱，三部四场）", "法语/拉丁语"),
+            ],
         )
 
 

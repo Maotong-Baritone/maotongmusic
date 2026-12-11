@@ -21,8 +21,11 @@ context.restoreLibraryView();context.applyFilters();
 const credited=catalog.filter(item=>typeof item.submitter_name==='string'&&item.submitter_name.trim());
 assert(credited.length>0);
 assert.equal(element('filteredCount').innerText,credited.length+' 份乐谱资料');
+// The list is paginated: page one holds the newest credited scores.
+const firstPage=[...credited].sort(context.compareByDateDesc).slice(0,evaluate('itemsPerPage'));
 for(const id of ['mainTableBody','mobileScoreList']) {
- for(const score of credited) assert(element(id).innerHTML.includes(context.escapeHtml(score.title)),score.title);
+ for(const score of firstPage) assert(element(id).innerHTML.includes(context.escapeHtml(score.title)),score.title);
+ assert.equal((element(id).innerHTML.match(/投稿：/g)||[]).length,firstPage.length);
  assert(!element(id).innerHTML.includes(context.escapeHtml(catalog.find(item=>!item.submitter_name).title)));
  assert(element(id).innerHTML.includes('投稿：'));
 }

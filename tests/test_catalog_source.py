@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 @unittest.skipUnless(shutil.which('node'), 'Node.js required')
 class CatalogSourceTest(unittest.TestCase):
     def run_js(self, code):
-        result=subprocess.run(['node','-e',code],cwd=ROOT,capture_output=True,text=True)
+        result=subprocess.run(['node','-e',code],cwd=ROOT,capture_output=True,text=True,encoding='utf-8')
         self.assertEqual(result.returncode,0,result.stderr or result.stdout)
 
     def test_live_pointer_updates_deletions_and_checks_integrity_without_static_fallback(self):

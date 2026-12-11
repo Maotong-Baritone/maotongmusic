@@ -58,7 +58,7 @@ vm.runInContext("literatureCatalog=data;literatureBaseUrl='https://scores.maoton
 const blank={q:'',subject:'',type:'',author:'',language:'',tag:'',composer:''};
 const filter=state=>context.filterLiterature(data.documents,{...blank,...state});
 """
-        result=subprocess.run(['node','-e',prelude+script],cwd=ROOT,capture_output=True,text=True)
+        result=subprocess.run(['node','-e',prelude+script],cwd=ROOT,capture_output=True,text=True,encoding='utf-8')
         self.assertEqual(result.returncode,0,result.stderr or result.stdout)
 
     def test_multisubject_does_not_duplicate_records_and_composer_is_not_author(self):

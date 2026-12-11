@@ -225,7 +225,7 @@ class WebsiteSyncTest(unittest.TestCase):
         self.assertFalse(sync.local_status(self.root)['synced'])
         second = self.publish()
         self.assertNotEqual(first['revision'], second['revision'])
-        self.assertEqual(json.loads((self.root/'literature.json').read_text())['documents'][0]['cover'], document['cover'])
+        self.assertEqual(json.loads((self.root/'literature.json').read_text(encoding='utf-8'))['documents'][0]['cover'], document['cover'])
         # An edited cover during publication must not switch the live pointer.
         original = copy.deepcopy(self.client.objects[sync.POINTER_KEY])
         Image.new('RGB', (2, 2), 'red').save(cover)
