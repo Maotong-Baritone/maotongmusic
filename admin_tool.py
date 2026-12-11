@@ -5,6 +5,8 @@ import hashlib
 import re
 import secrets
 import shutil
+import subprocess
+import sys
 import threading
 import time
 import unicodedata
@@ -13,12 +15,16 @@ from collections import Counter
 from email.utils import parseaddr
 from functools import wraps
 from pathlib import Path, PurePosixPath
+from queue import Queue
 from urllib.parse import urlsplit
 
 from flask import Flask, abort, render_template, render_template_string, request, redirect, url_for, flash, session, send_file
 from dotenv import load_dotenv
 import brahms_review as brahms_views
 import website_sync
+import cloud_submissions
+from submission_metadata import suggest_metadata
+from validate_library import CANONICAL_LANGUAGES
 
 # 加载 .env 文件中的环境变量
 load_dotenv()
@@ -28,10 +34,16 @@ from score_storage import (  # noqa: E402
     StoragePublishError,
     apply_storage_metadata,
     auto_sync_enabled,
+    download_verified_pdf,
     manifest_entry_for,
     manifest_public_ids,
+    manifest_records,
+    matching_manifest_record,
+    public_pdf_url,
     publish_entries,
+    storage_key_for,
     update_manifest_entries,
+    verify_remote_pdf,
 )
 
 from submission_store import (  # noqa: E402
@@ -46,6 +58,11 @@ from submission_store import (  # noqa: E402
     restore_pending,
     submission_counts,
     sync_catalog,
+    get_cloud_link,
+    update_pending_submission,
+    get_submission_pre_review,
+    pending_pre_review_ids,
+    save_submission_pre_review,
 )
 
 # ===⚙️ 配置区域 ===
@@ -59,14 +76,18 @@ BRAHMS_REVIEW_FILE = Path(os.environ.get(
     'imports/johannes_brahms/manifest.json',
 ))
 PENDING_UPLOAD_DIR = Path(os.environ.get('PENDING_UPLOAD_DIR', 'private_uploads'))
+PRE_REVIEW_QUEUE = Queue()
+PRE_REVIEW_ACTIVE = set()
+PRE_REVIEW_LOCK = threading.Lock()
+PRE_REVIEW_WORKER = None
 try:
     BACKUP_KEEP_COUNT = max(1, int(os.environ.get('BACKUP_KEEP_COUNT', '10')))
 except ValueError:
     BACKUP_KEEP_COUNT = 10
 try:
-    SUBMISSION_MAX_MB = min(100, max(1, int(os.environ.get('SUBMISSION_MAX_MB', '50'))))
+    SUBMISSION_MAX_MB = min(95, max(1, int(os.environ.get('SUBMISSION_MAX_MB', '95'))))
 except ValueError:
-    SUBMISSION_MAX_MB = 50
+    SUBMISSION_MAX_MB = 95
 SUBMISSION_MAX_BYTES = SUBMISSION_MAX_MB * 1024 * 1024
 ADMIN_UPLOAD_MAX_MB = 100
 ADMIN_UPLOAD_MAX_BYTES = ADMIN_UPLOAD_MAX_MB * 1024 * 1024
@@ -82,6 +103,11 @@ try:
 except ValueError:
     BATCH_UPLOAD_MAX_MB = 500
 BATCH_UPLOAD_MAX_BYTES = BATCH_UPLOAD_MAX_MB * 1024 * 1024
+try:
+    LITERATURE_UPLOAD_MAX_MB = min(2000, max(25, int(os.environ.get('LITERATURE_UPLOAD_MAX_MB', '900'))))
+    LITERATURE_UPLOAD_MAX_FILES = min(30, max(1, int(os.environ.get('LITERATURE_UPLOAD_MAX_FILES', '20'))))
+except ValueError:
+    LITERATURE_UPLOAD_MAX_MB, LITERATURE_UPLOAD_MAX_FILES = 900, 20
 
 AUTOMATIC_BACKUP_PATTERN = re.compile(
     r'^data_backup_\d{8}_\d{6}(?:_\d{6})?\.json$'
@@ -94,10 +120,6 @@ ALLOWED_CATEGORIES = {
     '合唱作品', '音乐会咏叹调/世俗康塔塔', '声乐套曲', '乐谱书/曲集',
     '器乐独奏', '器乐分谱', '室内乐', '歌剧总谱', '管弦乐/交响曲', '协奏曲总谱',
     '宗教声乐作品总谱', '其他'
-}
-CANONICAL_LANGUAGES = {
-    '意大利语', '德语', '法语', '英语', '俄语', '拉丁语', '捷克语', '西班牙语', '汉语', '韩语', '无词',
-    '法语/拉丁语', '多语种',
 }
 BRAHMS_REVIEW_DECISIONS = set(brahms_views.DECISION_LABELS)
 
@@ -120,9 +142,12 @@ app.config.update(
         100 * 1024 * 1024,
         SUBMISSION_MAX_BYTES + 1024 * 1024,
         BATCH_UPLOAD_MAX_BYTES + 5 * 1024 * 1024,
+        LITERATURE_UPLOAD_MAX_MB * 1024 * 1024 + 5 * 1024 * 1024,
     ),
     SESSION_COOKIE_HTTPONLY=True,
     SESSION_COOKIE_SAMESITE='Lax',
+    LITERATURE_UPLOAD_MAX_MB=LITERATURE_UPLOAD_MAX_MB,
+    LITERATURE_UPLOAD_MAX_FILES=LITERATURE_UPLOAD_MAX_FILES,
 )
 
 # 确保目录存在
@@ -143,6 +168,9 @@ app.jinja_env.globals['csrf_token'] = csrf_token
 @app.before_request
 def protect_post_requests():
     if request.method == 'POST':
+        if request.endpoint == 'score_comments.submit':
+            # The loopback preview validates its own same-origin JSON requests.
+            return
         if request.endpoint not in {'login', 'submit_score'} and 'logged_in' not in session:
             return redirect(url_for('login', next=request.full_path))
 
@@ -151,11 +179,15 @@ def protect_post_requests():
             'submit_score': SUBMISSION_MAX_BYTES + UPLOAD_FORM_OVERHEAD_BYTES,
             'index': ADMIN_UPLOAD_MAX_BYTES + UPLOAD_FORM_OVERHEAD_BYTES,
             'batch_upload': BATCH_UPLOAD_MAX_BYTES + 5 * UPLOAD_FORM_OVERHEAD_BYTES,
+            'literature_admin.upload': LITERATURE_UPLOAD_MAX_MB * 1024 * 1024 + 5 * UPLOAD_FORM_OVERHEAD_BYTES,
         }
         size_limit = size_limits.get(request.endpoint, DEFAULT_FORM_MAX_BYTES)
         if size_limit and request.content_length and request.content_length > size_limit:
             abort(413)
 
+        if request.endpoint and request.endpoint.startswith('literature_admin.'):
+            request.max_form_parts = 10000
+            request.max_form_memory_size = DEFAULT_FORM_MAX_BYTES
         submitted = request.form.get('_csrf_token', '')
         expected = session.get('_csrf_token', '')
         if not expected or not secrets.compare_digest(submitted, expected):
@@ -187,6 +219,11 @@ def score_file_path(filename):
     return candidate
 
 
+def remote_score_record(item):
+    root = Path(DATA_FILE).resolve().parent
+    return matching_manifest_record(item, manifest_records(root / 'storage-manifest.json'))
+
+
 def pending_file_path(filename):
     if not filename or Path(filename).name != filename:
         raise ValueError('非法投稿文件路径')
@@ -205,6 +242,8 @@ def publish_catalog_items_to_storage(item_paths, *, force=False):
             public_id=item['public_id'],
             catalog_filename=item['filename'],
             sha256=sha256,
+            versioned=bool(item.get('storage_sha256') and item.get('storage_key') == storage_key_for(
+                item['public_id'], revision=item['storage_sha256'])),
         )
         for item, path, sha256 in item_paths
     ]
@@ -273,7 +312,7 @@ def save_pending_pdf(upload, public_id):
                     break
                 total += len(chunk)
                 if total > SUBMISSION_MAX_BYTES:
-                    raise ValueError(f'PDF 不能超过 {SUBMISSION_MAX_MB} MB')
+                    raise ValueError(f'PDF 不能超过 {SUBMISSION_MAX_MB} MiB')
                 digest.update(chunk)
                 target.write(chunk)
         if total < 5:
@@ -300,6 +339,13 @@ def submission_file_location(submission):
         if public_path.is_file():
             return public_path
     return None
+
+
+def published_submission_item(submission):
+    if submission.get('status') != 'approved' or not submission.get('published_item_id'):
+        return None
+    data, _ = load_data_and_log()
+    return next((item for item in data if item['id'] == submission['published_item_id']), None)
 
 def login_required(f):
     @wraps(f)
@@ -508,7 +554,11 @@ def add_log(change_log, action_type, message):
 def website_sync_context():
     if 'logged_in' not in session:
         return {}
-    return {'website_sync_state': website_sync.local_status(Path(DATA_FILE).resolve().parent)}
+    return {
+        'website_sync_state': website_sync.local_status(Path(DATA_FILE).resolve().parent),
+        'cloud_submission_enabled': cloud_submissions.enabled(),
+        'cloud_submission_public_url': cloud_submissions.PUBLIC_URL,
+    }
 
 
 @app.route('/sync-website', methods=['POST'])
@@ -667,6 +717,8 @@ def catalog_health_report(items):
     referenced_files = set()
     missing_files = []
     invalid_paths = []
+    remote_only = 0
+    records = manifest_records(Path(DATA_FILE).resolve().parent / 'storage-manifest.json')
     for item in items:
         filename = str(item.get('filename', ''))
         normalized_filename = normalized_catalog_filename(filename)
@@ -682,6 +734,9 @@ def catalog_health_report(items):
             continue
         referenced_files.add(normalized_filename.casefold())
         if not path.is_file():
+            if not path.exists() and matching_manifest_record(item, records):
+                remote_only += 1
+                continue
             missing_files.append({
                 'item': item,
                 'filename': normalized_filename,
@@ -719,6 +774,7 @@ def catalog_health_report(items):
         'file_issues': missing_files + invalid_paths,
         'orphan_files': orphan_files,
         'actual_files': len(actual_files),
+        'remote_only': remote_only,
         'total_bytes': sum(path.stat().st_size for path in actual_paths),
         'missing_work': sum(1 for item in items if not str(item.get('work', '')).strip()),
         'missing_description': sum(1 for item in items if not str(item.get('description', '')).strip()),
@@ -746,6 +802,7 @@ def catalog_dashboard_snapshot(items, change_log):
     return {
         'total_items': len(items),
         'actual_files': health['actual_files'],
+        'remote_only': health['remote_only'],
         'missing_files': len(health['missing_files']),
         'invalid_paths': len(health['invalid_paths']),
         'orphan_files': len(health['orphan_files']),
@@ -839,7 +896,7 @@ PUBLIC_SUBMISSION_HTML = """
             <a href="{{ url_for('submit_score') }}">继续投稿另一份乐谱</a>
         </div>
         {% else %}
-        <div class="notice">第一版暂不要求注册账号。邮箱仅用于联系投稿人，不会在公开页面展示。</div>
+        <div class="notice">第一版暂不要求注册账号。收录后会公开显示你填写的署名；邮箱仅用于联系投稿人。</div>
         <form method="post" enctype="multipart/form-data">
             <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
             <div class="trap" aria-hidden="true"><label>网站<input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -847,7 +904,7 @@ PUBLIC_SUBMISSION_HTML = """
             <fieldset>
                 <legend>投稿人</legend>
                 <div class="grid">
-                    <div><label for="submitter_name">姓名或称呼 *</label><input id="submitter_name" name="submitter_name" maxlength="100" value="{{ form.get('submitter_name','') }}" required></div>
+                    <div><label for="submitter_name">公开署名（姓名或昵称） *</label><input id="submitter_name" name="submitter_name" maxlength="100" value="{{ form.get('submitter_name','') }}" required></div>
                     <div><label for="submitter_email">联系邮箱 *</label><input id="submitter_email" name="submitter_email" type="email" maxlength="254" value="{{ form.get('submitter_email','') }}" required></div>
                 </div>
             </fieldset>
@@ -880,7 +937,7 @@ PUBLIC_SUBMISSION_HTML = """
                 <legend>PDF 文件</legend>
                 <label for="file">选择乐谱 PDF *</label>
                 <input id="file" name="file" type="file" accept="application/pdf,.pdf" required>
-                <p class="help">仅接受 PDF，最大 {{ max_mb }} MB。文件在审核通过前不会公开。</p>
+                <p class="help">仅接受 PDF，最大 {{ max_mb }} MiB。文件在审核通过前不会公开。</p>
             </fieldset>
 
             <label class="check"><input type="checkbox" name="copyright_confirmed" value="1" required><span>我确认该文件允许分享，或已获得必要授权；我同意管理员对资料进行修改、驳回或下架处理。</span></label>
@@ -915,11 +972,18 @@ SUBMISSION_ADMIN_HTML = """
         <li class="nav-item"><a class="nav-link" href="/">📤 上传发布</a></li>
         <li class="nav-item"><a class="nav-link" href="/manage">📋 公开乐谱</a></li>
         <li class="nav-item"><a class="nav-link active" href="/submissions">🛡️ 投稿审核 {% if counts.pending %}<span class="badge bg-danger">{{ counts.pending }}</span>{% endif %}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('score_comments.moderate') }}">💬 版本留言试点</a></li>
         <li class="nav-item"><a class="nav-link" href="/trash">♻️ 回收站</a></li>
-        <li class="nav-item ms-auto"><a class="nav-link" href="/submit" target="_blank">查看投稿页 ↗</a></li>
+        <li class="nav-item ms-auto"><a class="nav-link" href="{{ cloud_submission_public_url if cloud_submission_enabled else '/submit' }}" target="_blank" rel="noopener">查看投稿页 ↗</a></li>
     </ul>
 
     {% if active_tab == 'submissions' %}
+    <div class="alert alert-light border d-flex flex-wrap gap-3 align-items-center">
+        {% if cloud_submission_enabled %}
+        <form method="post" action="/submissions/cloud-pull"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><button class="btn btn-success" type="submit">☁ 接收云端投稿／同步审核状态</button></form>
+        <span class="text-muted small">每次接收最多20份。后台在本机生成预审草稿，打开投稿详情即可查看。</span>
+        {% else %}<span class="text-muted">云端投稿尚未连接。配置方法见 README_用户投稿.md；本地投稿审核仍可使用。</span>{% endif %}
+    </div>
     <div class="d-flex flex-wrap gap-2 mb-3">
         <a class="btn {{ 'btn-primary' if status == 'pending' else 'btn-outline-primary' }}" href="?status=pending">待审核 {{ counts.pending }}</a>
         <a class="btn {{ 'btn-success' if status == 'approved' else 'btn-outline-success' }}" href="?status=approved">已通过 {{ counts.approved }}</a>
@@ -949,6 +1013,7 @@ SUBMISSION_ADMIN_HTML = """
             <div class="card shadow-sm"><div class="card-body">
                 <div class="d-flex justify-content-between align-items-start"><h3>{{ submission.title }}</h3><span class="badge {{ 'bg-warning text-dark' if submission.status == 'pending' else ('bg-success' if submission.status == 'approved' else 'bg-secondary') }}">{{ {'pending':'待审核','approved':'已通过','rejected':'已驳回'}[submission.status] }}</span></div>
                 <dl class="row mt-4 mb-0">
+                    {% if cloud_link %}<dt class="col-4">云端编号</dt><dd class="col-8 text-break">{{ cloud_link.cloud_id }}{% if cloud_link.sync_error %}<div class="text-danger">查询状态同步尚未完成；返回列表后点击“接收云端投稿／同步审核状态”重试。</div>{% endif %}</dd>{% endif %}
                     <dt class="col-4">作曲家</dt><dd class="col-8">{{ submission.composer }}</dd>
                     <dt class="col-4">所属作品</dt><dd class="col-8">{{ submission.work or '—' }}</dd>
                     <dt class="col-4">分类</dt><dd class="col-8">{{ submission.category }}{% if submission.sub_category %} / {{ submission.sub_category }}{% endif %}</dd>
@@ -963,11 +1028,13 @@ SUBMISSION_ADMIN_HTML = """
             </div></div>
 
             {% if submission.status == 'pending' %}
+            {% include 'submission_pre_review.html' %}
+            <a href="/submissions/{{ submission.id }}/edit" class="btn btn-outline-primary w-100 mt-3">核对／修改乐谱资料</a>
             <div class="card shadow-sm mt-3"><div class="card-body">
                 <form method="post" action="/submissions/{{ submission.id }}/approve" class="mb-3" onsubmit="return confirm('确认通过并公开这份乐谱吗？')">
                     <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
                     <label class="form-label fw-bold">审核备注（可选）</label><textarea class="form-control mb-2" name="review_note" maxlength="1000" rows="2"></textarea>
-                    <button class="btn btn-success w-100">通过并发布</button>
+                    <button class="btn btn-success w-100">通过并保存到曲库</button><p class="small text-muted mt-2 mb-0">保存成功后，请点击“同步网站”发布到公开网站。</p>
                 </form>
                 <form method="post" action="/submissions/{{ submission.id }}/reject" onsubmit="return confirm('确认驳回这份投稿吗？')">
                     <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
@@ -1099,10 +1166,12 @@ HTML_TEMPLATE = """
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'health' else '' }}" href="/catalog-health">🩺 资料健康</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'upload' else '' }}" href="/">📤 上传</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'batch_upload' else '' }}" href="/batch-upload">📚 批量上传</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'literature' else '' }}" href="/literature">📖 文献管理</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'brahms_review' else '' }}" href="/import-review/brahms">🧾 勃拉姆斯预审</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'manage' else '' }}" href="/manage">📋 管理</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'duplicates' else '' }}" href="/duplicates">🔎 重复检查</a></li>
         <li class="nav-item"><a class="nav-link" href="/submissions">🛡️ 投稿审核 {% set queue_count = pending_count|default(0, true) %}{% if queue_count %}<span class="badge bg-danger">{{ queue_count }}</span>{% endif %}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('score_comments.moderate') }}">💬 版本留言试点</a></li>
         <li class="nav-item"><a class="nav-link {{ 'active' if active_tab == 'trash' else '' }}" href="/trash">♻️ 回收站 {% set recycle_count = deleted_count|default(0, true) %}{% if recycle_count %}<span class="badge bg-secondary">{{ recycle_count }}</span>{% endif %}</a></li>
         <li class="nav-item ms-auto"><a class="nav-link" href="/submit" target="_blank">查看投稿页 ↗</a></li>
     </ul>
@@ -1117,9 +1186,10 @@ HTML_TEMPLATE = """
     </div>
     {% endif %}
 
+    {% if active_tab == 'literature' %}{% include 'admin_literature.html' %}{% endif %}
     {% if active_tab == 'dashboard' %}
     <div class="row g-3 mb-4">
-        <div class="col-6 col-lg-3"><div class="card h-100 shadow-sm"><div class="card-body"><div class="text-muted small">公开乐谱</div><div class="stat-value">{{ stats.total_items }}</div><div class="small text-muted">PDF {{ stats.actual_files }} 份 · {{ stats.storage_size }}</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="card h-100 shadow-sm"><div class="card-body"><div class="text-muted small">公开乐谱</div><div class="stat-value">{{ stats.total_items }}</div><div class="small text-muted">本地 PDF {{ stats.actual_files }} 份 · {{ stats.storage_size }}{% if stats.remote_only %} · R2 按需 {{ stats.remote_only }} 份{% endif %}</div></div></div></div>
         <div class="col-6 col-lg-3"><div class="card h-100 shadow-sm"><div class="card-body"><div class="text-muted small">待办</div><div class="stat-value">{{ stats.pending_count }}</div><div class="small text-muted">待审核投稿</div></div></div></div>
         <div class="col-6 col-lg-3"><a class="text-decoration-none text-reset" href="/duplicates"><div class="card h-100 shadow-sm"><div class="card-body"><div class="text-muted small">疑似重复组</div><div class="stat-value">{{ stats.duplicate_groups }}</div><div class="small text-primary">打开检查 →</div></div></div></a></div>
         <div class="col-6 col-lg-3"><a class="text-decoration-none text-reset" href="/trash"><div class="card h-100 shadow-sm"><div class="card-body"><div class="text-muted small">回收站</div><div class="stat-value">{{ stats.deleted_count }}</div><div class="small text-primary">查看可恢复项 →</div></div></div></a></div>
@@ -2084,12 +2154,14 @@ def batch_update_brahms_review():
 
 @app.errorhandler(413)
 def upload_too_large(_error):
+    if request.endpoint == 'literature_admin.upload':
+        return f'文献上传总大小上限为 {LITERATURE_UPLOAD_MAX_MB} MB，请分批选择PDF。', 413
     if request.path == '/batch-upload':
         return f'批量上传内容过大，总大小上限为 {BATCH_UPLOAD_MAX_MB} MB。', 413
     if request.path == '/':
         return f'单份后台上传不能超过 {ADMIN_UPLOAD_MAX_MB} MB。', 413
     if request.path == '/submit':
-        return f'上传内容过大。投稿 PDF 上限为 {SUBMISSION_MAX_MB} MB。', 413
+        return f'上传内容过大。投稿 PDF 上限为 {SUBMISSION_MAX_MB} MiB。', 413
     if request.path == '/login':
         return '登录请求内容过大，请刷新页面后重试。', 413
     return '请求内容过大，请减少填写内容后重试。', 413
@@ -2188,7 +2260,13 @@ def catalog_score_file(item_id):
     except (TypeError, ValueError):
         abort(404)
     if not file_path.is_file():
-        abort(404)
+        record = remote_score_record(item)
+        if file_path.exists() or not record:
+            abort(404)
+        try:
+            return redirect(public_pdf_url(record, Path(DATA_FILE).resolve().parent))
+        except (OSError, KeyError, ValueError, StoragePublishError):
+            abort(503, description='暂时无法打开 R2 乐谱，请检查公开存储配置。')
 
     download_name = clean_original_filename(str(item.get('title') or f'score-{item_id}'))
     if not download_name.lower().endswith('.pdf'):
@@ -2295,6 +2373,125 @@ def review_submissions():
     )
 
 
+@app.route('/submissions/cloud-pull', methods=['POST'])
+@login_required
+@catalog_write_locked
+def pull_cloud_submissions():
+    try:
+        manifest_path = Path(DATA_FILE).resolve().parent / 'storage-manifest.json'
+        manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
+        hashes = {row['sha256'] for row in manifest.get('entries', []) if row.get('sha256')}
+        result = cloud_submissions.pull(PENDING_UPLOAD_DIR, ALLOWED_CATEGORIES, catalog_hashes=hashes)
+        flash(f"新接收 {result['imported']} 份，已在本地 {result['existing']} 份，内容重复 {result['duplicates']} 份。新投稿仍需审核。", 'success')
+        for error in result['errors'][:5]:
+            flash(error, 'error')
+        queued = sum(queue_submission_pre_review(submission_id) for submission_id in pending_pre_review_ids())
+        if queued:
+            flash(f'已安排 {queued} 份投稿进行本地预审，稍后可在详情中查看。', 'success')
+    except (cloud_submissions.CloudSubmissionError, OSError, ValueError) as error:
+        flash(str(error), 'error')
+    return redirect(url_for('review_submissions'))
+
+
+def process_submission_pre_reviews():
+    while True:
+        submission_id = PRE_REVIEW_QUEUE.get()
+        try:
+            submission = get_submission(submission_id)
+            if not submission or submission['status'] != 'pending':
+                continue
+            pdf = pending_file_path(submission['stored_filename'])
+            job = {
+                'path': str(pdf),
+                'submission': {key: submission[key] for key in ('public_id', 'title', 'composer', 'language')},
+                'catalog_path': str(Path(DATA_FILE).resolve()),
+                'tessdata': str((PENDING_UPLOAD_DIR / '.tessdata').resolve()),
+            }
+            try:
+                # Keep PDF rendering outside the web process and bound the time per submission.
+                process = subprocess.run(
+                    [sys.executable, '-X', 'utf8', str(Path(__file__).with_name('submission_pre_review.py'))],
+                    input=json.dumps(job), capture_output=True, encoding='utf-8', timeout=120, check=True,
+                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0),
+                )
+                result = json.loads(process.stdout)
+            except subprocess.TimeoutExpired:
+                result = {'error': '预审超时，可重新运行或直接查看原谱。'}
+            except (OSError, ValueError, subprocess.CalledProcessError):
+                result = {'error': '未能生成预审草稿，可重新运行或直接查看原谱。'}
+            save_submission_pre_review(submission_id, submission['sha256'], result)
+        except Exception:
+            app.logger.exception('Failed to store pre-review for submission %s', submission_id)
+        finally:
+            with PRE_REVIEW_LOCK:
+                PRE_REVIEW_ACTIVE.discard(submission_id)
+            PRE_REVIEW_QUEUE.task_done()
+
+
+def queue_submission_pre_review(submission_id):
+    global PRE_REVIEW_WORKER
+    with PRE_REVIEW_LOCK:
+        if submission_id in PRE_REVIEW_ACTIVE or len(PRE_REVIEW_ACTIVE) >= 20:
+            return False
+        PRE_REVIEW_ACTIVE.add(submission_id)
+        if PRE_REVIEW_WORKER is None or not PRE_REVIEW_WORKER.is_alive():
+            PRE_REVIEW_WORKER = threading.Thread(target=process_submission_pre_reviews, daemon=True)
+            PRE_REVIEW_WORKER.start()
+        PRE_REVIEW_QUEUE.put(submission_id)
+        return True
+
+
+@app.route('/submissions/<int:submission_id>/pre-review', methods=['POST'])
+@login_required
+def run_submission_pre_review(submission_id):
+    submission = get_submission(submission_id)
+    if not submission:
+        abort(404)
+    if submission['status'] != 'pending' or not submission_file_location(submission):
+        abort(409, description='预审需要待审核的 PDF 文件。')
+    if not queue_submission_pre_review(submission_id):
+        flash('该投稿已在预审队列中，或当前队列已满。', 'success')
+    return redirect(url_for('review_submission', submission_id=submission_id))
+
+
+def sync_cloud_review_after_local_change():
+    for error in cloud_submissions.sync_review_status()[:3]:
+        flash('本地操作已保存；云端查询状态待重试。' + error, 'warning')
+
+
+@app.route('/submissions/<int:submission_id>/edit', methods=['GET', 'POST'])
+@login_required
+@catalog_write_locked
+def edit_submission(submission_id):
+    submission = get_submission(submission_id)
+    if not submission:
+        abort(404)
+    if submission['status'] != 'pending':
+        abort(409, description='只有待审核投稿可以修改资料')
+    if request.method == 'POST':
+        try:
+            values = {}
+            for key, label, maximum, required in [
+                ('title','曲名',200,True), ('composer','作曲家',200,True), ('work','所属作品',200,False),
+                ('language','原文演唱语言',100,False), ('category','分类',100,True), ('sub_category','体裁',120,False),
+                ('voice_count','编制补充',100,False), ('voice_types','声部或乐器',150,False),
+                ('tonality','调性',80,False), ('description','来源及简介',4000,False),
+            ]:
+                values[key] = form_text(key,label,maximum,required)
+            if values['category'] not in ALLOWED_CATEGORIES:
+                raise ValueError('请选择有效分类')
+            update_pending_submission(submission_id, values)
+            flash('投稿资料已保存；文件仍处于私有待审核状态。', 'success')
+            return redirect(url_for('review_submission', submission_id=submission_id))
+        except ValueError as error:
+            flash(str(error), 'error')
+            submission.update(request.form.to_dict())
+    catalog, _ = load_data_and_log()
+    return render_template('submission_edit.html', submission=submission, categories=sorted(ALLOWED_CATEGORIES),
+                           pre_review=get_submission_pre_review(submission_id), pre_review_edit=True,
+                           metadata_cleanup=suggest_metadata(submission, catalog))
+
+
 @app.route('/submissions/<int:submission_id>')
 @login_required
 def review_submission(submission_id):
@@ -2302,13 +2499,17 @@ def review_submission(submission_id):
     if not submission:
         abort(404)
     file_path = submission_file_location(submission)
+    item = published_submission_item(submission) if not file_path else None
     return render_template_string(
         SUBMISSION_ADMIN_HTML,
         active_tab='submission_detail',
         submission=submission,
         counts=submission_counts(),
-        file_available=bool(file_path),
+        file_available=bool(file_path or (item and remote_score_record(item))),
         file_size=f"{submission['file_size'] / (1024 * 1024):.2f}",
+        cloud_link=get_cloud_link(submission_id),
+        pre_review=get_submission_pre_review(submission_id) if submission['status'] == 'pending' else None,
+        pre_review_busy=submission_id in PRE_REVIEW_ACTIVE,
     )
 
 
@@ -2320,6 +2521,9 @@ def submission_file(submission_id):
         abort(404)
     file_path = submission_file_location(submission)
     if not file_path:
+        item = published_submission_item(submission)
+        if item:
+            return redirect(url_for('catalog_score_file', item_id=item['id']))
         abort(404)
     return send_file(
         file_path,
@@ -2381,6 +2585,7 @@ def approve_submission(submission_id):
             'voice_types': submission['voice_types'],
             'tonality': submission['tonality'],
             'description': submission['description'],
+            'submitter_name': submission['submitter_name'].strip(),
             'filename': f"{submission['category']}/{filename}",
             'date': datetime.date.today().isoformat(),
             'has_lyrics': has_lyrics,
@@ -2407,7 +2612,8 @@ def approve_submission(submission_id):
         raise
 
     update_manifest_after_publish(storage_result)
-    message = f"投稿 #{submission_id} 已通过并发布。"
+    sync_cloud_review_after_local_change()
+    message = f"投稿 #{submission_id} 已通过并保存到曲库，请点击“同步网站”发布。"
     if storage_result.enabled:
         message += f" {storage_result.detail}。"
     else:
@@ -2426,6 +2632,7 @@ def reject_submission(submission_id):
         flash(str(error), 'error')
     else:
         flash(f'投稿 #{submission_id} 已驳回，PDF 仍保存在私有目录。', 'success')
+        sync_cloud_review_after_local_change()
     return redirect(url_for('review_submission', submission_id=submission_id))
 
 
@@ -2438,6 +2645,7 @@ def restore_submission(submission_id):
         flash(str(error), 'error')
     else:
         flash(f'投稿 #{submission_id} 已恢复为待审核。', 'success')
+        sync_cloud_review_after_local_change()
     return redirect(url_for('review_submission', submission_id=submission_id))
 
 
@@ -2773,10 +2981,14 @@ def sync_score_storage(item_id):
 
     try:
         source_path = score_file_path(item['filename'])
-        result = publish_catalog_items_to_storage(
-            [(item, source_path, None)],
-            force=True,
-        )
+        if source_path.is_file():
+            result = publish_catalog_items_to_storage([(item, source_path, None)], force=True)
+        else:
+            record = remote_score_record(item)
+            if source_path.exists() or not record:
+                raise StoragePublishError('没有本地 PDF 或可核验的 R2 清单记录。')
+            verify_remote_pdf(record)
+            result = PublishResult(enabled=True, detail='R2 PDF 已重新核验')
         add_log(change_log, 'storage_sync', f"R2 校验/同步: {item['title']}")
         save_all(music_data, change_log)
         update_manifest_after_publish(result)
@@ -2837,27 +3049,32 @@ def batch_update():
 
         move_plan = []
         planned_targets = set()
+        records = manifest_records(Path(DATA_FILE).resolve().parent / 'storage-manifest.json')
+        catalog_paths = {normalized_catalog_filename(row['filename']).casefold() for row in data}
         for item in changed:
             source = score_file_path(item['filename'])
-            if not source.is_file():
+            local = source.is_file()
+            if not local and (source.exists() or not matching_manifest_record(item, records)):
                 flash(f"乐谱 PDF 不存在，已取消整批修改：{item['title']}")
                 return redirect(safe_next_url(request.form.get('next')) or url_for('manage'))
-            target = (Path(SCORES_DIR) / target_category / source.name).resolve()
-            if target.exists() or target in planned_targets:
+            filename = f"{target_category}/{source.name}"
+            target = score_file_path(filename)
+            if target.exists() or target in planned_targets or filename.casefold() in catalog_paths:
                 flash(f"目标分类中已存在同名 PDF，已取消整批修改：{item['title']}")
                 return redirect(safe_next_url(request.form.get('next')) or url_for('manage'))
             planned_targets.add(target)
-            move_plan.append((item, source, target, item['category'], item['filename']))
+            move_plan.append((item, source, target, local, item['category'], item['filename']))
 
         moved_files = []
         created_dirs = []
         try:
-            for item, source, target, _old_category, _old_filename in move_plan:
-                if not target.parent.exists():
-                    target.parent.mkdir(parents=True, exist_ok=True)
-                    created_dirs.append(target.parent)
-                source.replace(target)
-                moved_files.append((source, target))
+            for item, source, target, local, _old_category, _old_filename in move_plan:
+                if local:
+                    if not target.parent.exists():
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        created_dirs.append(target.parent)
+                    source.replace(target)
+                    moved_files.append((source, target))
                 item['category'] = target_category
                 item['filename'] = f"{target_category}/{target.name}"
             add_log(change_log, 'batch_update', f"批量修改分类为 {target_category}: {len(changed)} 条")
@@ -2867,7 +3084,7 @@ def batch_update():
                 if target.exists():
                     source.parent.mkdir(parents=True, exist_ok=True)
                     target.replace(source)
-            for item, _source, _target, old_category, old_filename in move_plan:
+            for item, _source, _target, _local, old_category, old_filename in move_plan:
                 item['category'] = old_category
                 item['filename'] = old_filename
             for directory in reversed(created_dirs):
@@ -2906,13 +3123,21 @@ def edit(item_id):
         new_filename = old_filename
         lyric_path = Path(LYRICS_DIR) / f"{item_id}.json"
         previous_lyrics = lyric_path.read_bytes() if lyric_path.exists() else None
+        moved = False
         if category != item['category']:
             new_filename = f"{category}/{old_path.name}"
             new_path = score_file_path(new_filename)
-            new_path.parent.mkdir(parents=True, exist_ok=True)
-            if new_path.exists():
+            if new_path.exists() or any(
+                row is not item and normalized_catalog_filename(row['filename']).casefold() == new_filename.casefold()
+                for row in data
+            ):
                 abort(409, description='目标分类中已存在同名文件')
-            old_path.replace(new_path)
+            if old_path.is_file():
+                new_path.parent.mkdir(parents=True, exist_ok=True)
+                old_path.replace(new_path)
+                moved = True
+            elif old_path.exists() or not remote_score_record(item):
+                abort(409, description='乐谱缺少本地 PDF 和可核验的 R2 清单记录')
 
         item.update({
             "title": request.form['title'].strip(), "composer": request.form['composer'].strip(),
@@ -2931,7 +3156,7 @@ def edit(item_id):
         try:
             save_all(data, log)
         except Exception:
-            if new_path != old_path and new_path.exists() and not old_path.exists():
+            if moved:
                 old_path.parent.mkdir(parents=True, exist_ok=True)
                 new_path.replace(old_path)
             restore_file_bytes(lyric_path, previous_lyrics)
@@ -3035,6 +3260,11 @@ def delete(item_id):
     data, log = load_data_and_log()
     item = next((i for i in data if i['id'] == item_id), None)
     if item:
+        score_path = score_file_path(item['filename'])
+        remote = remote_score_record(item) if not score_path.exists() else None
+        if not score_path.is_file() and not remote:
+            flash('无法取得可恢复的 PDF，未移入回收站。', 'error')
+            return redirect(safe_next_url(request.form.get('next')) or url_for('manage'))
         data = [i for i in data if i['id'] != item_id]
         timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
         deleted_dir = deleted_entry_path(f"{timestamp}_{item_id}")
@@ -3042,8 +3272,17 @@ def delete(item_id):
         moved_files = []
         manifest_path = deleted_dir / 'manifest.json'
         lyric_path = Path(LYRICS_DIR) / f"{item_id}.json"
-        score_path = score_file_path(item['filename'])
         files = {}
+        downloaded = None
+        if remote:
+            downloaded = deleted_dir / score_path.name
+            try:
+                download_verified_pdf(remote, downloaded, Path(DATA_FILE).resolve().parent)
+            except (OSError, KeyError, ValueError, StoragePublishError) as error:
+                deleted_dir.rmdir()
+                flash(f'未能备份云端 PDF，未移入回收站：{error}', 'error')
+                return redirect(safe_next_url(request.form.get('next')) or url_for('manage'))
+            files['score'] = downloaded.name
         try:
             for label, source in (('score', score_path), ('lyrics', lyric_path)):
                 if source.exists():
@@ -3061,6 +3300,8 @@ def delete(item_id):
             save_all(data, log)
         except Exception:
             manifest_path.unlink(missing_ok=True)
+            if downloaded:
+                downloaded.unlink(missing_ok=True)
             for source, target in reversed(moved_files):
                 if target.exists():
                     source.parent.mkdir(parents=True, exist_ok=True)
@@ -3072,6 +3313,20 @@ def delete(item_id):
             raise
         flash(f"已移入回收站：{item['title']}")
     return redirect(safe_next_url(request.form.get('next')) or url_for('manage'))
+
+def render_literature_admin(**context):
+    return render_template_string(HTML_TEMPLATE, active_tab='literature', **context)
+
+
+from literature_admin import register_literature_admin
+from score_comments import register_score_comments
+register_literature_admin(app, root_provider=lambda: Path(DATA_FILE).resolve().parent,
+                         render_page=render_literature_admin, login_required=login_required,
+                         write_locked=catalog_write_locked)
+register_score_comments(app, root_provider=lambda: Path(DATA_FILE).resolve().parent,
+                        db_provider=lambda: PENDING_UPLOAD_DIR / 'comments-preview.sqlite3',
+                        catalog_provider=lambda: load_data_and_log()[0], login_required=login_required)
+
 
 def admin_port_is_open():
     import socket

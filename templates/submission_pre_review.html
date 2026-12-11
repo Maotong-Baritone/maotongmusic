@@ -1,0 +1,57 @@
+<section class="card shadow-sm my-3" aria-labelledby="pre-review-heading">
+  <div class="card-body">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+      <h2 class="h5 mb-0" id="pre-review-heading">本地预审</h2>
+      {% if not pre_review_edit and file_available and not pre_review_busy %}
+      <form method="post" action="{{ url_for('run_submission_pre_review', submission_id=submission.id) }}">
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
+        <button class="btn btn-outline-primary btn-sm">{{ '重新预审' if pre_review else '生成预审' }}</button>
+      </form>
+      {% endif %}
+    </div>
+    {% if pre_review_busy %}<p class="small mb-2">正在排队或识别谱页。<a href="{{ url_for('review_submission', submission_id=submission.id) }}">刷新结果</a></p>{% endif %}
+    {% if pre_review and pre_review.error %}
+    <p class="small text-danger mb-0">{{ pre_review.error }}</p>
+    {% elif pre_review %}
+    <p class="mb-2">{{ pre_review.summary }}
+      {% if pre_review_edit %}<button type="button" class="btn btn-outline-primary btn-sm" data-review-field="description" data-review-value="{{ pre_review.summary }}">附到简介</button>{% endif %}
+    </p>
+    {% if pre_review.suggestions %}
+    <ul class="list-unstyled mb-2">
+      {% for suggestion in pre_review.suggestions %}
+      <li class="border-top py-2">
+        <strong>{{ suggestion.label }}</strong>　{{ suggestion.value }}
+        {% if pre_review_edit %}<button type="button" class="btn btn-outline-primary btn-sm" data-review-field="{{ suggestion.field }}" data-review-value="{{ suggestion.value }}">填入{{ suggestion.label }}</button>{% endif %}
+        <div class="small text-muted">{{ suggestion.basis }} · <a href="{{ url_for('submission_file', submission_id=submission.id) }}#page={{ suggestion.page }}" target="_blank" rel="noopener">PDF 第 {{ suggestion.page }} 页 ↗</a></div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="small text-muted">当前谱页没有足够证据生成字段建议。</p>
+    {% endif %}
+    {% if pre_review.candidates %}
+    <details class="mb-2"><summary>曲库相似条目（{{ pre_review.candidates|length }}）</summary>
+      <ul class="small mb-0 mt-2">
+        {% for item in pre_review.candidates %}
+        <li class="mb-1"><strong>{{ item.title }}</strong> · {{ item.basis }}<br>{{ [item.work, item.category, item.voice_types, item.language]|select|join(' · ') }}
+          {% if item.id %}<a href="{{ url_for('catalog_score_file', item_id=item.id) }}" target="_blank" rel="noopener">对照谱 ↗</a>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+    <details class="mb-2"><summary>谱面摘录（抽查 {{ pre_review.pages|length }} 页）</summary>
+      {% for page in pre_review.pages %}
+      <div class="border-top py-2 small">
+        <a href="{{ url_for('submission_file', submission_id=submission.id) }}#page={{ page.number }}" target="_blank" rel="noopener">PDF 第 {{ page.number }} 页 ↗</a> · {{ page.method }}
+        <div class="mt-1" style="white-space:pre-line">{{ page.excerpt or '本页未提取到可读文字' }}</div>
+      </div>
+      {% endfor %}
+    </details>
+    {% for finding in pre_review.findings %}<p class="small text-warning-emphasis mb-1">{{ finding }}</p>{% endfor %}
+    <p class="small text-muted mb-0">请核对曲名、原文演唱语言、声部、选段范围及版本。</p>
+    {% elif not pre_review_busy %}
+    <p class="small text-muted mb-0">预审草稿尚未生成。</p>
+    {% endif %}
+  </div>
+</section>

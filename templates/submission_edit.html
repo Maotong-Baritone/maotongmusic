@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>核对投稿资料</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"></head>
+<body class="bg-light"><main class="container py-4" style="max-width:900px">
+<a href="{{ url_for('review_submission',submission_id=submission.id) }}">← 返回投稿审核</a><h1 class="h3 mt-4">核对投稿 #{{ submission.id }}</h1>
+{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="alert alert-danger">{{ message }}</div>{% endfor %}{% endwith %}
+<p class="text-muted">保存资料后仍需单独审核。原文与中文标题同时保留；语言按作品的原文演唱语言填写，附译词不计入语言。</p>
+{% if metadata_cleanup.suggestions or metadata_cleanup.composer_choices %}
+<section class="card shadow-sm my-3" aria-labelledby="metadata-cleanup-heading">
+  <div class="card-body">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+      <h2 class="h5 mb-0" id="metadata-cleanup-heading">资料整理建议</h2>
+      {% if metadata_cleanup.suggestions %}<button type="button" class="btn btn-primary btn-sm" id="apply-metadata-cleanup">一键填入整理建议</button>{% endif %}
+    </div>
+    {% for item in metadata_cleanup.suggestions %}
+    <div class="border-top py-2">
+      <strong>{{ item.label }}</strong>
+      <div class="small text-muted text-break">当前　{{ item.current }}</div>
+      <div class="text-break">建议　{{ item.value }}</div>
+      <small class="text-muted">{{ item.basis }}</small>
+      <button type="button" class="btn btn-outline-primary btn-sm ms-2" data-review-field="{{ item.field }}" data-review-value="{{ item.value }}" data-cleanup-original="{{ item.current }}">填入{{ item.label }}</button>
+    </div>
+    {% endfor %}
+    {% if metadata_cleanup.composer_choices %}
+    <p class="small mb-2">作曲家有多个候选，请对照谱面后选择。</p>
+    <div class="d-flex flex-wrap gap-2 mb-2">
+      {% for name in metadata_cleanup.composer_choices %}<button type="button" class="btn btn-outline-secondary btn-sm" data-review-field="composer" data-review-value="{{ name }}">{{ name }}</button>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+{% if pre_review %}{% include 'submission_pre_review.html' %}{% endif %}
+<p id="submission-edit-feedback" class="small text-primary mb-2" role="status"></p>
+<form method="post" class="card card-body"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><div class="row g-3">
+{% for key,label,maximum in [('title','曲名 *',200),('composer','作曲家 *',200),('work','所属作品',200),('language','原文演唱语言',100),('sub_category','体裁',120),('voice_types','声部／乐器',150),('voice_count','编制补充',100),('tonality','调性',80)] %}
+<div class="{{ 'col-12' if key=='title' else 'col-md-6' }}"><label for="{{ key }}" class="form-label">{{ label }}</label><input class="form-control" id="{{ key }}" name="{{ key }}" maxlength="{{ maximum }}" value="{{ submission[key] }}" {{ 'required' if key in ['title','composer'] else '' }}></div>
+{% endfor %}
+<div class="col-md-6"><label for="category" class="form-label">分类 *</label><select class="form-select" id="category" name="category" required>{% for category in categories %}<option value="{{ category }}" {{ 'selected' if submission.category==category else '' }}>{{ category }}</option>{% endfor %}</select></div>
+<div class="col-12"><label for="description" class="form-label">来源、版本与简介</label><textarea class="form-control" id="description" name="description" maxlength="4000" rows="9">{{ submission.description }}</textarea></div>
+</div><div class="mt-4"><button class="btn btn-primary">保存资料</button></div></form></main>
+<script>
+  const feedback = document.getElementById('submission-edit-feedback');
+  const buttons = Array.from(document.querySelectorAll('[data-review-field]'));
+
+  function fillSuggestion(button) {
+    const field = document.getElementById(button.dataset.reviewField);
+    const { reviewValue, cleanupOriginal } = button.dataset;
+    if (!field) return '请在表单中手动整理。';
+    if (field.id === 'description' && field.value.includes(reviewValue)) return '简介已包含这条页数记录。';
+    if (cleanupOriginal !== undefined && field.value !== cleanupOriginal && field.value !== reviewValue) {
+      return '此字段已手动编辑，已保留你的输入。';
+    }
+    if (field.tagName === 'SELECT' && !Array.from(field.options).some(option => option.value === reviewValue)) {
+      return '此分类需要手动选择。';
+    }
+    const proposed = field.id === 'description' && field.value.trim()
+      ? field.value.trimEnd() + '\n\n' + reviewValue : reviewValue;
+    if (field.maxLength > 0 && proposed.length > field.maxLength) return '内容超过字段长度，请在表单中手动整理。';
+    field.value = proposed;
+    return '';
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      feedback.textContent = fillSuggestion(button) || '已填入编辑表单，请核对后点击保存资料。';
+    });
+  });
+  document.getElementById('apply-metadata-cleanup')?.addEventListener('click', () => {
+    const cleanupButtons = buttons.filter(button => button.dataset.cleanupOriginal !== undefined);
+    const skipped = cleanupButtons.map(fillSuggestion).filter(Boolean).length;
+    const filled = cleanupButtons.length - skipped;
+    feedback.textContent = `已填入 ${filled} 项。${skipped ? `保留 ${skipped} 项已修改的输入。` : ''}请核对表单后保存。`;
+  });
+</script>
+</body></html>

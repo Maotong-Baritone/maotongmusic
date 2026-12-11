@@ -1,0 +1,507 @@
+import copy
+import io
+import json
+import tempfile
+import unittest
+from collections import defaultdict
+from contextlib import redirect_stderr, redirect_stdout
+from pathlib import Path
+from unittest.mock import patch
+from unicodedata import normalize
+from uuid import UUID
+
+from tools import build_pages
+from tools.encyclopedia import DEFAULT_CATEGORIES, main
+from tools.encyclopedia_export import snapshot, write_snapshot
+from tools.encyclopedia_snapshot import validate_category_rows, validate_public_directory, validate_snapshot
+from tools.encyclopedia_store import EncyclopediaError, EncyclopediaStore, load_categories, read_json
+
+
+A, B, C = (str(UUID(int=number)) for number in (1, 2, 3))
+SCORE, LITERATURE = (str(UUID(int=number)) for number in (4, 5))
+
+
+def bundle(identifier, slug, **changes):
+    return {"entry": {"id": identifier, "slug": slug, "type": "study", "title_zh": slug,
+                      "category_ids": ["studies"], **changes}}
+
+
+class EncyclopediaTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory(prefix="maotong-encyclopedia-test-")
+        self.addCleanup(self.directory.cleanup)
+        self.root = Path(self.directory.name)
+        self.path = self.root / "private.sqlite3"
+        self.categories = load_categories(DEFAULT_CATEGORIES)
+        self.store = EncyclopediaStore(self.path, self.categories)
+
+    def publish(self, identifier, revision=1):
+        self.store.transition("submit", identifier, revision)
+        self.store.transition("approve", identifier, revision, reviewer="测试审核人")
+        self.store.transition("publish", identifier, revision)
+
+    def test_create_update_dry_run_and_multiple_categories(self):
+        original = bundle(A, "fixture", category_ids=["studies", "history", "guided-listening"])
+        self.assertEqual(self.store.import_entry(original, dry_run=True)["status"], "planned")
+        self.assertFalse(self.path.exists())
+        self.store.import_entry(original)
+        with self.assertRaisesRegex(EncyclopediaError, "ID 已存在"):
+            self.store.import_entry(original)
+        with self.assertRaisesRegex(EncyclopediaError, "slug"):
+            self.store.import_entry(bundle(B, "fixture"))
+        edited = bundle(A, "new-slug", revision=1, title_zh="测试标题", category_ids=original["entry"]["category_ids"])
+        self.assertEqual(self.store.import_entry(edited, update=True, dry_run=True)["revision"], 2)
+        self.assertEqual(self.store.show(A)["slug"], "fixture")
+        self.store.import_entry(edited, update=True)
+        self.assertEqual(self.store.show(A)["id"], A)
+        self.assertEqual(self.store.show(A)["category_ids"], original["entry"]["category_ids"])
+        with self.assertRaisesRegex(EncyclopediaError, "revision"):
+            self.store.import_entry(edited, update=True)
+
+    def test_bad_input_keeps_working_version_and_bibliography(self):
+        self.store.import_entry(bundle(A, "fixture"))
+        variants = (
+            ({"category_ids": ["missing"]}, "分类不存在"),
+            ({"status": "published"}, "建设状态"),
+            ({"reviewer": "未授权署名"}, "审核人"),
+            ({"references": [{"id": "missing"}]}, "引文不存在"),
+            ({"relations": [{"target_id": B, "relation_type": "influenced"}]}, "目标不存在"),
+            ({"relations": [{"target_id": A, "relation_type": "part_of"}]}, "自关联"),
+        )
+        for fields, message in variants:
+            with self.subTest(fields=fields), self.assertRaisesRegex(EncyclopediaError, message):
+                invalid = bundle(A, "updated", revision=1, **fields)
+                invalid["bibliography"] = [{"id": "untouched", "title": "测试书目", "type": "book"}]
+                self.store.import_entry(invalid, update=True)
+        self.assertEqual(self.store.show(A)["revision"], 1)
+        with self.store.database() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM bibliography").fetchone()[0], 0)
+
+    def test_public_list_has_no_working_metadata_or_body(self):
+        original = bundle(A, "test-draft", title_zh="可公开测试名称", body="PRIVATE_BODY",
+                          summary="PRIVATE_SUMMARY", aliases=["PRIVATE_ALIAS"],
+                          author="PRIVATE_AUTHOR", tags=["PRIVATE_TAG"])
+        self.store.import_entry(original)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+        self.store.transition("list", A, 1)
+        newer = bundle(A, "test-draft", revision=1, status="researching", title_zh="PRIVATE_TITLE", body="PRIVATE_MORE")
+        self.store.import_entry(newer, update=True)
+        self.store.transition("submit", A, 2)
+        listed = snapshot(self.store)["entries"]
+        self.assertEqual(listed, [{"id": A, "type": "study", "title_zh": "可公开测试名称", "title_en": "",
+                                   "category_ids": ["studies"], "status": "review"}])
+        self.assertNotIn("PRIVATE", json.dumps(listed))
+        self.store.transition("approve", A, 2, reviewer="测试审核人")
+        self.assertEqual(snapshot(self.store)["entries"], listed)
+        contaminated = {"schema_version": 1, "entries": [{**listed[0], "body_html": "PRIVATE_BODY"}]}
+        with self.assertRaisesRegex(ValueError, "仅可导出"):
+            validate_snapshot(contaminated, self.categories)
+
+    def test_approval_binds_one_revision_and_keeps_previous_public_copy(self):
+        self.store.import_entry(bundle(A, "fixture", body="## 版本一\n\n通过审核"))
+        with self.assertRaises(EncyclopediaError):
+            self.store.transition("publish", A, 1)
+        self.publish(A)
+        public = snapshot(self.store)
+        edited = bundle(A, "renamed", revision=1, body="## 版本二\n\n修订正文")
+        self.assertEqual(self.store.import_entry(edited, update=True)["status"], "revision")
+        self.assertEqual(snapshot(self.store), public)
+        self.store.transition("submit", A, 2)
+        self.store.transition("approve", A, 2, reviewer="测试审核人")
+        self.assertEqual(snapshot(self.store), public)
+        edited["entry"].update(revision=2, body="## 版本三\n\n新的修订")
+        self.store.import_entry(edited, update=True)
+        with self.assertRaisesRegex(EncyclopediaError, "修订已变更"):
+            self.store.transition("publish", A, 2)
+        self.store.transition("submit", A, 3)
+        with self.assertRaisesRegex(EncyclopediaError, "通过审核"):
+            self.store.transition("publish", A, 3)
+        self.assertEqual(snapshot(self.store), public)
+        self.store.transition("approve", A, 3, reviewer="测试审核人")
+        self.store.transition("publish", A, 3)
+        entry = snapshot(self.store)["entries"][0]
+        self.assertEqual((entry["id"], entry["revision"]), (A, 3))
+        self.assertIn("版本三", entry["body_html"])
+        self.assertNotIn("版本二", entry["body_html"])
+
+    def test_directed_and_symmetric_edges_shared_references_resources(self):
+        self.store.import_entry(bundle(B, "target", body="测试目标正文"))
+        self.store.import_entry(bundle(C, "private", body="未公开"))
+        self.store.transition("list", C, 1)
+        edges = [{"target_id": B, "relation_type": "influenced", "description": "测试说明", "reference_ids": ["ref"]},
+                 {"target_id": B, "relation_type": "related_to"},
+                 {"target_id": C, "relation_type": "compared_with", "description": "PRIVATE_RELATION"}]
+        source = bundle(A, "source", relations=edges, body="测试来源正文",
+                        references=[{"id": "ref", "page": "12"}],
+                        resources=[{"type": "score", "target_id": SCORE, "title": "测试乐谱"},
+                                   {"type": "literature", "target_id": LITERATURE, "title": "测试文献"}])
+        source["bibliography"] = [{"id": "ref", "type": "book", "title": "测试著录", "literature_id": LITERATURE,
+                                   "author": [{"family": "Test", "given": "Writer"}], "year": 2000}]
+        self.store.import_entry(source)
+        with self.assertRaisesRegex(EncyclopediaError, "重复关系"):
+            self.store.import_entry(bundle(A, "source", revision=1, relations=[edges[0], edges[0]]), update=True)
+        with self.assertRaisesRegex(EncyclopediaError, "对称关系只录一侧"):
+            self.store.import_entry(bundle(B, "target", revision=1, relations=[{"target_id": A, "relation_type": "related_to"}]), update=True)
+        with self.assertRaisesRegex(EncyclopediaError, "已被另一条记录使用"):
+            conflict = bundle(B, "target", revision=1)
+            conflict["bibliography"] = [{"id": "ref", "type": "book", "title": "冲突记录"}]
+            self.store.import_entry(conflict, update=True)
+        self.publish(A)
+        before = snapshot(self.store)["entries"][0]
+        self.assertEqual(before["relations"], [])
+        self.assertNotIn("url", before["resources"][0])
+        self.store.import_entry(bundle(B, "target", revision=1, body="测试目标正文", references=[{"id": "ref", "page": "28"}]), update=True)
+        self.publish(B, 2)
+        catalog = {"scores": [{"public_id": SCORE}], "literature": {"documents": [{"id": LITERATURE}]}}
+        output = snapshot(self.store, catalog)
+        first, second, _ = output["entries"]
+        self.assertEqual([(edge["entry_id"], edge["label"]) for edge in first["relations"]], [(B, "影响"), (B, "相关")])
+        self.assertEqual([(edge["entry_id"], edge["label"]) for edge in second["reverse_relations"]], [(A, "受其影响"), (A, "相关")])
+        self.assertEqual(first["references"][0]["locator"], "12")
+        self.assertEqual(second["references"][0]["locator"], "28")
+        self.assertEqual(first["references"][0]["id"], second["references"][0]["id"])
+        self.assertNotIn("PRIVATE_RELATION", json.dumps(output))
+        self.assertEqual(first["resources"][0]["url"], f"../index.html?score={SCORE}")
+        self.assertEqual(first["references"][0]["catalog_url"], f"../literature.html?document={LITERATURE}#literatureResults")
+        mutated = copy.deepcopy(output)
+        mutated["entries"][0]["relations"][0]["entry_id"] = C
+        with self.assertRaisesRegex(ValueError, "未发布"):
+            validate_snapshot(mutated, self.categories)
+
+    def test_markdown_headings_tables_and_safe_links(self):
+        body = ("    indented code\n\n# 测试 **标题**\n\n|甲|乙|\n|--|--|\n|一|二|\n\n"
+                "[公开链接](https://example.com/)\n\n![占位](https://example.com/fixture.png)\n\n"
+                "<em>原始 HTML</em>\n\n[无效链接](file:///local)")
+        self.store.import_entry(bundle(A, "markdown", body=body))
+        self.publish(A)
+        entry = snapshot(self.store)["entries"][0]
+        self.assertNotIn("body", entry)
+        self.assertIn("<pre><code>indented code", entry["body_html"])
+        self.assertEqual(entry["toc"], [{"id": "entry-heading-1", "title": "测试 标题", "level": 2}])
+        self.assertIn('<h2 id="entry-heading-1">', entry["body_html"])
+        self.assertIn("测试 <strong>标题</strong>", entry["body_html"])
+        self.assertIn("<table>", entry["body_html"])
+        self.assertIn('href="https://example.com/"', entry["body_html"])
+        self.assertIn("&lt;em&gt;原始 HTML&lt;/em&gt;", entry["body_html"])
+        self.assertNotIn('href="file:', entry["body_html"])
+        self.assertNotIn("<img ", entry["body_html"])
+
+    def test_cli_and_private_database_exclusion(self):
+        source = self.root / "entry.json"
+        source.write_text(json.dumps(bundle(A, "fixture")), encoding="utf-8")
+        markdown = self.root / "article.md"
+        markdown.write_text("## 测试", encoding="utf-8")
+        args = ["--database", str(self.path)]
+        with redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(main([*args, "import", str(source), "--body", str(markdown)]), 0)
+            self.assertEqual(json.loads(output.getvalue())["revision"], 1)
+        with redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(main([*args, "show", A, "--for-update"]), 0)
+        candidate = json.loads(output.getvalue())
+        self.assertNotIn("reviewer", candidate["entry"])
+        self.assertEqual(candidate["entry"]["body"], "## 测试")
+        self.store.import_entry(candidate, update=True)
+        with redirect_stderr(io.StringIO()) as errors:
+            self.assertEqual(main(["--database", str(build_pages.ROOT / "private.sqlite3"), "show", A]), 1)
+        self.assertIn("站点目录之外", errors.getvalue())
+        public = self.root / "entries.json"
+        write_snapshot(public, snapshot(self.store))
+        self.assertEqual(read_json(public)["entries"], [])
+
+    def test_build_reuses_all_existing_categories_and_public_assets(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        roots = {category["id"] for category in categories if not category.get("parent_id")}
+        self.assertEqual(len(roots), 8)
+        self.assertEqual(sum(category.get("parent_id") in roots for category in categories), 56)
+        output = self.root / "dist"
+        with patch.object(build_pages, "OUTPUT", output), redirect_stdout(io.StringIO()):
+            build_pages.build()
+        validate_public_directory(output / "encyclopedia")
+        for filename in ("index.html", "data.json", "literature.html", "literature.json",
+                         "js/app.js", "js/catalog-source.js", "js/literature.js", "js/score-comments.js",
+                         "encyclopedia/mind-map.css", "encyclopedia/mind-map.js"):
+            self.assertEqual((output / filename).read_bytes(), (build_pages.ROOT / filename).read_bytes())
+        for filename in ("private.sqlite3", "tools", "docs"):
+            self.assertFalse((output / filename).exists())
+
+    def test_medieval_directory_and_multi_category_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        medieval = next(category for category in categories if category["id"] == "medieval")
+        self.assertEqual(medieval["parent_id"], "history")
+        self.assertTrue(medieval["directory_note"])
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "medieval"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "medieval-sacred-monophony", "medieval-secular-monophony", "early-polyphony",
+            "ars-antiqua", "ars-nova", "italian-trecento", "ars-subtilior",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 8)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["ars-antiqua", "early-polyphony"]
+        self.store.import_entry(bundle(A, "medieval-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_renaissance_directory_and_multi_category_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "renaissance"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "early-english-renaissance", "burgundian-school", "franco-flemish-school", "roman-school",
+            "venetian-school", "italian-madrigal-tradition", "french-chanson-tradition",
+            "iberian-renaissance", "tudor-music", "german-renaissance", "renaissance-instrumental",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 12)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["early-english-renaissance", "tudor-music"]
+        self.store.import_entry(bundle(A, "renaissance-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_baroque_directory_and_multi_category_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "baroque"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "early-italian-baroque", "venetian-opera", "roman-baroque-sacred", "neapolitan-opera-school",
+            "italian-baroque-instrumental", "french-baroque-court-opera", "french-baroque-sacred",
+            "french-baroque-instrumental", "lutheran-baroque", "central-european-catholic-baroque",
+            "german-baroque-instrumental", "english-baroque", "iberian-baroque", "baroque-classical-transition",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 15)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["baroque-classical-transition", "classical"]
+        self.store.import_entry(bundle(A, "baroque-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_classical_directory_and_multi_category_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "classical"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "galant-style", "empfindsamer-stil", "mannheim-school", "berlin-school-north-german",
+            "viennese-classicism", "sturm-und-drang", "european-classical-instrumental",
+            "classical-opera-seria", "classical-opera-buffa", "classical-opera-comique",
+            "classical-singspiel", "gluck-operatic-reform", "french-revolutionary-opera",
+            "classical-sacred-oratorio", "classical-song-traditions", "classical-romantic-transition",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 17)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["galant-style", "baroque-classical-transition"]
+        self.store.import_entry(bundle(A, "classical-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_romantic_directory_and_multi_category_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "romantic"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "early-romanticism", "middle-romanticism", "late-romanticism", "new-german-school",
+            "brahms-classical-tradition", "german-romantic-opera", "wagner-music-drama",
+            "italian-bel-canto-opera", "verdi-italian-opera", "french-grand-opera", "french-lyric-opera",
+            "nineteenth-century-operetta", "german-lied", "french-melodie", "romantic-piano-music",
+            "program-music-symphonic-poem", "franck-school-french-revival", "nineteenth-century-nationalism",
+            "russian-romanticism-conservatory", "romantic-sacred-choral", "romantic-ballet",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 22)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["russian-romanticism-conservatory", "nineteenth-century-nationalism"]
+        self.store.import_entry(bundle(A, "romantic-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_rescue_opera_translation_keeps_classical_route(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        opera = next(category for category in categories if category["id"] == "french-revolutionary-opera")
+        self.assertEqual(opera["parent_id"], "classical")
+        self.assertEqual(opera["name_zh"], "法国革命时期歌剧与拯救歌剧")
+        self.assertEqual(opera["name_en"], "French Revolutionary Opera & Rescue Plots")
+        self.assertIn("拯救情节", opera["description"])
+
+    def test_fin_de_siecle_directory_and_cross_period_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent = next(category for category in categories if category["id"] == "fin-de-siecle")
+        self.assertEqual((parent["parent_id"], parent["start_year"], parent["end_year"]), ("history", 1880, 1920))
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == "fin-de-siecle"),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "post-wagnerianism", "fin-de-siecle-symphonic", "fin-de-siecle-decadence", "giovane-scuola",
+            "operatic-verismo", "musical-impressionism", "musical-symbolism", "fin-de-siecle-french-melodie",
+            "russian-musical-mysticism", "russian-late-romantic-traditions", "early-expressionism",
+            "free-atonality", "young-poland-music", "english-musical-renaissance",
+            "emergence-english-pastoralism", "nordic-national-romanticism", "emergence-folk-modernism",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 18)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["russian-late-romantic-traditions", "russian-romanticism-conservatory"]
+        self.store.import_entry(bundle(A, "cross-period-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_early_20th_century_directory_and_cross_period_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent = next(category for category in categories if category["id"] == "early-20th-century")
+        self.assertEqual((parent["parent_id"], parent["start_year"], parent["end_year"]), ("history", 1900, 1945))
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == parent["id"]),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "modern-musical-nationalism", "english-pastoral-music", "central-eastern-european-folk-modernism",
+            "modern-spanish-national-music", "american-national-vernacular-music", "latin-american-national-music",
+            "second-viennese-school", "twelve-tone-music", "neoclassicism", "les-six", "generazione-dell-ottanta",
+            "neue-sachlichkeit", "gebrauchsmusik", "musical-primitivism", "musical-futurism", "microtonal-music",
+            "early-experimental-electronic-music", "jazz-art-music-interaction", "soviet-musical-avant-garde",
+            "socialist-realism-music", "early-20th-century-tonal-traditions", "early-20th-century-modernist-opera",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 23)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["english-pastoral-music", "emergence-english-pastoralism"]
+        self.store.import_entry(bundle(A, "early-20th-century-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_postwar_directory_and_cross_period_entry(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        parent = next(category for category in categories if category["id"] == "postwar-contemporary")
+        self.assertEqual((parent["parent_id"], parent["start_year"], parent["end_year"]), ("history", 1945, None))
+        children = sorted(
+            (category for category in categories if category.get("parent_id") == parent["id"]),
+            key=lambda category: category["sort_order"],
+        )
+        self.assertEqual([category["id"] for category in children], [
+            "postwar-serialism", "darmstadt-traditions", "aleatoric-indeterminacy", "american-experimental-music",
+            "polish-sonorism", "sound-mass-micropolyphony", "spectral-music", "musique-concrete",
+            "electronic-electroacoustic-music", "computer-music", "american-minimalism", "postminimalism",
+            "holy-minimalism", "polystylism-collage", "musical-eclecticism", "neo-romanticism", "new-tonality",
+            "new-simplicity", "new-complexity", "messiaen-religious-modernism", "modern-british-opera",
+            "contemporary-opera-music-theatre", "intercultural-music-globalization", "sound-art-intermedia",
+        ])
+        self.assertEqual([category["sort_order"] for category in children], list(range(1, 25)))
+        for child in children:
+            self.assertEqual(child["status"], "planned")
+            self.assertTrue(all(child[key] for key in ("name_zh", "name_en", "description")))
+        ids = ["messiaen-religious-modernism", "early-20th-century"]
+        self.store.import_entry(bundle(A, "cross-war-period-fixture", category_ids=ids))
+        self.assertEqual(self.store.show(A)["category_ids"], ids)
+        self.assertEqual(snapshot(self.store)["entries"], [])
+
+    def test_category_tree_integrity_and_music_history_counts(self):
+        categories = read_json(DEFAULT_CATEGORIES)["categories"]
+        index = {category["id"]: category for category in categories}
+        self.assertEqual(len(index), len(categories))
+        siblings = defaultdict(list)
+        for category in categories:
+            self.assertRegex(category["id"], r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+            siblings[category.get("parent_id")].append(category)
+            path = {category["id"]}
+            parent = category.get("parent_id")
+            while parent is not None:
+                self.assertIn(parent, index)
+                self.assertNotIn(parent, path)
+                path.add(parent)
+                parent = index[parent].get("parent_id")
+
+        for parent, children in siblings.items():
+            for field in ("name_zh", "name_en"):
+                names = [
+                    normalize("NFKC", category.get(field, index.get(category.get("target_id"), {}).get(field, "")))
+                    .casefold().strip()
+                    for category in children
+                ]
+                self.assertTrue(all(names))
+                self.assertEqual(len(set(names)), len(names), (parent, field))
+            if parent is not None:
+                self.assertEqual(sorted(category["sort_order"] for category in children), list(range(1, len(children) + 1)))
+
+        expected = {
+            "medieval": 7, "renaissance": 11, "baroque": 14, "classical": 16,
+            "romantic": 21, "fin-de-siecle": 17, "early-20th-century": 22, "postwar-contemporary": 24,
+        }
+        periods = sorted(siblings["history"], key=lambda period: period["sort_order"])
+        self.assertEqual([period["id"] for period in periods], list(expected))
+        counts = {period["id"]: len(siblings[period["id"]]) for period in periods}
+        self.assertEqual(counts, expected)
+        self.assertEqual(sum(counts.values()), 132)
+
+    def test_aesthetic_movements_has_nine_categories_and_eight_references(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        index = {row["id"]: row for row in rows}
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == "aesthetic-movements"),
+            key=lambda row: row["sort_order"],
+        )
+        self.assertEqual([(row["id"], row.get("target_id")) for row in children], [
+            ("aesthetic-classicism", None), ("aesthetic-romanticism", None), ("artistic-realism", None),
+            ("artistic-naturalism", None), ("aesthetic-ref-verismo", "operatic-verismo"),
+            ("aesthetic-ref-symbolism", "musical-symbolism"), ("aesthetic-ref-impressionism", "musical-impressionism"),
+            ("artistic-decadence", None), ("artistic-aestheticism", None), ("musical-expressionism", None),
+            ("musical-modernism", None), ("aesthetic-ref-futurism", "musical-futurism"),
+            ("aesthetic-ref-primitivism", "musical-primitivism"), ("aesthetic-ref-neoclassicism", "neoclassicism"),
+            ("aesthetic-ref-neue-sachlichkeit", "neue-sachlichkeit"),
+            ("aesthetic-ref-socialist-realism", "socialist-realism-music"), ("musical-postmodernism", None),
+        ])
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 18)))
+        for row in children:
+            if "target_id" in row:
+                target = index[row["target_id"]]
+                self.assertIn(target["parent_id"], {"fin-de-siecle", "early-20th-century"})
+                self.assertNotIn("status", row)
+                self.assertNotIn(row["id"], self.store.categories)
+            else:
+                self.assertEqual(row["status"], "planned")
+                self.assertTrue(row["description"])
+        with self.assertRaisesRegex(EncyclopediaError, "分类不存在"):
+            self.store.import_entry(bundle(A, "alias-fixture", category_ids=["aesthetic-ref-verismo"]))
+        self.store.import_entry(bundle(A, "category-fixture", category_ids=["operatic-verismo", "artistic-realism"]))
+
+    def test_category_reference_validation(self):
+        roots = [{"id": "history"}, {"id": "styles"}, {"id": "topics"}]
+        ref = {"id": "reference", "parent_id": "styles", "target_id": "history", "sort_order": 1}
+        elsewhere = {**ref, "id": "other-entry", "parent_id": "topics"}
+        self.assertEqual(validate_category_rows([*roots, ref, elsewhere]), {"history", "styles", "topics"})
+        cases = [
+            ([ref, ref], "重复 ID"),
+            ([{**ref, "target_id": "missing"}], "指向实际分类"),
+            ([{**ref, "target_id": ref["id"]}], "指向实际分类"),
+            ([ref, {**elsewhere, "target_id": ref["id"]}], "指向实际分类"),
+            ([ref, {**elsewhere, "parent_id": ref["parent_id"]}], "重复引用"),
+            ([ref, {**elsewhere, "parent_id": "history", "target_id": "styles"}], "循环"),
+            ([ref, {"id": "leaf", "parent_id": ref["id"]}], "父级"),
+            ([{**ref, "status": "published"}], "导航字段"),
+        ]
+        for invalid, message in cases:
+            with self.subTest(message=message), self.assertRaisesRegex(ValueError, message):
+                validate_category_rows([*roots, *invalid])
+
+
+if __name__ == "__main__":
+    unittest.main()

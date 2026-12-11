@@ -10,6 +10,8 @@ import uuid
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
+from tools.build_storage_manifest import manifest_records, matching_manifest_record
+
 
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data.json"
@@ -46,6 +48,18 @@ CANONICAL_LANGUAGES = {
     "捷克语",
     "西班牙语",
     "韩语",
+    "日语",
+    "希伯来语",
+    "科萨语",
+    "聪加语",
+    "立陶宛语",
+    "拉脱维亚语",
+    "斯洛伐克语",
+    "丹麦语",
+    "匈牙利语",
+    "格鲁吉亚语",
+    "波兰语",
+    "瑞典语",
     "无词",
     "汉语",
     "法语/拉丁语",
@@ -66,15 +80,17 @@ def load_json(path: Path):
 
 
 def catalog_path(filename: str) -> Path | None:
-    relative = PurePosixPath(filename)
-    if relative.is_absolute() or ".." in relative.parts:
+    relative = PurePosixPath(filename.replace("\\", "/"))
+    if relative.is_absolute() or ".." in relative.parts or relative.suffix.lower() != ".pdf":
         return None
-    return SCORES_DIR.joinpath(*relative.parts)
+    path = SCORES_DIR.joinpath(*relative.parts)
+    return path if path.resolve().is_relative_to(SCORES_DIR.resolve()) else None
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="检查乐谱目录、PDF 与歌词文件的一致性")
     parser.add_argument("--strict", action="store_true", help="将警告也视为失败")
+    parser.add_argument("--require-local", action="store_true", help="要求每份 PDF 在本地存在")
     parser.add_argument("--limit", type=int, default=25, help="每类问题最多显示多少条")
     args = parser.parse_args()
 
@@ -95,6 +111,8 @@ def main() -> int:
     public_ids: list[str] = []
     referenced_files: set[str] = set()
     flagged_lyrics: set[str] = set()
+    remote_records = manifest_records(DATA_FILE.parent / "storage-manifest.json")
+    remote_only = 0
 
     for index, item in enumerate(data, start=1):
         if not isinstance(item, dict):
@@ -139,13 +157,16 @@ def main() -> int:
             errors.append(f"{label} 的日期格式无效: {date_value!r}")
 
         filename = str(item.get("filename", ""))
-        normalized_filename = PurePosixPath(filename).as_posix()
+        normalized_filename = PurePosixPath(filename.replace("\\", "/")).as_posix()
         referenced_files.add(normalized_filename)
         file_path = catalog_path(filename)
         if file_path is None:
             errors.append(f"{label} 的文件路径越出 scores 目录: {filename!r}")
         elif not file_path.is_file():
-            errors.append(f"{label} 引用的文件不存在: {filename}")
+            if not args.require_local and not file_path.exists() and matching_manifest_record(item, remote_records):
+                remote_only += 1
+            else:
+                errors.append(f"{label} 引用的文件不存在: {filename}")
         else:
             if file_path.suffix.lower() != ".pdf":
                 errors.append(f"{label} 的文件不是 .pdf: {filename}")
@@ -189,7 +210,8 @@ def main() -> int:
 
     print("乐谱库完整性检查")
     print(f"- 目录记录：{len(data)}")
-    print(f"- 实际文件：{len(actual_files)}")
+    print(f"- 本地文件：{len(actual_files)}")
+    print(f"- 仅在 R2 清单登记：{remote_only}")
     print(f"- 歌词文件：{len(lyric_files)}")
     print(f"- 错误：{len(errors)}")
     print(f"- 警告：{len(warnings)}")

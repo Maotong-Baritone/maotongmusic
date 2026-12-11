@@ -55,3 +55,18 @@ CREATE TABLE IF NOT EXISTS catalog_items (
 
 CREATE INDEX IF NOT EXISTS idx_catalog_items_status
 ON catalog_items(status);
+
+CREATE TABLE IF NOT EXISTS cloud_submission_links (
+    submission_id INTEGER PRIMARY KEY REFERENCES submissions(id) ON DELETE CASCADE,
+    cloud_id TEXT NOT NULL UNIQUE,
+    acknowledged INTEGER NOT NULL DEFAULT 0 CHECK(acknowledged IN (0,1)),
+    synced_status TEXT NOT NULL DEFAULT '',
+    synced_note TEXT NOT NULL DEFAULT '',
+    sync_error TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS submission_pre_reviews (
+    submission_id INTEGER PRIMARY KEY REFERENCES submissions(id) ON DELETE CASCADE,
+    sha256 TEXT NOT NULL,
+    result_json TEXT NOT NULL
+);

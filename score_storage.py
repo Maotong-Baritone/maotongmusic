@@ -1,9 +1,8 @@
 """Publish individual score PDFs to the configured object storage.
 
 The public catalog is allowed to reference a new PDF only after the object has
-been uploaded and verified by size and SHA-256 metadata.  Local PDFs remain the
-source of truth and the bulk migration CLI continues to use
-``storage-manifest.json`` for repair and audit runs.
+been uploaded and verified by size and SHA-256 metadata. The same manifest
+identifies verified PDFs when an archived original is absent from this machine.
 """
 
 from __future__ import annotations
@@ -15,8 +14,16 @@ import uuid
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
+from urllib.parse import urlsplit
 
-from tools.build_storage_manifest import write_manifest
+from tools.build_storage_manifest import (
+    manifest_records,
+    matching_manifest_record,
+    storage_key_for as build_storage_key,
+    valid_storage_key,
+    write_manifest,
+)
+from tools.restore_score import download_pdf
 from tools.sync_object_storage import (
     ManifestEntry,
     S3Target,
@@ -105,12 +112,40 @@ def auto_sync_enabled() -> bool:
         return False
 
 
-def storage_key_for(public_id: str, object_prefix: str = OBJECT_PREFIX) -> str:
-    canonical_id = str(uuid.UUID(str(public_id)))
-    prefix = PurePosixPath(object_prefix)
-    if prefix.is_absolute() or any(part in ("", ".", "..") for part in prefix.parts):
-        raise StoragePublishError("对象存储前缀无效")
-    return f"{prefix.as_posix()}/{canonical_id[:2]}/{canonical_id}.pdf"
+def storage_key_for(public_id: str, object_prefix: str = OBJECT_PREFIX, *, revision: str | None = None) -> str:
+    try:
+        return build_storage_key(str(public_id), object_prefix, revision=revision)
+    except ValueError as error:
+        raise StoragePublishError(str(error)) from error
+
+
+def public_pdf_url(record: dict, root: Path = Path(".")) -> str:
+    config = json.loads((root / "site-config.json").read_text(encoding="utf-8-sig"))
+    base = config["scoreStorage"]["baseUrl"].rstrip("/")
+    parsed = urlsplit(base)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username is not None or parsed.query or parsed.fragment:
+        raise StoragePublishError("公开存储地址必须使用 HTTPS")
+    key = record["storage_key"]
+    if not valid_storage_key(key, record["public_id"], OBJECT_PREFIX, record.get("sha256")):
+        raise StoragePublishError("乐谱对象键与目录不一致")
+    return f"{base}/{key}"
+
+
+def verify_remote_pdf(record: dict, target=None) -> None:
+    from botocore.exceptions import BotoCoreError, ClientError
+
+    if target is None:
+        target = S3Target(**vars(_configuration(force=True)))
+    try:
+        result = target.client.head_object(Bucket=target.bucket, Key=record["storage_key"])
+    except (BotoCoreError, ClientError) as exc:
+        raise StoragePublishError(f"无法核验 R2 对象 {record['storage_key']}") from exc
+    if result["ContentLength"] != record["file_size"] or result.get("Metadata", {}).get("sha256") != record["sha256"]:
+        raise StoragePublishError(f"R2 PDF 大小或摘要不匹配：{record['storage_key']}")
+
+
+def download_verified_pdf(record: dict, target: Path, root: Path = Path(".")) -> None:
+    download_pdf(public_pdf_url(record, root), record, target)
 
 
 def manifest_entry_for(
@@ -119,6 +154,7 @@ def manifest_entry_for(
     public_id: str,
     catalog_filename: str,
     sha256: str | None = None,
+    versioned: bool = False,
 ) -> ManifestEntry:
     source = Path(source).resolve()
     if not source.is_file():
@@ -136,7 +172,7 @@ def manifest_entry_for(
     return ManifestEntry(
         public_id=canonical_id,
         source_path=f"scores/{relative.as_posix()}",
-        storage_key=storage_key_for(canonical_id),
+        storage_key=storage_key_for(canonical_id, revision=actual_sha256 if versioned else None),
         file_size=source.stat().st_size,
         sha256=actual_sha256,
         source=source,
@@ -265,13 +301,4 @@ def update_manifest_entries(
 
 
 def manifest_public_ids(path: Path = DEFAULT_MANIFEST_PATH) -> set[str]:
-    try:
-        manifest = json.loads(Path(path).read_text(encoding="utf-8-sig"))
-    except (OSError, json.JSONDecodeError):
-        return set()
-    entries = manifest.get("entries", []) if isinstance(manifest, dict) else []
-    return {
-        str(entry.get("public_id"))
-        for entry in entries
-        if isinstance(entry, dict) and entry.get("public_id")
-    }
+    return set(manifest_records(path))

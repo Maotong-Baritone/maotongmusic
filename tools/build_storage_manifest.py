@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import tempfile
 import uuid
@@ -51,10 +52,55 @@ def file_sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def storage_key_for(public_id: str, object_prefix: str) -> str:
+def storage_key_for(public_id: str, object_prefix: str, *, revision: str | None = None) -> str:
     canonical_id = str(uuid.UUID(public_id))
     prefix = normalize_relative_path(object_prefix, label="对象前缀").as_posix()
-    return f"{prefix}/{canonical_id[:2]}/{canonical_id}.pdf"
+    if revision is not None and not re.fullmatch(r"[0-9a-f]{64}", revision):
+        raise ManifestError("PDF 版本必须使用完整的 SHA-256")
+    name = canonical_id if revision is None else f"{canonical_id}-{revision}"
+    return f"{prefix}/{canonical_id[:2]}/{name}.pdf"
+
+
+def valid_storage_key(key, public_id, object_prefix, sha256):
+    """Accept the original UUID key or a revision key tied to the PDF bytes."""
+    return (key == storage_key_for(public_id, object_prefix) or
+            sha256 is not None and key == storage_key_for(public_id, object_prefix, revision=sha256))
+
+
+def manifest_records(path: Path) -> dict:
+    try:
+        manifest = json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(manifest, dict) or not isinstance(manifest.get("entries"), list):
+        return {}
+    records = {}
+    for row in manifest["entries"]:
+        identifier = row.get("public_id") if isinstance(row, dict) else None
+        if not isinstance(identifier, str) or identifier in records:
+            return {}
+        records[identifier] = row
+    return records
+
+
+def matching_manifest_record(item: dict, records: dict, object_prefix: str = "scores") -> dict | None:
+    identifier = str(item.get("public_id", ""))
+    record = records.get(identifier)
+    if record is None:
+        return None
+    size = record.get("file_size")
+    sha256 = record.get("sha256")
+    if type(size) is not int or size < 5 or not isinstance(sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", sha256):
+        return None
+    try:
+        if not valid_storage_key(record.get("storage_key"), identifier, object_prefix, sha256):
+            return None
+    except ValueError:
+        return None
+    for field, key in (("storage_key", "storage_key"), ("storage_sha256", "sha256"), ("storage_size", "file_size")):
+        if item.get(field, record[key]) != record[key]:
+            return None
+    return record
 
 
 def build_manifest(
@@ -62,6 +108,7 @@ def build_manifest(
     scores_dir: Path,
     *,
     object_prefix: str = "scores",
+    archived_records: dict | None = None,
 ) -> dict[str, Any]:
     scores_root = scores_dir.resolve()
     entries: list[dict[str, Any]] = []
@@ -90,10 +137,24 @@ def build_manifest(
             source.relative_to(scores_root)
         except ValueError as exc:
             raise ManifestError(f"记录 #{index} 的文件路径越出 scores 目录") from exc
-        if not source.is_file():
-            raise ManifestError(f"记录 #{index} 引用的文件不存在: {filename.as_posix()}")
+        if source.is_file():
+            file_size, sha256 = source.stat().st_size, file_sha256(source)
+            storage_key = storage_key_for(canonical_id, object_prefix)
+            declared_key = item.get("storage_key")
+            if declared_key and declared_key != storage_key_for(canonical_id, "scores"):
+                if declared_key == storage_key_for(canonical_id, "scores", revision=sha256):
+                    storage_key = storage_key_for(canonical_id, object_prefix, revision=sha256)
+                else:
+                    storage_key = declared_key
+        else:
+            archived = matching_manifest_record(item, archived_records or {}, object_prefix)
+            if source.exists() or not archived:
+                raise ManifestError(f"记录 #{index} 引用的文件不存在: {filename.as_posix()}")
+            file_size, sha256 = archived["file_size"], archived["sha256"]
+            storage_key = archived["storage_key"]
 
-        storage_key = storage_key_for(canonical_id, object_prefix)
+        if not valid_storage_key(storage_key, canonical_id, object_prefix, sha256):
+            raise ManifestError(f"记录 #{index} 的对象键与文件摘要不一致，请重新同步该乐谱")
         if storage_key in seen_storage_keys:
             raise ManifestError(f"对象键重复: {storage_key}")
         seen_storage_keys.add(storage_key)
@@ -103,8 +164,8 @@ def build_manifest(
                 "public_id": canonical_id,
                 "source_path": f"scores/{filename.as_posix()}",
                 "storage_key": storage_key,
-                "file_size": source.stat().st_size,
-                "sha256": file_sha256(source),
+                "file_size": file_size,
+                "sha256": sha256,
             }
         )
 
@@ -164,6 +225,7 @@ def main() -> int:
             load_catalog(args.data),
             args.scores_dir,
             object_prefix=args.object_prefix,
+            archived_records=manifest_records(args.output),
         )
     except (ManifestError, OSError) as exc:
         print(f"错误：{exc}", file=sys.stderr)

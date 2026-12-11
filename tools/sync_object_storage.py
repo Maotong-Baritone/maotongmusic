@@ -22,6 +22,11 @@ from typing import Any, Callable, Protocol
 
 from dotenv import load_dotenv
 
+if __package__:
+    from .build_storage_manifest import valid_storage_key
+else:
+    from build_storage_manifest import valid_storage_key
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "storage-manifest.json"
@@ -151,11 +156,6 @@ def load_manifest(path: Path, source_root: Path) -> list[ManifestEntry]:
         storage_key = safe_relative_path(
             raw_entry.get("storage_key"), label=f"记录 #{index} 的 storage_key"
         ).as_posix()
-        expected_key = f"{prefix}/{public_id[:2]}/{public_id}.pdf"
-        if storage_key != expected_key:
-            raise SyncError(
-                f"记录 #{index} 的对象键与 public_id_sharded 规则不一致: {storage_key}"
-            )
         if storage_key in seen_storage_keys:
             raise SyncError(f"迁移清单中的对象键重复: {storage_key}")
         seen_storage_keys.add(storage_key)
@@ -173,6 +173,8 @@ def load_manifest(path: Path, source_root: Path) -> list[ManifestEntry]:
         sha256 = str(raw_entry.get("sha256", "")).lower()
         if not SHA256_PATTERN.fullmatch(sha256):
             raise SyncError(f"记录 #{index} 的 SHA-256 无效")
+        if not valid_storage_key(storage_key, public_id, prefix, sha256):
+            raise SyncError(f"记录 #{index} 的对象键与 public_id_sharded 规则不一致: {storage_key}")
 
         entries.append(
             ManifestEntry(

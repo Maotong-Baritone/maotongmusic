@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import os
 import sqlite3
 from contextlib import contextmanager
@@ -86,7 +87,7 @@ def sync_catalog(items: Iterable[Mapping[str, object]], db_path: Path | str = DB
         connection.execute("PRAGMA optimize")
 
 
-def create_submission(values: Mapping[str, object], db_path: Path | str = DB_PATH) -> int:
+def create_submission(values: Mapping[str, object], db_path: Path | str = DB_PATH, *, cloud_id: str | None = None) -> int:
     columns = (
         "public_id", "status", "submitter_name", "submitter_email", "title",
         "composer", "work", "language", "category", "sub_category",
@@ -101,7 +102,51 @@ def create_submission(values: Mapping[str, object], db_path: Path | str = DB_PAT
             f"INSERT INTO submissions ({', '.join(columns)}) VALUES ({placeholders})",
             tuple(values[column] for column in columns),
         )
-        return int(cursor.lastrowid)
+        submission_id = int(cursor.lastrowid)
+        if cloud_id:
+            connection.execute('INSERT INTO cloud_submission_links(submission_id,cloud_id) VALUES(?,?)', (submission_id, cloud_id))
+        return submission_id
+
+
+def get_submission_by_public_id(public_id: str, db_path: Path | str = DB_PATH) -> dict | None:
+    with database(db_path) as connection:
+        row = connection.execute('SELECT * FROM submissions WHERE public_id=?', (public_id,)).fetchone()
+    return dict(row) if row else None
+
+
+def get_cloud_link(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
+    with database(db_path) as connection:
+        row = connection.execute('SELECT * FROM cloud_submission_links WHERE submission_id=?', (submission_id,)).fetchone()
+    return dict(row) if row else None
+
+
+def cloud_sync_queue(db_path: Path | str = DB_PATH) -> list[dict]:
+    with database(db_path) as connection:
+        rows = connection.execute('''SELECT l.*,s.status,s.review_note FROM cloud_submission_links l
+            JOIN submissions s ON s.id=l.submission_id
+            WHERE l.acknowledged=0 OR l.synced_status<>s.status OR l.synced_note<>s.review_note
+            ORDER BY l.submission_id''').fetchall()
+    return [dict(row) for row in rows]
+
+
+def update_cloud_link(submission_id: int, *, acknowledged: bool | None = None,
+                      status: str | None = None, note: str = '', error: str = '',
+                      db_path: Path | str = DB_PATH) -> None:
+    with database(db_path) as connection:
+        connection.execute('UPDATE cloud_submission_links SET sync_error=? WHERE submission_id=?', (error, submission_id))
+        if acknowledged is not None:
+            connection.execute('UPDATE cloud_submission_links SET acknowledged=? WHERE submission_id=?', (int(acknowledged), submission_id))
+        if status is not None:
+            connection.execute('UPDATE cloud_submission_links SET synced_status=?,synced_note=? WHERE submission_id=?', (status, note, submission_id))
+
+
+def update_pending_submission(submission_id: int, values: Mapping[str, object], db_path: Path | str = DB_PATH) -> None:
+    columns = ('title','composer','work','language','category','sub_category','voice_count','voice_types','tonality','description')
+    with database(db_path) as connection:
+        cursor = connection.execute('UPDATE submissions SET ' + ','.join(f'{key}=?' for key in columns)
+                                    + " WHERE id=? AND status='pending'", tuple(values[key] for key in columns) + (submission_id,))
+        if cursor.rowcount != 1:
+            raise ValueError('只有待审核的投稿可以修改资料')
 
 
 def get_submission(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
@@ -111,6 +156,37 @@ def get_submission(submission_id: int, db_path: Path | str = DB_PATH) -> dict | 
             (submission_id,),
         ).fetchone()
     return dict(row) if row else None
+
+
+def pending_pre_review_ids(limit: int = 20, db_path: Path | str = DB_PATH) -> list[int]:
+    with database(db_path) as connection:
+        rows = connection.execute('''
+            SELECT s.id FROM submissions s
+            LEFT JOIN submission_pre_reviews r ON r.submission_id = s.id AND r.sha256 = s.sha256
+            WHERE s.status = 'pending' AND r.submission_id IS NULL
+            ORDER BY s.id DESC LIMIT ?
+        ''', (limit,)).fetchall()
+    return [row['id'] for row in rows]
+
+
+def get_submission_pre_review(submission_id: int, db_path: Path | str = DB_PATH) -> dict | None:
+    with database(db_path) as connection:
+        row = connection.execute('''
+            SELECT r.result_json FROM submission_pre_reviews r
+            JOIN submissions s ON s.id = r.submission_id AND s.sha256 = r.sha256
+            WHERE s.id = ? AND s.status = 'pending'
+        ''', (submission_id,)).fetchone()
+    return json.loads(row['result_json']) if row else None
+
+
+def save_submission_pre_review(submission_id: int, sha256: str, result: dict,
+                               db_path: Path | str = DB_PATH) -> None:
+    with database(db_path) as connection:
+        connection.execute('''
+            INSERT INTO submission_pre_reviews (submission_id, sha256, result_json)
+            SELECT id, sha256, ? FROM submissions WHERE id = ? AND sha256 = ? AND status = 'pending'
+            ON CONFLICT(submission_id) DO UPDATE SET sha256 = excluded.sha256, result_json = excluded.result_json
+        ''', (json.dumps(result, ensure_ascii=False), submission_id, sha256))
 
 
 def find_active_duplicate(sha256: str, db_path: Path | str = DB_PATH) -> dict | None:

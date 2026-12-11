@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>版本留言试点 · 后台管理</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<main class="container py-4" style="max-width: 880px">
+    <a href="{{ url_for('dashboard') }}">返回后台</a>
+    <h1 class="h3 mt-3">版本留言试点</h1>
+    <p>留言通过后才在{{ '正式网站' if source == 'cloud' else '本机试点' }}公开。隐藏可送回待审，永久删除会清除昵称和正文。</p>
+    {% if cloud_configured or source == 'cloud' %}
+    <nav aria-label="留言来源" class="d-flex gap-3 mb-3">
+        <a href="{{ url_for('.moderate', source='cloud') }}"{% if source == 'cloud' %} aria-current="page"{% endif %}>网站留言</a>
+        <a href="{{ url_for('.moderate', source='local') }}"{% if source == 'local' %} aria-current="page"{% endif %}>本机试点留言</a>
+    </nav>
+    {% endif %}
+    {% macro score_url(score_id) -%}
+        {{ 'https://maotong.me/maotongmusic/?score=' + score_id if source == 'cloud' else url_for('.preview', score=score_id) }}
+    {%- endmacro %}
+    <details class="mb-4">
+        <summary>打开试点乐谱（{{ pilot|length }} 份）</summary>
+        <ul class="mt-2 mb-0">
+            {% for score_id, score in pilot.items() %}
+            <li><a href="{{ score_url(score_id) }}" target="_blank" rel="noopener">{{ score.title }}{% if score.tonality %} · {{ score.tonality }}{% endif %}</a></li>
+            {% endfor %}
+        </ul>
+    </details>
+    {% for category, message in get_flashed_messages(with_categories=true) %}
+    <p class="alert alert-{{ 'success' if category == 'success' else 'warning' }}" role="status">{{ message }}</p>
+    {% endfor %}
+    <nav aria-label="留言状态" class="nav nav-pills gap-1 mb-3">
+        {% for key, label in states.items() %}
+        <a class="nav-link{{ ' active' if key == status else '' }}" href="{{ url_for('.moderate', status=key, source=source) }}"{% if key == status %} aria-current="page"{% endif %}>{{ label }}</a>
+        {% endfor %}
+    </nav>
+    {% if service_error %}<p class="alert alert-warning" role="alert">{{ service_error }}</p>{% endif %}
+    {% for item in comments %}
+    <article class="card mb-3">
+        <div class="card-body">
+            {% set score = pilot.get(item.score_id) %}
+            <h2 class="h6">
+                {% if score %}<a href="{{ score_url(item.score_id) }}" target="_blank" rel="noopener">{{ score.title }}{% if score.tonality %} · {{ score.tonality }}{% endif %}</a>
+                {% else %}已退出试点的乐谱{% endif %}
+            </h2>
+            <p class="small text-secondary mb-2">{{ item.created_at[:10] }} · {{ item.id }}</p>
+            {% if status == 'deleted' %}
+            <p class="mb-0 text-secondary">昵称和正文已清除。</p>
+            {% else %}
+            <p class="small text-secondary mb-1 text-break">{{ item.nickname }} · {{ kinds[item.kind] }}</p>
+            <p class="text-break" style="white-space: pre-wrap">{{ item.body }}</p>
+            <form class="d-flex flex-wrap gap-2" method="post" action="{{ url_for('.change_status', comment_id=item.id, source=source) }}">
+                <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="status" value="{{ status }}">
+                {% if status == 'pending' %}
+                {% if score %}<button class="btn btn-sm btn-success" name="action" value="approved">通过并公开</button>{% endif %}
+                <button class="btn btn-sm btn-outline-secondary" name="action" value="rejected">驳回</button>
+                {% elif status == 'approved' %}
+                <button class="btn btn-sm btn-outline-secondary" name="action" value="hidden">隐藏</button>
+                {% else %}
+                <button class="btn btn-sm btn-outline-secondary" name="action" value="pending">送回待审</button>
+                {% endif %}
+            </form>
+            <details class="mt-2">
+                <summary class="small text-danger">永久删除…</summary>
+                <form method="post" action="{{ url_for('.change_status', comment_id=item.id, source=source) }}" class="mt-2">
+                    <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="status" value="{{ status }}">
+                    <p class="small mb-2">永久清除这条留言的昵称和正文，此操作无法撤销。</p>
+                    <button class="btn btn-sm btn-danger" name="action" value="deleted">确认永久删除</button>
+                </form>
+            </details>
+            {% endif %}
+        </div>
+    </article>
+    {% else %}
+    {% if not service_error %}<p class="border rounded bg-white p-3">暂无{{ states[status] }}的留言。</p>{% endif %}
+    {% endfor %}
+    <nav aria-label="留言分页" class="d-flex gap-3">
+        {% if page > 1 %}<a href="{{ url_for('.moderate', status=status, page=page-1, source=source) }}">上一页</a>{% endif %}
+        {% if more %}<a href="{{ url_for('.moderate', status=status, page=page+1, source=source) }}">下一页</a>{% endif %}
+    </nav>
+</main>
+</body>
+</html>

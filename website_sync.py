@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import concurrent.futures
 import hashlib
 import json
@@ -20,6 +21,16 @@ from tools.sync_object_storage import S3Target
 PREFIX = 'website'
 POINTER_KEY = f'{PREFIX}/current.json'
 SOURCE_NAMES = ('data.json', 'logs.json', 'literature.json')
+COMMENT_PILOT_IDS = (
+    'fd3da659-7819-5c63-9a27-be738c21a9c0',  # Schubert, D. 118
+    'fd7e5324-69f3-446c-b1cd-6711e1fbe9b1',  # Brahms, Op. 49 No. 4, E-flat
+    '9b3c5723-5994-4074-bb52-4137715d36f1',  # Brahms, Op. 49 No. 4, F
+)
+
+
+def comment_score_ids(scores):
+    active = {row.get('public_id') for row in scores}
+    return [score_id for score_id in COMMENT_PILOT_IDS if score_id in active]
 
 
 class WebsiteSyncError(RuntimeError):
@@ -72,6 +83,18 @@ def load_bundle(root):
         raise WebsiteSyncError('乐谱目录或更新记录格式错误。')
     if not isinstance(bundle['literature'], dict) or not isinstance(bundle['literature'].get('documents'), list):
         raise WebsiteSyncError('文献目录格式错误。')
+    from tools.validate_literature import validate
+    if validate(bundle['literature'], root):
+        raise WebsiteSyncError('文献目录核验失败，请检查书目、封面和文件资料。')
+    # Include cover bytes in the immutable release, so new books and cover edits
+    # work with the existing frontend without a separate static-site deployment.
+    for document in bundle['literature']['documents']:
+        relative = document['cover']
+        path = root / relative
+        if path.is_symlink() or not path.resolve().is_relative_to(root / 'img' / 'literature'):
+            raise WebsiteSyncError('文献封面路径不安全。')
+        files[relative] = path.read_bytes()
+        document['cover'] = 'data:image/jpeg;base64,' + base64.b64encode(files[relative]).decode('ascii')
     return bundle, files
 
 
@@ -80,8 +103,9 @@ def local_status(root):
     try:
         bundle, _ = load_bundle(root)
         revision = digest(encoded(bundle))
-        return dict(label='已同步' if receipt.get('revision') == revision else '有未同步改动',
-                    synced=receipt.get('revision') == revision, score_count=len(bundle['scores']),
+        synced = (receipt.get('revision') == revision and
+                  receipt.get('comment_score_ids') == comment_score_ids(bundle['scores']))
+        return dict(label='已同步' if synced else '有未同步改动', synced=synced, score_count=len(bundle['scores']),
                     document_count=len(bundle['literature']['documents']),
                     published_at=receipt.get('published_at'), revision=revision)
     except (OSError, ValueError, WebsiteSyncError):
@@ -165,13 +189,13 @@ def get_pointer(target):
 
 
 def verify_references(root, bundle, target, previous, progress):
-    """Check new/changed local bytes and previously unverified remote PDFs."""
+    """Check local bytes when present and verify new or newly archived references."""
     root = Path(root).resolve()
-    manifest = json.loads((root / 'storage-manifest.json').read_text(encoding='utf-8'))
-    entries = {row['public_id']: row for row in manifest['entries']}
+    entries = score_storage.manifest_records(root / 'storage-manifest.json')
     fingerprints = previous.get('local_pdfs', {})
     verified = previous.get('remote_pdfs', {})
     next_fingerprints, references = {}, {}
+    newly_archived = set()
     seen = set()
     progress(f'Checking local catalog and {len(bundle["scores"])} PDF fingerprints...')
     from validate_library import ALLOWED_CATEGORIES, CANONICAL_LANGUAGES, LANGUAGE_OPTIONAL_CATEGORIES
@@ -188,41 +212,43 @@ def verify_references(root, bundle, target, previous, progress):
                              'vocalise' in row['title'].casefold())
         if language not in CANONICAL_LANGUAGES and not (not language and optional_language):
             raise WebsiteSyncError('目录存在无效的语言标记。')
-        entry = entries.get(identifier)
-        expected_key = score_storage.storage_key_for(identifier)
-        if not entry or entry['storage_key'] != expected_key:
+        entry = score_storage.matching_manifest_record(row, entries)
+        if not entry:
             raise WebsiteSyncError('有乐谱尚未核验到 R2，请先点击管理页对应的云朵按钮。')
-        if any(row.get(key, entry[field]) != entry[field] for key, field in
-               [('storage_key', 'storage_key'), ('storage_sha256', 'sha256'), ('storage_size', 'file_size')]):
-            raise WebsiteSyncError('乐谱目录与 R2 核验清单不一致。')
-        path = (root / 'scores' / row['filename']).resolve()
-        if not path.is_relative_to(root / 'scores') or not path.is_file():
-            raise WebsiteSyncError('有本地乐谱文件缺失，请在资料健康页核对。')
-        stat = path.stat()
-        fingerprint = dict(size=stat.st_size, mtime_ns=stat.st_mtime_ns, sha256=entry['sha256'])
-        if stat.st_size != entry['file_size']:
-            raise WebsiteSyncError('本地 PDF 大小已变化，必须先重新核验并同步文件。')
-        if fingerprints.get(identifier) != fingerprint:
-            if score_storage.file_sha256(path) != entry['sha256']:
+        filename = Path(row['filename'].replace('\\', '/'))
+        path = (root / 'scores' / filename).resolve()
+        if (filename.is_absolute() or '..' in filename.parts or filename.suffix.lower() != '.pdf'
+                or not path.is_relative_to(root / 'scores')):
+            raise WebsiteSyncError('本地乐谱路径不安全，请在资料健康页核对。')
+        key = entry['storage_key']
+        if path.is_file():
+            stat = path.stat()
+            fingerprint = dict(size=stat.st_size, mtime_ns=stat.st_mtime_ns, sha256=entry['sha256'])
+            if stat.st_size != entry['file_size']:
+                raise WebsiteSyncError('本地 PDF 大小已变化，必须先重新核验并同步文件。')
+            if fingerprints.get(identifier) != fingerprint and score_storage.file_sha256(path) != entry['sha256']:
                 raise WebsiteSyncError('本地 PDF 内容已变化，必须先重新核验并同步文件。')
-        next_fingerprints[identifier] = fingerprint
-        references[expected_key] = dict(size=entry['file_size'], sha256=entry['sha256'])
+            next_fingerprints[identifier] = fingerprint
+        elif path.exists():
+            raise WebsiteSyncError('乐谱路径指向的本地对象不是文件。')
+        elif identifier in fingerprints:
+            newly_archived.add(key)
+        references[key] = dict(size=entry['file_size'], sha256=entry['sha256'])
         if len(seen) % 1000 == 0:
             progress(f'Checked {len(seen)} local PDF fingerprints.')
         if row.get('has_lyrics') and str(row['id']) not in bundle['lyrics']:
             raise WebsiteSyncError('有乐谱的歌词译文文件缺失。')
-    from tools.validate_literature import validate
-    if validate(bundle['literature'], root):
-        raise WebsiteSyncError('文献目录核验失败，请检查书目、封面和文件资料。')
+    # load_bundle validates the local bibliography before embedding its covers.
     for book in bundle['literature']['documents']:
         references[book['storage_key']] = dict(size=book['file_size'], sha256=book['sha256'])
-    pending = [(key, value) for key, value in references.items() if verified.get(key) != value]
+    pending = [(key, value) for key, value in references.items() if key in newly_archived or verified.get(key) != value]
     progress(f'Checking {len(pending)} new/unverified public PDF references; {len(references)} active references total.')
     def check(pair):
         key, expected = pair
-        result = target.client.head_object(Bucket=target.bucket, Key=key)
-        if result['ContentLength'] != expected['size'] or result.get('Metadata', {}).get('sha256') != expected['sha256']:
-            raise WebsiteSyncError('R2 中有 PDF 未通过大小或摘要校验，线上目录未更新。')
+        try:
+            score_storage.verify_remote_pdf(dict(storage_key=key, file_size=expected['size'], sha256=expected['sha256']), target)
+        except score_storage.StoragePublishError as error:
+            raise WebsiteSyncError('R2 中有 PDF 未通过大小或摘要校验，线上目录未更新。') from error
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         list(pool.map(check, pending))
     return next_fingerprints, references
@@ -241,12 +267,14 @@ def publish(root=Path('.'), *, target=None, verifier=verify_public, progress=lam
             raise WebsiteSyncError('云端已有其他发布者的新版本，请先核对本地资料，未覆盖线上版本。')
         local_pdfs, remote_pdfs = verify_references(root, bundle, target, previous, progress)
         key = f'{PREFIX}/releases/{revision}.json'
-        unchanged = bool(current and current['revision'] == revision)
+        same_snapshot = bool(current and current['revision'] == revision)
+        comment_ids = comment_score_ids(bundle['scores'])
+        unchanged = same_snapshot and current.get('comment_score_ids') == comment_ids
         backup = state_dir(root) / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ-') + revision[:12])
         backup.mkdir(parents=True)
         (backup / 'snapshot.json').write_bytes(content)
         atomic_json(backup / 'previous_pointer.json', current)
-        if not unchanged:
+        if not same_snapshot:
             target.client.put_object(Bucket=target.bucket, Key=key, Body=content, ContentType='application/json; charset=utf-8',
                                      CacheControl='public, max-age=31536000, immutable', Metadata={'sha256': revision})
         verifier(base + '/' + key, content)
@@ -255,7 +283,8 @@ def publish(root=Path('.'), *, target=None, verifier=verify_public, progress=lam
             raise WebsiteSyncError('同步期间本地资料发生变化，请重新同步；线上仍使用上次版本。')
         pointer = current if unchanged else dict(schema_version=1, revision=revision, key=key,
                     published_at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
-                    score_count=len(bundle['scores']), document_count=len(bundle['literature']['documents']))
+                    score_count=len(bundle['scores']), document_count=len(bundle['literature']['documents']),
+                    comment_score_ids=comment_ids)
         pointer_content = encoded(pointer)
         if not unchanged:
             condition = {'IfMatch': etag} if etag else {'IfNoneMatch': '*'}
@@ -271,12 +300,48 @@ def publish(root=Path('.'), *, target=None, verifier=verify_public, progress=lam
         return receipt
 
 
+def publish_comment_scope(root=Path('.'), *, target=None, verifier=verify_public):
+    """Update only the pilot IDs, using the current public snapshot as the source."""
+    root = Path(root).resolve()
+    with publication_lock(root):
+        base = public_origin(root)
+        target = target or storage_target()
+        current, etag = get_pointer(target)
+        if not current or not etag or current.get('key') != f"{PREFIX}/releases/{current['revision']}.json":
+            raise WebsiteSyncError('线上目录版本无效，无法更新留言试点。')
+        snapshot = target.client.get_object(Bucket=target.bucket, Key=current['key'])['Body'].read()
+        if digest(snapshot) != current['revision']:
+            raise WebsiteSyncError('线上目录摘要核验失败，无法更新留言试点。')
+        scores = json.loads(snapshot)['scores']
+        if not isinstance(scores, list) or len(scores) != current['score_count']:
+            raise WebsiteSyncError('线上乐谱目录核验失败，无法更新留言试点。')
+        pointer = dict(current, comment_score_ids=comment_score_ids(scores))
+        content = encoded(pointer)
+        if pointer != current:
+            backup = state_dir(root) / datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ-comments')
+            atomic_json(backup / 'previous_pointer.json', current)
+            target.client.put_object(Bucket=target.bucket, Key=POINTER_KEY, Body=content,
+                ContentType='application/json; charset=utf-8', CacheControl='no-store, max-age=0, must-revalidate', IfMatch=etag)
+        verifier(base + '/' + POINTER_KEY + '?v=' + uuid.uuid4().hex, content)
+        previous = read_receipt(root)
+        if previous.get('revision') == pointer['revision']:
+            atomic_json(state_dir(root) / 'last_success.json',
+                        dict(previous, comment_score_ids=pointer['comment_score_ids']))
+        return pointer
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--execute', action='store_true')
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument('--execute', action='store_true')
+    actions.add_argument('--publish-comment-scope', action='store_true', help='Update comment eligibility using the published catalog only')
     args = parser.parse_args()
     from dotenv import load_dotenv
     load_dotenv()
+    if args.publish_comment_scope:
+        result = publish_comment_scope()
+        print(json.dumps({key: result[key] for key in ['revision', 'comment_score_ids']}, ensure_ascii=False))
+        return
     if not args.execute:
         print(json.dumps(local_status(Path.cwd()), ensure_ascii=False)); return
     result = publish(progress=lambda value: print(value, flush=True))

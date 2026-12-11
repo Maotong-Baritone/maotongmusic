@@ -6,7 +6,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.build_storage_manifest import ManifestError, build_manifest, manifest_text, write_manifest
+from tools.build_storage_manifest import ManifestError, build_manifest, manifest_text, matching_manifest_record, write_manifest
+from tools.sync_object_storage import SyncError, load_manifest
 
 
 class StorageManifestTest(unittest.TestCase):
@@ -71,6 +72,29 @@ class StorageManifestTest(unittest.TestCase):
         self.assertEqual(manifest["duplicate_content_groups"], 1)
         self.assertEqual(manifest["duplicate_file_count"], 1)
         self.assertEqual(len({entry["storage_key"] for entry in manifest["entries"]}), 2)
+
+    def test_revision_key_survives_manifest_rebuild_and_rejects_wrong_bytes(self):
+        public_id = "8b8bfd5d-91ea-47cf-bf9b-646615a6a287"
+        source = self.scores / "艺术歌曲" / "first.pdf"
+        content = b"%PDF-replacement"
+        source.write_bytes(content)
+        sha256 = hashlib.sha256(content).hexdigest()
+        key = f"scores/8b/{public_id}-{sha256}.pdf"
+        item = self.make_item(public_id, "艺术歌曲/first.pdf")
+        item.update(storage_key=key, storage_sha256=sha256, storage_size=len(content))
+        manifest = build_manifest([item], self.scores)
+        record, = manifest["entries"]
+        self.assertEqual(record["storage_key"], key)
+        self.assertEqual(matching_manifest_record(item, {public_id: record}), record)
+        manifest_path = self.root / "manifest.json"
+        write_manifest(manifest_path, manifest)
+        self.assertEqual(load_manifest(manifest_path, self.root)[0].storage_key, key)
+
+        record["storage_key"] = f"scores/8b/{public_id}-{'0' * 64}.pdf"
+        self.assertIsNone(matching_manifest_record(item, {public_id: record}))
+        write_manifest(manifest_path, manifest)
+        with self.assertRaisesRegex(SyncError, "对象键"):
+            load_manifest(manifest_path, self.root)
 
     def test_manifest_output_is_deterministic_and_atomic(self):
         public_id = "8b8bfd5d-91ea-47cf-bf9b-646615a6a287"

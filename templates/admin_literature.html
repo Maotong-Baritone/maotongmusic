@@ -1,0 +1,134 @@
+{% macro people_fields(prefix, kind, title, people, default_role='') %}
+<fieldset class="lit-person-group mt-3" data-people-group>
+  <legend class="fs-6 fw-semibold">{{ title }}</legend>
+  <div data-people-rows>
+  {% for person in people or [{'name':'', 'role':default_role}] %}
+    <div class="row g-2 align-items-end mb-2" data-person-row>
+      <label class="{{ 'col-md-7' if kind != 'related_composers' else 'col-md-10' }}">姓名
+        <input class="form-control" name="{{ prefix }}{{ kind }}_name" aria-label="{{ title }}姓名" list="literature-person-names" maxlength="200" value="{{ person.name }}" placeholder="输入姓名，或选择已有姓名">
+      </label>
+      {% if kind != 'related_composers' %}<label class="col-md-3">职责
+        <input class="form-control" name="{{ prefix }}{{ kind }}_role" aria-label="{{ title }}职责" maxlength="80" value="{{ person.role|default(default_role) }}" data-person-role data-default-role="{{ default_role }}" list="literature-person-roles">
+      </label>{% endif %}
+      <div class="col-md-2"><button class="btn btn-outline-secondary w-100" type="button" data-remove-person aria-label="移除{{ title }}">移除</button></div>
+    </div>
+  {% endfor %}
+  </div>
+  <button type="button" class="btn btn-sm btn-outline-secondary" data-add-person>＋ 添加{{ title }}</button>
+</fieldset>
+{% endmacro %}
+
+{% macro metadata_fields(source, fields, prefix, can_change_cover=true) %}
+<div class="row g-3">
+  <label class="col-md-8">书名／题名 <span class="text-danger">*</span>
+    <input class="form-control lit-required" name="{{ prefix }}title" maxlength="300" value="{{ fields.title }}" required data-document-title>
+  </label>
+  <label class="col-md-4">文献类型 <span class="text-danger">*</span>
+    <select class="form-select" name="{{ prefix }}document_type">{% for kind in literature_catalog.document_types %}<option value="{{ kind.id }}" {{ 'selected' if fields.document_type == kind.id }}>{{ kind.label }}</option>{% endfor %}</select>
+  </label>
+  <label class="col-12">原题名 <input class="form-control" name="{{ prefix }}original_title" maxlength="500" value="{{ fields.original_title }}" placeholder="译著可填写原书名；不确定可留空"></label>
+</div>
+{{ people_fields(prefix, 'authors', '作者／编者', fields.authors, '作者') }}
+<div class="form-text">作者与编者分别注明职责；未署名或尚未核实可留空，保存后显示“未署名（待核）”。</div>
+<div class="form-check mt-3"><input type="checkbox" class="form-check-input" id="{{ prefix }}is_translation" name="{{ prefix }}is_translation" {{ 'checked' if fields.is_translation }}><label class="form-check-label" for="{{ prefix }}is_translation">这是整部著作的译本</label></div>
+{{ people_fields(prefix, 'translators', '译者', fields.translators, '译者') }}
+<div class="form-text">仅翻译书中歌词或部分章节时，在职责里注明范围，不必勾选“整部著作的译本”。</div>
+<fieldset class="mt-4" data-subject-group><legend class="fs-6 fw-semibold">学科方向 <span class="text-danger">*</span> <small class="fw-normal text-muted">可多选</small></legend>
+  <div class="row g-2">{% for subject in literature_catalog.subjects %}<div class="col-md-6"><div class="form-check"><input class="form-check-input" id="{{ prefix }}subject_{{ subject.id }}" type="checkbox" name="{{ prefix }}subjects" value="{{ subject.id }}" {{ 'checked' if subject.id in fields.subjects }}><label class="form-check-label" for="{{ prefix }}subject_{{ subject.id }}">{{ subject.label }}</label></div></div>{% endfor %}</div>
+</fieldset>
+<div class="row g-3 mt-1">
+  <label class="col-md-6">细分标签 <input class="form-control" name="{{ prefix }}tags" value="{{ fields.tags }}" maxlength="2000" placeholder="例如：和声、作品分析、教学法"></label>
+  <label class="col-md-6">正文语言 <span class="text-danger">*</span><input class="form-control lit-required" name="{{ prefix }}languages" value="{{ fields.languages }}" maxlength="2000" placeholder="例如：汉语、德语；不确定可填未核" required><span class="form-text">按这份PDF的正文填写，多项用顿号分开。</span></label>
+  <label class="col-md-6">出版社／机构 <input class="form-control" name="{{ prefix }}publisher" value="{{ fields.publisher or '' }}" maxlength="500" placeholder="不确定可留空"></label>
+  <label class="col-md-2">出版年份 <input class="form-control" type="number" min="1000" max="2100" name="{{ prefix }}year" value="{{ fields.year or '' }}" placeholder="未核"></label>
+  <label class="col-md-4">ISBN <input class="form-control" name="{{ prefix }}isbn" value="{{ fields.isbn }}" maxlength="100" placeholder="没有可留空"></label>
+  <label class="col-md-6">版本说明 <input class="form-control" name="{{ prefix }}edition" value="{{ fields.edition }}" maxlength="500" placeholder="例如：第2版、中文译本、节选；不确定可留空"></label>
+  <label class="col-md-6">同一著作／版本关联
+    <select class="form-select" name="{{ prefix }}work_id">
+      <option value="new" {{ 'selected' if fields.work_id == 'new' }}>新著作（单独收录）</option>
+      {% for work in literature_works %}<option value="{{ work.id }}" {{ 'selected' if fields.work_id == work.id }}>{{ work.title }} · {{ work.count }}个版本</option>{% endfor %}
+      {% if batch is defined %}{% for other in batch.files if other.id != source.id %}<option value="draft/{{ other.id }}" {{ 'selected' if fields.work_id == 'draft/'+other.id }} data-draft-reference="{{ other.id }}">本批：{{ forms[other.id].title }}</option>{% endfor %}{% endif %}
+    </select><span class="form-text">同一本书的其他版次、译本或不同扫描本可关联；相同PDF会自动跳过。</span>
+  </label>
+  <label class="col-md-6">收录用途 <input class="form-control" name="{{ prefix }}purpose" value="{{ fields.purpose }}" maxlength="1000" placeholder="例如：专著、教材、习题册、参考书"></label>
+  <label class="col-md-6">文本状况 <input class="form-control" name="{{ prefix }}text_status" value="{{ fields.text_status }}" maxlength="300"></label>
+  {% if can_change_cover %}<label class="col-md-4">封面所在PDF页码 <input class="form-control" type="number" name="{{ prefix }}cover_page" min="1" max="{{ source.page_count }}" value="{{ fields.cover_page }}" data-cover-page><span class="form-text">首页不是封面时，可改用其他页。</span></label>{% else %}<input type="hidden" name="{{ prefix }}cover_page" value="{{ fields.cover_page }}">{% endif %}
+  <label class="col-12">内容简介 <textarea class="form-control" rows="3" name="{{ prefix }}summary" maxlength="8000">{{ fields.summary }}</textarea></label>
+  <label class="col-12">版本及文件说明 <textarea class="form-control" rows="3" name="{{ prefix }}notes" maxlength="8000" placeholder="可注明节选范围、缺页、译者待考等">{{ fields.notes }}</textarea></label>
+</div>
+<details class="mt-4 border rounded p-3"><summary class="fw-semibold">相关作曲家与文件定位（选填）</summary>
+  {{ people_fields(prefix, 'related_composers', '相关作曲家', fields.related_composers) }}
+  <p class="form-text">研究对象填在这里，不会自动成为文献作者。已有作曲家可通过姓名提示关联。</p>
+  <fieldset data-contents-group><legend class="fs-6 fw-semibold">目录／文件定位</legend><div data-contents-rows>
+  {% for item in fields.contents or [{'title':'','pdf_page':''}] %}<div class="row g-2 align-items-end mb-2" data-content-row>
+    <label class="col-md-7">标题 <input class="form-control" name="{{ prefix }}contents_title" value="{{ item.title }}" maxlength="250" aria-label="文件定位标题"></label>
+    <label class="col-md-3">PDF页码 <input class="form-control" name="{{ prefix }}contents_page" type="number" min="1" max="{{ source.page_count }}" value="{{ item.pdf_page }}" aria-label="文件定位PDF页码"></label>
+    <div class="col-md-2"><button type="button" class="btn btn-outline-secondary w-100" data-remove-content>移除</button></div>
+  </div>{% endfor %}</div><button type="button" class="btn btn-sm btn-outline-secondary" data-add-content>＋ 添加定位</button><p class="form-text">使用PDF实际页码，可能与书内印刷页码不同。自动读取的书签也请核对。</p></fieldset>
+</details>
+{% endmacro %}
+
+<style>
+.lit-admin-cover{display:block;width:100%;max-height:280px;object-fit:contain;border:1px solid #dee2e6;border-radius:.4rem;background:#f1f3f5}
+.lit-admin-thumb{width:48px;height:66px;object-fit:contain;background:#f1f3f5;border-radius:3px}
+.lit-admin-table{min-width:760px}.lit-admin-table td{vertical-align:middle}.lit-admin-table .lit-book-title{max-width:26rem;overflow-wrap:anywhere}
+.lit-admin-table td:last-child{min-width:114px}.lit-admin-table td:last-child .btn{white-space:nowrap}
+.lit-metadata-card{scroll-margin-top:1rem}.lit-person-group legend{margin-bottom:.5rem}.lit-person-group input{min-width:0}.lit-admin-actions{position:sticky;bottom:0;background:#fff;padding:1rem;border-top:1px solid #dee2e6;z-index:2}
+.lit-admin-file{overflow-wrap:anywhere}.lit-upload-note{max-width:52rem}
+@media(max-width:767px){.lit-admin-cover{max-height:180px}.lit-admin-actions{position:static}}
+</style>
+<datalist id="literature-person-names">{% for person in literature_people %}<option value="{{ person.name }}"></option>{% endfor %}</datalist>
+<datalist id="literature-person-roles"><option value="作者"><option value="编者"><option value="译者"><option value="原作者"><option value="歌词英译"><option value="手稿作者"></datalist>
+
+<div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
+  <div><h3 class="mb-1">📖 文献管理</h3>{% if literature_view != 'error' %}<div class="text-muted">{{ literature_catalog.documents|length }}份文献 · {{ literature_catalog.subjects|length }}个学科方向</div>{% endif %}</div>
+  <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary" href="{{ url_for('literature_admin.upload') }}">＋ 上传文献</a><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.manage') }}">文献列表</a><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.trash') }}">文献回收站 {{ literature_trash_count }}</a><a class="btn btn-outline-secondary" href="https://maotong.me/maotongmusic/literature.html" target="_blank" rel="noopener">公开文献页 ↗</a></div>
+</div>
+
+{% if literature_view == 'manage' %}
+{% if pending_batches %}<details class="card mb-3"><summary class="card-header">有{{ pending_batches|length }}批上传尚未完成，可继续填写</summary><div class="list-group list-group-flush">{% for batch in pending_batches %}<a class="list-group-item list-group-item-action" href="{{ url_for('literature_admin.review', batch_id=batch.id) }}">{{ batch.files[0].filename }}{% if batch.files|length > 1 %} 等{{ batch.files|length }}份{% endif %} <span class="text-primary">继续核对 →</span></a>{% endfor %}</div></details>{% endif %}
+<form class="card card-body mb-3" method="get"><div class="row g-2 align-items-end">
+  <label class="col-md-5">查找文献<input class="form-control" type="search" name="q" value="{{ q }}" placeholder="书名、作者、译者或标签"></label>
+  <label class="col-md-3">学科方向<select class="form-select" name="subject"><option value="">全部方向</option>{% for s in literature_catalog.subjects %}<option value="{{ s.id }}" {{ 'selected' if s.id == subject }}>{{ s.label }}</option>{% endfor %}</select></label>
+  <label class="col-md-2">类型<select class="form-select" name="type"><option value="">全部类型</option>{% for t in literature_catalog.document_types %}<option value="{{ t.id }}" {{ 'selected' if t.id == kind }}>{{ t.label }}</option>{% endfor %}</select></label>
+  {% if work %}<input type="hidden" name="work_id" value="{{ work }}">{% endif %}
+  <div class="col-md-2 d-flex gap-2"><button class="btn btn-primary">筛选</button><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.manage') }}">重置</a></div>
+</div></form>
+<div class="d-flex justify-content-between mb-2"><strong>{{ '同一著作的各版本' if work else '文献列表' }}</strong><span class="text-muted">{{ documents|length }}份</span></div>
+<div class="card shadow-sm table-responsive"><table class="table table-hover lit-admin-table mb-0"><thead class="table-light"><tr><th>文献</th><th>作者／译者</th><th>方向／类型</th><th>版本</th><th>操作</th></tr></thead><tbody>
+{% for d in documents %}<tr>
+  <td><div class="d-flex gap-3"><img class="lit-admin-thumb" src="{{ url_for('literature_admin.cover',document_id=d.id) }}" alt="{{ d.title }}封面" loading="lazy"><div class="lit-book-title"><a class="fw-semibold text-decoration-none" href="{{ url_for('literature_admin.edit',document_id=d.id) }}">{{ d.title }}</a><div class="small text-muted mt-1">{{ d.page_count }}页 · {{ '%.1f'|format(d.file_size/1024/1024) }} MB · {{ d.languages|join('、') }}</div></div></div></td>
+  <td><div>{{ d.authors|map(attribute='name')|join('、') }}</div>{% if d.translators %}<div class="small text-muted">译者：{{ d.translators|map(attribute='name')|join('、') }}</div>{% endif %}</td>
+  <td>{% for s in literature_catalog.subjects if s.id in d.subjects %}<span class="badge text-bg-light border mb-1">{{ s.label }}</span>{% endfor %}<div class="small text-muted">{% for t in literature_catalog.document_types if t.id == d.document_type %}{{ t.label }}{% endfor %}</div></td>
+  <td><div class="small">{{ d.edition }}</div><a class="small" href="{{ url_for('literature_admin.manage',work_id=d.work_id) }}">{{ literature_version_counts[d.work_id] }}个版本</a></td>
+  <td><div class="d-flex flex-column gap-2"><a class="btn btn-sm btn-outline-primary" href="{{ url_for('literature_admin.edit',document_id=d.id) }}">编辑</a><a class="btn btn-sm btn-outline-secondary" href="{{ url_for('literature_admin.upload',work_id=d.work_id) }}">添加新版本</a><form method="post" action="{{ url_for('literature_admin.delete',document_id=d.id) }}"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="version_token" value="{{ d.token }}"><button class="btn btn-sm btn-outline-danger w-100">移入回收站</button></form></div></td>
+</tr>{% else %}<tr><td colspan="5" class="text-center text-muted p-5">没有符合条件的文献。</td></tr>{% endfor %}
+</tbody></table></div>
+{% elif literature_view == 'upload' %}
+<div class="card shadow-sm"><div class="card-body p-4"><h4>上传文献PDF</h4><p class="text-muted lit-upload-note">先选择文件，系统会检查重复项、读取页数和生成封面。下一步逐份核对书目；以乐谱为主要内容的曲集，请使用乐谱上传。</p>
+<form method="post" enctype="multipart/form-data" id="literature-upload-form"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="work_id" value="{{ selected_work }}">
+<label class="form-label fw-semibold" for="literature-files">选择PDF（可多选）</label><input class="form-control" id="literature-files" name="files" type="file" accept=".pdf,application/pdf" multiple required data-max-files="{{ literature_max_files }}" data-max-bytes="{{ literature_max_mb*1024*1024 }}">
+<p class="form-text">每批最多{{ literature_max_files }}份，总大小不超过{{ literature_max_mb }} MB。原始PDF保持完整，不需要自行压缩到25 MB以下。</p>
+<div class="text-muted small mb-3" id="literature-upload-summary" aria-live="polite"></div><div class="alert alert-danger" id="literature-upload-error" role="alert" hidden></div>
+<button class="btn btn-primary" type="submit">下一步：核对书目信息</button><a class="btn btn-outline-secondary ms-2" href="{{ url_for('literature_admin.manage') }}">返回</a>
+</form></div></div>
+{% elif literature_view == 'review' %}
+<div class="alert alert-info">待核对{{ batch.files|length }}份PDF。请以题名页、版权页和实际内容为准；保存时才会上传到R2，之后再点击“同步网站”。</div>
+{% if batch.skipped %}<div class="card mb-3"><div class="card-header">已跳过{{ batch.skipped|length }}份</div><ul class="list-group list-group-flush">{% for row in batch.skipped %}<li class="list-group-item lit-admin-file"><strong>{{ row.filename }}</strong>：{{ row.reason }}{% if row.existing is defined %}（{{ row.existing.title }}）{% if row.existing.kind == 'literature' %} <a href="{{ url_for('literature_admin.edit',document_id=row.existing.id) }}">查看已有文献</a>{% elif row.existing.kind == 'trash' %} <a href="{{ url_for('literature_admin.trash') }}">前往回收站恢复</a>{% endif %}{% endif %}</li>{% endfor %}</ul></div>{% endif %}
+{% if batch.files %}<form method="post" data-literature-save><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
+{% for source in batch.files %}{% set fields=forms[source.id] %}{% set prefix=source.id+'_' %}
+<article class="card shadow-sm mb-4 lit-metadata-card" data-metadata-card data-document-id="{{ source.id }}"><div class="card-header bg-white d-flex align-items-center gap-2"><input type="checkbox" class="form-check-input mt-0" id="{{ prefix }}include" name="{{ prefix }}include" {{ 'checked' if fields.include }} data-include-document><label class="fw-semibold lit-admin-file" for="{{ prefix }}include">收录：{{ source.filename }}</label></div>
+<div class="card-body"><div class="row g-4"><aside class="col-md-3"><img class="lit-admin-cover" src="{{ url_for('literature_admin.staged_cover',batch_id=batch.id,document_id=source.id,page=fields.cover_page) }}" data-cover-image data-cover-url="{{ url_for('literature_admin.staged_cover',batch_id=batch.id,document_id=source.id) }}" alt="{{ source.title }}封面预览"><p class="small text-muted mt-2">{{ source.page_count }}页 · {{ '%.1f'|format(source.file_size/1024/1024) }} MB</p><a class="btn btn-sm btn-outline-secondary w-100" href="{{ url_for('literature_admin.staged_pdf',batch_id=batch.id,document_id=source.id) }}" target="_blank" rel="noopener">查看原PDF ↗</a>
+{% if source.embedded_title or source.embedded_author %}<details class="small mt-3"><summary>PDF内嵌信息（仅供核对）</summary>{% if source.embedded_title %}<p class="mt-2">题名：{{ source.embedded_title }}</p>{% endif %}{% if source.embedded_author %}<p>作者：{{ source.embedded_author }}</p>{% endif %}</details>{% endif %}</aside><div class="col-md-9">{{ metadata_fields(source,fields,prefix) }}</div></div></div></article>
+{% endfor %}<div class="lit-admin-actions d-flex flex-wrap gap-3 align-items-center"><button class="btn btn-success" type="submit">保存并上传所选文献</button><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.manage') }}">稍后继续</a><span class="text-muted small" data-save-status aria-live="polite">未保存前不会写入公开书目。</span></div></form>{% else %}<a class="btn btn-primary" href="{{ url_for('literature_admin.upload') }}">选择其他PDF</a>{% endif %}
+{% elif literature_view == 'edit' %}
+<form method="post" data-literature-save><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="version_token" value="{{ version_token }}">
+<article class="card shadow-sm lit-metadata-card" data-metadata-card data-document-id="{{ document.id }}"><div class="card-header bg-white fw-semibold">编辑文献：{{ document.title }}</div><div class="card-body"><div class="row g-4"><aside class="col-md-3"><img class="lit-admin-cover" src="{{ url_for('literature_admin.cover',document_id=document.id) }}" {% if has_local_pdf %}data-cover-image data-cover-url="{{ url_for('literature_admin.cover',document_id=document.id) }}"{% endif %} alt="{{ document.title }}封面"><p class="small text-muted mt-2">{{ document.page_count }}页 · {{ '%.1f'|format(document.file_size/1024/1024) }} MB</p><a class="btn btn-sm btn-outline-secondary w-100" href="https://maotong.me/maotongmusic/literature.html?document={{ document.id }}" target="_blank" rel="noopener">查看公开条目 ↗</a><a class="btn btn-sm btn-outline-secondary w-100 mt-2" href="{{ url_for('literature_admin.upload',work_id=document.work_id) }}">上传这本书的其他版本</a></aside><div class="col-md-9">{{ metadata_fields(document,fields,document.id+'_',has_local_pdf) }}</div></div></div></article>
+<div class="lit-admin-actions d-flex gap-3 align-items-center"><button class="btn btn-primary" type="submit">保存文献修改</button><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.manage') }}">返回列表</a><span class="text-muted small" data-save-status aria-live="polite">保存后点击“同步网站”更新线上资料。</span></div></form>
+{% elif literature_view == 'trash' %}
+<div class="alert alert-secondary">这里只移除所选版本的书目，PDF与封面保留用于恢复。完成删除或恢复后，再点击“同步网站”更新公开文献页。</div>
+<div class="card table-responsive"><table class="table table-hover mb-0"><thead class="table-light"><tr><th>文献</th><th>版本</th><th>移除时间</th><th>操作</th></tr></thead><tbody>{% for entry in entries %}<tr><td>{{ entry.document.title }}</td><td>{{ entry.document.edition }}</td><td>{{ entry.deleted_display }}</td><td><form method="post" action="{{ url_for('literature_admin.restore',document_id=entry.document.id) }}"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><button class="btn btn-sm btn-outline-success">恢复文献</button></form></td></tr>{% else %}<tr><td colspan="4" class="p-5 text-center text-muted">文献回收站为空。</td></tr>{% endfor %}</tbody></table></div>
+{% elif literature_view == 'error' %}
+<div class="alert alert-danger">{{ error_message }}</div><a class="btn btn-outline-secondary" href="{{ url_for('literature_admin.manage') }}">返回文献列表</a>
+{% endif %}
+<script>{% include 'admin_literature.js' %}</script>

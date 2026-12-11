@@ -7,7 +7,7 @@ if exist ".venv\Scripts\python.exe" (
     set "PYTHON_EXE=.venv\Scripts\python.exe"
 )
 
-"%PYTHON_EXE%" -c "import flask, dotenv, waitress" >nul 2>&1
+"%PYTHON_EXE%" -c "import flask, dotenv, waitress, pymupdf; from zoneinfo import ZoneInfo; ZoneInfo('America/Denver')" >nul 2>&1
 if errorlevel 1 (
     echo [启动失败] 缺少 Python 或项目依赖。
     echo 请先运行：.venv\Scripts\python.exe -m pip install -r requirements.txt

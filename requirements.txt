@@ -3,3 +3,6 @@ python-dotenv
 waitress
 lxml
 boto3
+PyMuPDF>=1.24,<2
+tzdata
+markdown-it-py>=4,<5

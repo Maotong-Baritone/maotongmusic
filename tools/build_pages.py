@@ -9,12 +9,18 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
+if __package__:
+    from .encyclopedia_snapshot import validate_public_directory
+else:
+    from encyclopedia_snapshot import validate_public_directory
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist"
 
 PUBLIC_FILES = (
     "index.html",
+    "score-comment.html",
     "contact.html",
     "resources.html",
     "literature.html",
@@ -22,12 +28,27 @@ PUBLIC_FILES = (
     "data.json",
     "logs.json",
     "site-config.json",
+    "encyclopedia/index.html",
+    "encyclopedia/categories.json",
+    "encyclopedia/entries.json",
+    "encyclopedia/encyclopedia.css",
+    "encyclopedia/encyclopedia.js",
+    "encyclopedia/entry-view.js",
+    "encyclopedia/mind-map.js",
+    "encyclopedia/mind-map.css",
+    "encyclopedia/icons.svg",
 )
 PUBLIC_DIRECTORIES = ("css", "js", "img", "lyrics")
 PAGES_FILE_SIZE_LIMIT = 25 * 1024 * 1024
 
 
 def build() -> None:
+    for relative_path in PUBLIC_FILES:
+        source = ROOT / relative_path
+        if not source.is_file() or source.is_symlink():
+            raise FileNotFoundError(f"Required regular public file is missing: {relative_path}")
+    validate_public_directory(ROOT / "encyclopedia")
+
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()
@@ -36,7 +57,9 @@ def build() -> None:
         source = ROOT / relative_path
         if not source.is_file():
             raise FileNotFoundError(f"Required public file is missing: {relative_path}")
-        shutil.copy2(source, OUTPUT / relative_path)
+        destination = OUTPUT / relative_path
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
 
     for relative_path in PUBLIC_DIRECTORIES:
         source = ROOT / relative_path

@@ -6,6 +6,7 @@ import unittest
 import uuid
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import patch
 from botocore.exceptions import ClientError
 
 import website_sync as sync
@@ -73,6 +74,52 @@ class WebsiteSyncTest(unittest.TestCase):
 
     def pointer(self):
         return json.loads(self.client.objects[sync.POINTER_KEY]['Body'])
+
+    def test_archived_pdf_is_rechecked_then_published_without_a_local_copy(self):
+        self.publish()
+        row = self.rows[0]
+        key = sync.score_storage.storage_key_for(row['public_id'])
+        (self.root / 'scores' / row['filename']).unlink()
+        row['title'] = '已归档乐谱的新标题'
+        self.write('data.json', self.rows)
+        previous = self.pointer()
+        metadata = self.client.objects[key]['Metadata']
+        self.client.objects[key]['Metadata'] = {}
+        with self.assertRaises(sync.WebsiteSyncError):
+            self.publish()
+        self.assertEqual(self.pointer(), previous)
+        self.client.objects[key]['Metadata'] = metadata
+        self.client.head_calls.clear()
+        receipt = self.publish()
+        self.assertEqual(self.client.head_calls, [key])
+        self.assertNotIn(row['public_id'], receipt['local_pdfs'])
+        self.assertIn(key, receipt['remote_pdfs'])
+
+    def test_comment_pilot_updates_pointer_without_reuploading_catalog(self):
+        first = self.publish()
+        score_id = self.rows[0]['public_id']
+        with patch.object(sync, 'COMMENT_PILOT_IDS', (score_id,)):
+            self.assertFalse(sync.local_status(self.root)['synced'])
+            self.client.put_calls.clear()
+            added = self.publish()
+            self.assertEqual(added['revision'], first['revision'])
+            self.assertEqual(self.client.put_calls, [sync.POINTER_KEY])
+            self.assertEqual(self.pointer()['comment_score_ids'], [score_id])
+            self.write('data.json', self.rows[1:])
+            self.publish()
+            self.assertEqual(self.pointer()['comment_score_ids'], [])
+
+    def test_comment_scope_release_uses_published_scores_while_local_edits_are_pending(self):
+        original = self.publish()
+        score_id = self.rows[0]['public_id']
+        self.write('data.json', self.rows[1:])
+        self.client.put_calls.clear()
+        with patch.object(sync, 'COMMENT_PILOT_IDS', (score_id,)):
+            result = sync.publish_comment_scope(self.root, target=self.target, verifier=self.verify)
+            self.assertEqual(result['comment_score_ids'], [score_id])
+            self.assertEqual(result['revision'], original['revision'])
+            self.assertEqual(self.client.put_calls, [sync.POINTER_KEY])
+            self.assertFalse(sync.local_status(self.root)['synced'])
 
     def test_delete_switches_one_complete_version_without_removing_pdfs(self):
         first = self.publish(); first_key = self.pointer()['key']
@@ -152,6 +199,42 @@ class WebsiteSyncTest(unittest.TestCase):
     def test_second_publisher_is_rejected_while_lock_is_held(self):
         with sync.publication_lock(self.root):
             with self.assertRaisesRegex(sync.WebsiteSyncError, '正在进行'):self.publish()
+
+    def test_new_literature_cover_is_published_and_cover_edit_changes_revision(self):
+        import base64
+        from PIL import Image
+        identifier = str(uuid.uuid4())
+        cover = self.root / f'img/literature/{identifier}.jpg'
+        cover.parent.mkdir(parents=True)
+        Image.new('RGB', (2, 2), 'white').save(cover)
+        body = b'%PDF-literature'
+        key = f'literature/{identifier[:2]}/{identifier}.pdf'
+        self.client.objects[key] = dict(Body=body, Metadata={'sha256': sync.digest(body)})
+        document = dict(id=identifier, title='新文献', authors=[dict(id='author', name='Author')],
+                        translators=[], related_composers=[], edition='原版', publisher=None, year=None,
+                        document_type='book', subjects=['reference'], is_translation=False,
+                        page_count=1, file_size=len(body), sha256=sync.digest(body), storage_key=key,
+                        cover=cover.relative_to(self.root).as_posix(), languages=['德语'], tags=[], contents=[])
+        self.write('literature.json', dict(schema_version=1, subjects=[dict(id='reference')],
+                                         document_types=[dict(id='book')], documents=[document]))
+        first = self.publish()
+        bundle = json.loads(self.client.objects[self.pointer()['key']]['Body'])
+        embedded = bundle['literature']['documents'][0]['cover']
+        self.assertEqual(base64.b64decode(embedded.split(',', 1)[1]), cover.read_bytes())
+        Image.new('RGB', (2, 2), 'black').save(cover)
+        self.assertFalse(sync.local_status(self.root)['synced'])
+        second = self.publish()
+        self.assertNotEqual(first['revision'], second['revision'])
+        self.assertEqual(json.loads((self.root/'literature.json').read_text())['documents'][0]['cover'], document['cover'])
+        # An edited cover during publication must not switch the live pointer.
+        original = copy.deepcopy(self.client.objects[sync.POINTER_KEY])
+        Image.new('RGB', (2, 2), 'red').save(cover)
+        def change_cover(url, content):
+            self.verify(url, content)
+            Image.new('RGB', (2, 2), 'blue').save(cover)
+        with self.assertRaisesRegex(sync.WebsiteSyncError, '发生变化'):
+            self.publish(verifier=change_cover)
+        self.assertEqual(self.client.objects[sync.POINTER_KEY], original)
 
 
 if __name__ == '__main__':unittest.main()

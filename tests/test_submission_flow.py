@@ -34,6 +34,8 @@ class SubmissionFlowTest(unittest.TestCase):
         os.environ["SUBMISSION_MAX_MB"] = "2"
         # Unit tests must never use credentials from the developer's real .env.
         os.environ["SCORE_STORAGE_AUTO_SYNC"] = "0"
+        os.environ["SUBMISSION_CLOUD_URL"] = ""
+        os.environ["SUBMISSION_CLOUD_ADMIN_TOKEN"] = ""
 
         cls.original_cwd = Path.cwd()
         os.chdir(cls.temp_root)
@@ -100,7 +102,7 @@ class SubmissionFlowTest(unittest.TestCase):
         with self.client.session_transaction() as session:
             return session["_csrf_token"]
 
-    def post_submission(self):
+    def post_submission(self, pdf_bytes=b"%PDF-1.4\n1 0 obj\n<<>>\nendobj\n%%EOF\n"):
         return self.client.post(
             "/submit",
             data={
@@ -120,10 +122,92 @@ class SubmissionFlowTest(unittest.TestCase):
                 "lyrics_original": "Testo originale",
                 "lyrics_translation": "测试译文",
                 "copyright_confirmed": "1",
-                "file": (io.BytesIO(b"%PDF-1.4\n1 0 obj\n<<>>\nendobj\n%%EOF\n"), "score.pdf"),
+                "file": (io.BytesIO(pdf_bytes), "score.pdf"),
             },
             content_type="multipart/form-data",
         )
+
+    def test_cloud_pull_requires_login_and_csrf_and_does_not_publish(self):
+        self.assertEqual(self.client.post('/submissions/cloud-pull').status_code, 302)
+        self.login()
+        self.assertEqual(self.client.post('/submissions/cloud-pull').status_code, 400)
+        with mock.patch.object(self.admin.cloud_submissions, 'pull', return_value={
+            'imported': 1, 'existing': 0, 'duplicates': 0, 'errors': []
+        }) as pull:
+            response = self.client.post('/submissions/cloud-pull', data={'_csrf_token': self.csrf_token()})
+        self.assertEqual(response.status_code, 302)
+        pull.assert_called_once()
+        self.assertEqual(json.loads((self.temp_root/'data.json').read_text(encoding='utf-8')), [])
+
+    def test_submission_metadata_can_be_corrected_before_approval(self):
+        self.post_submission()
+        self.login()
+        submission = self.admin.list_submissions()[0]
+        url = f"/submissions/{submission['id']}/edit"
+        self.assertEqual(self.client.get(url).status_code, 200)
+        values = {key: submission[key] for key in ('title','composer','work','language','category','sub_category','voice_count','voice_types','tonality','description')}
+        values.update(title='已核对原文 / 中文标题', category='艺术歌曲', _csrf_token=self.csrf_token())
+        self.assertEqual(self.client.post(url, data=values).status_code, 302)
+        saved = self.admin.get_submission(submission['id'])
+        self.assertEqual(saved['title'], values['title'])
+        self.assertEqual(saved['language'], '意大利语')
+        self.assertEqual(saved['status'], 'pending')
+        self.assertEqual(json.loads((self.temp_root/'data.json').read_text(encoding='utf-8')), [])
+
+    def test_submission_editor_suggests_site_metadata_without_saving(self):
+        self.post_submission()
+        submission = self.admin.list_submissions()[0]
+        original = {k: submission[k] for k in ('title','composer','work','language','category','sub_category',
+                                               'voice_count','voice_types','tonality','description')}
+        original.update(composer='普契尼', title='O mio babbino caro／我亲爱的爸爸（钢琴声乐谱）',
+                        work='Gianni Schicchi／贾尼·斯基基, SC88')
+        self.admin.update_pending_submission(submission['id'], original)
+        self.login()
+        url = f"/submissions/{submission['id']}/edit"
+        html = self.client.get(url).get_data(as_text=True)
+        self.assertIn('一键填入整理建议', html)
+        self.assertIn('data-review-value="Giacomo Puccini/普契尼"', html)
+        self.assertIn('data-review-value="O mio babbino caro / 我亲爱的爸爸（钢琴声乐谱）"', html)
+        self.assertIn('data-review-value="Gianni Schicchi / 贾尼·斯基基, SC 88"', html)
+        self.assertEqual(self.admin.get_submission(submission['id'])['title'], original['title'])
+        original.update(composer='Strauss')
+        self.admin.update_pending_submission(submission['id'], original)
+        html = self.client.get(url).get_data(as_text=True)
+        self.assertIn('作曲家有多个候选', html)
+        self.assertNotIn('data-cleanup-original="Strauss"', html)
+
+    def test_cloud_pull_generates_private_pre_review_draft(self):
+        import pymupdf
+
+        with pymupdf.open() as document:
+            document.new_page().insert_text((72, 80), 'Giacomo Puccini\nGianni Schicchi\nO mio babbino caro')
+            self.post_submission(document.tobytes())
+        submission = self.admin.list_submissions()[0]
+        original = {k: submission[k] for k in ('title','composer','work','language','category','sub_category',
+                                               'voice_count','voice_types','tonality','description')}
+        original.update(title='O mio babbino caro', composer='Puccini', work='', language='')
+        self.admin.update_pending_submission(submission['id'], original)
+        catalog = [{'id': 17, 'public_id': str(uuid.uuid4()), 'title': 'O mio babbino caro',
+                    'composer': 'Giacomo Puccini', 'work': 'Gianni Schicchi', 'language': '意大利语',
+                    'category': '歌剧咏叹调'}]
+        catalog_path = self.temp_root / 'data.json'
+        catalog_path.write_text(json.dumps(catalog, ensure_ascii=False), encoding='utf-8')
+        self.login()
+        with mock.patch.object(self.admin.cloud_submissions, 'pull', return_value={
+            'imported': 1, 'existing': 0, 'duplicates': 0, 'errors': []
+        }):
+            response = self.client.post('/submissions/cloud-pull', data={'_csrf_token': self.csrf_token()})
+        self.assertEqual(response.status_code, 302)
+        self.admin.PRE_REVIEW_QUEUE.join()
+        draft = self.admin.get_submission_pre_review(submission['id'])
+        self.assertEqual(draft['summary'], 'PDF 共 1 页。')
+        self.assertIn(('work', 'Gianni Schicchi', 1),
+                      {(entry['field'], entry['value'], entry['page']) for entry in draft['suggestions']})
+        self.assertIn('data-review-field="work"', self.client.get(f"/submissions/{submission['id']}/edit").get_data(as_text=True))
+        after = self.admin.get_submission(submission['id'])
+        self.assertEqual({k: after[k] for k in original}, original)
+        self.assertEqual(after['status'], 'pending')
+        self.assertEqual(json.loads(catalog_path.read_text(encoding='utf-8')), catalog)
 
     def post_batch(self, files, *, titles=None, **overrides):
         data = {
@@ -171,6 +255,91 @@ class SubmissionFlowTest(unittest.TestCase):
             },
         )
         self.assertEqual(response.status_code, 302)
+
+    def test_score_comments_moderation_and_private_withdrawal(self):
+        from score_comments import PILOT_IDS, database
+
+        first, second = PILOT_IDS[:2]
+        data_path = self.temp_root / 'data.json'
+        data_path.write_text(json.dumps([{'id': index, 'public_id': score, 'title': '试点乐谱'}
+                                         for index, score in enumerate((first, second), 1)]), encoding='utf-8')
+        base = '/comment-preview'
+        first_url = f'{base}/api/scores/{first}/comments'
+        second_url = f'{base}/api/scores/{second}/comments'
+        queue_url = f'{base}/moderate'
+        origin = {'Origin': 'http://localhost'}
+        payload = dict(nickname='试点读者', kind='correction', body='<img onerror=alert(1)>', token='a' * 64)
+
+        self.assertEqual(self.client.get(queue_url).status_code, 302)
+        self.assertEqual(self.client.get(f'{base}/.env').status_code, 404)
+        self.assertEqual(self.client.post(first_url, json=payload).status_code, 403)
+        self.assertEqual(self.client.post(first_url, json=payload, headers={'Origin': 'https://evil.example'}).status_code, 403)
+        created = self.client.post(first_url, json=payload, headers=origin)
+        self.assertEqual(created.status_code, 201, created.get_data(as_text=True))
+        comment = created.json['id']
+        self.assertEqual(self.client.post(first_url, json=payload, headers=origin).json['id'], comment)
+        self.assertEqual(self.client.get(first_url).json['comments'], [])
+        self.assertEqual(self.client.post(f'{queue_url}/{comment}', data={'action': 'approved'}).status_code, 302)
+
+        self.login()
+        for admin_page in ('/manage', '/submissions'):
+            html = self.client.get(admin_page).get_data(as_text=True)
+            self.assertIn(f'href="{queue_url}">💬 版本留言试点', html)
+        moderator_page = self.client.get(queue_url).get_data(as_text=True)
+        self.assertIn('&lt;img onerror=alert(1)&gt;', moderator_page)
+        self.assertNotIn(payload['token'], moderator_page)
+        csrf = self.csrf_token()
+
+        def moderate(status, action):
+            response = self.client.post(f'{queue_url}/{comment}', data={
+                '_csrf_token': csrf, 'status': status, 'action': action,
+            })
+            self.assertEqual(response.status_code, 303)
+
+        self.assertEqual(self.client.post(f'{queue_url}/{comment}', data={'action': 'approved'}).status_code, 400)
+        moderate('pending', 'approved')
+        self.assertEqual(self.client.get(first_url).json['comments'][0]['body'], payload['body'])
+        self.assertEqual(self.client.get(second_url).json['comments'], [])
+        moderate('approved', 'hidden')
+        self.assertEqual(self.client.get(first_url).json['comments'], [])
+        moderate('hidden', 'pending')
+        moderate('pending', 'approved')
+
+        receipt_url = f'{base}/api/receipts/{comment}'
+        self.assertEqual(self.client.delete(receipt_url, headers={**origin, 'Authorization': 'Bearer ' + 'b' * 64}).status_code, 404)
+        author = {'Authorization': 'Bearer ' + payload['token']}
+        self.assertEqual(self.client.delete(receipt_url, headers=author).status_code, 403)
+        self.assertFalse(self.client.get(receipt_url, headers=author).json['deleted'])
+        self.assertTrue(self.client.delete(receipt_url, headers={**origin, **author}).json['deleted'])
+        self.assertTrue(self.client.delete(receipt_url, headers={**origin, **author}).json['deleted'])
+        moderate('pending', 'approved')  # Stale moderation cannot resurrect a withdrawn comment.
+        self.assertEqual(self.client.get(first_url).json['comments'], [])
+
+        admin_deleted = self.client.post(first_url, json=dict(payload, token='c' * 64), headers=origin).json['id']
+        deleted_response = self.client.post(f'{queue_url}/{admin_deleted}', data={
+            '_csrf_token': csrf, 'status': 'pending', 'action': 'deleted',
+        })
+        self.assertEqual(deleted_response.status_code, 303)
+        with database(self.admin.PENDING_UPLOAD_DIR / 'comments-preview.sqlite3') as db:
+            rows = db.execute('SELECT nickname, kind, body, status FROM comments').fetchall()
+        self.assertEqual([tuple(row) for row in rows], [(None, None, None, 'deleted')] * 2)
+
+        data_path.write_text('[]', encoding='utf-8')
+        self.assertEqual(self.client.get(first_url).status_code, 404)
+        self.assertTrue(self.client.get(receipt_url, headers=author).json['deleted'])
+
+        with mock.patch('score_comments.cloud_request', return_value={'comments': [], 'more': False}) as cloud:
+            self.assertIn('网站留言', self.client.get(f'{queue_url}?source=cloud').get_data(as_text=True))
+            cloud.assert_called_once_with('?status=pending&page=1')
+            cloud.reset_mock()
+            cloud_action = f'{queue_url}/{comment}?source=cloud'
+            self.assertEqual(self.client.post(cloud_action, data={'status': 'pending', 'action': 'approved'}).status_code, 400)
+            cloud.assert_not_called()
+            response = self.client.post(cloud_action, data={
+                '_csrf_token': csrf, 'status': 'pending', 'action': 'approved',
+            })
+            self.assertEqual(response.status_code, 303)
+            cloud.assert_called_once_with('/' + comment, payload={'status': 'pending', 'action': 'approved'})
 
     def successful_storage_publish(self, item_paths, *, force=False):
         entries = []
@@ -758,6 +927,9 @@ class SubmissionFlowTest(unittest.TestCase):
         public_data = json.loads((self.temp_root / "data.json").read_text(encoding="utf-8"))
         self.assertEqual(len(public_data), 1)
         self.assertEqual(public_data[0]["title"], "测试咏叹调")
+        self.assertEqual(public_data[0]["submitter_name"], "测试投稿人")
+        self.assertNotIn("submitter_email", public_data[0])
+        self.assertNotIn("submitter@example.com", json.dumps(public_data, ensure_ascii=False))
         self.assertTrue((self.temp_root / "scores" / public_data[0]["filename"]).is_file())
         self.assertTrue((self.temp_root / "lyrics" / f"{public_data[0]['id']}.json").is_file())
 
@@ -1132,6 +1304,43 @@ class SubmissionFlowTest(unittest.TestCase):
         )
         self.assertEqual(self.client.get("/scores/601/file").status_code, 404)
 
+    def test_archived_score_previews_and_moves_without_pdf_and_recycles_safely(self):
+        item = self.sample_item(602, has_lyrics=False)
+        body = b"%PDF-1.4\n%%EOF\n"
+        self.seed_item_files(item)
+        source = self.temp_root / "scores" / item["filename"]
+        entry = self.admin.manifest_entry_for(
+            source, public_id=item["public_id"], catalog_filename=item["filename"]
+        )
+        manifest = self.temp_root / "storage-manifest.json"
+        config = self.temp_root / "site-config.json"
+        self.addCleanup(manifest.unlink, missing_ok=True)
+        self.addCleanup(config.unlink, missing_ok=True)
+        self.admin.update_manifest_entries([entry], manifest)
+        config.write_text(json.dumps({"scoreStorage": {"baseUrl": "https://scores.test"}}), encoding="utf-8")
+        catalog = self.temp_root / "data.json"
+        catalog.write_text(json.dumps([item]), encoding="utf-8")
+        source.unlink()
+        self.login()
+        preview = self.client.get("/scores/602/file")
+        self.assertEqual(preview.headers["Location"], f"https://scores.test/{entry.storage_key}")
+        health = self.admin.catalog_health_report([item])
+        self.assertTrue(health["healthy"])
+        self.assertEqual(health["remote_only"], 1)
+        self.client.post("/batch-update", data={
+            "_csrf_token": self.csrf_token(), "item_ids": "602", "batch_action": "set_category", "target_category": "其他"
+        })
+        moved = json.loads(catalog.read_text(encoding="utf-8"))[0]
+        self.assertEqual(moved["category"], "其他")
+        self.assertFalse((self.temp_root / "scores" / moved["filename"]).exists())
+        with mock.patch.object(self.admin, "download_verified_pdf", side_effect=OSError("offline")):
+            self.client.post("/delete/602", data={"_csrf_token": self.csrf_token()})
+        self.assertEqual(json.loads(catalog.read_text(encoding="utf-8")), [moved])
+        with mock.patch.object(self.admin, "download_verified_pdf", side_effect=lambda _, path, __: path.write_bytes(body)):
+            self.client.post("/delete/602", data={"_csrf_token": self.csrf_token()})
+        self.assertEqual(json.loads(catalog.read_text(encoding="utf-8")), [])
+        self.assertEqual([pdf.read_bytes() for pdf in (self.temp_root / "backup/deleted").rglob("*.pdf")], [body])
+
     def test_duplicate_review_can_delete_to_trash_and_return_to_review(self):
         first = self.sample_item(701)
         second = self.sample_item(702)
@@ -1339,6 +1548,39 @@ class SubmissionFlowTest(unittest.TestCase):
         self.admin.add_log(change_log, 'delete', '移除重复乐谱')
         self.assertEqual(change_log[1:], history)
         self.assertEqual(len(change_log), 101)
+
+    def test_literature_routes_use_existing_login_and_csrf_protection(self):
+        for path in ('/literature', '/literature/upload', '/literature/trash'):
+            self.assertEqual(self.client.get(path).status_code, 302)
+        with self.client.session_transaction() as session:
+            session['logged_in'] = True
+            session['_csrf_token'] = 'literature-test-token'
+        self.assertEqual(self.client.post('/literature/upload').status_code, 400)
+        self.assertEqual(self.client.post('/literature/invalid/delete').status_code, 400)
+        schema = json.loads((PROJECT_ROOT/'literature.json').read_text(encoding='utf-8'))
+        schema['documents'] = []
+        (self.temp_root/'literature.json').write_text(json.dumps(schema), encoding='utf-8')
+        page = self.client.get('/literature').get_data(as_text=True)
+        self.assertIn('文献管理', page)
+        self.assertIn('同步网站', page)
+        self.assertIn('下一步：核对书目信息', self.client.get('/literature/upload').get_data(as_text=True))
+
+    def test_literature_upload_uses_its_large_file_limit(self):
+        from tests.test_literature_admin import pdf_bytes
+        self.login()
+        schema = json.loads((PROJECT_ROOT/'literature.json').read_text(encoding='utf-8'))
+        schema['documents'] = []
+        (self.temp_root/'literature.json').write_text(json.dumps(schema), encoding='utf-8')
+        content = pdf_bytes(large=True)
+        response = self.client.post('/literature/upload', data={
+            '_csrf_token':self.csrf_token(),
+            'files':(io.BytesIO(content), 'Large reference.pdf'),
+        }, content_type='multipart/form-data')
+        self.assertEqual(response.status_code, 302)
+        self.assertIn('/literature/uploads/', response.location)
+        self.assertIn('核对'.encode('utf-8'), self.client.get(response.location).data)
+        self.assertEqual(json.loads((self.temp_root/'data.json').read_text()), [])
+        response.request.input_stream.close()
 
 
 if __name__ == "__main__":

@@ -34,9 +34,15 @@ def restore(public_id, root=ROOT, open_url=urlopen):
     key = PurePosixPath(entry['storage_key'])
     if key.is_absolute() or '..' in key.parts or '\\' in str(key):
         raise ValueError('Invalid object key')
+    url = origin + '/' + '/'.join(quote(part, safe='') for part in key.parts)
+    download_pdf(url, entry, target, open_url)
+    return target
+
+
+def download_pdf(url, entry, target, open_url=urlopen):
+    """Verify a complete download before creating a destination, without overwriting."""
     target.parent.mkdir(parents=True, exist_ok=True)
-    request = Request(origin + '/' + '/'.join(quote(part, safe='') for part in key.parts),
-                      headers={'User-Agent': 'MaoTongMusic-ScoreRestore/1.0'})
+    request = Request(url, headers={'User-Agent': 'MaoTongMusic-ScoreRestore/1.0'})
     temporary = None
     try:
         with tempfile.NamedTemporaryFile(dir=target.parent, prefix='.restore-', suffix='.part', delete=False) as output:
@@ -59,7 +65,6 @@ def restore(public_id, root=ROOT, open_url=urlopen):
                 raise ValueError('Downloaded PDF fingerprint differs from the manifest')
         # Creating a link is atomic and fails if another process created target.
         os.link(temporary, target)
-        return target
     finally:
         if temporary is not None:
             temporary.unlink(missing_ok=True)
