@@ -22,7 +22,7 @@
 
 body { 
     background-color: var(--bg-color); 
-    font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif; 
+    font-family: 'Noto Sans SC', system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; 
     color: var(--text-main);
     display: flex; flex-direction: column; min-height: 100vh; 
     transition: background-color 0.3s, color 0.3s;
@@ -80,7 +80,7 @@ body {
     color: #e0e0e0 !important;
 }
 
-.font-serif { font-family: 'Playfair Display', 'Noto Serif SC', serif; }
+.font-serif { font-family: 'Playfair Display', Georgia, 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; }
 .score-title,
 #searchInput {
     font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", "Microsoft YaHei", sans-serif;
@@ -271,7 +271,7 @@ body {
 }
 .category-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
 .cat-header { 
-    padding: 1.2rem; font-family: 'Noto Serif SC', serif; font-weight: 700; 
+    padding: 1.2rem; font-family: 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; font-weight: 700; 
     font-size: 1.1rem; text-align: center; border-bottom: 1px solid rgba(0,0,0,0.03);
 }
 
@@ -412,7 +412,7 @@ button.active-filter-chip:focus-visible {
 
 .table-custom thead th {
     border-top: none; border-bottom: 2px solid #e9ecef;
-    font-family: 'Noto Serif SC', serif; color: #6c757d; font-weight: 700;
+    font-family: 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; color: #6c757d; font-weight: 700;
 }
 .hover-row { transition: background 0.2s; border-radius: 8px; }
 .hover-row:hover { background-color: #fffcf5; }
@@ -460,7 +460,7 @@ button.active-filter-chip:focus-visible {
 [data-theme="dark"] .mobile-score-card { box-shadow: none; }
 
 footer { 
-    background-color: #264653; color: #a8b2d1; padding: 4rem 0; margin-top: 5rem; font-family: 'Noto Serif SC', serif;
+    background-color: #264653; color: #a8b2d1; padding: 4rem 0; margin-top: 5rem; font-family: 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
 }
 
 /* 标签颜色配置 */
@@ -495,8 +495,8 @@ footer {
 .btn-outline-primary:hover { background-color: #2a9d8f; border-color: #2a9d8f; color: white; }
 
 .reader-text-col { padding: 2rem; font-size: 1.05rem; line-height: 1.8; }
-.reader-original { background-color: #fff; border-right: 1px solid #eee; color: #333; font-family: 'Playfair Display', serif; }
-.reader-translation { background-color: #fafafa; color: #555; font-family: 'Noto Sans SC', sans-serif; }
+.reader-original { background-color: #fff; border-right: 1px solid #eee; color: #333; font-family: 'Playfair Display', Georgia, "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; }
+.reader-translation { background-color: #fafafa; color: #555; font-family: 'Noto Sans SC', "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
 
 @media (max-width: 768px) {
     .reader-original { border-right: none; border-bottom: 1px solid #eee; height: 50% !important; }
@@ -709,7 +709,7 @@ footer {
 .resource-group-header { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; margin-bottom: 1.15rem; }
 .resource-group-icon { display: grid; place-items: center; width: 48px; height: 48px; background: rgba(42,157,143,.12); border-radius: 14px; font-size: 1.35rem; }
 .resource-group-title-row { display: flex; align-items: baseline; gap: .75rem; }
-.resource-group-title-row h2 { margin: 0; color: var(--text-main); font-family: 'Noto Serif SC',serif; font-size: 1.35rem; font-weight: 700; }
+.resource-group-title-row h2 { margin: 0; color: var(--text-main); font-family: 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; font-size: 1.35rem; font-weight: 700; }
 .resource-group-title-row span { color: var(--text-muted); font-size: .72rem; }
 .resource-group-header p { margin: .35rem 0 0; color: var(--text-muted); font-size: .84rem; line-height: 1.6; }
 .resource-group-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
@@ -738,7 +738,7 @@ footer {
 [data-theme="dark"] .access-paid { color: #f1b89b; background: #47291e; }
 [data-theme="dark"] .access-institution { color: #b4d2f1; background: #20364d; }
 .resource-card-body { flex: 1; }
-.resource-card h2 { margin: 1rem 0 .2rem; color: var(--text-main); font-family: 'Playfair Display','Noto Serif SC',serif; font-size: 1.32rem; font-weight: 700; }
+.resource-card h2 { margin: 1rem 0 .2rem; color: var(--text-main); font-family: 'Playfair Display', Georgia, 'Noto Serif SC', "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; font-size: 1.32rem; font-weight: 700; }
 .resource-full-name { min-height: 2.5em; margin-bottom: .9rem; color: var(--text-muted); font-size: .76rem; line-height: 1.4; }
 .resource-summary { color: var(--text-main); line-height: 1.75; font-size: .92rem; }
 .resource-details { color: var(--text-muted); font-size: .84rem; line-height: 1.7; }

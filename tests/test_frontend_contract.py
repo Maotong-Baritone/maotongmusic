@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import subprocess
 import unittest
@@ -32,7 +33,22 @@ class FrontendContractTest(unittest.TestCase):
     def test_touch_pdf_preview_is_vertically_scrollable(self):
         self.assertIn('id="mobilePdfPreview"', self.index_html)
         self.assertIn("shouldUseTouchPdfPreview()", self.app_js)
-        self.assertIn("pdfjs-dist@${PDFJS_VERSION}", self.app_js)
+        self.assertIn("js/vendor/pdfjs-${PDFJS_VERSION}/", self.app_js)
+        version = re.search(r"const PDFJS_VERSION = '([^']+)'", self.app_js).group(1)
+        for name in ("pdf.min.mjs", "pdf.worker.min.mjs"):
+            self.assertTrue((ROOT / "js" / "vendor" / f"pdfjs-{version}" / name).is_file(), name)
+
+    def test_public_pages_avoid_hosts_blocked_or_unstable_in_mainland_china(self):
+        # Google Fonts is blocked and jsDelivr is unreliable there; a blocking stylesheet blanks the page.
+        blocked = ("fonts.googleapis.com", "fonts.gstatic.com", "cdn.jsdelivr.net", "unpkg.com")
+        sources = ["index.html", "contact.html", "literature.html", "resources.html", "score-comment.html",
+                   "encyclopedia/index.html", "js/app.js", "css/style.css", "css/literature.css"]
+        for name in sources:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            for host in blocked:
+                self.assertNotIn(host, text, f"{name} loads {host}")
+        for name in ("css/vendor/bootstrap-5.3.0.min.css", "js/vendor/bootstrap-5.3.0.bundle.min.js"):
+            self.assertTrue((ROOT / name).is_file(), name)
         self.assertIn("touch-action: pan-y pinch-zoom", self.styles)
         self.assertIn("-webkit-overflow-scrolling: touch", self.styles)
 

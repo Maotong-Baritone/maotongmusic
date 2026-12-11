@@ -27,7 +27,7 @@
 .encyclopedia-title-en {
     margin: 0;
     color: #e1efe9;
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display', Georgia, "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
     font-size: clamp(1.2rem, 3vw, 1.8rem);
     line-height: 1.35;
 }
@@ -122,7 +122,7 @@
 .encyclopedia-card-en {
     margin: 0 0 .7rem;
     color: var(--primary-color);
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display', Georgia, "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
     font-size: 1rem;
     line-height: 1.4;
 }

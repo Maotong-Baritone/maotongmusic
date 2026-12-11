@@ -1104,9 +1104,11 @@ function shouldUseTouchPdfPreview() {
 
 async function getPdfJs() {
     if (!pdfJsPromise) {
-        pdfJsPromise = import(`https://cdn.jsdelivr.net/npm/pdfjs-dist@${PDFJS_VERSION}/build/pdf.min.mjs`)
+        // Self-hosted: jsDelivr is unreliable from mainland China.
+        const base = new URL(`js/vendor/pdfjs-${PDFJS_VERSION}/`, document.baseURI);
+        pdfJsPromise = import(new URL('pdf.min.mjs', base).href)
             .then(pdfjs => {
-                pdfjs.GlobalWorkerOptions.workerSrc = `https://cdn.jsdelivr.net/npm/pdfjs-dist@${PDFJS_VERSION}/build/pdf.worker.min.mjs`;
+                pdfjs.GlobalWorkerOptions.workerSrc = new URL('pdf.worker.min.mjs', base).href;
                 return pdfjs;
             });
     }
