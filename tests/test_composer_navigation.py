@@ -43,7 +43,7 @@ function evaluate(source){return vm.runInContext(source,context);}
 @unittest.skipUnless(shutil.which('node'), 'Node.js is needed for composer navigation checks')
 class ComposerNavigationTest(unittest.TestCase):
     def run_js(self, script):
-        result = subprocess.run(['node', '-e', PRELUDE + script], cwd=ROOT, capture_output=True, text=True)
+        result = subprocess.run(['node', '-e', PRELUDE + script], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
 
     def test_catalog_aliases_share_identity_and_display(self):
@@ -71,6 +71,13 @@ assert(!context.composerSearchText('Johann Strauss II/小约翰·施特劳斯').
 assert.deepEqual(Array.from(context.composerIdsFor('ABRSM')),[]);
 assert.deepEqual(Array.from(context.composerIdsFor('未署名（待核）')),[]);
 assert.deepEqual(Array.from(context.composerIdsFor('姜夔 / 罗忠镕（配伴奏）')),['姜夔']);
+// A bare spelling listed before the bilingual one must not hide the Chinese name.
+context.initComposerDirectory([{composer:'Vincenzo Bellini'},{composer:'Vincenzo Bellini/贝利尼'},
+ {composer:'Example Composer'},{composer:'Example Composer/示例作曲家'}]);
+assert.equal(context.exactComposer('贝利尼').id,'vincenzo-bellini');
+assert.equal(context.composerDisplayName('Vincenzo Bellini'),'Vincenzo Bellini/贝利尼');
+assert.equal(context.exactComposer('示例作曲家').id,'example-composer');
+assert.equal(context.composerDisplayName('Example Composer'),'Example Composer/示例作曲家');
 """)
 
     def test_click_clears_previous_limits_and_contains_all_versions(self):
@@ -89,7 +96,7 @@ assert(element('mainTableBody').innerHTML.includes('data-composer-id="gaetano-do
 assert(element('mobileScoreList').innerHTML.includes('data-composer-id="gaetano-donizetti"'));
 assert(element('listTitle').innerText.includes('多尼采蒂'));
 context.navigateToComposer(context.exactComposer('Richard Strauss').id);
-assert.equal(element('filteredCount').innerText,catalog.filter(r=>r.composer==='Richard Strauss/理查·施特劳斯').length+' 份乐谱资料');
+assert.equal(element('filteredCount').innerText,catalog.filter(r=>['Richard Strauss','Richard Strauss/理查·施特劳斯'].includes(r.composer)).length+' 份乐谱资料');
 context.navigateToComposer(context.exactComposer('Johann Strauss II').id);
 assert.equal(element('filteredCount').innerText,catalog.filter(r=>r.composer==='Johann Strauss II/小约翰·施特劳斯').length+' 份乐谱资料');
 context.navigateToComposer(context.exactComposer('Benny Andersson').id);
