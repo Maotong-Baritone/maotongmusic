@@ -723,6 +723,58 @@ class EncyclopediaTests(unittest.TestCase):
             for key in ("name_zh", "name_en", "status", "start_year", "end_year"):
                 self.assertNotIn(key, row)
 
+    def test_pitch_harmony_distinguishes_theory_methods_and_historical_references(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        index = {row["id"]: row for row in rows}
+        parent_id = "pitch-harmony"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        expected = [
+            ("tuning-temperament", "音高体系"),
+            ("pitch-classes-intervals", "音高材料"),
+            ("scales-modes", "音高体系"),
+            ("major-minor-tonality", "音高体系"),
+            ("symmetrical-pitch-collections", "音高材料"),
+            ("microtonal-pitch-systems", "音高体系"),
+            ("pitch-class-set-analysis", "音高分析工具"),
+            ("pitch-harmony-ref-free-atonality", "历史参照"),
+            ("chord-structure-voicing", "和声概念"),
+            ("consonance-dissonance-resolution", "和声概念"),
+            ("harmonic-function", "和声概念"),
+            ("harmonic-cadences", "和声概念"),
+            ("chromatic-harmony", "和声概念"),
+            ("tonicization-modulation", "作曲技法"),
+            ("modal-mixture-borrowing", "作曲技法"),
+            ("harmonic-sequences", "作曲技法"),
+            ("pedal-points", "作曲技法"),
+            ("twelve-tone-technique", "作曲技法"),
+            ("pitch-harmony-ref-postwar-serialism", "历史参照"),
+            ("pitch-harmony-ref-spectral-music", "历史参照"),
+        ]
+        targets = {
+            "pitch-harmony-ref-free-atonality": "free-atonality",
+            "pitch-harmony-ref-postwar-serialism": "postwar-serialism",
+            "pitch-harmony-ref-spectral-music": "spectral-music",
+        }
+        self.assertEqual(index[parent_id]["parent_id"], "techniques")
+        self.assertTrue(index[parent_id]["sources"])
+        self.assertEqual([(row["id"], row["description"].partition("。")[0]) for row in children], expected)
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, len(expected) + 1)))
+        self.assertEqual({row["id"]: row["target_id"] for row in children if "target_id" in row}, targets)
+        self.assertFalse(any(row.get("parent_id") in {node["id"] for node in children} for row in rows))
+        category_ids = validate_category_rows(rows)
+        for row in children:
+            self.assertTrue(row["sources"])
+            if row["id"] in targets:
+                target = index[targets[row["id"]]]
+                self.assertEqual(index[target["parent_id"]]["parent_id"], "history")
+            else:
+                self.assertIn(row["id"], category_ids)
+                self.assertEqual(row["status"], "planned")
+                self.assertTrue(row["name_zh"] and row["name_en"])
+
     def test_category_source_validation(self):
         source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
         category = {"id": "history", "sources": [source]}

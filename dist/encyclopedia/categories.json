@@ -2979,7 +2979,333 @@
       "description": "研究音阶、调式、调性、和弦及音高材料的组织方式，以及和声语言的发展与运用。",
       "icon": "pitch-harmony",
       "sort_order": 1,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "音高体系与和声分类",
+      "directory_note": "音高体系说明可用音高及其组织原则，和声概念说明声音的组合与进行，作曲技法说明具体的写作操作。目录也标出音高分析工具和历史参照。调性和声部分主要以西方艺术音乐为范围，同一作品可以从多个角度研究。",
+      "sources": [
+        {
+          "citation": "Open Music Theory. Version 2. Edited by Erin K. Maher. VIVA Open Publishing. 参见基础、自然音与半音和声、20世纪音乐各部分。",
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
+        }
+      ]
+    },
+    {
+      "id": "tuning-temperament",
+      "parent_id": "pitch-harmony",
+      "name_zh": "律制与调律",
+      "name_en": "Tuning Systems & Temperaments",
+      "description": "音高体系。比较纯律、中全音律与等分律分配音程的方式，并关注这些取舍如何影响实际定音和合奏。",
+      "sort_order": 1,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "J. Murray Barbour. Tuning and Temperament: A Historical Survey. Michigan State College Press, 1951.",
+          "url": "https://books.google.com/books/about/Tuning_and_Temperament.html?id=lHwMAQAAIAAJ"
+        }
+      ]
+    },
+    {
+      "id": "pitch-classes-intervals",
+      "parent_id": "pitch-harmony",
+      "name_zh": "音高、音高类与音程",
+      "name_en": "Pitch, Pitch Class & Interval",
+      "description": "音高材料。区分具体音区中的音高、以八度等价归类的音高类，以及音之间的距离。调式中的级数另按其相对位置理解。",
+      "sort_order": 2,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Joseph N. Straus. Introduction to Post-Tonal Theory. 4th ed. W. W. Norton, 2016. 参见第1章 “Basic Concepts of Pitch and Interval”。",
+          "url": "https://iucat.iu.edu/iue/15453694"
+        },
+        {
+          "citation": "“Intervals.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intervals/"
+        }
+      ]
+    },
+    {
+      "id": "scales-modes",
+      "parent_id": "pitch-harmony",
+      "name_zh": "音阶与调式",
+      "name_en": "Scales & Modes",
+      "description": "音高体系。比较音阶的排列方式、调式中心和各级特征音，从作品中辨认相同音高材料可以形成的不同调式。",
+      "sort_order": 3,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "“Diatonic Modes.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
+        }
+      ]
+    },
+    {
+      "id": "major-minor-tonality",
+      "parent_id": "pitch-harmony",
+      "name_zh": "大小调调性",
+      "name_en": "Major–Minor Tonality",
+      "description": "音高体系。以大小调作品为例，研究调中心如何通过旋律、和声与终止建立和维持，并比较大小调的相关惯例。",
+      "sort_order": 4,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Dmitri Tymoczko. Tonality: An Owner’s Manual. Oxford University Press, 2024.",
+          "url": "https://books.google.com/books?id=nPbTEQAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "symmetrical-pitch-collections",
+      "parent_id": "pitch-harmony",
+      "name_zh": "对称音阶与音高集合",
+      "name_en": "Symmetrical Scales & Pitch Collections",
+      "description": "音高材料。以全音音阶和交替半音与全音的八音集合为例，考察重复的音程模式、移调对称性及其在作品中的使用。",
+      "sort_order": 5,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Dmitri Tymoczko. “Scale Networks and Debussy.” Journal of Music Theory 48, no. 2 (2004): 219–294.",
+          "url": "https://people.ucsc.edu/~dej/migrated/Ewha%20Materials/Modes/Modes-reading/Tymoczko.Scale%20Networks%20and%20Debussy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "microtonal-pitch-systems",
+      "parent_id": "pitch-harmony",
+      "name_zh": "微分音音高体系",
+      "name_en": "Microtonal Pitch Systems",
+      "description": "音高体系。以四分音和其他微分音体系为例，研究十二平均律常用音高以外的构造方式，以及它们对音程和和声选择的影响。",
+      "sort_order": 6,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Kyle Gann. The Arithmetic of Listening: Tuning Theory and History for the Impractical Musician. University of Illinois Press, 2019.",
+          "url": "https://books.google.com/books/about/The_Arithmetic_of_Listening.html?id=BL2oDwAAQBAJ"
+        },
+        {
+          "citation": "Joe Bates. “Proportion and Symmetry as Mutual Antagonists in Tuning: Some Quarter-Tone Resources.” Tempo 78, no. 309 (2024): 67–78.",
+          "url": "https://doi.org/10.1017/S004029822400007X"
+        }
+      ]
+    },
+    {
+      "id": "pitch-class-set-analysis",
+      "parent_id": "pitch-harmony",
+      "name_zh": "音高类集合分析",
+      "name_en": "Pitch-Class Set Analysis",
+      "description": "音高分析工具。研究如何通过移调、倒影和音程内容比较音高类集合，以及这种分析能说明哪些作品关系。",
+      "sort_order": 7,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Allen Forte. The Structure of Atonal Music. Yale University Press, 1973.",
+          "url": "https://ci.nii.ac.jp/ncid/BA03764821"
+        },
+        {
+          "citation": "Joseph N. Straus. Introduction to Post-Tonal Theory. 4th ed. W. W. Norton, 2016. 参见第2章 “Pitch-Class Sets”。",
+          "url": "https://iucat.iu.edu/iue/15453694"
+        }
+      ]
+    },
+    {
+      "id": "pitch-harmony-ref-free-atonality",
+      "parent_id": "pitch-harmony",
+      "target_id": "free-atonality",
+      "description": "历史参照。比较20世纪初自由无调性作品中的音程、反复出现的音高类集合及动机关联，关注不同作品的组织方法。",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Joseph N. Straus. Introduction to Post-Tonal Theory. 4th ed. W. W. Norton, 2016. 参见第1–3章的作品分析。",
+          "url": "https://iucat.iu.edu/iue/15453694"
+        }
+      ]
+    },
+    {
+      "id": "chord-structure-voicing",
+      "parent_id": "pitch-harmony",
+      "name_zh": "和弦构成、转位与排列",
+      "name_en": "Chord Structure, Inversion & Voicing",
+      "description": "和声概念。用三和弦和七和弦区分和弦构成、由低音决定的转位，以及各声部对和弦音的分配。",
+      "sort_order": 9,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "“Triads.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/triads/"
+        },
+        {
+          "citation": "“Seventh Chords.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/"
+        }
+      ]
+    },
+    {
+      "id": "consonance-dissonance-resolution",
+      "parent_id": "pitch-harmony",
+      "name_zh": "协和、不协和与解决",
+      "name_en": "Consonance, Dissonance & Resolution",
+      "description": "和声概念。比较各时期对协和与不协和的判断，区分音响感受与具体写作语境中的准备、持续和解决。",
+      "sort_order": 10,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "James Tenney. A History of ‘Consonance’ and ‘Dissonance’. Excelsior Music Publishing, 1988.",
+          "url": "https://ci.nii.ac.jp/ncid/BA07449600"
+        },
+        {
+          "citation": "“Embellishing Tones.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+        }
+      ]
+    },
+    {
+      "id": "harmonic-function",
+      "parent_id": "pitch-harmony",
+      "name_zh": "和声功能",
+      "name_en": "Harmonic Function",
+      "description": "和声概念。以大小调语境中的主功能、前属功能和属功能为例，研究和弦在进行中的作用及其与静态和弦类别的区别。",
+      "sort_order": 11,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Robert Hutchinson. “Harmonic Function.” In Music Theory for the 21st-Century Classroom. University of Puget Sound.",
+          "url": "https://musictheory.pugetsound.edu/mt21c/HarmonicFunction.html"
+        }
+      ]
+    },
+    {
+      "id": "harmonic-cadences",
+      "parent_id": "pitch-harmony",
+      "name_zh": "和声终止",
+      "name_en": "Harmonic Cadences",
+      "description": "和声概念。比较正格终止、半终止等类型的和声走向，并结合低音、旋律和乐句位置判断其收束作用。",
+      "sort_order": 12,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "“Introduction to Harmony, Cadences, and Phrase Endings.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/"
+        }
+      ]
+    },
+    {
+      "id": "chromatic-harmony",
+      "parent_id": "pitch-harmony",
+      "name_zh": "半音化和声",
+      "name_en": "Chromatic Harmony",
+      "description": "和声概念。考察相对于当前调性参照的半音变化，并以19世纪曲目为例，比较半音声部进行与三和弦之间的联系。",
+      "sort_order": 13,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Richard Cohn. Audacious Euphony: Chromatic Harmony and the Triad’s Second Nature. Oxford University Press, 2012.",
+          "url": "https://books.google.com/books?id=rZxZCMRiO9EC"
+        }
+      ]
+    },
+    {
+      "id": "tonicization-modulation",
+      "parent_id": "pitch-harmony",
+      "name_zh": "主音化与转调",
+      "name_en": "Tonicization & Modulation",
+      "description": "作曲技法。比较临时强调非主和弦和建立新调中心的写作方式，结合终止及后续进行判断其作用。",
+      "sort_order": 14,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Robert Hutchinson. “Tonicization versus Modulation.” In Music Theory for the 21st-Century Classroom. University of Puget Sound.",
+          "url": "https://musictheory.pugetsound.edu/mt21c/TonicizationVersusModulation.html"
+        }
+      ]
+    },
+    {
+      "id": "modal-mixture-borrowing",
+      "parent_id": "pitch-harmony",
+      "name_zh": "调式混合与借用和弦",
+      "name_en": "Modal Mixture & Borrowed Chords",
+      "description": "作曲技法。以同主音大小调之间的和弦借用为例，考察调式色彩、声部进行及原调中心的延续。",
+      "sort_order": 15,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "“Modal Mixture.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/modal-mixture/"
+        }
+      ]
+    },
+    {
+      "id": "harmonic-sequences",
+      "parent_id": "pitch-harmony",
+      "name_zh": "和声模进",
+      "name_en": "Harmonic Sequences",
+      "description": "作曲技法。研究和声与声部进行模型在不同音高上的重复，比较自然音与半音化模进的写作方式。",
+      "sort_order": 16,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "“Diatonic Sequences in Middles.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-sequences/"
+        },
+        {
+          "citation": "“Chromatic Sequences.” In Open Music Theory, version 2, edited by Erin K. Maher. VIVA Open Publishing.",
+          "url": "https://viva.pressbooks.pub/openmusictheory/chapter/chromatic-sequences/"
+        }
+      ]
+    },
+    {
+      "id": "pedal-points",
+      "parent_id": "pitch-harmony",
+      "name_zh": "踏音",
+      "name_en": "Pedal Points",
+      "description": "作曲技法。考察持续或反复出现的固定音如何与变动的和声交叠，并观察它在不同段落中的结构作用。",
+      "sort_order": 17,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Robert Hutchinson. “Pedal Point.” In Music Theory for the 21st-Century Classroom. University of Puget Sound.",
+          "url": "https://musictheory.pugetsound.edu/mt21c/PedalPoint.html"
+        }
+      ]
+    },
+    {
+      "id": "twelve-tone-technique",
+      "parent_id": "pitch-harmony",
+      "name_zh": "十二音技法",
+      "name_en": "Twelve-Tone Technique",
+      "description": "作曲技法。研究以十二个音高类的有序音列组织材料的方法，以及移调、倒影与逆行等操作在作品中的运用。",
+      "sort_order": 18,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Jack Boss. “The Twelve-Tone Style.” In Schoenberg in Context, edited by Alexander Carpenter, 122–132. Cambridge University Press, 2025.",
+          "url": "https://doi.org/10.1017/9781009075114.013"
+        }
+      ]
+    },
+    {
+      "id": "pitch-harmony-ref-postwar-serialism",
+      "parent_id": "pitch-harmony",
+      "target_id": "postwar-serialism",
+      "description": "历史参照。承接音高序列的讨论，考察部分战后创作如何将序列原则延伸到时值、力度等其他参数。",
+      "sort_order": 19,
+      "sources": [
+        {
+          "citation": "M. J. Grant. Serial Music, Serial Aesthetics: Compositional Theory in Post-War Europe. Cambridge University Press, 2005 paperback reprint.",
+          "url": "https://books.google.com/books/about/Serial_Music_Serial_Aesthetics.html?id=d0UzeKcVxK4C"
+        }
+      ]
+    },
+    {
+      "id": "pitch-harmony-ref-spectral-music",
+      "parent_id": "pitch-harmony",
+      "target_id": "spectral-music",
+      "description": "历史参照。考察声音频谱、音色感知及其随时间的变化怎样为音高与和声配置提供线索。",
+      "sort_order": 20,
+      "sources": [
+        {
+          "citation": "Jonathan Cross. “Introduction: Spectral Thinking.” Twentieth-Century Music 15, no. 1 (2018): 3–9.",
+          "url": "https://doi.org/10.1017/S1478572218000038"
+        }
+      ]
     },
     {
       "id": "melody-syntax",
