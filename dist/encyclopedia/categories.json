@@ -1453,7 +1453,19 @@
       "description": "研究在特定音乐体裁中形成并发展的音乐语言与风格传统。",
       "icon": "genre-specific-styles",
       "sort_order": 6,
-      "status": "planned"
+      "status": "planned",
+      "directory_label": "体裁相关风格传统分类",
+      "directory_note": "本目录以音乐体裁为比较框架，选取在特定时期、地域或演出环境中形成的写作传统。体裁名称用于辨识作品类别及其惯例，风格传统关注作曲家如何运用、改变这些惯例。同一体裁可以有多种风格，同一种写作手法也可见于多个体裁。各入口注明研究范围与分类依据。",
+      "sources": [
+        {
+          "citation": "Jeffrey Kallberg. Chopin at the Boundaries: Sex, History, and Musical Genre. Harvard University Press, 1996. 参见 “The Rhetoric of Genre”。",
+          "url": "https://books.google.com/books/about/Chopin_at_the_Boundaries.html?id=xLlcc_zGJccC"
+        },
+        {
+          "citation": "Joanne Cormac. Liszt and the Symphonic Poem. Cambridge University Press, 2017.",
+          "url": "https://doi.org/10.1017/9781316850374"
+        }
+      ]
     },
     {
       "id": "aesthetic-classicism",
@@ -2348,6 +2360,308 @@
         {
           "citation": "Ed Cooper. “What Can Reading Do? On Postcritique and ‘The New Discipline’.” Tempo 79, no. 313 (2025): 21–32. 尤见讨论新简洁主义和新复杂主义命名的部分。",
           "url": "https://doi.org/10.1017/S0040298225000142"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-italian-madrigal-tradition",
+      "parent_id": "genre-specific-styles",
+      "target_id": "italian-madrigal-tradition",
+      "description": "聚焦16世纪意大利牧歌中的诗歌处理。比较作曲家如何随诗句改变声部关系、节奏和调式，并考察不同作品表达文本情感的方式。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "Susan McClary. Modal Subjectivities: Self-Fashioning in the Italian Madrigal. University of California Press, 2004.",
+          "url": "https://www.ucpress.edu/books/modal-subjectivities/pdf"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-french-chanson-tradition",
+      "parent_id": "genre-specific-styles",
+      "target_id": "french-chanson-tradition",
+      "description": "聚焦16世纪法国复调尚松，尤其是巴黎尚松中的语言重音、节奏与声部配置。以雅内坎等人的作品为例，比较文本描绘与音响模仿。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "Kate van Orden. “Chanson and Air.” In European Music, 1520–1640, edited by James Haar, 193–224. Boydell Press, 2006.",
+          "url": "https://doi.org/10.1017/9781846154645.013"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-german-lied",
+      "parent_id": "genre-specific-styles",
+      "target_id": "german-lied",
+      "description": "聚焦19世纪德语艺术歌曲。以舒伯特及其后的曲目为例，比较作曲家如何处理诗节、声乐旋律与钢琴音型，以及钢琴如何参与叙事。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "James Parsons, ed. The Cambridge Companion to the Lied. Cambridge University Press, 2004.",
+          "url": "https://doi.org/10.1017/CCOL9780521800273"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-french-melodie",
+      "parent_id": "genre-specific-styles",
+      "target_id": "french-melodie",
+      "description": "聚焦19世纪法国艺术歌曲中法语诗歌与声乐旋律的关系，考察法语韵律、诗句分节及钢琴声部如何参与塑造表达。",
+      "sort_order": 4,
+      "sources": [
+        {
+          "citation": "Vincent Vivès. “Song and the French Poetic Tradition.” In The Cambridge Companion to French Art Song, edited by Stephen Rumph, 1–19. Cambridge University Press, 2026.",
+          "url": "https://doi.org/10.1017/9781009083386.002"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-french-baroque-sacred",
+      "parent_id": "genre-specific-styles",
+      "target_id": "french-baroque-sacred",
+      "description": "在法国巴洛克宗教音乐中聚焦大经文歌，比较独唱者、小组声部、大合唱与器乐在不同作品中的配置，以及宫廷和外省教会的写作实践。",
+      "sort_order": 5,
+      "sources": [
+        {
+          "citation": "John Hajdu Heyer. The Lure and Legacy of Music at Versailles: Louis XIV and the Aix School. Cambridge University Press, 2014.",
+          "url": "https://www.cambridge.org/core/books/lure-and-legacy-of-music-at-versailles/B99BEB55CC2C65295B71C937540C955D"
+        },
+        {
+          "citation": "Centre de musique baroque de Versailles. « Le motet ». 凡尔赛巴洛克音乐中心关于经文歌编制及历史的资料。",
+          "url": "https://cmbv.fr/fr/node/5020"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-romantic-sacred-choral",
+      "parent_id": "genre-specific-styles",
+      "target_id": "romantic-sacred-choral",
+      "description": "在19世纪宗教与合唱音乐中聚焦清唱剧。以《以利亚》等作品为例，考察独唱、合唱与管弦乐如何分担叙事和戏剧表达，并联系当时的合唱演出实践。",
+      "sort_order": 6,
+      "sources": [
+        {
+          "citation": "John Butt. “Choral Culture and the Regeneration of the Organ.” In The Cambridge History of Nineteenth-Century Music, edited by Jim Samson, 522–543. Cambridge University Press, 2001.",
+          "url": "https://doi.org/10.1017/CHOL9780521590174.019"
+        },
+        {
+          "citation": "Alan Blyth. “Mendelssohn: Elijah.” In Choral Music on Record, edited by Alan Blyth, 151–163. Cambridge University Press, 1991.",
+          "url": "https://doi.org/10.1017/CBO9780511586118.011"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-venetian-opera",
+      "parent_id": "genre-specific-styles",
+      "target_id": "venetian-opera",
+      "description": "聚焦17世纪威尼斯公共歌剧中的写作传统。考察剧院及演出条件如何影响宣叙调、咏叹调与舞台场景的安排。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "Ellen Rosand. Opera in Seventeenth-Century Venice: The Creation of a Genre. University of California Press, 2007 paperback.",
+          "url": "https://www.ucpress.edu/books/opera-in-seventeenth-century-venice/paper"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-french-baroque-court-opera",
+      "parent_id": "genre-specific-styles",
+      "target_id": "french-baroque-court-opera",
+      "description": "在法国宫廷音乐与歌剧中聚焦抒情悲剧（tragédie en musique）。以吕利与基诺的合作为入口，考察法语宣叙、合唱和舞蹈如何共同组织舞台行动。",
+      "sort_order": 8,
+      "sources": [
+        {
+          "citation": "Cuthbert Girdlestone. « Tragédie et tragédie en musique (1673–1727) ». Cahiers de l’Association internationale des études françaises 17 (1965): 9–23.",
+          "url": "https://www.persee.fr/doc/caief_0571-5865_1965_num_17_1_2275"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-classical-opera-seria",
+      "parent_id": "genre-specific-styles",
+      "target_id": "classical-opera-seria",
+      "description": "聚焦18世纪意大利正歌剧中的戏剧写作。比较宣叙调推进情节与咏叹调呈现人物抉择和情感的方式，并考察惯例在具体作品中的变化。",
+      "sort_order": 9,
+      "sources": [
+        {
+          "citation": "Reinhard Strohm. Dramma per Musica: Italian Opera Seria of the Eighteenth Century. Yale University Press, 1997.",
+          "url": "https://yalebooks.yale.edu/book/9780300064544/dramma-per-musica/"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-classical-opera-buffa",
+      "parent_id": "genre-specific-styles",
+      "target_id": "classical-opera-buffa",
+      "description": "聚焦18世纪意大利喜歌剧的群体场景。比较重唱如何让不同人物同时行动和表达，以及连续的幕末曲段如何累积戏剧张力。",
+      "sort_order": 10,
+      "sources": [
+        {
+          "citation": "Caryl Clark. “Ensembles and Finales.” In The Cambridge Companion to Eighteenth-Century Opera, edited by Anthony R. DelDonna and Pierpaolo Polzonetti, 50–65. Cambridge University Press, 2009.",
+          "url": "https://doi.org/10.1017/CCOL9780521873581.004"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-classical-opera-comique",
+      "parent_id": "genre-specific-styles",
+      "target_id": "classical-opera-comique",
+      "description": "聚焦18世纪法国 opéra-comique 中对白与唱段的配置，比较对白和音乐在不同作品中的叙事分工。法国喜歌剧也有严肃题材。",
+      "sort_order": 11,
+      "sources": [
+        {
+          "citation": "David Charlton. Popular Opera in Eighteenth-Century France: Music and Entertainment before the Revolution. Cambridge University Press, 2021.",
+          "url": "https://www.cambridge.org/core/books/popular-opera-in-eighteenthcentury-france/E76F61ACE47144781F4A51DE8FE49A02"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-classical-singspiel",
+      "parent_id": "genre-specific-styles",
+      "target_id": "classical-singspiel",
+      "description": "以18世纪北德舞台为切入点，考察德语歌唱剧中口语对白与唱段的衔接，以及歌曲写作如何服务不同的戏剧情境。",
+      "sort_order": 12,
+      "sources": [
+        {
+          "citation": "Thomas Bauman. North German Opera in the Age of Goethe. Cambridge University Press, 1985.",
+          "url": "https://books.google.com/books?id=EB49AAAAIAAJ"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-italian-bel-canto-opera",
+      "parent_id": "genre-specific-styles",
+      "target_id": "italian-bel-canto-opera",
+      "description": "聚焦19世纪上半叶意大利歌剧中形成的美声写作传统，比较歌唱性旋律、装饰音和咏叹调段落组织在人物塑造中的作用。",
+      "sort_order": 13,
+      "sources": [
+        {
+          "citation": "Emanuele Senici. Music in the Present Tense: Rossini’s Italian Operas in Their Time. University of Chicago Press, 2019.",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo43988096.html"
+        },
+        {
+          "citation": "Library of Congress. “Giuseppe Verdi and Italian Opera.” A Night at the Opera 展览资料。",
+          "url": "https://www.loc.gov/exhibits/night-at-the-opera/giuseppe-verdi-and-italian-opera.html"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-french-grand-opera",
+      "parent_id": "genre-specific-styles",
+      "target_id": "french-grand-opera",
+      "description": "聚焦19世纪巴黎大歌剧的历史舞台实践，比较作曲家如何让合唱、芭蕾和大型场面参与戏剧叙事。",
+      "sort_order": 14,
+      "sources": [
+        {
+          "citation": "David Charlton, ed. The Cambridge Companion to Grand Opera. Cambridge University Press, 2003.",
+          "url": "https://doi.org/10.1017/CCOL9780521641180"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-operatic-verismo",
+      "parent_id": "genre-specific-styles",
+      "target_id": "operatic-verismo",
+      "description": "把真实主义作为歌剧内部的历史风格称谓来考察。比较题材、剧本用语、声乐旋律和表演传统，并保留对该术语适用范围的不同解释。",
+      "sort_order": 15,
+      "sources": [
+        {
+          "citation": "Andreas Giger. “Verismo: Origin, Corruption, and Redemption of an Operatic Term.” Journal of the American Musicological Society 60, no. 2 (2007): 271–315. 链接为路易斯安那州立大学作者书目。",
+          "url": "https://www.lsu.edu/hss/complit/People/faculty/giger.php"
+        },
+        {
+          "citation": "Suzanne Stewart-Steinberg. “Italian Literature of Puccini’s Day.” In Puccini in Context, edited by Alexandra Wilson, 81–88. Cambridge University Press, 2023.",
+          "url": "https://www.cambridge.org/core/books/abs/puccini-in-context/italian-literature-of-puccinis-day/5B76E034453446E7EDF422E3B2A46062"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-contemporary-opera-music-theatre",
+      "parent_id": "genre-specific-styles",
+      "target_id": "contemporary-opera-music-theatre",
+      "description": "以20世纪60年代以来部分音乐剧场实践为切入点，考察声音、动作和舞台空间如何组织戏剧，以及作曲家如何调整传统歌剧的叙事方式。",
+      "sort_order": 16,
+      "sources": [
+        {
+          "citation": "Robert Adlington. “Music Theatre since the 1960s.” In The Cambridge Companion to Twentieth-Century Opera, edited by Mervyn Cooke, 223–243. Cambridge University Press, 2005.",
+          "url": "https://doi.org/10.1017/CCOL9780521780094.015"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-romantic-ballet",
+      "parent_id": "genre-specific-styles",
+      "target_id": "romantic-ballet",
+      "description": "以19世纪巴黎浪漫芭蕾为切入点，考察《吉赛尔》等作品中音乐如何标示舞步、支持哑剧动作并联系叙事。",
+      "sort_order": 17,
+      "sources": [
+        {
+          "citation": "Marian Smith. Ballet and Opera in the Age of Giselle. Princeton University Press, 2010 paperback.",
+          "url": "https://press.princeton.edu/books/paperback/9780691146492/ballet-and-opera-in-the-age-of-giselle"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-italian-baroque-instrumental",
+      "parent_id": "genre-specific-styles",
+      "target_id": "italian-baroque-instrumental",
+      "description": "在意大利巴洛克器乐中聚焦协奏曲写作。比较独奏与合奏编制、段落交替与回归布局，并考察不同作曲家对这些惯例的运用。",
+      "sort_order": 18,
+      "sources": [
+        {
+          "citation": "Michael Talbot. “The Italian Concerto in the Late Seventeenth and Early Eighteenth Centuries.” In The Cambridge Companion to the Concerto, edited by Simon P. Keefe, 33–52. Cambridge University Press, 2005.",
+          "url": "https://doi.org/10.1017/CCOL9780521834834.005"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-romantic-piano-music",
+      "parent_id": "genre-specific-styles",
+      "target_id": "romantic-piano-music",
+      "description": "在19世纪钢琴音乐中聚焦性格小品。比较标题、简短篇幅、反复音型与钢琴织体如何塑造特定意象或情绪。",
+      "sort_order": 19,
+      "sources": [
+        {
+          "citation": "Jonathan Kregor. Program Music. Cambridge University Press, 2015. 出版社节选讨论19世纪性格小品。",
+          "url": "https://assets.cambridge.org/97811070/32521/excerpt/9781107032521_excerpt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-franck-school-french-revival",
+      "parent_id": "genre-specific-styles",
+      "target_id": "franck-school-french-revival",
+      "description": "在19世纪后半叶的法国器乐复兴中聚焦室内乐。比较弗兰克圈和同时期其他作曲家如何让主题或动机跨乐章再现，并考察这一手法在不同室内乐体裁中的用法。",
+      "sort_order": 20,
+      "sources": [
+        {
+          "citation": "Andrew Deruchie. “Saint-Saëns’s Cyclic Forms.” In Formal Functions in Perspective, edited by Julie Pedneault-Deslauriers, Nathan John Martin and Steven Vande Moortele, 123–162. University of Rochester Press, 2015.",
+          "url": "https://doi.org/10.1017/9781782045977.005"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-program-music-symphonic-poem",
+      "parent_id": "genre-specific-styles",
+      "target_id": "program-music-symphonic-poem",
+      "description": "聚焦交响诗体裁中的写作传统。以李斯特作品为切入点，考察文本、戏剧形象及主题发展如何参与管弦乐结构。标题性构想也可用于其他体裁。",
+      "sort_order": 21,
+      "sources": [
+        {
+          "citation": "Joanne Cormac. Liszt and the Symphonic Poem. Cambridge University Press, 2017.",
+          "url": "https://doi.org/10.1017/9781316850374"
+        }
+      ]
+    },
+    {
+      "id": "genre-style-ref-fin-de-siecle-symphonic",
+      "parent_id": "genre-specific-styles",
+      "target_id": "fin-de-siecle-symphonic",
+      "description": "以布鲁克纳、马勒等人的交响曲为切入点，比较世纪之交作曲家对多乐章布局、动机联系和管弦乐音响的不同处理。",
+      "sort_order": 22,
+      "sources": [
+        {
+          "citation": "David Larkin. “The Symphony, 1870–1911.” In Mahler in Context, edited by Charles Youmans, 127–135. Cambridge University Press, 2020.",
+          "url": "https://doi.org/10.1017/9781108529365.019"
         }
       ]
     },
