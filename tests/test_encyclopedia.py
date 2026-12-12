@@ -775,6 +775,151 @@ class EncyclopediaTests(unittest.TestCase):
                 self.assertEqual(row["status"], "planned")
                 self.assertTrue(row["name_zh"] and row["name_en"])
 
+    def test_melody_syntax_groups_material_phrase_structure_and_development(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        index = {row["id"]: row for row in rows}
+        parent_id = "melody-syntax"
+        children = sorted(
+            (row for row in rows if row.get("parent_id") == parent_id),
+            key=lambda row: row["sort_order"],
+        )
+        by_focus = {
+            "旋律材料": [
+                "melodic-contour", "melody-syntax-ref-pitch-classes-intervals",
+                "melodic-range-tessitura", "melodic-motive-figure", "melodic-passing-neighbor-tones",
+            ],
+            "乐句结构": [
+                "phrase-boundaries-grouping", "melody-syntax-ref-harmonic-cadences", "phrase-rhythm",
+                "sentence-theme-type", "period-theme-type", "hybrid-theme-types", "phrase-expansion-elision",
+                "melody-syntax-ref-german-lied",
+            ],
+            "旋律发展技法": [
+                "melodic-repetition-variation", "melodic-fragmentation",
+                "melody-syntax-ref-harmonic-sequences", "melodic-inversion-retrograde",
+                "melodic-augmentation-diminution", "melody-syntax-ref-brahms-classical-tradition",
+            ],
+        }
+        expected = [(node_id, focus) for focus, node_ids in by_focus.items() for node_id in node_ids]
+        targets = {
+            "melody-syntax-ref-pitch-classes-intervals": "pitch-classes-intervals",
+            "melody-syntax-ref-harmonic-cadences": "harmonic-cadences",
+            "melody-syntax-ref-german-lied": "german-lied",
+            "melody-syntax-ref-harmonic-sequences": "harmonic-sequences",
+            "melody-syntax-ref-brahms-classical-tradition": "brahms-classical-tradition",
+        }
+        self.assertEqual(index[parent_id]["parent_id"], "techniques")
+        self.assertTrue(index[parent_id]["sources"])
+        self.assertEqual([(row["id"], row["description"].partition("。")[0]) for row in children], expected)
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, len(expected) + 1)))
+        self.assertEqual({row["id"]: row["target_id"] for row in children if "target_id" in row}, targets)
+        child_ids = {row["id"] for row in children}
+        self.assertFalse(any(row.get("parent_id") in child_ids for row in rows))
+        category_ids = validate_category_rows(rows)
+        for row in children:
+            with self.subTest(category_id=row["id"]):
+                self.assertTrue(row["sources"])
+                if row["id"] in targets:
+                    self.assertNotIn(row["id"], category_ids)
+                    self.assertIn(row["target_id"], category_ids)
+                else:
+                    self.assertEqual(row["status"], "planned")
+                    self.assertTrue(row["name_zh"] and row["name_en"])
+
+    def test_expanded_branches_have_flat_sourced_directories(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        known_categories = validate_category_rows(rows)
+        index = {row["id"]: row for row in rows}
+        expected = {
+            "rhythm-time": ("techniques", 14, 3),
+            "form-motivic-development": ("techniques", 15, 5),
+            "texture-counterpoint": ("techniques", 14, 4),
+            "orchestration-timbre": ("techniques", 12, 5),
+            "vocal-writing": ("techniques", 14, 6),
+            "solo-ensemble-vocal": ("genres", 8, 4),
+            "opera-music-theatre": ("genres", 10, 8),
+            "choral-music": ("genres", 7, 3),
+            "sacred-liturgical-music": ("genres", 9, 2),
+            "orchestral-music": ("genres", 7, 4),
+            "chamber-music": ("genres", 8, 1),
+            "solo-instrumental": ("genres", 8, 2),
+            "electronic-experimental-genres": ("genres", 9, 5),
+            "philosophy-aesthetic-theory": ("aesthetics", 6, 1),
+            "emotional-expression": ("aesthetics", 6, 1),
+            "literature-arts": ("aesthetics", 6, 4),
+            "religion-spirituality": ("aesthetics", 6, 4),
+            "cultural-identity": ("aesthetics", 6, 3),
+            "form-meaning": ("aesthetics", 6, 2),
+            "dramatic-aesthetics": ("aesthetics", 6, 2),
+            "social-thought": ("aesthetics", 6, 2),
+            "guided-listening": ("studies", 5, 1),
+            "comparative-stylistic-studies": ("studies", 5, 2),
+            "comparative-composer-studies": ("studies", 5, 1),
+            "evolution-musical-language": ("studies", 5, 4),
+            "musical-influence-reception": ("studies", 5, 1),
+            "historical-performance-practice": ("studies", 6, 3),
+            "vocal-operatic-interpretation": ("studies", 5, 3),
+            "bibliographic-musicological-studies": ("studies", 5, 0),
+            "composers-by-period": ("composers", 8, 8),
+            "composers-by-region": ("composers", 14, 14),
+            "composers-by-style": ("composers", 6, 6),
+            "composers-by-field": ("composers", 8, 8),
+            "works-by-genre": ("works", 8, 8),
+            "works-by-period": ("works", 8, 8),
+            "works-by-style": ("works", 6, 6),
+            "works-by-technique": ("works", 7, 7),
+        }
+        parent_ids = {row.get("parent_id") for row in rows}
+        for parent_id, (section_id, total, reference_total) in expected.items():
+            with self.subTest(parent_id=parent_id):
+                parent = index[parent_id]
+                self.assertEqual(parent["parent_id"], section_id)
+                self.assertTrue(parent["directory_note"] and parent["sources"])
+                nodes = sorted(
+                    (row for row in rows if row.get("parent_id") == parent_id),
+                    key=lambda row: row["sort_order"],
+                )
+                self.assertEqual([node["sort_order"] for node in nodes], list(range(1, total + 1)))
+                self.assertEqual(sum("target_id" in node for node in nodes), reference_total)
+                for node in nodes:
+                    self.assertNotIn(node["id"], parent_ids)
+                    self.assertTrue(node["sources"] and node["description"].partition("。")[2])
+                    if "target_id" in node:
+                        self.assertIn(node["target_id"], known_categories)
+                        self.assertNotIn(node["id"], known_categories)
+                    else:
+                        self.assertEqual(node["status"], "planned")
+                        self.assertTrue(node["name_zh"] and node["name_en"])
+
+    def test_entity_classification_axes_reference_existing_directories_in_order(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        axes = {
+            "composers-by-period": "history",
+            "composers-by-region": "national-regional-traditions",
+            "composers-by-style": "styles",
+            "composers-by-field": "genres",
+            "works-by-genre": "genres",
+            "works-by-period": "history",
+            "works-by-style": "styles",
+            "works-by-technique": "techniques",
+        }
+
+        def children(parent_id):
+            return sorted(
+                (row for row in rows if row.get("parent_id") == parent_id),
+                key=lambda row: row["sort_order"],
+            )
+
+        for axis, source in axes.items():
+            with self.subTest(axis=axis):
+                originals = [row.get("target_id", row["id"]) for row in children(source)]
+                references = children(axis)
+                self.assertEqual([row["target_id"] for row in references], originals)
+                for row in references:
+                    self.assertNotIn("name_zh", row)
+                    self.assertNotIn("name_en", row)
+        for parent_id in ("composer-index", "work-index", "works-by-composer"):
+            self.assertFalse(children(parent_id))
+
     def test_category_source_validation(self):
         source = {"citation": "Test Author. Test publication.", "url": "https://example.org/source"}
         category = {"id": "history", "sources": [source]}
