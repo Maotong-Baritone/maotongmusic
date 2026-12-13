@@ -219,6 +219,7 @@ class EncyclopediaTests(unittest.TestCase):
         validate_public_directory(output / "encyclopedia")
         for filename in ("index.html", "data.json", "literature.html", "literature.json",
                          "js/app.js", "js/catalog-source.js", "js/literature.js", "js/score-comments.js",
+                         "js/composer-index.js", "js/encyclopedia-composer-works.js",
                          "encyclopedia/mind-map.css", "encyclopedia/mind-map.js"):
             self.assertEqual((output / filename).read_bytes(), (build_pages.ROOT / filename).read_bytes())
         for filename in ("private.sqlite3", "tools", "docs"):

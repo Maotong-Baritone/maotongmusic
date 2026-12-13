@@ -8,7 +8,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 
-SITE_SCRIPT = Path(__file__).resolve().parent / 'js' / 'app.js'
+SITE_SCRIPT = Path(__file__).resolve().parent / 'js' / 'composer-index.js'
 HAN = re.compile(r'[\u3400-\u9fff]')
 CATALOG_MARKERS = {
     'op': 'Op.', 'no': 'No.', 'd': 'D.', 'k': 'K.', 'kv': 'KV',
@@ -36,7 +36,7 @@ def site_composer_groups():
     """Use the site's existing literal alias table without running the script."""
     try:
         source = SITE_SCRIPT.read_text(encoding='utf-8')
-        match = re.search(r'^const COMPOSER_NAME_GROUPS = (\[.*?^\]);', source, re.S | re.M)
+        match = re.search(r'^[ \t]*const COMPOSER_NAME_GROUPS = (\[.*?^[ \t]*\]);', source, re.S | re.M)
         return ast.literal_eval(match.group(1)) if match else []
     except (OSError, SyntaxError, ValueError):
         return []

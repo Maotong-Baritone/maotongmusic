@@ -310,6 +310,109 @@
     overflow-wrap: anywhere;
 }
 
+#encyclopedia-composer-works {
+    margin-top: 1rem;
+    scroll-margin-top: 5rem;
+    color: var(--text-main);
+}
+
+.encyclopedia-catalog-navigation,
+.encyclopedia-catalog-pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem 1.2rem;
+}
+
+.encyclopedia-catalog-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .8rem;
+    margin-bottom: .75rem;
+}
+
+@media (min-width: 768px) {
+    .encyclopedia-catalog-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.encyclopedia-catalog-controls > div { min-width: 0; }
+
+.encyclopedia-catalog-controls label {
+    margin-bottom: .3rem;
+    font-weight: 600;
+}
+
+.encyclopedia-catalog-controls :is(input, select) {
+    color: var(--text-main);
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+.encyclopedia-catalog-controls input::placeholder { color: var(--text-muted); }
+.encyclopedia-catalog-controls select { text-overflow: ellipsis; }
+[data-theme="dark"] .encyclopedia-catalog-controls select {
+    appearance: auto;
+    color-scheme: dark;
+    background-image: none;
+    padding-right: .75rem;
+}
+
+.encyclopedia-catalog-list > li { min-width: 0; }
+.encyclopedia-entry-panel .encyclopedia-catalog-list li + li { margin-top: 0; }
+
+.encyclopedia-catalog-status {
+    margin: .75rem 0;
+    scroll-margin-top: 5rem;
+    color: var(--text-muted);
+}
+
+.encyclopedia-catalog-list .encyclopedia-directory-card {
+    display: block;
+    padding: .75rem 1rem;
+}
+
+.encyclopedia-catalog-list .encyclopedia-directory-card span {
+    display: block;
+    margin-top: .25rem;
+    color: var(--text-muted);
+    font-size: .9rem;
+}
+
+.encyclopedia-composer-list .encyclopedia-directory-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 600;
+}
+
+.encyclopedia-composer-list .encyclopedia-directory-card span {
+    flex: 0 0 auto;
+    margin-top: 0;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+}
+
+.encyclopedia-catalog-navigation:last-child {
+    margin: 1.25rem 0 0;
+}
+
+.mind-map-node[data-node-id^="catalog-composer:"] .mind-map-zh {
+    font-size: .875rem;
+    line-height: 1.25;
+}
+
+.mind-map-node[data-node-id^="catalog-composer:"] .mind-map-zh:has(+ .mind-map-node-status) {
+    display: -webkit-box;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: .8rem;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.encyclopedia-catalog-pages {
+    margin-top: 1rem;
+}
+
 #encyclopedia-entry {
     max-width: 56rem;
     margin-inline: auto;

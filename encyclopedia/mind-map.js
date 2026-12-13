@@ -121,13 +121,14 @@
         name.className = 'mind-map-node-name';
         if (!isRoot) {
             name.href = options.categoryUrl(node.data);
-            name.title = `${node.data.name_zh} / ${node.data.name_en}`;
+            name.title = [node.data.name_zh, node.data.name_en].filter(Boolean).join(' / ');
         }
         if (options.selected) name.setAttribute('aria-current', 'location');
         for (const [className, value, language] of [
             ['mind-map-zh', node.data.name_zh, 'zh-CN'],
             ['mind-map-en', node.data.name_en, 'en'],
         ]) {
+            if (!value) continue;
             const title = document.createElement('span');
             title.className = className;
             title.lang = language;
@@ -146,7 +147,7 @@
         } else if (!isRoot) {
             const status = document.createElement('span');
             status.className = 'mind-map-node-status';
-            status.textContent = node.data.target_id ? '引用 ↗' : '暂无下级分类';
+            status.textContent = node.data.browse_label || (node.data.target_id ? '引用 ↗' : '暂无下级分类');
             name.append(status);
         }
         return item;
@@ -221,6 +222,7 @@
         const groups = groupCategories(categories);
         const byId = new Map(categories.map(category => [category.id, category]));
         const expanded = new Set();
+        const browseGroups = new Map();
         let selected = locate;
         const seen = new Set([selected]);
         let parent = byId.get(selected)?.parent_id;
@@ -299,6 +301,32 @@
             labels.replaceChildren(items);
         }
 
+        function clearBrowseChildren(parentId) {
+            if (!browseGroups.has(parentId)) return;
+            const {original, added} = browseGroups.get(parentId);
+            for (const node of added) byId.delete(node.id);
+            if (original.length) groups.set(parentId, original);
+            else groups.delete(parentId);
+            browseGroups.delete(parentId);
+        }
+
+        function setBrowseChildren(parentId, children, selectedId) {
+            if (!byId.has(parentId)) return;
+            clearBrowseChildren(parentId);
+            if (children.length) {
+                const original = groups.get(parentId) || [];
+                browseGroups.set(parentId, {original, added: children});
+                groups.set(parentId, [...original, ...children]);
+                for (const node of children) byId.set(node.id, node);
+                expanded.add(parentId);
+            }
+            selected = selectedId || parentId;
+            if (!viewport.clientWidth || !viewport.clientHeight) return;
+            render();
+            const target = scene.nodes.get(selected);
+            if (target) center(nodeCenter(target), scene.mobile ? .95 : 1);
+        }
+
         function reveal(node) {
             const point = nodeCenter(node);
             const screenX = x + point.x * scale;
@@ -346,6 +374,7 @@
             reset() {
                 selected = undefined;
                 expanded.clear();
+                for (const parentId of browseGroups.keys()) clearBrowseChildren(parentId);
                 resetLocation();
                 render();
                 fit();
@@ -415,5 +444,6 @@
         resize();
         new ResizeObserver(resize).observe(viewport);
         enableGestures(viewport, changeCamera);
+        return {setBrowseChildren};
     };
 })();

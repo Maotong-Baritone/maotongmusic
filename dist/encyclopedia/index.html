@@ -7,7 +7,7 @@
     <title>音乐百科全书 | Maotong's Music Encyclopedia</title>
     <link href="../css/vendor/bootstrap-5.3.0.min.css" rel="stylesheet">
     <link href="../css/style.css?v=20261211-local-assets" rel="stylesheet">
-    <link href="encyclopedia.css?v=2.3" rel="stylesheet">
+    <link href="encyclopedia.css?v=2.5" rel="stylesheet">
     <link href="mind-map.css?v=1.1.1" rel="stylesheet">
 </head>
 <body class="encyclopedia-page">
@@ -53,6 +53,7 @@
             </nav>
             <p id="encyclopedia-map-location" hidden><a class="encyclopedia-back-link" href="index.html?view=map">在思维导图中查看</a></p>
             <p id="encyclopedia-reference-origin" class="encyclopedia-reference-origin" hidden>从「<a class="encyclopedia-back-link"></a>」浏览</p>
+            <p id="encyclopedia-catalog-jump" hidden><a class="encyclopedia-back-link" href="#encyclopedia-composer-works">跳到作曲家与馆藏索引</a></p>
             <section id="encyclopedia-mind-map" aria-label="音乐百科思维导图" hidden>
                 <div class="mind-map-stage">
                     <div class="mind-map-toolbar" role="group" aria-label="画布操作">
@@ -78,6 +79,30 @@
                 <p class="visually-hidden" data-map-status role="status"></p>
             </section>
             <ul id="encyclopedia-categories" class="encyclopedia-grid" aria-label="一级分类" hidden></ul>
+            <section id="encyclopedia-composer-works" class="encyclopedia-entry-panel" aria-labelledby="encyclopedia-composer-works-title" tabindex="-1" hidden>
+                <h2 id="encyclopedia-composer-works-title" class="font-serif" data-catalog-title>作曲家索引</h2>
+                <p class="encyclopedia-directory-note" data-catalog-note>浏览乐谱库现有馆藏。同一作品的不同版本或选段按原谱件记录展示。</p>
+                <p class="encyclopedia-catalog-navigation">
+                    <a class="encyclopedia-back-link" data-catalog-back href="index.html?category=works">返回音乐作品</a>
+                    <a class="encyclopedia-back-link" data-catalog-library hidden>在乐谱库查看</a>
+                </p>
+                <div class="encyclopedia-catalog-controls" data-catalog-controls hidden>
+                    <div>
+                        <label for="encyclopedia-catalog-filter" data-catalog-filter-label>搜索作曲家</label>
+                        <input type="search" id="encyclopedia-catalog-filter" class="form-control" autocomplete="off" data-catalog-filter>
+                    </div>
+                    <div data-catalog-page-picker hidden>
+                        <label for="encyclopedia-catalog-page">按页首姓名跳转</label>
+                        <select id="encyclopedia-catalog-page" class="form-select" data-catalog-page-select></select>
+                    </div>
+                </div>
+                <p class="encyclopedia-catalog-status" data-catalog-status role="status">正在加载馆藏索引…</p>
+                <ul class="encyclopedia-directory-list encyclopedia-catalog-list" data-catalog-list></ul>
+                <nav class="encyclopedia-catalog-pages" aria-label="馆藏索引分页" data-catalog-pages hidden>
+                    <button type="button" class="btn btn-sm btn-outline-secondary" data-catalog-previous>上一页</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary" data-catalog-next>下一页</button>
+                </nav>
+            </section>
             <section id="encyclopedia-directory" aria-labelledby="encyclopedia-title" hidden>
                 <p id="encyclopedia-directory-note" class="encyclopedia-directory-note" hidden></p>
                 <ol id="encyclopedia-subcategories" class="encyclopedia-directory-list" aria-label="下级分类" role="list"></ol>
@@ -150,8 +175,11 @@
     </template>
 
     <script src="../js/vendor/bootstrap-5.3.0.bundle.min.js" defer></script>
+    <script src="../js/catalog-source.js?v=20261104-comments" defer></script>
+    <script src="../js/composer-index.js?v=1" defer></script>
+    <script src="../js/encyclopedia-composer-works.js?v=2" defer></script>
     <script src="entry-view.js?v=0.9" defer></script>
-    <script src="mind-map.js?v=2.2" defer></script>
-    <script src="encyclopedia.js?v=7.8" defer></script>
+    <script src="mind-map.js?v=2.3" defer></script>
+    <script src="encyclopedia.js?v=7.8-composer-index" defer></script>
 </body>
 </html>

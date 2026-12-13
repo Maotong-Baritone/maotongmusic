@@ -5,6 +5,10 @@
     const categoryId = route.get('category');
     const entryId = route.get('entry');
     const view = route.get('view');
+    const composerIndexId = 'composer-index';
+    const composerWorksId = 'works-by-composer';
+    const catalogPanel = document.getElementById('encyclopedia-composer-works');
+    const catalogJump = document.getElementById('encyclopedia-catalog-jump');
     const grid = document.getElementById('encyclopedia-categories');
     const categoryPanel = document.getElementById('encyclopedia-category');
     const iconSprite = 'icons.svg?v=0.6';
@@ -65,29 +69,116 @@
         return `index.html?${params}`;
     }
 
+    function isComposerCatalog(id) {
+        return id === composerIndexId || id === composerWorksId;
+    }
+
+    function catalogUrl(params, useMap) {
+        const query = new URLSearchParams(params);
+        if (useMap) query.set('view', 'map');
+        else query.delete('view');
+        return `index.html?${query}`;
+    }
+
+    function showComposerCatalog(category, map) {
+        const useMap = Boolean(map);
+        const isIndex = category.id === composerIndexId;
+        const composer = route.get('composer');
+        const fromIndex = isIndex || (composer !== null && route.get('via') === composerIndexId);
+        const directory = new URLSearchParams({category: fromIndex ? composerIndexId : composerWorksId});
+        if (route.get('index_q')) directory.set('q', route.get('index_q'));
+        if (route.get('index_page')) directory.set('page', route.get('index_page'));
+
+        // A score search has its own pagination, independent of the originating name search.
+        function composerUrl(id) {
+            const params = new URLSearchParams({category: composerWorksId, composer: id});
+            if (isIndex) params.set('via', composerIndexId);
+            if (route.has('q')) params.set('index_q', route.get('q'));
+            if (route.has('page')) params.set('index_page', route.get('page'));
+            return catalogUrl(params, useMap);
+        }
+
+        const modes = document.getElementById('encyclopedia-browse-modes');
+        const alternateMode = useMap ? modes.querySelector('[data-directory-mode]') :
+            document.querySelector('#encyclopedia-map-location a');
+        alternateMode.href = catalogUrl(route, !useMap);
+        window.EncyclopediaComposerWorks.mount(catalogPanel, {
+            isIndex,
+            composerId: composer,
+            composerUrl,
+            directoryUrl: catalogUrl(directory, useMap),
+            directoryTitle: fromIndex ? '作曲家总索引' : '作曲家索引',
+            initialFilter: route.get('q') || '',
+            initialPage: Number(route.get('page')),
+            updateView(filter, page, selectedId) {
+                if (catalogPanel.hidden) return;
+                if (selectedId) route.set('composer', selectedId);
+                if (filter) route.set('q', filter);
+                else route.delete('q');
+                if (page > 1) route.set('page', page);
+                else route.delete('page');
+                alternateMode.href = catalogUrl(route, !useMap);
+                const url = new URL(window.location.href);
+                url.search = route.toString();
+                if (useMap) modes.querySelector('[data-map-mode]').href = url.href;
+                if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
+            },
+            updateMap(people, selected) {
+                if (!map || catalogPanel.hidden) return;
+                const nodes = people.map((person, index) => {
+                    const [original, translation] = person.name.split('/');
+                    return {
+                        id: `catalog-composer:${person.id}`,
+                        parent_id: category.id,
+                        sort_order: index,
+                        name_zh: translation || original,
+                        name_en: translation ? original : '',
+                        browse_label: '浏览馆藏 ↗',
+                        browse_url: selected ? '#encyclopedia-composer-works' : composerUrl(person.id),
+                    };
+                });
+                map.setBrowseChildren(category.id, nodes, selected && `catalog-composer:${selected}`);
+            },
+        });
+    }
+
+    function mapNodeUrl(item) {
+        if (item.browse_url) return item.browse_url;
+        return isComposerCatalog(item.id) ? mapUrl(item.id) : browseUrl(item);
+    }
+
     function renderBrowseHome(categories, useMap) {
         const modes = document.getElementById('encyclopedia-browse-modes');
         const panel = document.getElementById('encyclopedia-mind-map');
         const directoryLink = modes.querySelector('[data-directory-mode]');
         if (useMap && window.EncyclopediaMindMap) {
             const category = categories.find(item => item.id === categoryId);
+            const scopedCatalog = isComposerCatalog(category?.id);
             if (category) directoryLink.href = browseUrl(category);
             const mapLink = modes.querySelector('[data-map-mode]');
             mapLink.href = mapUrl(category?.id);
             panel.hidden = false;
             root.classList.add('encyclopedia-map-view');
             try {
-                window.EncyclopediaMindMap(panel, categories, {
-                    categoryUrl: browseUrl,
+                const mapCategories = categories.map(item => isComposerCatalog(item.id) ?
+                    {...item, browse_label: '馆藏索引 ↗'} : item);
+                const map = window.EncyclopediaMindMap(panel, mapCategories, {
+                    categoryUrl: mapNodeUrl,
                     locate: category?.id,
                     resetLocation() {
                         window.history.replaceState(window.history.state, '', mapUrl());
                         mapLink.href = mapUrl();
                         directoryLink.href = 'index.html?view=directory';
+                        catalogPanel.hidden = true;
+                        catalogJump.hidden = true;
                     },
                 });
                 mapLink.setAttribute('aria-current', 'page');
                 modes.hidden = false;
+                if (scopedCatalog) {
+                    catalogJump.hidden = false;
+                    showComposerCatalog(category, map);
+                }
                 return;
             } catch (error) {
                 panel.hidden = true;
@@ -182,7 +273,7 @@
         return directParent;
     }
 
-    function renderCategory(category, categories) {
+    function renderCategory(category, categories, showCatalog) {
         const title = document.getElementById('encyclopedia-title');
         const englishTitle = document.getElementById('encyclopedia-title-en');
         const intro = document.getElementById('encyclopedia-intro');
@@ -224,7 +315,7 @@
         if (children.length) {
             children.sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0));
             renderDirectory(category, children);
-        } else {
+        } else if (!showCatalog) {
             categoryPanel.hidden = false;
         }
     }
@@ -280,7 +371,8 @@
                 const via = categories.find(item => item.id === route.get('via'));
                 const reference = requested?.target_id ? requested : via?.target_id === categoryId ? via : null;
                 const category = reference ? categories.find(item => item.id === reference.target_id) : requested;
-                renderCategory(category, categories);
+                const showCatalog = isComposerCatalog(category?.id);
+                renderCategory(category, categories, showCatalog);
                 if (!category) return;
                 renderCategorySources(category, reference);
                 if (reference) {
@@ -299,6 +391,7 @@
                 const mapLocation = document.getElementById('encyclopedia-map-location');
                 mapLocation.querySelector('a').href = mapUrl(reference?.id ?? category.id);
                 mapLocation.hidden = false;
+                if (showCatalog) showComposerCatalog(category);
                 try {
                     const entries = await entryView.load();
                     if (entryView.renderCategoryEntries(entries, category.id)) {

@@ -232,12 +232,13 @@ class LiteratureStore:
                 register(person, preferred=True)
         groups = []
         non_people = {'ABRSM', '多位作曲家', '未署名（待核）', '佚名（民歌）'}
-        source = self.root / 'js' / 'app.js'
+        source = self.root / 'js' / 'composer-index.js'
         if source.is_file():
-            match = re.search(r'const COMPOSER_NAME_GROUPS = (\[.*?\n\]);', source.read_text(encoding='utf-8'), re.S)
+            alias_source = source.read_text(encoding='utf-8')
+            match = re.search(r'const COMPOSER_NAME_GROUPS = (\[.*?\n\s*\]);', alias_source, re.S)
             if match:
                 groups = ast.literal_eval(match[1])
-            match = re.search(r'const NON_PERSON_COMPOSERS = new Set\((\[.*?\])\);', source.read_text(encoding='utf-8'), re.S)
+            match = re.search(r'const NON_PERSON_COMPOSERS = new Set\((\[.*?\])\);', alias_source, re.S)
             if match:
                 non_people.update(ast.literal_eval(match[1]))
         canonical = {name_key(name): group for group in groups for name in group}

@@ -32,6 +32,7 @@ const context = {URL,URLSearchParams,console,Map,Set,Option:class{},location,his
   bootstrap:{Modal:{getInstance(){return null;}}}};
 context.window=context;
 vm.createContext(context);
+vm.runInContext(fs.readFileSync('js/composer-index.js','utf8'),context);
 vm.runInContext(fs.readFileSync('js/app.js','utf8'),context);
 const catalog=JSON.parse(fs.readFileSync('data.json','utf8'));
 context.catalog=catalog;

@@ -49,7 +49,7 @@ class LiteratureAdminTest(unittest.TestCase):
         atomic_bytes(self.root/'storage-manifest.json', encoded(dict(entries=[])))
         atomic_bytes(self.root/'site-config.json', encoded(dict(scoreStorage=dict(baseUrl='https://files.example.test'))))
         (self.root/'js').mkdir()
-        (self.root/'js/app.js').write_text((ROOT/'js/app.js').read_text(encoding='utf-8'), encoding='utf-8')
+        (self.root/'js/composer-index.js').write_text((ROOT/'js/composer-index.js').read_text(encoding='utf-8'), encoding='utf-8')
         self.store = LiteratureStore(self.root)
         self.original_scores = (self.root/'data.json').read_bytes()
         self.original_manifest = (self.root/'storage-manifest.json').read_bytes()
