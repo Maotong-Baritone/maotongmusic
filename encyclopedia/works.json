@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "works": [
+    {
+      "id": "work-0001",
+      "composer_id": "gioachino-rossini",
+      "title_zh": "奥赛罗",
+      "title_original": "Otello, ossia Il moro di Venezia",
+      "aliases": ["Otello", "奥赛罗，或威尼斯的摩尔人"],
+      "kind": "opera",
+      "premiere_year": 1816,
+      "sources": [
+        {"citation": "Rossini Opera Festival · Otello, ossia Il Moro di Venezia", "url": "https://www.rossinioperafestival.it/soggetti/otello-ossia-il-moro-di-venezia/"}
+      ],
+      "scores": [
+        {"public_id": "d979ab78-0d34-5572-ac0d-53a0c2490c13", "role": "excerpt"},
+        {"public_id": "b487a5af-ee19-5fb2-9a35-93f219f013ca", "role": "excerpt"},
+        {"public_id": "f44fa9a0-c4a0-5092-8c54-fd2458351403", "role": "excerpt"}
+      ]
+    },
+    {
+      "id": "work-0002",
+      "composer_id": "giuseppe-verdi",
+      "title_zh": "奥赛罗",
+      "title_original": "Otello",
+      "aliases": [],
+      "kind": "opera",
+      "premiere_year": 1887,
+      "sources": [
+        {"citation": "Teatro alla Scala · Otello, una storia scaligera", "url": "https://www.teatroallascala.org/it/media/la-scala-rivista-del-teatro/otello-una-storia-scaligera.html"}
+      ],
+      "scores": [
+        {"public_id": "1a385044-01ec-5009-8252-eeb06c0c6a19", "role": "complete"},
+        {"public_id": "159c6282-0632-5e08-8217-cf20771640fe", "role": "excerpt"},
+        {"public_id": "73eacaed-ea86-5c9a-b277-8ff9442d721f", "role": "excerpt"},
+        {"public_id": "a33a5b94-5759-5ece-8d39-8bc7e753f213", "role": "excerpt"},
+        {"public_id": "fb30b5d6-7688-5abc-b8eb-ba0f8ebecd90", "role": "excerpt"},
+        {"public_id": "b0936725-a7be-59ab-b0ac-eabb3895cf07", "role": "excerpt"},
+        {"public_id": "aaf73522-9a46-5406-be62-7148064f32ad", "role": "excerpt"},
+        {"public_id": "5a974838-40ca-548c-8149-1f9fd8b1ccd7", "role": "excerpt"},
+        {"public_id": "07027eb0-90a1-5bf1-a43b-e041fcdeb919", "role": "excerpt"}
+      ]
+    },
+    {
+      "id": "work-0003",
+      "composer_id": "franz-schubert",
+      "title_zh": "冬之旅",
+      "title_original": "Winterreise",
+      "aliases": ["Op. 89"],
+      "kind": "song-cycle",
+      "catalog_number": "D. 911",
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, op. 89, D 911", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "9f2e6341-8776-541a-9cc0-af0b2e4cb92d", "role": "complete"},
+        {"public_id": "32ada382-b319-5934-a6fd-fb44366c8456", "role": "complete"},
+        {"public_id": "9ee0f46e-5985-563d-9cce-5a791f6bfbf8", "role": "complete"}
+      ]
+    },
+    {
+      "id": "work-0004",
+      "composer_id": "franz-schubert",
+      "title_zh": "晚安",
+      "title_original": "Gute Nacht",
+      "aliases": ["Op. 89 No. 1", "D 911/1"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 1",
+      "parent_id": "work-0003",
+      "sequence": 1,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, I. Gute Nacht", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "b27b6183-09fa-5ac6-a8ff-a0ecd120d443", "role": "standalone"}
+      ]
+    }
+  ]
+}

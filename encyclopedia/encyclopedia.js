@@ -7,6 +7,8 @@
     const view = route.get('view');
     const composerIndexId = 'composer-index';
     const composerWorksId = 'works-by-composer';
+    const workIndexId = 'work-index';
+    const workPanel = document.getElementById('encyclopedia-work-index');
     const catalogPanel = document.getElementById('encyclopedia-composer-works');
     const catalogJump = document.getElementById('encyclopedia-catalog-jump');
     const grid = document.getElementById('encyclopedia-categories');
@@ -69,8 +71,8 @@
         return `index.html?${params}`;
     }
 
-    function isComposerCatalog(id) {
-        return id === composerIndexId || id === composerWorksId;
+    function isCatalog(id) {
+        return id === composerIndexId || id === composerWorksId || id === workIndexId;
     }
 
     function catalogUrl(params, useMap) {
@@ -80,8 +82,31 @@
         return `index.html?${query}`;
     }
 
-    function showComposerCatalog(category, map) {
+    function showCatalogPanel(category, map) {
         const useMap = Boolean(map);
+        const modes = document.getElementById('encyclopedia-browse-modes');
+        const alternateMode = useMap ? modes.querySelector('[data-directory-mode]') :
+            document.querySelector('#encyclopedia-map-location a');
+        alternateMode.href = catalogUrl(route, !useMap);
+        if (category.id === workIndexId) {
+            if (map) {
+                const jump = catalogJump.querySelector('a');
+                jump.href = '#' + workPanel.id;
+                jump.textContent = '跳到音乐作品索引';
+            }
+            window.EncyclopediaWorkIndex.mount(workPanel, {
+                route, map, catalogUrl,
+                updateFilter(value) {
+                    if (value) route.set('q', value);
+                    else route.delete('q');
+                    alternateMode.href = catalogUrl(route, !useMap);
+                    const url = catalogUrl(route, useMap);
+                    if (map) modes.querySelector('[data-map-mode]').href = url;
+                    window.history.replaceState(window.history.state, '', url);
+                },
+            });
+            return;
+        }
         const isIndex = category.id === composerIndexId;
         const composer = route.get('composer');
         const fromIndex = isIndex || (composer !== null && route.get('via') === composerIndexId);
@@ -98,10 +123,6 @@
             return catalogUrl(params, useMap);
         }
 
-        const modes = document.getElementById('encyclopedia-browse-modes');
-        const alternateMode = useMap ? modes.querySelector('[data-directory-mode]') :
-            document.querySelector('#encyclopedia-map-location a');
-        alternateMode.href = catalogUrl(route, !useMap);
         window.EncyclopediaComposerWorks.mount(catalogPanel, {
             isIndex,
             composerId: composer,
@@ -144,7 +165,7 @@
 
     function mapNodeUrl(item) {
         if (item.browse_url) return item.browse_url;
-        return isComposerCatalog(item.id) ? mapUrl(item.id) : browseUrl(item);
+        return isCatalog(item.id) ? mapUrl(item.id) : browseUrl(item);
     }
 
     function renderBrowseHome(categories, useMap) {
@@ -153,15 +174,15 @@
         const directoryLink = modes.querySelector('[data-directory-mode]');
         if (useMap && window.EncyclopediaMindMap) {
             const category = categories.find(item => item.id === categoryId);
-            const scopedCatalog = isComposerCatalog(category?.id);
+            const scopedCatalog = isCatalog(category?.id);
             if (category) directoryLink.href = browseUrl(category);
             const mapLink = modes.querySelector('[data-map-mode]');
             mapLink.href = mapUrl(category?.id);
             panel.hidden = false;
             root.classList.add('encyclopedia-map-view');
             try {
-                const mapCategories = categories.map(item => isComposerCatalog(item.id) ?
-                    {...item, browse_label: '馆藏索引 ↗'} : item);
+                const mapCategories = categories.map(item => isCatalog(item.id) ?
+                    {...item, browse_label: item.id === workIndexId ? '作品索引 ↗' : '馆藏索引 ↗'} : item);
                 const map = window.EncyclopediaMindMap(panel, mapCategories, {
                     categoryUrl: mapNodeUrl,
                     locate: category?.id,
@@ -170,6 +191,7 @@
                         mapLink.href = mapUrl();
                         directoryLink.href = 'index.html?view=directory';
                         catalogPanel.hidden = true;
+                        workPanel.hidden = true;
                         catalogJump.hidden = true;
                     },
                 });
@@ -177,7 +199,7 @@
                 modes.hidden = false;
                 if (scopedCatalog) {
                     catalogJump.hidden = false;
-                    showComposerCatalog(category, map);
+                    showCatalogPanel(category, map);
                 }
                 return;
             } catch (error) {
@@ -371,7 +393,7 @@
                 const via = categories.find(item => item.id === route.get('via'));
                 const reference = requested?.target_id ? requested : via?.target_id === categoryId ? via : null;
                 const category = reference ? categories.find(item => item.id === reference.target_id) : requested;
-                const showCatalog = isComposerCatalog(category?.id);
+                const showCatalog = isCatalog(category?.id);
                 renderCategory(category, categories, showCatalog);
                 if (!category) return;
                 renderCategorySources(category, reference);
@@ -391,7 +413,7 @@
                 const mapLocation = document.getElementById('encyclopedia-map-location');
                 mapLocation.querySelector('a').href = mapUrl(reference?.id ?? category.id);
                 mapLocation.hidden = false;
-                if (showCatalog) showComposerCatalog(category);
+                if (showCatalog) showCatalogPanel(category);
                 try {
                     const entries = await entryView.load();
                     if (entryView.renderCategoryEntries(entries, category.id)) {

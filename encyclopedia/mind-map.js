@@ -76,14 +76,18 @@
             }
         }
 
-        const bounds = {left: center.x, top: center.y, right: center.x + center.w, bottom: center.y + center.h};
-        for (const node of nodes.values()) {
+        return {nodes, bounds: boundsFor(nodes.values()), mobile};
+    }
+
+    function boundsFor(nodes) {
+        const bounds = {left: Infinity, top: Infinity, right: -Infinity, bottom: -Infinity};
+        for (const node of nodes) {
             bounds.left = Math.min(bounds.left, node.x);
             bounds.top = Math.min(bounds.top, node.y);
             bounds.right = Math.max(bounds.right, node.x + node.w);
             bounds.bottom = Math.max(bounds.bottom, node.y + node.h);
         }
-        return {nodes, bounds, mobile};
+        return bounds;
     }
 
     function drawLink(node, mobile) {
@@ -257,8 +261,7 @@
             if (zoomLabel.textContent !== label) zoomLabel.textContent = label;
         }
 
-        function fitScale() {
-            const {left, right, top, bottom} = scene.bounds;
+        function fitScale({left, right, top, bottom} = scene.bounds) {
             return Math.min(1, (viewport.clientWidth - 22) / (right - left),
                 (viewport.clientHeight - 24) / (bottom - top));
         }
@@ -275,9 +278,9 @@
             return {x: node.x + node.w / 2, y: node.y + node.h / 2};
         }
 
-        function fit() {
-            const {left, right, top, bottom} = scene.bounds;
-            center({x: (left + right) / 2, y: (top + bottom) / 2}, fitScale());
+        function fit(bounds = scene.bounds) {
+            const {left, right, top, bottom} = bounds;
+            center({x: (left + right) / 2, y: (top + bottom) / 2}, fitScale(bounds));
         }
 
         function changeCamera(from, to, factor) {
@@ -304,25 +307,36 @@
         function clearBrowseChildren(parentId) {
             if (!browseGroups.has(parentId)) return;
             const {original, added} = browseGroups.get(parentId);
-            for (const node of added) byId.delete(node.id);
+            for (const node of added) {
+                clearBrowseChildren(node.id);
+                expanded.delete(node.id);
+                byId.delete(node.id);
+            }
             if (original.length) groups.set(parentId, original);
             else groups.delete(parentId);
             browseGroups.delete(parentId);
         }
 
-        function setBrowseChildren(parentId, children, selectedId) {
+        function setBrowseChildren(parentId, children, selectedId, {fitResults = false} = {}) {
             if (!byId.has(parentId)) return;
             clearBrowseChildren(parentId);
-            if (children.length) {
-                const original = groups.get(parentId) || [];
-                browseGroups.set(parentId, {original, added: children});
-                groups.set(parentId, [...original, ...children]);
-                for (const node of children) byId.set(node.id, node);
-                expanded.add(parentId);
+            // Index results can have their own hierarchy, e.g. a cycle and its songs.
+            for (const [id, added] of groupCategories(children)) {
+                const original = groups.get(id) || [];
+                browseGroups.set(id, {original, added});
+                groups.set(id, [...original, ...added]);
+                for (const node of added) byId.set(node.id, node);
+                expanded.add(id);
             }
             selected = selectedId || parentId;
             if (!viewport.clientWidth || !viewport.clientHeight) return;
             render();
+            if (fitResults && children.length) {
+                const results = [scene.nodes.get(parentId), ...children.map(child => scene.nodes.get(child.id))];
+                const bounds = boundsFor(results.filter(Boolean));
+                // Keep large result sets readable, even if they need panning.
+                if (fitScale(bounds) >= .8) return fit(bounds);
+            }
             const target = scene.nodes.get(selected);
             if (target) center(nodeCenter(target), scene.mobile ? .95 : 1);
         }

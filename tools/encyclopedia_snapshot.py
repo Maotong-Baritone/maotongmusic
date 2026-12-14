@@ -1,6 +1,7 @@
 """Check the public encyclopedia artifact without editorial data or third-party packages."""
 
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -120,9 +121,59 @@ def validate_snapshot(snapshot, category_ids):
                     raise ValueError("公开关系指向未发布词条")
 
 
+def validate_work_index(data):
+    """Validate public work identities and explicit score links, never editorial content."""
+    if (not isinstance(data, dict) or data.keys() != {"schema_version", "works"}
+            or data["schema_version"] != 1 or not isinstance(data["works"], list)):
+        raise ValueError("作品索引格式无效")
+    fields = {"id", "composer_id", "title_zh", "title_original", "aliases", "kind", "sources", "scores"}
+    allowed = fields | {"catalog_number", "premiere_year", "parent_id", "sequence"}
+    roles = {"opera": ("complete", "excerpt"), "song-cycle": ("complete", "excerpt"), "song": ("standalone",)}
+    index = {}
+    positions = set()
+    for work in data["works"]:
+        if not isinstance(work, dict) or not fields <= work.keys() <= allowed:
+            raise ValueError("作品索引只能包含公开身份及关联字段")
+        key = work["id"]
+        if not isinstance(key, str) or not re.fullmatch(r"work-[0-9]+", key) or key in index:
+            raise ValueError("无效或重复的作品 ID")
+        index[key] = work
+        if (not isinstance(work["aliases"], list)
+                or not all(isinstance(s, str) and s.strip() for s in [
+                    work["composer_id"], work["title_zh"], work["title_original"], *work["aliases"],
+                    work.get("catalog_number", "-"), work["kind"]])
+                or work["kind"] not in roles or type(work.get("premiere_year", 0)) is not int):
+            raise ValueError(f"作品身份字段无效 {key}")
+        validate_category_sources(work["sources"], key)
+        if not isinstance(work["scores"], list):
+            raise ValueError(f"乐谱关联格式无效 {key}")
+        seen = set()
+        for score in work["scores"]:
+            if (not isinstance(score, dict) or score.keys() != {"public_id", "role"}
+                    or score["role"] not in roles[work["kind"]]
+                    or not isinstance(score["public_id"], str)
+                    or not re.fullmatch(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", score["public_id"])
+                    or score["public_id"] in seen):
+                raise ValueError(f"乐谱关联无效或重复 {key}")
+            seen.add(score["public_id"])
+
+    for key, work in index.items():
+        if "parent_id" not in work and "sequence" not in work:
+            continue
+        parent_id, position = work.get("parent_id"), work.get("sequence")
+        parent = index.get(parent_id) if isinstance(parent_id, str) else None
+        # The pilot supports songs within cycles only. This also excludes cycles in the links.
+        if (not parent or parent["kind"] != "song-cycle" or work["kind"] != "song"
+                or parent["composer_id"] != work["composer_id"] or type(position) is not int
+                or position < 1 or (parent_id, position) in positions):
+            raise ValueError(f"套曲父级或曲序无效 {key}")
+        positions.add((parent_id, position))
+
+
 def validate_public_directory(directory):
     directory = Path(directory)
     categories = json.loads((directory / "categories.json").read_text(encoding="utf-8-sig"))
     category_ids = validate_category_rows(categories["categories"])
     snapshot = json.loads((directory / "entries.json").read_text(encoding="utf-8-sig"))
     validate_snapshot(snapshot, category_ids)
+    validate_work_index(json.loads((directory / "works.json").read_text(encoding="utf-8-sig")))

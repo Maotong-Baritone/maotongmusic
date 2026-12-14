@@ -31,6 +31,7 @@ PUBLIC_FILES = (
     "encyclopedia/index.html",
     "encyclopedia/categories.json",
     "encyclopedia/entries.json",
+    "encyclopedia/works.json",
     "encyclopedia/encyclopedia.css",
     "encyclopedia/encyclopedia.js",
     "encyclopedia/entry-view.js",

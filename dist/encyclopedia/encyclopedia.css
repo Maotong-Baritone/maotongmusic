@@ -310,10 +310,31 @@
     overflow-wrap: anywhere;
 }
 
-#encyclopedia-composer-works {
+#encyclopedia-composer-works,
+#encyclopedia-work-index {
     margin-top: 1rem;
     scroll-margin-top: 5rem;
     color: var(--text-main);
+}
+
+#encyclopedia-work-index h3 {
+    font-size: 1.1rem;
+    margin: 1.5rem 0 .75rem;
+}
+
+#encyclopedia-work-index .encyclopedia-directory-card strong {
+    color: var(--text-main);
+    font-size: 1.05rem;
+}
+
+#encyclopedia-work-index [data-work-detail] p a {
+    display: inline-block;
+    max-width: 100%;
+}
+
+#encyclopedia-work-index .work-context {
+    border-inline-start: 3px solid var(--accent-color);
+    padding-inline-start: .8rem;
 }
 
 .encyclopedia-catalog-navigation,

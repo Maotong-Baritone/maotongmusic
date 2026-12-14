@@ -177,5 +177,5 @@
         }
     }
 
-    root.EncyclopediaComposerWorks = {mount};
+    root.EncyclopediaComposerWorks = {mount, loadScores};
 })(window);

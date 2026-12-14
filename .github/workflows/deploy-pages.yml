@@ -47,11 +47,12 @@ jobs:
                                 'encyclopedia/entries.json', 'encyclopedia/entry-view.js',
                                 'encyclopedia/encyclopedia.css', 'encyclopedia/encyclopedia.js',
                                 'encyclopedia/mind-map.js', 'encyclopedia/mind-map.css',
-                                'encyclopedia/icons.svg'}
+                                'encyclopedia/icons.svg', 'encyclopedia/works.json'}
           required = {'index.html', 'contact.html', 'resources.html', 'data.json',
                       'literature.html', 'literature.json', 'css/literature.css', 'js/literature.js',
                       'logs.json', 'site-config.json', 'css/style.css', 'js/app.js',
-                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js'} | encyclopedia_files
+                      'js/catalog-source.js', 'score-comment.html', 'js/score-comments.js',
+                      'js/encyclopedia-work-index.js'} | encyclopedia_files
           missing = [name for name in sorted(required) if not (root / name).is_file()]
           if missing:
               raise SystemExit(f'Missing public files: {missing}')

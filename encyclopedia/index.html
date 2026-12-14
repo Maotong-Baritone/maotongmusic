@@ -7,7 +7,7 @@
     <title>音乐百科全书 | Maotong's Music Encyclopedia</title>
     <link href="../css/vendor/bootstrap-5.3.0.min.css" rel="stylesheet">
     <link href="../css/style.css?v=20261211-local-assets" rel="stylesheet">
-    <link href="encyclopedia.css?v=2.5" rel="stylesheet">
+    <link href="encyclopedia.css?v=2.6" rel="stylesheet">
     <link href="mind-map.css?v=1.1.1" rel="stylesheet">
 </head>
 <body class="encyclopedia-page">
@@ -79,6 +79,22 @@
                 <p class="visually-hidden" data-map-status role="status"></p>
             </section>
             <ul id="encyclopedia-categories" class="encyclopedia-grid" aria-label="一级分类" hidden></ul>
+            <section id="encyclopedia-work-index" class="encyclopedia-entry-panel" aria-labelledby="work-index-title" tabindex="-1" hidden>
+                <h2 id="work-index-title" class="font-serif">音乐作品总索引</h2>
+                <p class="encyclopedia-directory-note" data-work-note>试点仅收录已核对的作品与谱件。整套谱和单曲谱分别列出。</p>
+                <div class="encyclopedia-catalog-controls" data-work-controls hidden>
+                    <div>
+                        <label for="work-index-filter">搜索作品</label>
+                        <input type="search" id="work-index-filter" class="form-control" autocomplete="off" placeholder="中文名、原名、别名、作曲家或目录号">
+                    </div>
+                </div>
+                <p class="encyclopedia-catalog-status" role="status" data-work-status>正在加载作品索引…</p>
+                <ul class="encyclopedia-directory-list encyclopedia-catalog-list" data-work-list hidden></ul>
+                <div data-work-detail hidden></div>
+                <p class="encyclopedia-catalog-navigation">
+                    <a class="encyclopedia-back-link" data-work-back href="index.html?category=works">返回音乐作品</a>
+                </p>
+            </section>
             <section id="encyclopedia-composer-works" class="encyclopedia-entry-panel" aria-labelledby="encyclopedia-composer-works-title" tabindex="-1" hidden>
                 <h2 id="encyclopedia-composer-works-title" class="font-serif" data-catalog-title>作曲家索引</h2>
                 <p class="encyclopedia-directory-note" data-catalog-note>浏览乐谱库现有馆藏。同一作品的不同版本或选段按原谱件记录展示。</p>
@@ -177,9 +193,10 @@
     <script src="../js/vendor/bootstrap-5.3.0.bundle.min.js" defer></script>
     <script src="../js/catalog-source.js?v=20261104-comments" defer></script>
     <script src="../js/composer-index.js?v=1" defer></script>
-    <script src="../js/encyclopedia-composer-works.js?v=2" defer></script>
+    <script src="../js/encyclopedia-composer-works.js?v=3" defer></script>
+    <script src="../js/encyclopedia-work-index.js?v=1" defer></script>
     <script src="entry-view.js?v=0.9" defer></script>
-    <script src="mind-map.js?v=2.3" defer></script>
-    <script src="encyclopedia.js?v=7.8-composer-index" defer></script>
+    <script src="mind-map.js?v=2.4" defer></script>
+    <script src="encyclopedia.js?v=7.8-work-index" defer></script>
 </body>
 </html>
