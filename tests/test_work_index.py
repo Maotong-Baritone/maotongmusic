@@ -66,6 +66,45 @@ class WorkIndexTest(unittest.TestCase):
                 self.assertEqual(title["catalog_number"], song["catalog_number"])
         self.assertEqual(len(linked), 27)
 
+    def test_muellerin_sequence_and_editions(self):
+        rows = {r["public_id"]: r for r in json.loads((ROOT / "data.json").read_text(encoding="utf-8-sig"))}
+        cycle = next(w for w in INDEX["works"] if w["id"] == "work-0028")
+        self.assertEqual((cycle["kind"], cycle["composer_id"], cycle["title_original"], cycle["catalog_number"]),
+                         ("song-cycle", "franz-schubert", "Die schöne Müllerin", "D. 795"))
+        songs = [w for w in INDEX["works"] if w.get("parent_id") == cycle["id"]]
+        self.assertEqual([w["sequence"] for w in songs], list(range(1, 21)))
+        # Two complete PDFs of the same printing. Only No. 9 has two standalone scores.
+        expected = [[204, 2892], [2893], [2894], [2895], [2896], [2897], [2898], [2899], [2900],
+                    [1794671047105, 1794671047104], [2901], [2902], [2903], [2904], [2905], [2906],
+                    [2907], [2908], [2909], [2910], [2911]]
+        linked = set()
+        for i, work in enumerate([cycle, *songs]):
+            with self.subTest(sequence=i):
+                self.assertEqual(work["id"], f"work-{28+i:04d}")
+                self.assertEqual(work["composer_id"], cycle["composer_id"])
+                if i:
+                    self.assertEqual(work["kind"], "song")
+                    self.assertEqual(work["catalog_number"], f"D. 795 No. {i}")
+                    self.assertIn(f"D 795/{i}", work["aliases"])
+                    self.assertIn(f"Op. 25 No. {i}", work["aliases"])
+                self.assertEqual([rows[s["public_id"]]["id"] for s in work["scores"]], expected[i])
+                for score in work["scores"]:
+                    self.assertEqual(score["role"], "standalone" if i else "complete")
+                    self.assertTrue(score["edition_note"].strip())
+                    row = rows[score["public_id"]]
+                    linked.add(score["public_id"])
+                    if i:
+                        self.assertEqual(row["work"], "Die schöne Müllerin / 美丽的磨坊女, D. 795")
+                    title = row["bilingual_title"]
+                    self.assertEqual(title["original_title"], work["title_original"])
+                    self.assertEqual(title["title_zh"], work["title_zh"])
+                    self.assertEqual(title["catalog_number"], work["catalog_number"])
+        self.assertEqual(len(linked), 23)
+        self.assertIn("无分曲书签", cycle["scores"][0]["edition_note"])
+        self.assertIn("20 首分曲书签", cycle["scores"][1]["edition_note"])
+        self.assertIn("9023", songs[8]["scores"][0]["edition_note"])
+        self.assertIn("8846", songs[8]["scores"][1]["edition_note"])
+
     def test_invalid_identity_relations_and_private_fields_are_rejected(self):
         for change in [
             {"id": "work-0001"}, {"parent_id": "work-0999"}, {"parent_id": "work-0004"},
@@ -97,20 +136,31 @@ const scores = require('./data.json');
 const build = rows => EncyclopediaWorkIndex.buildIndex(works, rows);
 const index = build(scores);
 for (const w of works) assert.equal(index.get(w.id).links.length, w.scores.length);
-const songs = index.get('work-0003').children;
-assert.equal(songs.length,24);
 const shuffled = EncyclopediaWorkIndex.buildIndex([...works].reverse(), scores);
-assert.deepEqual(shuffled.get('work-0003').children.map(w=>w.id), songs.map(w=>w.id));
 const search = query => EncyclopediaWorkIndex.filterWorks([...index.values()], query).map(w=>w.id);
-for (const song of songs) {
-  for (const term of [song.catalog_number, ...song.aliases, song.title_zh, song.title_original]) {
-    assert.deepEqual(search(term), [song.id], term);
+for (const [id, count, terms] of [
+  ['work-0003', 24, ['Winterreise', '冬之旅', 'D911', 'Op. 89']],
+  ['work-0028', 20, ['Die schöne Müllerin', '美丽的磨坊女', 'D795', 'Op. 25']],
+]) {
+  const children = index.get(id).children;
+  assert.equal(children.length, count);
+  const ids = children.map(w=>w.id);
+  assert.deepEqual(shuffled.get(id).children.map(w=>w.id), ids);
+  for (const song of children) {
+    for (const term of [song.catalog_number, ...song.aliases, song.title_zh, song.title_original]) {
+      assert.deepEqual(search(term), [song.id], term);
+    }
   }
+  for (const term of terms) assert.deepEqual(search(term), [id, ...ids], term);
 }
-for (const term of ['Winterreise', '冬之旅', 'D911', 'Op. 89']) {
-  assert.deepEqual(search(term), ['work-0003', ...songs.map(s=>s.id)], term);
-}
+assert.deepEqual(search('第9曲'), ['work-0012', 'work-0037']);
+assert.deepEqual(search('美丽的磨坊女第9曲'), ['work-0037']);
+assert.deepEqual(search('Danksagung am Bach'), ['work-0032']);
+const versions = index.get('work-0037').links;
+assert.equal(versions.length, 2);
+assert.deepEqual(build([versions[1].row]).get('work-0037').links.map(l=>l.row), [versions[1].row]);
 assert.deepEqual(search('Otello'), ['work-0001','work-0002']);
+const songs = index.get('work-0003').children;
 const songRow = songs[11].links[0].row;
 const wrongNumber = {...songRow, bilingual_title:{...songRow.bilingual_title, catalog_number:'D. 620'}};
 assert.equal(build([wrongNumber]).get(songs[11].id).links.length,0);
