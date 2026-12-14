@@ -131,6 +131,7 @@ def validate_work_index(data):
     roles = {"opera": ("complete", "excerpt"), "song-cycle": ("complete", "excerpt"), "song": ("standalone",)}
     index = {}
     positions = set()
+    standalone_ids = set()
     for work in data["works"]:
         if not isinstance(work, dict) or not fields <= work.keys() <= allowed:
             raise ValueError("作品索引只能包含公开身份及关联字段")
@@ -149,13 +150,22 @@ def validate_work_index(data):
             raise ValueError(f"乐谱关联格式无效 {key}")
         seen = set()
         for score in work["scores"]:
-            if (not isinstance(score, dict) or score.keys() != {"public_id", "role"}
+            if (not isinstance(score, dict)
+                    or not {"public_id", "role"} <= score.keys() <= {"public_id", "role", "edition_note"}
                     or score["role"] not in roles[work["kind"]]
                     or not isinstance(score["public_id"], str)
                     or not re.fullmatch(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", score["public_id"])
                     or score["public_id"] in seen):
                 raise ValueError(f"乐谱关联无效或重复 {key}")
             seen.add(score["public_id"])
+            if "edition_note" in score:
+                note = score["edition_note"]
+                if not isinstance(note, str) or not note.strip():
+                    raise ValueError(f"谱件版本说明无效 {key}")
+            if score["role"] == "standalone":
+                if score["public_id"] in standalone_ids:
+                    raise ValueError(f"单曲谱重复关联至不同作品 {key}")
+                standalone_ids.add(score["public_id"])
 
     for key, work in index.items():
         if "parent_id" not in work and "sequence" not in work:

@@ -53,9 +53,9 @@
         {"citation": "Neue Schubert-Ausgabe · Winterreise, op. 89, D 911", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
       ],
       "scores": [
-        {"public_id": "9f2e6341-8776-541a-9cc0-af0b2e4cb92d", "role": "complete"},
-        {"public_id": "32ada382-b319-5934-a6fd-fb44366c8456", "role": "complete"},
-        {"public_id": "9ee0f46e-5985-563d-9cce-5a791f6bfbf8", "role": "complete"}
+        {"public_id": "9f2e6341-8776-541a-9cc0-af0b2e4cb92d", "role": "complete", "edition_note": "97 页。另收第 7、10、11、22、23 曲的早期版本。"},
+        {"public_id": "32ada382-b319-5934-a6fd-fb44366c8456", "role": "complete", "edition_note": "136 页。第 3 曲仅见一调。第 21 曲中，119–120 页与 121–122 页重复。"},
+        {"public_id": "9ee0f46e-5985-563d-9cce-5a791f6bfbf8", "role": "complete", "edition_note": "68 页。与下列 24 份单曲谱逐页对应。"}
       ]
     },
     {
@@ -73,6 +73,397 @@
       ],
       "scores": [
         {"public_id": "b27b6183-09fa-5ac6-a8ff-a0ecd120d443", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0005",
+      "composer_id": "franz-schubert",
+      "title_zh": "风信旗",
+      "title_original": "Die Wetterfahne",
+      "aliases": ["Op. 89 No. 2", "D 911/2"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 2",
+      "parent_id": "work-0003",
+      "sequence": 2,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, II. Die Wetterfahne", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "80d7ae06-e161-556e-8428-12deb89eb013", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0006",
+      "composer_id": "franz-schubert",
+      "title_zh": "冻泪",
+      "title_original": "Gefrorne Tränen",
+      "aliases": ["Op. 89 No. 3", "D 911/3"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 3",
+      "parent_id": "work-0003",
+      "sequence": 3,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, III. Gefrorne Tränen", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "0a9c18cb-d35b-56cc-8929-83309119af4a", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0007",
+      "composer_id": "franz-schubert",
+      "title_zh": "冻结",
+      "title_original": "Erstarrung",
+      "aliases": ["Op. 89 No. 4", "D 911/4"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 4",
+      "parent_id": "work-0003",
+      "sequence": 4,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, IV. Erstarrung", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "6058149f-bc68-558c-b32c-a7f48ece02d5", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0008",
+      "composer_id": "franz-schubert",
+      "title_zh": "菩提树",
+      "title_original": "Der Lindenbaum",
+      "aliases": ["Op. 89 No. 5", "D 911/5"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 5",
+      "parent_id": "work-0003",
+      "sequence": 5,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, V. Der Lindenbaum", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "530af543-9a03-5ebb-b09a-37f7db892635", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0009",
+      "composer_id": "franz-schubert",
+      "title_zh": "涌出的眼泪",
+      "title_original": "Wasserflut",
+      "aliases": ["Op. 89 No. 6", "D 911/6"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 6",
+      "parent_id": "work-0003",
+      "sequence": 6,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, VI. Wasserflut", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "6f4c87dc-17e9-5ba3-bd04-957075de8d49", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0010",
+      "composer_id": "franz-schubert",
+      "title_zh": "在河上",
+      "title_original": "Auf dem Flusse",
+      "aliases": ["Op. 89 No. 7", "D 911/7"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 7",
+      "parent_id": "work-0003",
+      "sequence": 7,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, VII. Auf dem Flusse", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "7585911e-6964-5b4b-bcf8-49f2e3460c03", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0011",
+      "composer_id": "franz-schubert",
+      "title_zh": "回顾",
+      "title_original": "Rückblick",
+      "aliases": ["Op. 89 No. 8", "D 911/8"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 8",
+      "parent_id": "work-0003",
+      "sequence": 8,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, VIII. Rückblick", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "c19e40be-7ca2-5aa7-b08b-5e4171595a6e", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0012",
+      "composer_id": "franz-schubert",
+      "title_zh": "鬼火",
+      "title_original": "Irrlicht",
+      "aliases": ["Op. 89 No. 9", "D 911/9"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 9",
+      "parent_id": "work-0003",
+      "sequence": 9,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, IX. Irrlicht", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "ba8c72ab-d4b7-5c3a-85d2-d327d5347897", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0013",
+      "composer_id": "franz-schubert",
+      "title_zh": "歇足",
+      "title_original": "Rast",
+      "aliases": ["Op. 89 No. 10", "D 911/10"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 10",
+      "parent_id": "work-0003",
+      "sequence": 10,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, X. Rast", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "b63e8dd1-9dd9-5148-a48c-a0a95dba8f69", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0014",
+      "composer_id": "franz-schubert",
+      "title_zh": "春之梦",
+      "title_original": "Frühlingstraum",
+      "aliases": ["Op. 89 No. 11", "D 911/11"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 11",
+      "parent_id": "work-0003",
+      "sequence": 11,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, XI. Frühlingstraum", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "4f523796-5c2b-5331-8e87-7c03c4c6eb94", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0015",
+      "composer_id": "franz-schubert",
+      "title_zh": "孤独",
+      "title_original": "Einsamkeit",
+      "aliases": ["Op. 89 No. 12", "D 911/12"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 12",
+      "parent_id": "work-0003",
+      "sequence": 12,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Erste Abteilung, XII. Einsamkeit", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "a8b67628-eb5f-5f10-8f0b-81b384066bc8", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0016",
+      "composer_id": "franz-schubert",
+      "title_zh": "邮车",
+      "title_original": "Die Post",
+      "aliases": ["Op. 89 No. 13", "D 911/13"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 13",
+      "parent_id": "work-0003",
+      "sequence": 13,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XIII. Die Post", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "095204dd-d563-56b4-aa6a-3621a284e47e", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0017",
+      "composer_id": "franz-schubert",
+      "title_zh": "白首",
+      "title_original": "Der greise Kopf",
+      "aliases": ["Op. 89 No. 14", "D 911/14"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 14",
+      "parent_id": "work-0003",
+      "sequence": 14,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XIV. Der greise Kopf", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "081e7481-fd18-5ca9-b083-7541a2673988", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0018",
+      "composer_id": "franz-schubert",
+      "title_zh": "乌鸦",
+      "title_original": "Die Krähe",
+      "aliases": ["Op. 89 No. 15", "D 911/15"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 15",
+      "parent_id": "work-0003",
+      "sequence": 15,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XV. Die Krähe", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "8eeb69fa-65a3-532a-9afc-f9b54b8996cc", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0019",
+      "composer_id": "franz-schubert",
+      "title_zh": "最后的希望",
+      "title_original": "Letzte Hoffnung",
+      "aliases": ["Op. 89 No. 16", "D 911/16"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 16",
+      "parent_id": "work-0003",
+      "sequence": 16,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XVI. Letzte Hoffnung", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "e414bee1-1a7d-571d-b368-8b43c5ff5daa", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0020",
+      "composer_id": "franz-schubert",
+      "title_zh": "在村庄",
+      "title_original": "Im Dorfe",
+      "aliases": ["Op. 89 No. 17", "D 911/17"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 17",
+      "parent_id": "work-0003",
+      "sequence": 17,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XVII. Im Dorfe", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "ec635bd4-a4d8-5318-9273-2e1756f082a6", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0021",
+      "composer_id": "franz-schubert",
+      "title_zh": "暴风雨的早晨",
+      "title_original": "Der stürmische Morgen",
+      "aliases": ["Op. 89 No. 18", "D 911/18"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 18",
+      "parent_id": "work-0003",
+      "sequence": 18,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XVIII. Der stürmische Morgen", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "cc02d9c8-a1af-5ee4-9a6c-e04f2f1d04c0", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0022",
+      "composer_id": "franz-schubert",
+      "title_zh": "幻觉",
+      "title_original": "Täuschung",
+      "aliases": ["Op. 89 No. 19", "D 911/19"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 19",
+      "parent_id": "work-0003",
+      "sequence": 19,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XIX. Täuschung", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "4b1b4287-02e1-5d73-a1a5-0e8442bade74", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0023",
+      "composer_id": "franz-schubert",
+      "title_zh": "路标",
+      "title_original": "Der Wegweiser",
+      "aliases": ["Op. 89 No. 20", "D 911/20"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 20",
+      "parent_id": "work-0003",
+      "sequence": 20,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XX. Der Wegweiser", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "08c48b29-2f65-5134-b318-1b60e28241b4", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0024",
+      "composer_id": "franz-schubert",
+      "title_zh": "客栈",
+      "title_original": "Das Wirtshaus",
+      "aliases": ["Op. 89 No. 21", "D 911/21"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 21",
+      "parent_id": "work-0003",
+      "sequence": 21,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XXI. Das Wirtshaus", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "040b74e6-b20b-5835-b546-20c664903fcd", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0025",
+      "composer_id": "franz-schubert",
+      "title_zh": "勇气",
+      "title_original": "Mut",
+      "aliases": ["Op. 89 No. 22", "D 911/22", "Mut!"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 22",
+      "parent_id": "work-0003",
+      "sequence": 22,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XXII. Mut", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "6d614a3d-df46-56b6-93e8-eecf7458e573", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0026",
+      "composer_id": "franz-schubert",
+      "title_zh": "太阳的幻影",
+      "title_original": "Die Nebensonnen",
+      "aliases": ["Op. 89 No. 23", "D 911/23"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 23",
+      "parent_id": "work-0003",
+      "sequence": 23,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XXIII. Die Nebensonnen", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "19eb64fc-0b72-510a-98a3-1d1bcea36c41", "role": "standalone"}
+      ]
+    },
+    {
+      "id": "work-0027",
+      "composer_id": "franz-schubert",
+      "title_zh": "摇琴师",
+      "title_original": "Der Leiermann",
+      "aliases": ["Op. 89 No. 24", "D 911/24"],
+      "kind": "song",
+      "catalog_number": "D. 911 No. 24",
+      "parent_id": "work-0003",
+      "sequence": 24,
+      "sources": [
+        {"citation": "Neue Schubert-Ausgabe · Winterreise, Zweite Abteilung, XXIV. Der Leiermann", "url": "https://schubert-ausgabe.de/en/edition/classification-and-status-of-edition/?detail=94"}
+      ],
+      "scores": [
+        {"public_id": "4ae5ab61-fa19-573f-9386-cc250ab35565", "role": "standalone"}
       ]
     }
   ]

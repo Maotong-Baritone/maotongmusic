@@ -331,13 +331,20 @@
             selected = selectedId || parentId;
             if (!viewport.clientWidth || !viewport.clientHeight) return;
             render();
+            const target = scene.nodes.get(selected);
             if (fitResults && children.length) {
                 const results = [scene.nodes.get(parentId), ...children.map(child => scene.nodes.get(child.id))];
                 const bounds = boundsFor(results.filter(Boolean));
                 // Keep large result sets readable, even if they need panning.
                 if (fitScale(bounds) >= .8) return fit(bounds);
+                // A long cycle may fit horizontally even when its full height would shrink the labels.
+                const widthScale = Math.min(1, (viewport.clientWidth - 22) / (bounds.right - bounds.left));
+                if (target && widthScale >= .8) {
+                    const middleY = scene.mobile && !selectedId
+                        ? bounds.top + (midpoint().y - 12) / widthScale : nodeCenter(target).y;
+                    return center({x: (bounds.left + bounds.right) / 2, y: middleY}, widthScale);
+                }
             }
-            const target = scene.nodes.get(selected);
             if (target) center(nodeCenter(target), scene.mobile ? .95 : 1);
         }
 
