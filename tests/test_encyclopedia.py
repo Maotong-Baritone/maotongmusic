@@ -333,6 +333,42 @@ class EncyclopediaTests(unittest.TestCase):
         self.assertEqual(self.store.show(A)["category_ids"], ids)
         self.assertEqual(snapshot(self.store)["entries"], [])
 
+    def test_german_lied_shares_one_sourced_directory_across_five_routes(self):
+        rows = read_json(DEFAULT_CATEGORIES)["categories"]
+        by_id = {row["id"]: row for row in rows}
+        self.assertEqual(by_id["german-lied"]["parent_id"], "romantic")
+        self.assertTrue(by_id["german-lied"]["inline_directory"])
+        self.assertTrue(by_id["german-lied"]["show_child_sources"])
+        self.assertEqual(
+            {row["parent_id"] for row in rows if row.get("target_id") == "german-lied"},
+            {"genre-specific-styles", "melody-syntax", "vocal-writing", "solo-ensemble-vocal"},
+        )
+        children = sorted((row for row in rows if row.get("parent_id") == "german-lied"),
+                          key=lambda row: row["sort_order"])
+        expected = [
+            ("music-poetry-relations", "诗歌与音乐的关系"),
+            ("vocal-text-prosody", "歌词韵律与语言重音"),
+            ("strophic-through-composed", "分节形式与通作形式"),
+            ("lied-piano-imagery", "钢琴声部与音乐意象"),
+            ("lied-ballad-voices", "叙事歌中的人物与叙事视角"),
+            ("lied-same-poem-settings", "同一诗歌的不同谱曲"),
+            ("song-cycle-genre", "声乐套曲"),
+            ("lied-performance-spaces", "家庭音乐与公共音乐会"),
+        ]
+        self.assertEqual([row["sort_order"] for row in children], list(range(1, 9)))
+        self.assertEqual(sum("target_id" in row for row in children), 4)
+        for row, (target, name) in zip(children, expected):
+            with self.subTest(node=row["id"]):
+                self.assertEqual(row.get("target_id", row["id"]), target)
+                self.assertEqual(by_id[target]["name_zh"], name)
+                self.assertTrue(by_id[target]["name_en"] and row["description"] and row["sources"])
+                self.assertIn(target, self.store.categories)
+                if "target_id" in row:
+                    self.assertNotIn(row["id"], self.store.categories)
+                    self.assertFalse({"name_zh", "name_en", "status"} & row.keys())
+                else:
+                    self.assertEqual(row["status"], "planned")
+
     def test_rescue_opera_translation_keeps_classical_route(self):
         categories = read_json(DEFAULT_CATEGORIES)["categories"]
         opera = next(category for category in categories if category["id"] == "french-revolutionary-opera")

@@ -229,22 +229,58 @@
         grid.hidden = false;
     }
 
-    function renderDirectory(category, children) {
+    function childrenOf(category, categories) {
+        return categories.filter(item => item.parent_id === category.id)
+            .sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0));
+    }
+
+    function renderDirectory(category, children, categories) {
         const list = document.getElementById('encyclopedia-subcategories');
-        const template = document.getElementById('encyclopedia-directory-template');
         if (category.directory_label) list.setAttribute('aria-label', category.directory_label);
         if (category.directory_note) {
             const note = document.getElementById('encyclopedia-directory-note');
             note.textContent = category.directory_note;
             note.hidden = false;
         }
+        renderCards(list, category, children, categories, new Set([category.id]));
+        document.getElementById('encyclopedia-directory').hidden = false;
+    }
+
+    function addDisclosure(card, title, label, content) {
+        const details = document.createElement('details');
+        details.className = 'encyclopedia-directory-extra';
+        const summary = document.createElement('summary');
+        summary.textContent = label;
+        summary.setAttribute('aria-label', `${title} · ${label}`);
+        details.append(summary, content);
+        card.querySelector('li').append(details);
+        return details;
+    }
+
+    function renderCards(list, category, children, categories, ancestors) {
+        const template = document.getElementById('encyclopedia-directory-template');
         for (const child of children) {
+            if (ancestors.has(child.target_id || child.id)) continue;
             const card = template.content.cloneNode(true);
             const link = card.querySelector('a');
             link.href = browseUrl(child);
             if (child.target_id) {
                 link.dataset.referenceTarget = child.target_id;
                 card.querySelector('[data-category-reference]').hidden = false;
+            }
+            if (child.target_id || child.inline_directory) {
+                const target = child.target_id ? categories.find(item => item.id === child.target_id) : child;
+                const rows = childrenOf(target, categories);
+                if (rows.length) {
+                    const nested = document.createElement('ol');
+                    nested.className = 'encyclopedia-directory-list';
+                    nested.setAttribute('aria-label', target.directory_label || target.name_zh);
+                    const details = addDisclosure(card, child.name_zh, `下级目录（${rows.length}）`, nested);
+                    details.addEventListener('toggle', () => {
+                        if (!details.open || nested.childElementCount) return;
+                        renderCards(nested, target, rows, categories, new Set(ancestors).add(target.id));
+                    });
+                }
             }
             card.querySelector('[data-name-zh]').textContent = child.name_zh;
             card.querySelector('[data-name-en]').textContent = child.name_en;
@@ -263,9 +299,13 @@
                 date.textContent = child.date_label;
                 date.hidden = false;
             }
+            if (category.show_child_sources && child.sources?.length) {
+                const sources = document.createElement('ul');
+                appendSources(sources, child.sources);
+                if (sources.childElementCount) addDisclosure(card, child.name_zh, '分类依据', sources);
+            }
             list.append(card);
         }
-        document.getElementById('encyclopedia-directory').hidden = false;
     }
 
     function renderBreadcrumb(category, categories, title) {
@@ -328,27 +368,21 @@
         document.title = `${title.textContent} | Maotong's Music Encyclopedia`;
         root.classList.add('encyclopedia-category-view');
         const parent = renderBreadcrumb(category, categories, title.textContent);
-        const children = category ? categories.filter(item => item.parent_id === category.id) : [];
+        const children = category ? childrenOf(category, categories) : [];
         const back = document.getElementById(children.length ? 'encyclopedia-directory-back' : 'encyclopedia-category-back');
         if (parent) {
             back.href = categoryUrl(parent.id);
             back.textContent = `返回${parent.name_zh}`;
         }
         if (children.length) {
-            children.sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0));
-            renderDirectory(category, children);
+            renderDirectory(category, children, categories);
         } else if (!showCatalog) {
             categoryPanel.hidden = false;
         }
     }
 
-    function renderCategorySources(category, reference) {
-        const citedNode = reference?.sources ? reference : category;
-        if (!citedNode.sources?.length) return;
-
-        const panel = document.getElementById('encyclopedia-category-sources');
-        const list = panel.querySelector('ul');
-        for (const source of citedNode.sources) {
+    function appendSources(list, sources) {
+        for (const source of sources) {
             let url;
             try {
                 url = new URL(source.url);
@@ -364,6 +398,15 @@
             item.append(link);
             list.append(item);
         }
+    }
+
+    function renderCategorySources(category, reference) {
+        const citedNode = reference?.sources ? reference : category;
+        if (!citedNode.sources?.length) return;
+
+        const panel = document.getElementById('encyclopedia-category-sources');
+        const list = panel.querySelector('ul');
+        appendSources(list, citedNode.sources);
         if (!list.childElementCount) return;
         if (citedNode === reference && reference.description) {
             const context = panel.querySelector('[data-source-context]');
@@ -375,7 +418,7 @@
 
     async function loadCategories() {
         try {
-            const response = await fetch('categories.json?v=7.8');
+            const response = await fetch('categories.json?v=7.9');
             if (!response.ok) throw new Error(`Category request failed (${response.status})`);
             const {schema_version: version, categories: rows} = await response.json();
             if (version !== 1 || !Array.isArray(rows)) throw new Error('Invalid category data');

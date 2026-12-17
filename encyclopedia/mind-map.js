@@ -24,19 +24,28 @@
         const rootWidth = mobile ? cardWidth : 222;
         const rootHeight = mobile ? 60 : 82;
         const row = Math.max(cardHeight, leafHeight) + 9;
-        const center = {data: root, x: mobile ? 0 : -rootWidth / 2, y: mobile ? 0 : -rootHeight / 2,
+        const center = {key: root.id, data: root, x: mobile ? 0 : -rootWidth / 2, y: mobile ? 0 : -rootHeight / 2,
             w: rootWidth, h: rootHeight};
         const nodes = new Map([[root.id, center]]);
         const branches = groups.get(root.id) || [];
 
-        function visibleTree(data, color, ancestors) {
-            const height = groups.has(data.id) ? cardHeight : leafHeight;
-            const node = {data, color, children: [], rows: 1, w: cardWidth, h: height};
-            if (expanded.has(data.id)) {
-                const path = new Set(ancestors).add(data.id);
-                node.children = (groups.get(data.id) || [])
-                    .filter(child => !path.has(child.id))
-                    .map(child => visibleTree(child, color, path));
+        function visibleTree(data, color, ancestors, key = data.id) {
+            const target = data.target_id || data.id;
+            const children = groups.get(target);
+            const isSafe = child => {
+                const id = child.target_id || child.id;
+                return id !== target && !ancestors.has(id);
+            };
+            const hasChildren = children?.some(isSafe);
+            const height = hasChildren && !data.target_id ? cardHeight : leafHeight;
+            const node = {key, data, color, hasChildren, children: [], rows: 1, w: cardWidth, h: height};
+            if (hasChildren && expanded.has(key)) {
+                const path = new Set(ancestors).add(target);
+                // Only descendants reached through a reference need a path-specific
+                // instance key. Keep the original record for links and citations.
+                const prefix = key === target ? '' : key + '/';
+                node.children = children.filter(isSafe)
+                    .map(child => visibleTree(child, color, path, prefix + child.id));
                 if (node.children.length) node.rows = node.children.reduce((sum, child) => sum + child.rows, 0);
             }
             return node;
@@ -45,7 +54,7 @@
         const trees = branches.map((data, index) => visibleTree(data, colors[index % colors.length], new Set()));
         function place(node, parent, x, y) {
             Object.assign(node, {parent, x, y});
-            nodes.set(node.data.id, node);
+            nodes.set(node.key, node);
         }
 
         if (mobile) {
@@ -113,7 +122,8 @@
         const item = document.createElement('div');
         const isRoot = node.data === root;
         item.className = isRoot ? 'mind-map-node mind-map-root' : 'mind-map-node';
-        item.dataset.nodeId = node.data.id;
+        item.dataset.nodeId = node.key;
+        item.dataset.categoryId = node.data.id;
         if (node.data.target_id) item.dataset.referenceTarget = node.data.target_id;
         if (options.selected) item.dataset.selected = '';
         item.style.transform = `translate(${node.x}px, ${node.y}px)`;
@@ -140,7 +150,7 @@
             name.append(title);
         }
         item.append(name);
-        if (!isRoot && options.hasChildren) {
+        if (!isRoot && node.hasChildren) {
             const toggle = document.createElement('button');
             toggle.type = 'button';
             toggle.className = 'mind-map-toggle';
@@ -148,7 +158,8 @@
             toggle.setAttribute('aria-expanded', String(options.expanded));
             toggle.setAttribute('aria-label', `${options.expanded ? '折叠' : '展开'}${node.data.name_zh}`);
             item.append(toggle);
-        } else if (!isRoot) {
+        }
+        if (!isRoot && (!node.hasChildren || node.data.target_id)) {
             const status = document.createElement('span');
             status.className = 'mind-map-node-status';
             status.textContent = node.data.browse_label || (node.data.target_id ? '引用 ↗' : '暂无下级分类');
@@ -297,8 +308,8 @@
             const items = document.createDocumentFragment();
             for (const node of scene.nodes.values()) {
                 if (node.parent) paths.append(drawLink(node, scene.mobile));
-                items.append(drawNode(node, {categoryUrl, selected: selected === node.data.id,
-                    expanded: expanded.has(node.data.id), hasChildren: groups.has(node.data.id)}));
+                items.append(drawNode(node, {categoryUrl, selected: selected === node.key,
+                    expanded: expanded.has(node.key)}));
             }
             links.replaceChildren(paths);
             labels.replaceChildren(items);
@@ -359,12 +370,26 @@
             paint();
         }
 
+        function revealBranch(node) {
+            const bounds = boundsFor([node, ...node.children]);
+            const available = fitScale(bounds);
+            if (available >= scale) {
+                reveal({x: bounds.left, y: bounds.top, w: bounds.right - bounds.left, h: bounds.bottom - bounds.top});
+            } else if (scale <= 1 && available >= .8) {
+                // Fit a short branch without shrinking long lists or overriding a zoomed-in view.
+                fit(bounds);
+            } else {
+                reveal(node.children[0]);
+            }
+        }
+
         labels.addEventListener('click', event => {
             const button = event.target.closest('.mind-map-toggle');
             if (!button) return;
             const id = button.closest('[data-node-id]').dataset.nodeId;
             const opening = !expanded.has(id);
-            const before = nodeCenter(scene.nodes.get(id));
+            const node = scene.nodes.get(id);
+            const before = nodeCenter(node);
             if (opening) expanded.add(id);
             else expanded.delete(id);
             render();
@@ -374,11 +399,8 @@
             paint();
             const replacement = [...labels.children].find(node => node.dataset.nodeId === id).querySelector('button');
             replacement.focus({preventScroll: true});
-            if (opening) {
-                const nearest = scene.nodes.get(groups.get(id)[0].id);
-                reveal(nearest);
-            }
-            status.textContent = `${opening ? '已展开' : '已折叠'}${byId.get(id).name_zh}`;
+            if (opening) revealBranch(scene.nodes.get(id));
+            status.textContent = `${opening ? '已展开' : '已折叠'}${node.data.name_zh}`;
         });
 
         labels.addEventListener('focusin', event => {

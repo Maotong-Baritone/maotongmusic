@@ -715,8 +715,128 @@
       "name_zh": "德国艺术歌曲",
       "name_en": "German Lied",
       "description": "研究19世纪德语 Lied 的发展，包括诗歌与音乐、声乐旋律、钢琴伴奏、声乐套曲及不同作曲家的个人音乐语言。",
+      "directory_label": "德国艺术歌曲专题目录",
+      "directory_note": "本目录以19世纪德语艺术歌曲为主，涵盖德国、奥地利等地的创作。可从诗歌、谱曲、演出与传播等角度交叉浏览。",
+      "inline_directory": true,
+      "show_child_sources": true,
       "sort_order": 13,
       "status": "planned"
+    },
+    {
+      "id": "lied-ref-music-poetry-relations",
+      "parent_id": "german-lied",
+      "target_id": "music-poetry-relations",
+      "description": "从诗歌的结构、意象与抒情主体出发，考察作曲家如何通过声乐旋律和钢琴声部重新组织诗意。",
+      "sort_order": 1,
+      "sources": [
+        {
+          "citation": "Deborah Stein and Robert Spillman. Poetry into Song: Performance and Analysis of Lieder. Oxford University Press, 1996. Part I, “The Language of Poetry,” chapters 1–2.",
+          "url": "https://books.google.com/books/about/Poetry_Into_Song.html?id=ToERDAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "lied-ref-vocal-text-prosody",
+      "parent_id": "german-lied",
+      "target_id": "vocal-text-prosody",
+      "description": "比较德语诗行的格律、词重音和句法与歌唱旋律的节拍、时值和分句，辨认重音的对应与错位。",
+      "sort_order": 2,
+      "sources": [
+        {
+          "citation": "Deborah Stein and Robert Spillman. Poetry into Song: Performance and Analysis of Lieder. Oxford University Press, 1996. Chapters 2 and 8, “Devices and Delights in Poetry” and “Rhythm and Meter.”",
+          "url": "https://books.google.com/books/about/Poetry_Into_Song.html?id=ToERDAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "lied-ref-strophic-through-composed",
+      "parent_id": "german-lied",
+      "target_id": "strophic-through-composed",
+      "description": "比较分节歌、变化分节歌与通作歌，观察诗节的重复、情绪转折和叙事发展如何影响音乐段落。",
+      "sort_order": 3,
+      "sources": [
+        {
+          "citation": "Deborah Stein and Robert Spillman. Poetry into Song: Performance and Analysis of Lieder. Oxford University Press, 1996. Chapter 9, “Form in the German Lied.”",
+          "url": "https://books.google.com/books/about/Poetry_Into_Song.html?id=ToERDAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "lied-piano-imagery",
+      "parent_id": "german-lied",
+      "name_zh": "钢琴声部与音乐意象",
+      "name_en": "Piano Writing & Musical Imagery",
+      "description": "考察钢琴前奏、间奏、尾奏及贯穿歌曲的音型如何描绘场景、表现人物心理并参与叙事。",
+      "sort_order": 4,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Marjorie Hirsch. “The Piano and Musical Imagery in Schubert’s Lieder.” In Schubert’s Piano, edited by Matthew Gardner and Christine Martin. Cambridge University Press, 2024, chapter 9.",
+          "url": "https://doi.org/10.1017/9781009022767.010"
+        }
+      ]
+    },
+    {
+      "id": "lied-ballad-voices",
+      "parent_id": "german-lied",
+      "name_zh": "叙事歌中的人物与叙事视角",
+      "name_en": "Characters & Narrative Perspectives in the Ballad",
+      "description": "以德语叙事歌（Ballade）为中心，研究叙述者与人物对白的转换，以及声乐与钢琴如何引导听者感知不同视角。",
+      "sort_order": 5,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Laura Tunbridge. “Schubert as Balladeer.” In Schubert’s Piano, edited by Matthew Gardner and Christine Martin. Cambridge University Press, 2024, chapter 8.",
+          "url": "https://doi.org/10.1017/9781009022767.009"
+        },
+        {
+          "citation": "Andrew H. Weaver. “Towards a Narratological Analysis of the Romantic Lied: Events, Voice, and Focalization in Nineteenth-Century German Poetry and Music.” Music & Letters 95, no. 3 (2014), 374–403. DOI 10.1093/ml/gcu068（作者发表目录）",
+          "url": "https://music.catholic.edu/faculty-and-research/faculty-profiles/weaver-andrew/Publications/index.html#:~:text=Towards%20a%20Narratological%20Analysis%20of%20the%20Romantic%20Lied"
+        }
+      ]
+    },
+    {
+      "id": "lied-same-poem-settings",
+      "parent_id": "german-lied",
+      "name_zh": "同一诗歌的不同谱曲",
+      "name_en": "Different Settings of the Same Poem",
+      "description": "对照同一首诗的不同谱曲，比较作曲家在词语重音、旋律、调性、曲式与钢琴写作上的选择。",
+      "sort_order": 6,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Deborah Stein and Robert Spillman. “Different Settings of a Single Text: Comparison of Compositional Style.” Poetry into Song: Performance and Analysis of Lieder. Oxford University Press, 1996, chapter 10, 211–228. DOI 10.1093/oso/9780195093285.003.0010",
+          "url": "https://books.google.com/books/about/Poetry_Into_Song.html?id=ToERDAAAQBAJ"
+        }
+      ]
+    },
+    {
+      "id": "lied-ref-song-cycle-genre",
+      "parent_id": "german-lied",
+      "target_id": "song-cycle-genre",
+      "description": "考察诗歌顺序、叙事联系、主题回归与调性布局，结合创作和出版编次辨析声乐套曲与歌曲集。",
+      "sort_order": 7,
+      "sources": [
+        {
+          "citation": "Laura Tunbridge. The Song Cycle. Cambridge University Press, 2010. Chapter 1, “Concepts.”",
+          "url": "https://assets.cambridge.org/97805218/96443/excerpt/9780521896443_excerpt.htm"
+        }
+      ]
+    },
+    {
+      "id": "lied-performance-spaces",
+      "parent_id": "german-lied",
+      "name_zh": "家庭音乐与公共音乐会",
+      "name_en": "Domestic Music-Making & Public Concerts",
+      "description": "考察德语艺术歌曲在家庭、沙龙与公共音乐会中的演唱实践，关注出版传播、职业演唱者与听众的关系。",
+      "sort_order": 8,
+      "status": "planned",
+      "sources": [
+        {
+          "citation": "Graham Johnson. “The Lied in Performance.” In The Cambridge Companion to the Lied, edited by James Parsons. Cambridge University Press, 2004, chapter 15.",
+          "url": "https://doi.org/10.1017/CCOL9780521800273.017"
+        }
+      ]
     },
     {
       "id": "french-melodie",

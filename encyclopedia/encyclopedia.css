@@ -180,6 +180,58 @@
     color: var(--text-main);
 }
 
+.encyclopedia-directory-list > li:has(> .encyclopedia-directory-extra) {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid var(--border-color);
+    border-inline-start: 3px solid var(--accent-color);
+    border-radius: 10px;
+    background: var(--card-bg);
+}
+
+.encyclopedia-directory-list > li:has(> .encyclopedia-directory-extra[open] > ol) {
+    grid-column: 1 / -1;
+}
+
+.encyclopedia-directory-card:has(+ .encyclopedia-directory-extra) {
+    flex: 1;
+    height: auto;
+    border: 0;
+}
+
+.encyclopedia-directory-card:has(+ .encyclopedia-directory-extra):hover h2 {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.encyclopedia-directory-extra {
+    border-top: 1px solid var(--border-color);
+    font-size: .9rem;
+}
+
+.encyclopedia-directory-extra > summary {
+    padding: .65rem 1.25rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.encyclopedia-directory-extra > ul {
+    padding: 0 1.25rem .85rem 2.35rem;
+    margin: 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.encyclopedia-directory-extra > ul a {
+    color: var(--primary-color);
+}
+
+.encyclopedia-directory-extra > ol {
+    padding: 0 .65rem .65rem;
+}
+
 .encyclopedia-directory-heading {
     display: flex;
     gap: .8rem;
