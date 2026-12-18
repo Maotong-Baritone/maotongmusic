@@ -92,10 +92,13 @@
         return response.json();
     }
     async function loadData() {
-        const [works, versions, composers, tags] = await Promise.all(
-            ['works', 'versions', 'composers', 'tags'].map(name => loadJson('data/' + name + '.json')));
+        const [works, versions, composers, tags, directory] = await Promise.all([
+            ...['works', 'versions', 'composers', 'tags'].map(name => loadJson('data/' + name + '.json')),
+            loadJson('../encyclopedia/categories.json').catch(() => null),
+        ]);
         if ([works, versions, composers, tags].some(d => d.schema_version !== 1)) throw new Error('曲目库数据版本不兼容');
-        return {works: works.works, versions: versions.versions, composers: composers.composers, tags};
+        const encyclopedia = directory?.schema_version === 1 ? directory.categories : [];
+        return {works: works.works, versions: versions.versions, composers: composers.composers, tags, encyclopedia};
     }
     // Only an explicitly local catalogue may read data.json. Never revive withdrawn records on failure.
     async function loadCatalog() {
@@ -121,12 +124,13 @@
 
     /* ---------- routing ---------- */
     const filterKeys = new Set(['q', 'composer', 'author', 'lang', 'period', 'genre', 'voice', 'voice_source',
-        'difficulty', 'tags', 'tag_mode', 'year_from', 'year_to', 'sort']);
+        'difficulty', 'tags', 'tag_mode', 'year_from', 'year_to', 'sort', 'topic']);
     function route() {
         const params = new URLSearchParams(root.location.search);
         if (params.get('work')) return {view: 'work', id: params.get('work')};
         if (params.get('tag')) return {view: 'tag', id: params.get('tag')};
         if (params.get('view') === 'tags') return {view: 'tags'};
+        if (params.get('view') === 'topics') return {view: 'topics'};
         if (!params.has('view') && ![...params.keys()].some(key => filterKeys.has(key))) return {view: 'home'};
         return {view: 'list', criteria: Core.parseCriteria(root.location.search)};
     }
@@ -169,6 +173,7 @@
         }
         else if (r.view === 'tag') renderTag(r.id);
         else if (r.view === 'tags') renderCategories();
+        else if (r.view === 'topics') renderTopics();
         else renderList(r.criteria, editing);
         if (scroll) {
             $('#repertoire-main').focus({preventScroll: true});
@@ -192,7 +197,7 @@
 
     /* ---------- list view ---------- */
     let formBuilt = false;
-    const multiFields = ['composer', 'author', 'lang', 'period', 'genre', 'voice', 'difficulty'];
+    const multiFields = ['composer', 'author', 'lang', 'period', 'genre', 'voice', 'difficulty', 'topic'];
     function buildForm() {
         const form = $('[data-filters]');
         const o = state.options;
@@ -298,7 +303,7 @@
             if (key === 'difficulty' && value === Core.UNKNOWN) return '未定级';
             return value;
         };
-        const names = {composer: '作曲家', author: '文本作者', lang: '语言', period: '时期', genre: '体裁', voice: '声部', difficulty: '难度', tags: '标签'};
+        const names = {composer: '作曲家', author: '文本作者', lang: '语言', period: '时期', genre: '体裁', voice: '声部', difficulty: '难度', tags: '标签', topic: '百科专题'};
         const add = (text, next) => {
             const li = el('li');
             const button = el('button', text + ' ×');
@@ -345,7 +350,8 @@
     }
 
     function renderList(c, editing) {
-        setHeader('曲目检索', '', '', '曲目检索');
+        const topic = c.topic.length === 1 && state.index.topics.get(c.topic[0]);
+        setHeader(topic ? topic.name_zh : '曲目检索', topic?.name_en, topic?.guide, '曲目检索');
         if (!formBuilt) buildForm();
         writeForm(c, editing);
         activeChips(c);
@@ -359,9 +365,42 @@
         empty.hidden = results.length > 0;
         empty.textContent = !total ? '曲目库尚未收录正式曲目。首批样本正在核对，确认后上线。'
             : '没有符合全部条件的曲目。可以减少条件，或把标签改为“任意匹配”。';
+        if (c.topic.length && !state.index.topics.size) empty.textContent = '百科专题暂不可用，请移除专题条件或刷新页面。';
     }
 
     /* ---------- tag views ---------- */
+    function readingLink(entry, text) {
+        return link(text || entry.name_zh, '../encyclopedia/index.html?' + new URLSearchParams({category: entry.id}), 'repertoire-reading');
+    }
+
+    function renderTopics() {
+        const box = $('[data-topics]');
+        box.replaceChildren();
+        const groups = new Map();
+        for (const t of state.index.topics.values()) {
+            if (!groups.has(t.group)) groups.set(t.group, []);
+            groups.get(t.group).push(t);
+        }
+        setHeader('百科选曲', 'Explore by Topic', groups.size
+            ? '从音乐百科的 ' + groups.size + ' 个分类、' + state.index.topics.size + ' 个专题出发，找一组可以放在一起唱的作品。'
+            : '暂时无法读取百科专题，请稍后重试。', '百科选曲');
+        for (const [group, topics] of groups) {
+            const card = el('section', '', 'repertoire-category');
+            const en = el('p', group.name_en, 'en');
+            en.lang = 'en';
+            card.append(el('h2', group.name_zh, 'font-serif'), en);
+            for (const t of topics) {
+                const row = el('div', '', 'repertoire-topic');
+                const find = link(t.name_zh + ' · ' + t.count + ' 首', filterUrl('topic', t.id));
+                const read = readingLink(t, '看百科 ↗');
+                read.setAttribute('aria-label', '在音乐百科中查看' + t.name_zh);
+                row.append(find, read, el('p', t.guide));
+                card.append(row);
+            }
+            box.append(card);
+        }
+    }
+
     function renderCategories() {
         setHeader('标签分类', 'Tags by Category', '选择标签，浏览使用这一标签的曲目。', '标签分类');
         const box = $('[data-categories]');
@@ -371,7 +410,7 @@
             const en = el('p', cat.name_en, 'en'); en.lang = 'en';
             section.append(en);
             const used = [...state.index.tags.values()].filter(t => t.category === cat.id && !state.index.tags.has(t.parent_id));
-            if (!used.length) { section.append(el('p', '暂无标签。', 'none')); return section; }
+            if (!used.length) section.append(el('p', '暂无标签。', 'none'));
             const ul = el('ul', '', 'repertoire-tags');
             const addTag = (tag, depth) => {
                 const count = Core.worksForTag(state.index, tag.id);
@@ -383,7 +422,9 @@
                 tag.children.forEach(child => addTag(child, depth + 1));
             };
             used.forEach(tag => addTag(tag, 0));
-            section.append(ul);
+            if (used.length) section.append(ul);
+            const reading = state.index.encyclopedia.get(cat.reading_id);
+            if (reading) section.append(readingLink(reading, '音乐百科 · ' + reading.name_zh + ' ↗'));
             return section;
         }));
     }
@@ -402,6 +443,8 @@
         const facts = el('dl', '', 'repertoire-facts');
         const fact = (term, value) => { if (value == null || value === '' ) return; facts.append(el('dt', term)); const dd = el('dd'); dd.append(value); facts.append(dd); };
         fact('分类', cat ? cat.name_zh + ' ' + cat.name_en : tag.category);
+        const reading = state.index.encyclopedia.get(tag.reading_id || cat?.reading_id);
+        if (reading) fact('音乐百科', readingLink(reading));
         const parent = state.index.tags.get(tag.parent_id);
         if (parent) fact('上级标签', link(parent.name_zh, tagUrl(parent.id)));
         if (tag.children.length) fact('下级标签', joinNodes(el('span'), tag.children.map(t => link(t.name_zh, tagUrl(t.id)))));
@@ -504,6 +547,12 @@
         }
 
         if (work.tagLinks.length) { box.append(el('h2', '标签', 'font-serif'), tagChips(work)); box.append(el('p', '实心为核心标签，空心为次要标签。', 'repertoire-note')); }
+
+        if (work.topicIds.size) {
+            const topics = el('div', '', 'repertoire-readings');
+            for (const id of work.topicIds) topics.append(readingLink(state.index.topics.get(id)));
+            box.append(el('h2', '音乐百科专题', 'font-serif'), topics);
+        }
 
         if (work.versions.length) {
             box.append(el('h2', '版本 · ' + work.versions.length + ' 个', 'font-serif'));

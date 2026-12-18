@@ -51,6 +51,37 @@ assert.deepEqual(C.validate(formal), []);
 assert.deepEqual(C.validate(fixture), []);
 """)
 
+    def test_encyclopedia_topics_and_reading_references(self):
+        self.node(r"""
+const encyclopedia = JSON.parse(fs.readFileSync('encyclopedia/categories.json', 'utf8')).categories;
+const index = C.buildIndex({...formal, encyclopedia});
+const topics = formal.tags.encyclopedia_topics;
+assert.equal(index.topics.size, topics.length);
+assert.equal(index.categories.length, 10);
+for (const cat of index.categories) assert.ok(index.encyclopedia.has(cat.reading_id), cat.id);
+for (const tag of index.tags.values()) if (tag.reading_id) assert.ok(index.encyclopedia.has(tag.reading_id));
+for (const row of topics) {
+    const t = index.topics.get(row.category_id);
+    assert.ok(t.guide && t.group.name_zh && t.name_en);
+    assert.equal(Object.keys(row.match).length, 1);
+    for (const id of row.match.work_ids || []) assert.ok(index.works.has(id));
+    for (const id of row.match.tag_ids || []) assert.ok(index.tags.has(id));
+    assert.equal(ids(index, 'topic=' + t.id).length, t.count);
+}
+assert.ok([...index.works.values()].every(w => w.topicIds.size));
+assert.equal(C.facetOptions(index).topic.length, topics.length);
+assert.deepEqual(ids(index, 'topic=twelve-tone-technique'), ['rep-0006']);
+assert.deepEqual(ids(index, 'topic=music-poetry-relations&tags=tag-flowers&lang=de'), ['rep-0002']);
+assert.deepEqual(ids(index, 'topic=music-poetry-relations&tags=tag-flowers,tag-longing'), ['rep-0006']);
+assert.equal(ids(index, 'topic=music-poetry-relations&tags=tag-flowers,tag-longing&tag_mode=any').length, 2);
+const c = C.parseCriteria('topic=french-melodie,art-song-genre&lang=fr');
+assert.deepEqual(C.parseCriteria(C.serializeCriteria(c)), c);
+assert.equal(C.filterWorks(index, c).length, 1);
+assert.deepEqual(ids(index, 'topic=unknown'), []);
+assert.deepEqual(ids(R, 'topic=twelve-tone-technique'), []);
+assert.deepEqual(ids(R, 'tags=tag-twelve-tone'), ['rep-0006']);
+""")
+
     def test_first_samples_counts(self):
         self.node(r"""
 assert.equal(R.works.size, 6);

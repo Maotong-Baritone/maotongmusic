@@ -2,16 +2,33 @@
   "schema_version": 1,
   "note": "标签表。语言、作曲家、声部、年代和难度是独立字段，不作为标签。",
   "categories": [
-    {"id": "theme", "name_en": "Theme", "name_zh": "主题"},
-    {"id": "emotion", "name_en": "Emotion", "name_zh": "情绪"},
-    {"id": "nature", "name_en": "Nature", "name_zh": "自然"},
-    {"id": "character", "name_en": "Character", "name_zh": "人物"},
-    {"id": "action", "name_en": "Action", "name_zh": "动作"},
-    {"id": "imagery-symbolism", "name_en": "Imagery & Symbolism", "name_zh": "意象与象征"},
-    {"id": "literary-features", "name_en": "Literary Features", "name_zh": "文学特征"},
-    {"id": "musical-features", "name_en": "Musical Features", "name_zh": "音乐特征"},
-    {"id": "vocal-technique", "name_en": "Vocal Technique", "name_zh": "声乐技术"},
-    {"id": "pedagogical-use", "name_en": "Pedagogical Use", "name_zh": "教学用途"}
+    {"id": "theme", "name_en": "Theme", "name_zh": "主题", "reading_id": "musical-narrativity"},
+    {"id": "emotion", "name_en": "Emotion", "name_zh": "情绪", "reading_id": "emotional-expression"},
+    {"id": "nature", "name_en": "Nature", "name_zh": "自然", "reading_id": "vocal-word-painting"},
+    {"id": "character", "name_en": "Character", "name_zh": "人物", "reading_id": "musical-narrativity"},
+    {"id": "action", "name_en": "Action", "name_zh": "动作", "reading_id": "vocal-word-painting"},
+    {"id": "imagery-symbolism", "name_en": "Imagery & Symbolism", "name_zh": "意象与象征", "reading_id": "music-poetry-relations"},
+    {"id": "literary-features", "name_en": "Literary Features", "name_zh": "文学特征", "reading_id": "music-poetry-relations"},
+    {"id": "musical-features", "name_en": "Musical Features", "name_zh": "音乐特征", "reading_id": "vocal-writing"},
+    {"id": "vocal-technique", "name_en": "Vocal Technique", "name_zh": "声乐技术", "reading_id": "vocal-breath-phrase-design"},
+    {"id": "pedagogical-use", "name_en": "Pedagogical Use", "name_zh": "教学用途", "reading_id": "guided-listening"}
+  ],
+  "encyclopedia_topics": [
+    {"category_id": "music-poetry-relations", "guide": "一朵花盼着被摘，一个人采了花。两首诗里，谁在等谁？", "match": {"work_ids": ["rep-0002", "rep-0006"]}},
+    {"category_id": "musical-narrativity", "guide": "一场偶遇，一次梦醒。故事在哪一句转了弯？", "match": {"work_ids": ["rep-0002", "rep-0003"]}},
+    {"category_id": "emotional-expression", "guide": "从当面表白到遥寄相思，歌者在对谁说话？", "match": {"tag_ids": ["tag-love", "tag-longing"]}},
+    {"category_id": "twelve-tone-technique", "guide": "听《涉江采芙蓉》如何把五声性的音调写进十二音序列。", "match": {"tag_ids": ["tag-twelve-tone"]}},
+    {"category_id": "vocal-word-painting", "guide": "花有了心事，春水捎来消息。音乐怎样让它们开口？", "match": {"tag_ids": ["tag-personification"]}},
+    {"category_id": "vocal-text-prosody", "guide": "先念歌德和《古诗十九首》，再试着唱出诗句的重音。", "match": {"work_ids": ["rep-0002", "rep-0006"]}},
+    {"category_id": "art-song-genre", "guide": "从不同语言的诗出发，比较人声与钢琴如何合作。", "match": {"genre": "art-song"}},
+    {"category_id": "song-cycle-genre", "guide": "从《流浪汉》出发，听套曲的第一首怎样介绍主人公。", "match": {"work_ids": ["rep-0005"]}},
+    {"category_id": "song-voice-and-accompaniment-interpretation", "guide": "春水的奔流和旅人的脚步，分别是谁先带出了动感？", "match": {"work_ids": ["rep-0004", "rep-0005"]}},
+    {"category_id": "guided-listening", "guide": "把《紫罗兰》《涉江采芙蓉》《梦后》连起来听，想念从哪里开始？", "match": {"work_ids": ["rep-0002", "rep-0006", "rep-0003"]}},
+    {"category_id": "early-italian-baroque", "guide": "从卡契尼的独唱牧歌听一句贴近说话的表白。", "match": {"work_ids": ["rep-0001"]}},
+    {"category_id": "classical", "guide": "从莫扎特的《紫罗兰》听一首短歌里的戏剧。", "match": {"period": "classical"}},
+    {"category_id": "french-melodie", "guide": "听福雷如何让旋律贴合法语诗句的节奏。", "match": {"work_ids": ["rep-0003"]}},
+    {"category_id": "late-romanticism", "guide": "从拉赫玛尼诺夫的《春潮》听人声与钢琴一起推向高潮。", "match": {"period": "late-romantic"}},
+    {"category_id": "early-20th-century", "guide": "听沃恩·威廉姆斯笔下的旅人如何迈开脚步。", "match": {"period": "20th-early"}}
   ],
   "tags": [
     {"id": "tag-love", "category": "theme", "name_zh": "爱情", "name_en": "Love", "parent_id": null, "aliases": ["爱恋"], "definition": "以恋人之间的情感或爱意的表白为主题。"},
@@ -22,6 +39,6 @@
     {"id": "tag-dream", "category": "imagery-symbolism", "name_zh": "梦境", "name_en": "Dream", "parent_id": null, "aliases": ["梦"], "definition": "以梦中所见或梦醒后的记忆表现内心愿望。"},
     {"id": "tag-personification", "category": "literary-features", "name_zh": "拟人", "name_en": "Personification", "parent_id": null, "aliases": [], "definition": "赋予花草、流水等非人事物以人的感情、语言或行动。"},
     {"id": "tag-flowers", "category": "nature", "name_zh": "花卉", "name_en": "Flowers", "parent_id": null, "aliases": ["花"], "definition": "歌词以具体花卉为重要意象或叙述对象。"},
-    {"id": "tag-twelve-tone", "category": "musical-features", "name_zh": "十二音技法", "name_en": "Twelve-tone technique", "parent_id": null, "aliases": ["十二音", "dodecaphony"], "definition": "以十二个半音构成的音列组织音高材料的作曲技法。"}
+    {"id": "tag-twelve-tone", "reading_id": "twelve-tone-technique", "category": "musical-features", "name_zh": "十二音技法", "name_en": "Twelve-tone technique", "parent_id": null, "aliases": ["十二音", "dodecaphony"], "definition": "以十二个半音构成的音列组织音高材料的作曲技法。"}
   ]
 }

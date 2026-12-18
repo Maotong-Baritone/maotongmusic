@@ -301,7 +301,28 @@
                 work.catalog_number, ...collection, ...tagNames].filter(Boolean).map(normalize);
             work.scoreLinks = collectScores(work, opts.catalog);
         }
-        return {works, composers, tags, categories, ancestors, catalogAvailable: !!opts.catalog};
+        const encyclopedia = new Map(list(data.encyclopedia).filter(c => c?.name_zh && !c.target_id).map(c => [c.id, c]));
+        const topics = new Map();
+        for (const work of works.values()) work.topicIds = new Set();
+        for (const row of list(data.tags?.encyclopedia_topics)) {
+            const entry = encyclopedia.get(row.category_id);
+            if (!entry || !row.match) continue;
+            let group = entry;
+            const seen = new Set();
+            while (group?.parent_id && !seen.has(group.id)) {
+                seen.add(group.id);
+                group = encyclopedia.get(group.parent_id);
+            }
+            if (!group || group.parent_id) continue;
+            const {period, genre, tag_ids, work_ids} = row.match;
+            const selected = [...works.values()].filter(w =>
+                (period && w.period === period) || (genre && w.genre === genre) ||
+                list(tag_ids).some(id => w.expandedTags.has(id)) || list(work_ids).includes(w.id));
+            if (!selected.length) continue;
+            topics.set(entry.id, {...entry, group, guide: row.guide, count: selected.length});
+            for (const w of selected) w.topicIds.add(entry.id);
+        }
+        return {works, composers, tags, categories, ancestors, encyclopedia, topics, catalogAvailable: !!opts.catalog};
     }
 
     /*
@@ -359,9 +380,9 @@
 
     /* ---------- criteria ---------- */
 
-    const LIST_KEYS = ['composer', 'author', 'lang', 'period', 'voice', 'difficulty', 'tags', 'genre'];
+    const LIST_KEYS = ['composer', 'author', 'lang', 'period', 'voice', 'difficulty', 'tags', 'genre', 'topic'];
     const DEFAULTS = {q: '', composer: [], author: [], lang: [], period: [], genre: [], voice: [], voiceSource: 'any',
-        difficulty: [], tags: [], tagMode: 'all', yearFrom: null, yearTo: null, sort: 'title'};
+        difficulty: [], tags: [], topic: [], tagMode: 'all', yearFrom: null, yearTo: null, sort: 'title'};
 
     function parseCriteria(search) {
         const params = new URLSearchParams(search || '');
@@ -425,6 +446,7 @@
             if (c.lang.length && !work.languages.some(l => c.lang.includes(l))) continue;
             if (c.period.length && !c.period.includes(work.period)) continue;
             if (c.genre.length && !c.genre.includes(work.genre)) continue;
+            if (c.topic.length && !c.topic.some(id => work.topicIds.has(id))) continue;
             if (!matchVoice(work, c.voice, c.voiceSource)) continue;
             if (c.difficulty.length) {
                 const wanted = c.difficulty;
@@ -512,6 +534,7 @@
                 .sort((a, b) => collator.compare(a.label, b.label)),
             period: PERIOD_ORDER.filter(p => periods.has(p)).map(p => ({value: p, label: PERIODS[p], count: periods.get(p)})),
             genre: Object.keys(GENRES).filter(g => genres.has(g)).map(g => ({value: g, label: GENRES[g], count: genres.get(g)})),
+            topic: [...index.topics.values()].map(t => ({value: t.id, label: t.name_zh, count: t.count})),
             voice: Object.keys(VOICES).filter(v => voices.has(v)).map(v => ({value: v, label: VOICES[v], count: voices.get(v)})),
             difficulty: [...Object.keys(DIFFICULTY).filter(d => diffs.has(d)).map(d => ({value: d, label: d + ' · ' + DIFFICULTY[d], count: diffs.get(d)})),
                 ...(unrated ? [{value: UNKNOWN, label: '未定级', count: unrated}] : [])],

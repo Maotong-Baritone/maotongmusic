@@ -26,6 +26,13 @@
 .repertoire-modes a[aria-current] { border-color: var(--primary-color); background: var(--primary-color); color: #fff; }
 [data-theme="dark"] .repertoire-modes a[aria-current] { color: #121212; }
 .repertoire-status { color: var(--text-muted); }
+.repertoire-topic { display: grid; grid-template-columns: 1fr auto; gap: .25rem .75rem; padding: .8rem 0; border-top: 1px solid var(--border-color); }
+.repertoire-topic:last-child { padding-bottom: 0; }
+.repertoire-topic > a:first-child { color: var(--text-main); font-weight: 600; text-decoration-color: var(--primary-color); text-underline-offset: .23em; }
+.repertoire-topic p { grid-column: 1 / -1; margin: .15rem 0 0; font-size: .9rem; color: var(--text-muted); line-height: 1.7; }
+.repertoire-reading { font-size: .88rem; color: var(--primary-color); text-underline-offset: .2em; }
+.repertoire-category > .repertoire-reading { display: inline-block; margin-top: .65rem; }
+.repertoire-readings { display: flex; gap: .45rem 1.25rem; flex-wrap: wrap; }
 
 .repertoire-layout { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
 @media (min-width: 992px) { .repertoire-layout { grid-template-columns: 300px minmax(0, 1fr); } }
@@ -161,4 +168,13 @@ details.repertoire-field summary { font-size: .92rem; font-weight: 600; }
     .versions td { display: grid; grid-template-columns: 5rem minmax(0, 1fr); padding: .4rem 0; }
     .versions td::before { content: attr(data-label); color: var(--text-muted); }
     .versions td.empty { display: none; }
+}
+@media (max-width: 575.98px) {
+    .repertoire-modes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .25rem; }
+    .repertoire-modes a { padding: .5rem 0; text-align: center; font-size: clamp(.7rem, 3.2vw, .9rem); }
+}
+@media (min-width: 768px) {
+    [data-topics] > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+    [data-topics] > :last-child:nth-child(odd) .repertoire-topic { grid-template-columns: minmax(13rem, 1fr) 2fr auto; align-items: baseline; }
+    [data-topics] > :last-child:nth-child(odd) .repertoire-topic p { grid-column: 2; grid-row: 1; }
 }

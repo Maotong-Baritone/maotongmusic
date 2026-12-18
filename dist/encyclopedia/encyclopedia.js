@@ -416,6 +416,23 @@
         panel.hidden = false;
     }
 
+    // Optional return route. A failed repertoire request must not interrupt the encyclopedia.
+    async function showRepertoireLink(category, location) {
+        try {
+            const response = await fetch('../repertoire/data/tags.json', {cache: 'no-cache'});
+            if (!response.ok) return;
+            const data = await response.json();
+            if (!data.encyclopedia_topics?.some(t => t.category_id === category.id)) return;
+            const link = document.createElement('a');
+            link.className = 'encyclopedia-back-link ms-3';
+            link.textContent = '查找相关声乐曲目 →';
+            link.href = '../repertoire/index.html?' + new URLSearchParams({view: 'list', topic: category.id});
+            location.append(link);
+        } catch {
+            // The category, references and entries remain usable offline.
+        }
+    }
+
     async function loadCategories() {
         try {
             const response = await fetch('categories.json?v=7.9');
@@ -456,6 +473,7 @@
                 const mapLocation = document.getElementById('encyclopedia-map-location');
                 mapLocation.querySelector('a').href = mapUrl(reference?.id ?? category.id);
                 mapLocation.hidden = false;
+                showRepertoireLink(category, mapLocation);
                 if (showCatalog) showCatalogPanel(category);
                 try {
                     const entries = await entryView.load();
