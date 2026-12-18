@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>声乐曲目库 | 征集网站名字中</title>
+    <meta name="description" content="按曲名、作曲家、文本作者、原文演唱语言、时期、声部、难度和主题标签查找声乐曲目，并链接本站乐谱。">
+    <link href="../css/vendor/bootstrap-5.3.0.min.css" rel="stylesheet">
+    <link href="../css/style.css?v=20261211-local-assets" rel="stylesheet">
+    <link href="repertoire.css?v=0.1" rel="stylesheet">
+</head>
+<body class="repertoire-page">
+    <a class="skip-link" href="#repertoire-main">跳到声乐曲目库</a>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top site-navbar" aria-label="主导航">
+        <div class="container">
+            <a class="navbar-brand fw-bold font-serif" href="../index.html"><span class="brand-monogram" aria-hidden="true">m</span>征集网站名字中</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#repertoire-navbar" aria-controls="repertoire-navbar" aria-expanded="false" aria-label="展开导航"><span class="navbar-toggler-icon"></span></button>
+            <div id="repertoire-navbar" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html#mainContentArea">乐谱库</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">声乐曲目库</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../index.html?view=submissions#mainContentArea">用户投稿</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../literature.html">音乐文献</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../encyclopedia/index.html">音乐百科</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../resources.html">专业资源</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://upload.maotong.me/">分享乐谱</a></li>
+                    <li class="nav-item"><a class="nav-link nav-contact" href="../contact.html">联系我</a></li>
+                    <li class="nav-item"><button id="repertoire-theme" class="nav-link btn border-0" type="button" aria-label="切换深色模式" title="切换深色模式">🌙</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="repertoire-main" tabindex="-1">
+        <header class="repertoire-hero">
+            <div class="container">
+                <nav class="repertoire-breadcrumb" aria-label="面包屑" data-breadcrumb hidden>
+                    <ol><li><a href="index.html" data-home-link>声乐曲目库</a></li><li aria-current="page" data-breadcrumb-current></li></ol>
+                </nav>
+                <h1 class="font-serif" data-page-title>声乐曲目库</h1>
+                <p class="repertoire-title-en" lang="en" data-page-subtitle>Vocal Repertoire</p>
+                <p class="repertoire-intro" data-page-intro></p>
+                <form class="hero-search-wrap" role="search" data-home-search hidden>
+                    <div class="input-group search-container">
+                        <input type="search" class="form-control border-0 bg-transparent ps-3" name="q" aria-label="搜索声乐曲目" placeholder="曲名、作曲家、诗人或标签">
+                        <button class="btn btn-primary rounded-pill px-4" type="submit">搜索</button>
+                    </div>
+                </form>
+            </div>
+        </header>
+
+        <div class="container repertoire-content">
+            <nav class="repertoire-modes" aria-label="浏览方式">
+                <a href="index.html" data-mode="home">曲目库首页</a>
+                <a href="index.html?view=list" data-mode="list">曲目检索</a>
+                <a href="index.html?view=tags" data-mode="tags">标签分类</a>
+            </nav>
+
+            <p class="repertoire-status" role="status" data-status>正在加载曲目…</p>
+
+            <section data-view="home" hidden>
+                <div class="repertoire-toolbar">
+                    <h2 class="font-serif">按音乐时期选曲</h2>
+                    <a href="index.html?view=list" data-internal>全部曲目 →</a>
+                </div>
+                <ul class="repertoire-list repertoire-selection" data-selection></ul>
+            </section>
+
+            <!-- List and filters -->
+            <section data-view="list" aria-label="曲目检索" hidden>
+                <div class="repertoire-layout">
+                    <form class="repertoire-filters" data-filters aria-label="筛选条件">
+                        <div class="repertoire-field">
+                            <label for="rep-q">关键词</label>
+                            <input type="search" id="rep-q" name="q" class="form-control" autocomplete="off" placeholder="曲名、作者、作品号或标签">
+                        </div>
+                        <button type="button" class="repertoire-toggle" data-toggle-filters aria-controls="rep-fields" aria-expanded="false">展开筛选</button>
+                        <div id="rep-fields">
+                            <div class="repertoire-actions">
+                                <strong>筛选条件</strong>
+                                <button type="reset" class="btn btn-outline-secondary btn-sm" data-reset>清除条件</button>
+                            </div>
+                            <fieldset class="repertoire-field" data-field="tags">
+                                <legend>标签</legend>
+                                <div class="repertoire-radios">
+                                    <label><input type="radio" name="tag_mode" value="all" checked> 全部匹配</label>
+                                    <label><input type="radio" name="tag_mode" value="any"> 任意匹配</label>
+                                </div>
+                                <div class="repertoire-tag-groups" data-checks="tags"></div>
+                            </fieldset>
+                            <details class="repertoire-field" data-field="lang"><summary>原文演唱语言</summary></details>
+                            <details class="repertoire-field" data-field="composer"><summary>作曲家</summary></details>
+                            <details class="repertoire-field" data-field="author"><summary>文本作者</summary></details>
+                            <details class="repertoire-field" data-field="period"><summary>音乐时期</summary></details>
+                            <details class="repertoire-field" data-field="genre"><summary>体裁</summary></details>
+                            <details class="repertoire-field">
+                                <summary>创作年份</summary>
+                                <div class="repertoire-range">
+                                    <input type="number" name="year_from" class="form-control" inputmode="numeric" min="1000" max="2100" placeholder="起" aria-label="创作年份起">
+                                    <span aria-hidden="true">–</span>
+                                    <input type="number" name="year_to" class="form-control" inputmode="numeric" min="1000" max="2100" placeholder="止" aria-label="创作年份止">
+                                </div>
+                            </details>
+                            <details class="repertoire-field" data-field="voice">
+                                <summary>演唱声部</summary>
+                                <div class="repertoire-radios">
+                                    <label><input type="radio" name="voice_source" value="any" checked> 指定、推荐或版本适用</label>
+                                    <label><input type="radio" name="voice_source" value="designated"> 仅作曲家指定</label>
+                                    <label><input type="radio" name="voice_source" value="recommended"> 推荐或版本适用</label>
+                                </div>
+                            </details>
+                            <details class="repertoire-field" data-field="difficulty"><summary>教学难度</summary></details>
+                            <button type="button" class="repertoire-toggle" data-show-results>查看结果</button>
+                        </div>
+                        <details class="repertoire-help">
+                            <summary>检索说明</summary>
+                            <ul>
+                                <li>不同条件须同时满足。同一条件内多选任一即可。标签可选“全部匹配”或“任意匹配”，选上级标签也包含其下级标签。</li>
+                                <li>创作年份按创作起止年份与所选范围有交集计算，只填一端即为“不早于”或“不晚于”。</li>
+                                <li>声部可选作曲家指定、推荐或谱件适用声部。谱件的调性和编制不用来推断原调或作曲家指定声部。</li>
+                                <li>筛选时排除该项未知的曲目，排序时未知值排在最后。难度可选“未定级”。</li>
+                                <li>语言指作品原文演唱语言，不计谱中附印的译配歌词。</li>
+                            </ul>
+                        </details>
+                    </form>
+
+                    <div class="repertoire-results">
+                        <div class="repertoire-toolbar">
+                            <p class="repertoire-count" data-count aria-live="polite"></p>
+                            <select id="rep-sort" name="sort" class="form-select form-select-sm" aria-label="排序"></select>
+                        </div>
+                        <ul class="repertoire-active" data-active aria-label="当前条件"></ul>
+                        <ul class="repertoire-list" data-results aria-label="检索结果"></ul>
+                        <p class="repertoire-empty" data-empty hidden></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tag categories -->
+            <section data-view="tags" aria-label="标签分类" hidden>
+                <div class="repertoire-categories" data-categories></div>
+            </section>
+
+            <!-- One tag -->
+            <section data-view="tag" class="repertoire-panel" hidden>
+                <div data-tag-detail></div>
+            </section>
+
+            <!-- One work -->
+            <article data-view="work" class="repertoire-panel" hidden>
+                <div data-work-detail></div>
+            </article>
+
+            <p class="repertoire-disclaimer">难度分级与评价仅供教学参考，请结合学生条件与教师判断使用。谱件链接以乐谱库当前在架状态为准。</p>
+            <noscript><p class="repertoire-status">请启用 JavaScript 浏览曲目库。</p></noscript>
+        </div>
+    </main>
+
+    <footer class="repertoire-footer">
+        <div class="container">
+            <a href="../index.html">征集网站名字中</a>
+            <a href="../contact.html">联系与反馈</a>
+        </div>
+    </footer>
+
+    <script src="../js/vendor/bootstrap-5.3.0.bundle.min.js" defer></script>
+    <script src="../js/catalog-source.js?v=20261104-comments" defer></script>
+    <script src="../js/composer-index.js?v=1" defer></script>
+    <script src="repertoire-core.js?v=0.1" defer></script>
+    <script src="repertoire.js?v=0.1" defer></script>
+</body>
+</html>

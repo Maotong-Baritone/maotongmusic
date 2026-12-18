@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "note": "作曲家表：id 为稳定人物 ID；路由键由 name 生成，与网站作曲家索引（ComposerIndex.idsFor）一致。出生年份有据才录入，并填写 birth_year_source。",
+  "composers": [
+    {"id": "composer-0001", "name": "Giulio Caccini", "name_zh": "朱利奥·卡契尼", "route_key": "giulio-caccini", "birth_year": null, "birth_year_source": "https://www.treccani.it/enciclopedia/caccini-giulio-detto-anche-giulio-romano_%28Dizionario-Biografico%29/", "birth_year_note": "出生年份有不同说法，暂不采用单一年份。"},
+    {"id": "composer-0002", "name": "Wolfgang Amadeus Mozart", "name_zh": "莫扎特", "route_key": "wolfgang-amadeus-mozart", "birth_year": 1756, "birth_year_source": "https://mozarteum.at/en/wolfgang-amade-mozart"},
+    {"id": "composer-0003", "name": "Gabriel Fauré", "name_zh": "福雷", "route_key": "gabriel-faure", "birth_year": 1845, "birth_year_source": "https://oxfordsong.org/composer/gabriel-faur%C3%A9"},
+    {"id": "composer-0004", "name": "Sergei Rachmaninoff", "name_zh": "拉赫玛尼诺夫", "aliases": ["Rachmaninov", "Сергей Рахманинов"], "route_key": "sergei-rachmaninoff", "birth_year": 1873, "birth_year_source": "https://oxfordsong.org/composer/sergei-rachmaninov"},
+    {"id": "composer-0005", "name": "Ralph Vaughan Williams", "name_zh": "沃恩·威廉姆斯", "route_key": "ralph-vaughan-williams", "birth_year": 1872, "birth_year_source": "https://www.rvwsociety.com/short-biography/"},
+    {"id": "composer-0006", "name": "罗忠镕", "route_key": "罗忠镕", "birth_year": 1924, "birth_year_source": "https://eaiapp.ccom.edu.cn/wap/material?id=43467"}
+  ]
+}

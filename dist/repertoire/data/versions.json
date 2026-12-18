@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "note": "版本表：按作品 ID 记录调性、音域、持续音区和具体谱件。移调不新增作品。调性和适用声部沿用谱件著录，不据此推断原调、原始编制或作曲家指定声部；未知值留空。",
+  "versions": [
+    {"id": "rep-0001-v1", "work_id": "rep-0001", "label": "G 调 · 独唱与钢琴", "key": "G 调", "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "04737fcf-bdcc-5c83-9320-762bb3376dbe", "role": "standalone"}]},
+    {"id": "rep-0002-v1", "work_id": "rep-0002", "label": "G 调 · 独唱与钢琴", "key": "G 调", "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "204bd0c3-c7b1-5187-8ff6-4216adeaeb04", "role": "standalone"}]},
+    {"id": "rep-0003-v1", "work_id": "rep-0003", "label": "F 调 · 独唱与钢琴", "key": "F 调", "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "33690a6f-d550-5c1b-82b3-a52a12362a97", "role": "standalone"}]},
+    {"id": "rep-0003-v2", "work_id": "rep-0003", "label": "降 E 调 · 独唱与钢琴", "key": "降 E 调", "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "cdf5f4ee-0878-52b5-bd38-b0e02fe38da0", "role": "standalone"}]},
+    {"id": "rep-0004-v1", "work_id": "rep-0004", "label": "男中音或女中音与钢琴", "key": null, "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": ["baritone", "mezzo-soprano"], "difficulty": null, "assessments": [], "scores": [{"public_id": "856dc266-89d4-5e8c-836d-da3f0a9887c2", "role": "standalone"}]},
+    {"id": "rep-0005-v1", "work_id": "rep-0005", "label": "独唱与钢琴", "key": null, "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "2150b5c8-95d6-5ac7-bb49-ef9db9c2e030", "role": "standalone"}]},
+    {"id": "rep-0006-v1", "work_id": "rep-0006", "label": "声乐与钢琴", "key": null, "range_low": null, "range_high": null, "tessitura_low": null, "tessitura_high": null, "voices": [], "difficulty": null, "assessments": [], "scores": [{"public_id": "6c16e1ac-815b-57c1-9913-a999df3fe2fd", "role": "standalone"}]}
+  ]
+}

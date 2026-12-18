@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "note": "标签表。语言、作曲家、声部、年代和难度是独立字段，不作为标签。",
+  "categories": [
+    {"id": "theme", "name_en": "Theme", "name_zh": "主题"},
+    {"id": "emotion", "name_en": "Emotion", "name_zh": "情绪"},
+    {"id": "nature", "name_en": "Nature", "name_zh": "自然"},
+    {"id": "character", "name_en": "Character", "name_zh": "人物"},
+    {"id": "action", "name_en": "Action", "name_zh": "动作"},
+    {"id": "imagery-symbolism", "name_en": "Imagery & Symbolism", "name_zh": "意象与象征"},
+    {"id": "literary-features", "name_en": "Literary Features", "name_zh": "文学特征"},
+    {"id": "musical-features", "name_en": "Musical Features", "name_zh": "音乐特征"},
+    {"id": "vocal-technique", "name_en": "Vocal Technique", "name_zh": "声乐技术"},
+    {"id": "pedagogical-use", "name_en": "Pedagogical Use", "name_zh": "教学用途"}
+  ],
+  "tags": [
+    {"id": "tag-love", "category": "theme", "name_zh": "爱情", "name_en": "Love", "parent_id": null, "aliases": ["爱恋"], "definition": "以恋人之间的情感或爱意的表白为主题。"},
+    {"id": "tag-longing", "category": "emotion", "name_zh": "思念", "name_en": "Longing", "parent_id": null, "aliases": ["想念"], "definition": "盼望与远方的人相聚，或重返已经失去的美好时刻。"},
+    {"id": "tag-spring", "category": "nature", "name_zh": "春天", "name_en": "Spring", "parent_id": null, "aliases": ["春日"], "definition": "歌词描绘春季或冬去春来的景象。"},
+    {"id": "tag-wanderer", "category": "character", "name_zh": "流浪者", "name_en": "Wanderer", "parent_id": null, "aliases": ["旅人"], "definition": "以四处漂泊的人为叙述者或主要人物。"},
+    {"id": "tag-walking", "category": "action", "name_zh": "行走", "name_en": "Walking", "parent_id": null, "aliases": ["步行"], "definition": "人物步行穿过一处场景或沿路远行。"},
+    {"id": "tag-dream", "category": "imagery-symbolism", "name_zh": "梦境", "name_en": "Dream", "parent_id": null, "aliases": ["梦"], "definition": "以梦中所见或梦醒后的记忆表现内心愿望。"},
+    {"id": "tag-personification", "category": "literary-features", "name_zh": "拟人", "name_en": "Personification", "parent_id": null, "aliases": [], "definition": "赋予花草、流水等非人事物以人的感情、语言或行动。"},
+    {"id": "tag-flowers", "category": "nature", "name_zh": "花卉", "name_en": "Flowers", "parent_id": null, "aliases": ["花"], "definition": "歌词以具体花卉为重要意象或叙述对象。"},
+    {"id": "tag-twelve-tone", "category": "musical-features", "name_zh": "十二音技法", "name_en": "Twelve-tone technique", "parent_id": null, "aliases": ["十二音", "dodecaphony"], "definition": "以十二个半音构成的音列组织音高材料的作曲技法。"}
+  ]
+}

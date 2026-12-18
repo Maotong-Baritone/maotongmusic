@@ -1,0 +1,389 @@
+"""Vocal repertoire V0.1: data integrity, search, tags, sorting, detail and score links.
+
+Formal data lives in repertoire/data/. Fictional scenarios live only in tests/fixtures/repertoire/.
+Run: python -m unittest tests.test_repertoire -v
+"""
+
+import json
+import re
+import shutil
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MODULE = ROOT / "repertoire"
+DATA = MODULE / "data"
+FIXTURE = ROOT / "tests/fixtures/repertoire/fictional.json"
+
+
+def load_formal():
+    read = lambda name: json.loads((DATA / f"{name}.json").read_text(encoding="utf-8"))
+    return {"works": read("works")["works"], "versions": read("versions")["versions"],
+            "composers": read("composers")["composers"], "tags": read("tags")}
+
+
+PRELUDE = r"""
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const C = require('./repertoire/repertoire-core.js');
+const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
+const formal = {works: read('works').works, versions: read('versions').versions,
+    composers: read('composers').composers, tags: read('tags')};
+const fixture = JSON.parse(fs.readFileSync('tests/fixtures/repertoire/fictional.json', 'utf8'));
+const clone = value => JSON.parse(JSON.stringify(value));
+const ids = (index, search) => C.filterWorks(index, C.parseCriteria(search)).map(w => w.id);
+const F = C.buildIndex(fixture);
+const R = C.buildIndex(formal);
+"""
+
+
+@unittest.skipUnless(shutil.which("node"), "requires Node.js")
+class RepertoireCoreTest(unittest.TestCase):
+    def node(self, script):
+        result = subprocess.run(["node", "-e", PRELUDE + script], cwd=ROOT, capture_output=True,
+                                text=True, encoding="utf-8")
+        self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
+
+    def test_formal_and_fixture_data_validate(self):
+        self.node(r"""
+assert.deepEqual(C.validate(formal), []);
+assert.deepEqual(C.validate(fixture), []);
+""")
+
+    def test_first_samples_counts(self):
+        self.node(r"""
+assert.equal(R.works.size, 6);
+assert.equal(new Set([...R.works.values()].map(w => w.composer_id)).size, 6);
+assert.deepEqual([...new Set([...R.works.values()].flatMap(w => w.languages))].sort(), ['de','en','fr','it','ru','zh']);
+const scores = [...R.works.values()].flatMap(w => w.scoreLinks.map(s => s.public_id));
+assert.equal(scores.length, 7);
+assert.equal(new Set(scores).size, 7);
+// Route keys must equal the site's composer IDs from the handoff.
+assert.deepEqual(formal.composers.map(c => C.routeKey(c.name)), ['giulio-caccini','wolfgang-amadeus-mozart',
+    'gabriel-faure','sergei-rachmaninoff','ralph-vaughan-williams','罗忠镕']);
+""")
+
+    def test_first_samples_handoff_checks(self):
+        self.node(r"""
+const title = (search) => ids(R, search).map(id => R.works.get(id).title_original);
+assert.deepEqual(title('tags=tag-flowers,tag-twelve-tone&tag_mode=any').sort(), ['Das Veilchen', '涉江采芙蓉'].sort());
+assert.deepEqual(title('tags=tag-flowers,tag-twelve-tone'), ['涉江采芙蓉']);
+assert.deepEqual(title('tags=tag-flowers&lang=de'), ['Das Veilchen']);
+for (const q of ['梦后', 'Après un rêve', 'apres un reve', 'Op. 7 No. 1']) assert.deepEqual(title('q=' + encodeURIComponent(q)), ['Après un rêve'], q);
+const reve = R.works.get(ids(R, 'q=梦后')[0]);
+assert.equal(reve.versions.length, 2);
+assert.equal(reve.scoreLinks.length, 2);
+// Cyrillic and Chinese find the same work; so do poet spellings.
+for (const q of ['春潮', 'Весенние воды', 'весенние', 'Тютчев', 'Tyutchev', 'Rachmaninov']) assert.deepEqual(title('q=' + encodeURIComponent(q)), ['Весенние воды'], q);
+assert.deepEqual(title('q=' + encodeURIComponent('KV 476')), ['Das Veilchen']);
+assert.deepEqual(title('q=' + encodeURIComponent('K. 476')), ['Das Veilchen']);
+assert.deepEqual(title('q=' + encodeURIComponent('Songs of Travel')), ['The vagabond']);
+// Anonymous texts are searchable but never grouped as one author option.
+assert.equal(C.facetOptions(R).author.some(a => a.label.includes('佚名')), false);
+assert.equal(ids(R, 'q=' + encodeURIComponent('佚名')).length, 2);
+// Version voices come from score records and stay out of composer-designated voices.
+const rach = R.works.get('rep-0004');
+assert.deepEqual([...rach.voicesDesignated], []);
+assert.deepEqual(ids(R, 'voice=baritone&voice_source=designated'), []);
+assert.deepEqual(ids(R, 'voice=baritone'), ['rep-0004']);
+""")
+
+    def test_chinese_and_latin_search(self):
+        self.node(r"""
+assert.deepEqual(ids(F, 'q=' + encodeURIComponent('测试晚歌')), ['fw-1']);
+assert.deepEqual(ids(F, 'q=' + encodeURIComponent('晚歌')), ['fw-1']);
+assert.deepEqual(ids(F, 'q=abendlied'), ['fw-1']);
+assert.deepEqual(ids(F, 'q=' + encodeURIComponent('ABENDLIED  probe')), ['fw-1']);
+// Diacritics and ß fold: Müßig = mussig = 米西希.
+for (const q of ['Müßig', 'mussig', '米西希']) assert.deepEqual(ids(F, 'q=' + encodeURIComponent(q)).sort(), ['fw-3','fw-4','fw-5'], q);
+assert.deepEqual(ids(F, 'q=' + encodeURIComponent('测试词作者')), ['fw-1']);
+assert.deepEqual(ids(F, 'q=textor').sort(), ['fw-1','fw-2']);
+// A song is found by its cycle title.
+assert.deepEqual(ids(F, 'q=probezyklus').sort(), ['fw-3','fw-4','fw-5']);
+""")
+
+    def test_tag_all_any_hierarchy_and_tag_pages(self):
+        self.node(r"""
+assert.deepEqual(ids(F, 'tags=t-night,t-legato'), ['fw-1']);
+assert.deepEqual(ids(F, 'tags=t-night,t-legato&tag_mode=any').sort(), ['fw-1','fw-4']);
+// A parent tag includes works tagged with its children.
+assert.deepEqual(ids(F, 'tags=t-love').sort(), ['fw-1','fw-2']);
+assert.deepEqual(ids(F, 'tags=t-unrequited'), ['fw-2']);
+const page = C.worksForTag(F, 't-sea');
+assert.deepEqual(page.core.map(w => w.id), ['fw-2']);
+assert.deepEqual(page.secondary.map(w => w.id), ['fw-5']);
+const love = C.worksForTag(F, 't-love');
+assert.deepEqual(love.core.map(w => w.id), ['fw-1']);
+assert.deepEqual(love.secondary.map(w => w.id), ['fw-2']);
+// Options come from data: an unused tag and unused languages are not offered.
+const o = C.facetOptions(F);
+assert.equal(o.tags.flatMap(g => g.tags).some(t => t.value === 't-unused'), false);
+assert.deepEqual(o.lang.map(l => l.value).sort(), ['de','en','it']);
+assert.ok(o.difficulty.some(d => d.value === C.UNKNOWN));
+""")
+
+    def test_combined_conditions_years_voices_difficulty(self):
+        self.node(r"""
+assert.deepEqual(ids(F, 'lang=de&difficulty=1'), ['fw-4']);
+// Difficulty counts the work and each of its versions.
+assert.deepEqual(ids(F, 'difficulty=3'), ['fw-4']);
+assert.deepEqual(ids(F, 'difficulty=unknown').sort(), ['fw-2','fw-3','fw-5']);
+assert.deepEqual(ids(F, 'composer=tc-1&lang=en'), ['fw-6']);
+assert.deepEqual(ids(F, 'author=clara-textor&period=classical'), ['fw-2']);
+// Year ranges overlap the composition span; unknown years never match.
+assert.deepEqual(ids(F, 'year_from=1793&year_to=1800'), ['fw-2']);
+assert.deepEqual(ids(F, 'year_from=1870').sort(), ['fw-3','fw-4']);
+assert.deepEqual(ids(F, 'year_to=1800'), ['fw-2']);
+assert.deepEqual(C.parseCriteria('year_from=1900&year_to=1800').yearFrom, 1800);
+// Two voice sources.
+assert.deepEqual(ids(F, 'voice=soprano').sort(), ['fw-1','fw-2']);
+assert.deepEqual(ids(F, 'voice=soprano&voice_source=designated'), ['fw-2']);
+assert.deepEqual(ids(F, 'voice=soprano&voice_source=recommended'), ['fw-1']);
+assert.deepEqual(ids(F, 'voice=low'), ['fw-4']);
+assert.deepEqual(ids(F, 'genre=aria&tags=t-sea&lang=it&voice=soprano'), ['fw-2']);
+""")
+
+    def test_real_tags_authors_birth_years_and_search_modes(self):
+        self.node(r"""
+assert.equal(R.categories.length, 10);
+assert.ok([...R.works.values()].every(w => w.tagLinks.length));
+assert.deepEqual(ids(R, 'q=flowers').sort(), ['rep-0002','rep-0006']);
+assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
+assert.deepEqual(ids(R, 'q=歌德'), ['rep-0002']);
+assert.deepEqual(ids(R, 'q=Op.+14+No.+1'), []);
+assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
+assert.deepEqual(ids(R, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
+assert.equal(C.serializeCriteria(C.parseCriteria('tag_mode=any')), 'tag_mode=any');
+assert.equal(C.serializeCriteria(C.parseCriteria('year_from=179&year_to=2110&sort=constructor')), '');
+assert.ok(C.worksForTag(R,'tag-love').secondary.length > 0);
+""")
+
+    def test_empty_results(self):
+        self.node(r"""
+assert.deepEqual(ids(F, 'q=nothingmatches'), []);
+assert.deepEqual(ids(F, 'lang=it&difficulty=1'), []);
+assert.deepEqual(ids(F, 'tags=t-unused'), []);
+const empty = C.buildIndex({works: [], versions: [], composers: [], tags: {categories: [], tags: []}});
+assert.deepEqual(ids(empty, ''), []);
+assert.deepEqual(C.facetOptions(empty).composer, []);
+""")
+
+    def test_sorting_puts_unknown_last(self):
+        self.node(r"""
+assert.deepEqual(ids(F, 'sort=composer-birth&lang=de,it,en'), ['fw-1','fw-6','fw-4','fw-3','fw-5','fw-2']);
+assert.deepEqual(ids(F, 'sort=year'), ['fw-2','fw-1','fw-4','fw-3','fw-6','fw-5']);
+assert.deepEqual(ids(F, 'sort=year-desc'), ['fw-4','fw-3','fw-1','fw-2','fw-6','fw-5']);
+assert.deepEqual(ids(F, 'sort=difficulty'), ['fw-4','fw-1','fw-6','fw-2','fw-3','fw-5']);
+assert.deepEqual(ids(F, 'sort=difficulty-desc'), ['fw-6','fw-4','fw-1','fw-2','fw-3','fw-5']);
+assert.deepEqual(ids(F, 'sort=title'), ['fw-1','fw-2','fw-4','fw-3','fw-6','fw-5']);
+""")
+
+    def test_detail_relations_and_versions(self):
+        self.node(r"""
+const cycle = F.works.get('fw-3'), song = F.works.get('fw-4');
+assert.equal(song.parent, cycle);
+assert.deepEqual(cycle.children.map(w => w.sequence), [1, 2]);
+assert.deepEqual(song.versions.map(v => v.key), ['G 调', '降 E 调']);
+assert.deepEqual(song.difficulties, [1, 3]);
+assert.deepEqual([...song.voicesRecommended].sort(), ['high', 'low']);
+assert.equal(C.yearLabel(F.works.get('fw-2')), '1790–1795');
+assert.equal(C.yearLabel(F.works.get('fw-6')), '');
+assert.equal(C.pitchNumber('C4'), 60);
+assert.equal(C.pitchNumber('Bb3'), 58);
+assert.equal(C.pitchNumber('H4'), null);
+""")
+
+    def test_multi_version_deduplication(self):
+        self.node(r"""
+// Both versions match "high or low"; the work appears once.
+assert.deepEqual(ids(F, 'voice=high,low'), ['fw-4']);
+assert.deepEqual(ids(F, 'difficulty=1,3'), ['fw-4']);
+// The same score listed at work and version level yields one link, and validation flags it.
+const data = clone(fixture);
+data.versions[1].scores.push({public_id: '00000000-0000-4000-8000-00000000000c'});
+const work = C.buildIndex(data).works.get('fw-4');
+assert.equal(work.scoreLinks.filter(s => s.public_id.endsWith('0c')).length, 1);
+assert.ok(C.validate(data).some(e => e.includes('已关联到同一作品')));
+""")
+
+    def test_validation_rejects_bad_ids_and_links(self):
+        self.node(r"""
+const expect = (mutate, text) => {
+    const data = clone(fixture);
+    mutate(data);
+    const errors = C.validate(data);
+    assert.ok(errors.some(e => e.includes(text)), text + ' not in ' + JSON.stringify(errors));
+};
+expect(d => { d.works[1].id = 'fw-1'; }, 'ID 重复');
+expect(d => { d.versions[0].id = 't-love'; }, 'ID 重复');
+expect(d => { d.works[0].composer_id = 'tc-9'; }, '作曲家不存在');
+expect(d => { d.works[3].parent_id = 'fw-9'; }, '所属作品不存在');
+expect(d => { d.works[4].sequence = 1; }, '序号相同');
+expect(d => { d.works[0].tags.push({tag_id: 't-nope', weight: 'core'}); }, '标签不存在');
+expect(d => { d.works[0].tags[0].weight = 'main'; }, '标签权重');
+expect(d => { d.versions[0].work_id = 'fw-9'; }, '作品不存在');
+expect(d => { d.tags.tags[0].parent_id = 't-unrequited'; }, '循环');
+expect(d => { d.tags.tags[2].aliases = ['恋爱']; }, '重复');
+expect(d => { delete d.tags.tags[2].definition; }, '定义');
+expect(d => { d.works[2].sequence = -1; d.works[2].collection_title = 'C'; }, '序号无效');
+expect(d => { d.versions[0].tessitura_high = 'C9'; }, '超出音域');
+expect(d => { d.tags.tags[1].category = 'nature'; }, '父标签分类不同');
+expect(d => { d.works[0].languages = ['xx']; }, '未知语言');
+expect(d => { d.works[0].difficulty = 6; }, '难度');
+expect(d => { d.works[1].composition_year_end = 1700; }, '颠倒');
+expect(d => { d.versions[0].range_low = 'A6'; }, '音域上下颠倒');
+expect(d => { d.versions[0].scores[0].public_id = 'not-a-uuid'; }, 'public_id 无效');
+expect(d => { d.composers[1].birth_year = 1800; }, '出生年份需注明依据');
+expect(d => { d.composers[0].route_key = 'anna'; }, 'route_key');
+expect(d => { d.versions[0].assessments[0].stamina = 2; }, '未知评价项');
+""")
+
+    def test_catalog_identity_and_links(self):
+        self.node(r"""
+const rows = [
+    {public_id: '00000000-0000-4000-8000-00000000000a', title: 'Erstes Lied（高声部）', composer: 'Jörg Müßig/米西希', bilingual_title: {catalog_number: 'Op. 9 No. 1'}},
+    {public_id: '00000000-0000-4000-8000-00000000000b', title: 'Erstes Lied（低声部）', composer: 'Bruno Probe', bilingual_title: {catalog_number: ''}},
+    {public_id: '00000000-0000-4000-8000-00000000000c', title: 'Probezyklus', composer: 'Jörg Müßig'},
+    {public_id: '00000000-0000-4000-8000-00000000000c', title: 'Probezyklus 2', composer: 'Jörg Müßig'},
+];
+const index = C.buildIndex(fixture, {catalog: C.makeCatalog(rows)});
+const links = Object.fromEntries(index.works.get('fw-4').scoreLinks.map(s => [s.public_id.slice(-1), s.status]));
+assert.deepEqual(links, {c: 'missing', a: 'available', b: 'mismatch'});
+// Standalone score with another catalogue number is rejected.
+const other = clone(rows); other[0].bilingual_title.catalog_number = 'Op. 9 No. 2';
+assert.equal(C.buildIndex(fixture, {catalog: C.makeCatalog(other)}).works.get('fw-4').scoreLinks.find(s => s.version_id === 'fv-4a').status, 'mismatch');
+// Without a catalogue every link is listed as unverified and search still works.
+assert.ok(F.works.get('fw-4').scoreLinks.every(s => s.status === 'unverified'));
+assert.equal(C.scoreUrl('00000000-0000-4000-8000-00000000000a'), '../index.html?score=00000000-0000-4000-8000-00000000000a');
+""")
+
+    def test_live_index_rejects_wrong_work_by_same_composer(self):
+        self.node(r"""
+global.window = global;
+require('./js/composer-index.js');
+const rows = JSON.parse(fs.readFileSync('data.json','utf8'));
+const people = ComposerIndex.build(rows);
+const build = () => C.buildIndex(formal, {catalog:C.makeCatalog(rows, people.idsFor)});
+const all = [...build().works.values()].flatMap(w=>w.scoreLinks);
+assert.equal(all.length, 7);
+assert.ok(all.every(link => link.status === 'available'));
+const mozart = build().works.get('rep-0002').scoreLinks[0].row;
+const status = () => build().works.get('rep-0002').scoreLinks[0].status;
+mozart.title = 'Der Zauberer（魔术师）, K.472';
+assert.equal(status(), 'mismatch');
+mozart.title = 'Das Veilchen（紫罗兰）, K.4760';
+assert.equal(status(), 'mismatch');
+mozart.title = 'Das Veilchen（紫罗兰）, KV 476';
+assert.equal(status(), 'available');
+rows.splice(rows.indexOf(mozart),1);
+assert.equal(status(), 'missing');
+""")
+
+    def test_url_state_round_trip(self):
+        self.node(r"""
+const search = 'q=Fa%C3%BAr%C3%A9&composer=a,b&lang=fr&voice=tenor&voice_source=designated&difficulty=unknown&tags=x,y&tag_mode=any&year_from=1800&year_to=1900&sort=difficulty';
+const c = C.parseCriteria(search);
+assert.deepEqual(C.parseCriteria(C.serializeCriteria(c)), c);
+assert.equal(C.serializeCriteria(C.parseCriteria('sort=bogus&voice_source=x&tag_mode=y')), '');
+assert.ok(C.isEmptyCriteria(C.parseCriteria('sort=year')));
+""")
+
+
+class RepertoireDataTest(unittest.TestCase):
+    """Checks against the site catalogue and encyclopedia without loading them into the page."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = load_formal()
+        cls.catalogue = json.loads((ROOT / "data.json").read_text(encoding="utf-8-sig"))
+
+    def test_scores_are_on_the_shelf_once_and_match_composer(self):
+        counts = {}
+        for row in self.catalogue:
+            counts[row.get("public_id")] = counts.get(row.get("public_id"), 0) + 1
+        rows = {row["public_id"]: row for row in self.catalogue if row.get("public_id")}
+        composers = {c["id"]: c for c in self.data["composers"]}
+        works = {w["id"]: w for w in self.data["works"]}
+        links = [(works[v["work_id"]], s) for v in self.data["versions"] for s in v["scores"]]
+        links += [(w, s) for w in self.data["works"] for s in w.get("scores", [])]
+        for work, score in links:
+            with self.subTest(score=score["public_id"]):
+                self.assertEqual(counts.get(score["public_id"]), 1)
+                row = rows[score["public_id"]]
+                name = composers[work["composer_id"]]["name"]
+                self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
+                self.assertEqual(row["category"], "艺术歌曲")
+                number = (row.get("bilingual_title") or {}).get("catalog_number")
+                if number and work.get("catalog_number"):
+                    self.assertEqual(number, work["catalog_number"])
+
+    def test_sample_rows_keep_site_titles_and_languages(self):
+        rows = {row["public_id"]: row for row in self.catalogue if row.get("public_id")}
+        works = {w["id"]: w for w in self.data["works"]}
+        names = {"it": "意大利语", "de": "德语", "fr": "法语", "ru": "俄语", "en": "英语", "zh": "汉语"}
+        for version in self.data["versions"]:
+            work = works[version["work_id"]]
+            for score in version["scores"]:
+                row = rows[score["public_id"]]
+                with self.subTest(score=score["public_id"]):
+                    self.assertEqual(row["language"], names[work["languages"][0]])
+                    self.assertIn(work["title_original"], row["title"])
+                    self.assertIn(work["title_zh"], row["title"])
+                    if version.get("key"):
+                        self.assertEqual(row["tonality"].replace("调", ""), version["key"].replace(" ", "").replace("调", ""))
+
+    def test_encyclopedia_correspondence_is_explicit_and_consistent(self):
+        encyclopedia = {w["id"]: w for w in json.loads((ROOT / "encyclopedia/works.json").read_text(encoding="utf-8"))["works"]}
+        composers = {c["id"]: c for c in self.data["composers"]}
+        for work in self.data["works"]:
+            target = work.get("encyclopedia_work_id")
+            if not target:
+                continue
+            with self.subTest(work=work["id"]):
+                entry = encyclopedia[target]
+                self.assertEqual(entry["title_original"], work["title_original"])
+                self.assertEqual(entry["composer_id"], composers[work["composer_id"]]["route_key"])
+                self.assertEqual(entry.get("catalog_number"), work.get("catalog_number"))
+
+    def test_unconfirmed_fields_stay_empty(self):
+        for composer in self.data["composers"]:
+            if composer["birth_year"] is not None:
+                self.assertRegex(composer["birth_year_source"], r"^https://")
+            if composer["route_key"] == "giulio-caccini":
+                self.assertIsNone(composer["birth_year"])
+        for work in self.data["works"]:
+            self.assertIsNone(work["difficulty"])
+            self.assertIsNone(work["original_scoring"])
+            self.assertEqual(work["voices_designated"], [])
+        for version in self.data["versions"]:
+            for key in ("range_low", "range_high", "tessitura_low", "tessitura_high", "difficulty"):
+                self.assertIsNone(version[key])
+        no_year = {w["title_original"] for w in self.data["works"] if w["composition_year_start"] is None}
+        self.assertEqual(no_year, {"Amarilli, mia bella", "The vagabond"})
+
+    def test_fixture_names_never_reach_formal_data(self):
+        fixture = json.loads(FIXTURE.read_text(encoding="utf-8"))
+        formal_text = "".join((DATA / f).read_text(encoding="utf-8") for f in ("works.json", "versions.json", "composers.json", "tags.json"))
+        for work in fixture["works"]:
+            self.assertNotIn(work["title_original"], formal_text)
+        for composer in fixture["composers"]:
+            self.assertNotIn(composer["name"], formal_text)
+        self.assertNotIn("00000000-0000-4000-8000", formal_text)
+
+    def test_page_assets_are_local_and_present(self):
+        html = (MODULE / "index.html").read_text(encoding="utf-8")
+        for ref in re.findall(r'(?:src|href)="([^"#?]+)', html):
+            if ref.startswith(("http", "mailto:")) or ref == "index.html":
+                continue
+            with self.subTest(ref=ref):
+                self.assertTrue((MODULE / ref).resolve().exists(), ref)
+        for control in ('name="q"', 'data-field="composer"', 'data-field="author"', 'data-field="lang"',
+                        'data-field="period"', 'name="year_from"', 'data-field="voice"', 'name="voice_source"',
+                        'name="tag_mode"', 'name="sort"', 'data-view="home"', 'data-view="list"'):
+            self.assertIn(control, html)
+        self.assertIn("仅供教学参考", html)
+
+
+if __name__ == "__main__":
+    unittest.main()

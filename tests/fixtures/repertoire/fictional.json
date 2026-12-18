@@ -1,0 +1,55 @@
+{
+  "note": "虚构测试数据，仅供 tests/test_repertoire.py 使用。人名、曲名、年份和谱件 ID 均为编造，不得写入正式数据。",
+  "composers": [
+    {"id": "tc-1", "name": "Anna Testfeld", "name_zh": "测试安娜", "birth_year": 1801, "birth_year_source": "虚构"},
+    {"id": "tc-2", "name": "Bruno Probe", "name_zh": "普罗贝", "birth_year": null},
+    {"id": "tc-3", "name": "Jörg Müßig", "name_zh": "米西希", "birth_year": 1850, "birth_year_source": "虚构"}
+  ],
+  "tags": {
+    "categories": [
+      {"id": "theme", "name_en": "Theme", "name_zh": "主题"},
+      {"id": "nature", "name_en": "Nature", "name_zh": "自然"},
+      {"id": "vocal-technique", "name_en": "Vocal Technique", "name_zh": "声乐技术"},
+      {"id": "pedagogical-use", "name_en": "Pedagogical Use", "name_zh": "教学用途"}
+    ],
+    "tags": [
+      {"id": "t-love", "category": "theme", "name_zh": "爱情", "name_en": "Love", "aliases": ["恋爱"], "definition": "描写恋人间的感情。"},
+      {"id": "t-unrequited", "category": "theme", "name_zh": "单恋", "name_en": "Unrequited love", "parent_id": "t-love", "definition": "描写单方面的爱恋。"},
+      {"id": "t-night", "category": "nature", "name_zh": "夜晚", "name_en": "Night", "definition": "场景发生在夜间。"},
+      {"id": "t-sea", "category": "nature", "name_zh": "大海", "name_en": "Sea", "definition": "以海为主要景物。"},
+      {"id": "t-legato", "category": "vocal-technique", "name_zh": "连音", "name_en": "Legato", "definition": "以连贯的声音演唱。"},
+      {"id": "t-beginner", "category": "pedagogical-use", "name_zh": "入门曲目", "name_en": "Beginner repertoire", "definition": "适合初次学习的练习材料。"},
+      {"id": "t-unused", "category": "nature", "name_zh": "沙漠", "name_en": "Desert", "definition": "以沙漠为主要景物。"}
+    ]
+  },
+  "works": [
+    {"id": "fw-1", "title_original": "Abendlied der Probe", "title_zh": "测试晚歌", "composer_id": "tc-1",
+     "text_authors": [{"name": "Clara Textor", "name_zh": "测试词作者"}], "composition_year_start": 1820,
+     "genre": "art-song", "period": "romantic", "languages": ["de"], "voices_recommended": ["soprano", "tenor"],
+     "difficulty": 2, "review_status": "reviewed",
+     "tags": [{"tag_id": "t-love", "weight": "core"}, {"tag_id": "t-night", "weight": "secondary"}, {"tag_id": "t-legato", "weight": "core"}]},
+    {"id": "fw-2", "title_original": "Canzone di prova", "title_zh": "测试之歌", "composer_id": "tc-2",
+     "text_authors": [{"name": "Clara Textor"}], "composition_year_start": 1790, "composition_year_end": 1795,
+     "genre": "aria", "period": "classical", "languages": ["it"], "voices_designated": ["soprano"],
+     "tags": [{"tag_id": "t-sea", "weight": "core"}, {"tag_id": "t-unrequited", "weight": "core"}]},
+    {"id": "fw-3", "title_original": "Probezyklus", "title_zh": "测试套曲", "composer_id": "tc-3",
+     "composition_year_start": 1880, "genre": "song-cycle", "period": "late-romantic", "languages": ["de"]},
+    {"id": "fw-4", "title_original": "Erstes Lied", "title_zh": "第一首测试歌", "composer_id": "tc-3",
+     "parent_id": "fw-3", "sequence": 1, "composition_year_start": 1880, "catalog_number": "Op. 9 No. 1",
+     "genre": "art-song", "period": "late-romantic", "languages": ["de"], "difficulty": 1,
+     "tags": [{"tag_id": "t-night", "weight": "core"}, {"tag_id": "t-beginner", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-00000000000c", "role": "complete"}]},
+    {"id": "fw-5", "title_original": "Zweites Lied", "composer_id": "tc-3", "parent_id": "fw-3", "sequence": 2,
+     "genre": "art-song", "languages": ["de"],
+     "tags": [{"tag_id": "t-sea", "weight": "secondary"}, {"tag_id": "t-beginner", "weight": "secondary"}]},
+    {"id": "fw-6", "title_original": "Test Song", "title_zh": "测试英文歌", "title_zh_status": "provisional",
+     "composer_id": "tc-1", "languages": ["en"], "difficulty": 5, "voices_designated": ["baritone"]}
+  ],
+  "versions": [
+    {"id": "fv-4a", "work_id": "fw-4", "label": "高声部", "key": "G 调", "range_low": "D4", "range_high": "G5", "voices": ["high"],
+     "assessments": [{"voice": "soprano", "vocal_technique": 2, "language": 3, "musical": null, "interpretation": 2, "piano": 1}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-00000000000a"}]},
+    {"id": "fv-4b", "work_id": "fw-4", "label": "低声部", "key": "降 E 调", "range_low": "Bb3", "range_high": "Eb5", "voices": ["low"],
+     "difficulty": 3, "scores": [{"public_id": "00000000-0000-4000-8000-00000000000b"}]}
+  ]
+}

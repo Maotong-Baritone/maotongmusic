@@ -42,7 +42,8 @@ class FrontendContractTest(unittest.TestCase):
         # Google Fonts is blocked and jsDelivr is unreliable there; a blocking stylesheet blanks the page.
         blocked = ("fonts.googleapis.com", "fonts.gstatic.com", "cdn.jsdelivr.net", "unpkg.com")
         sources = ["index.html", "contact.html", "literature.html", "resources.html", "score-comment.html",
-                   "encyclopedia/index.html", "js/app.js", "css/style.css", "css/literature.css"]
+                   "encyclopedia/index.html", "repertoire/index.html", "repertoire/repertoire.css",
+                   "repertoire/repertoire.js", "js/app.js", "css/style.css", "css/literature.css"]
         for name in sources:
             text = (ROOT / name).read_text(encoding="utf-8")
             for host in blocked:

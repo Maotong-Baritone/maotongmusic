@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "note": "正式作品表。首批 6 首样本按交接单录入，未知值留空；中文题名沿用本站。语言按原文演唱语言著录。",
+  "works": [
+    {
+      "id": "rep-0001", "title_original": "Amarilli, mia bella", "title_zh": "阿玛丽莉", "title_zh_status": "legacy", "aliases": ["Amarilli"],
+      "composer_id": "composer-0001",
+      "text_authors": [{"name": "Guarini", "role": "词作者全名有不同说法，归属待核"}],
+      "composition_year_start": null, "composition_year_end": null, "catalog_number": null,
+      "parent_id": null, "collection_title": "Le nuove musiche", "sequence": null,
+      "genre": "solo-madrigal", "period": "early-baroque", "languages": ["it"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "歌者向阿玛丽莉表白，请她相信自己的真心。这首独唱牧歌收入《Le nuove musiche》，1602 年为文献所载的刊印年份，创作年份待考。",
+      "tags": [{"tag_id": "tag-love", "weight": "core"}],
+      "sources": [
+        {"citation": "Bibliothèque nationale de France · Amarilli, mia bella", "url": "https://catalogue.bnf.fr/ark:/12148/cb139100997"},
+        {"citation": "耶鲁大学音乐学院 · 唱词与署名", "url": "https://music.yale.edu/sites/default/files/2024-05/2024-05-19-CommencementConcert-fnl.pdf#page=4"}
+      ],
+      "scores": [], "review_status": "pending"
+    },
+    {
+      "id": "rep-0002", "title_original": "Das Veilchen", "title_zh": "紫罗兰", "title_zh_status": "legacy", "aliases": ["KV 476", "K.476"],
+      "composer_id": "composer-0002",
+      "text_authors": [{"name": "Johann Wolfgang von Goethe", "name_zh": "歌德", "aliases": ["Goethe"]}],
+      "composition_year_start": 1785, "composition_year_end": null, "catalog_number": "K. 476",
+      "parent_id": null, "collection_title": null, "sequence": null,
+      "genre": "art-song", "period": "classical", "languages": ["de"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "一朵紫罗兰仰望走过草地的牧羊姑娘，盼她把自己摘下。姑娘没有看见它，一脚踏了过去。莫扎特为歌德的这首诗谱曲。",
+      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-personification", "weight": "core"}, {"tag_id": "tag-love", "weight": "secondary"}, {"tag_id": "tag-walking", "weight": "secondary"}],
+      "sources": [{"citation": "Internationale Stiftung Mozarteum · Köchel-Verzeichnis · Das Veilchen KV 476", "url": "https://kv.mozarteum.at/de/work/das-veilchen-5584"}],
+      "scores": [], "review_status": "reviewed"
+    },
+    {
+      "id": "rep-0003", "title_original": "Après un rêve", "title_zh": "梦后", "title_zh_status": "legacy", "aliases": [],
+      "composer_id": "composer-0003",
+      "text_authors": [
+        {"name": "Romain Bussine", "role": "据意大利佚名诗改写为法文"},
+        {"name_zh": "佚名", "anonymous": true, "role": "意大利原诗"}
+      ],
+      "composition_year_start": 1877, "composition_year_end": null, "catalog_number": "Op. 7 No. 1",
+      "parent_id": null, "collection_title": null, "sequence": null,
+      "genre": "art-song", "period": "romantic", "languages": ["fr"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "歌者在梦中与爱人一同飞向光明，醒来后却只盼重回梦境。Romain Bussine 将意大利佚名诗改写为法文，福雷为法文谱曲。",
+      "tags": [{"tag_id": "tag-dream", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}, {"tag_id": "tag-love", "weight": "secondary"}],
+      "sources": [
+        {"citation": "Bibliothèque nationale de France · Après un rêve, op. 7 no 1", "url": "https://catalogue.bnf.fr/ark:/12148/cb13912075q"},
+        {"citation": "Oxford Song · Après un rêve", "url": "https://oxfordsong.org/song/apr%C3%A8s-un-r%C3%AAve"}
+      ],
+      "scores": [], "review_status": "reviewed"
+    },
+    {
+      "id": "rep-0004", "title_original": "Весенние воды", "title_zh": "春潮", "title_zh_status": "legacy", "aliases": ["Vesennie vody"],
+      "composer_id": "composer-0004",
+      "text_authors": [{"name": "Фёдор Тютчев", "name_zh": "丘特切夫", "aliases": ["Fyodor Tyutchev"]}],
+      "composition_year_start": 1896, "composition_year_end": null, "catalog_number": "Op. 14 No. 11",
+      "parent_id": null, "collection_title": null, "sequence": null,
+      "genre": "art-song", "period": "late-romantic", "languages": ["ru"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "积雪未消，奔流的春水已化作报信的使者，呼喊着春天即将到来。拉赫玛尼诺夫为丘特切夫的诗谱曲。",
+      "tags": [{"tag_id": "tag-spring", "weight": "core"}, {"tag_id": "tag-personification", "weight": "secondary"}],
+      "sources": [
+        {"citation": "senar.ru · Рахманинов, «Весенние воды»", "url": "https://senar.ru/works/rachmaninoff-vesennie-vody"},
+        {"citation": "Oxford Song · Spring waters", "url": "https://oxfordsong.org/song/jeshchjo-v-poljakh-belejet-sneg"}
+      ],
+      "scores": [], "review_status": "reviewed"
+    },
+    {
+      "id": "rep-0005", "title_original": "The vagabond", "title_zh": "流浪汉", "title_zh_status": "legacy", "aliases": [],
+      "composer_id": "composer-0005",
+      "text_authors": [{"name": "Robert Louis Stevenson", "aliases": ["Stevenson"]}],
+      "composition_year_start": null, "composition_year_end": null, "catalog_number": null,
+      "parent_id": null, "collection_title": "Songs of Travel", "sequence": 1,
+      "genre": "art-song", "period": "20th-early", "languages": ["en"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "《Songs of Travel》的第一首。流浪者把天空当作屋顶，选择沿着大路自由行走。作品目录把整套列于 1904 年，本曲的具体创作年份待考。",
+      "tags": [{"tag_id": "tag-wanderer", "weight": "core"}, {"tag_id": "tag-walking", "weight": "secondary"}],
+      "sources": [
+        {"citation": "Ralph Vaughan Williams Society · List of works", "url": "https://www.rvwsociety.com/list-of-works/"},
+        {"citation": "Oxford Song · The vagabond", "url": "https://oxfordsong.org/song/the-vagabond"}
+      ],
+      "scores": [], "review_status": "reviewed"
+    },
+    {
+      "id": "rep-0006", "title_original": "涉江采芙蓉", "title_zh": "涉江采芙蓉", "title_zh_status": "legacy", "aliases": [],
+      "composer_id": "composer-0006",
+      "text_authors": [{"name_zh": "佚名", "anonymous": true, "role": "唱词选自《古诗十九首》"}],
+      "composition_year_start": 1979, "composition_year_end": null, "catalog_number": null,
+      "parent_id": null, "collection_title": null, "sequence": null,
+      "genre": "art-song", "period": "20th-late", "languages": ["zh"],
+      "original_scoring": null, "duration_minutes": null,
+      "voices_designated": [], "voices_recommended": [], "difficulty": null,
+      "summary": "诗中人涉水采花，却无法把花送给远方的所思之人。罗忠镕为《古诗十九首》中的这首五言诗谱曲，在十二音序列中融入五声性。",
+      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-twelve-tone", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}],
+      "sources": [
+        {"citation": "上海音乐学院研究生部 · 创作年份", "url": "https://yjsb.shcmusic.edu.cn/2016/1220/c152a19370/page.htm"},
+        {"citation": "香港中文大学（深圳）音乐学院 · 十二音技法的运用", "url": "https://music.cuhk.edu.cn/article/606"},
+        {"citation": "南京工业大学浦江学院图书馆 · 古诗十九首", "url": "https://lib.njpji.edu.cn/xinsheng_xq_1/416.html"}
+      ],
+      "scores": [], "review_status": "reviewed"
+    }
+  ]
+}
