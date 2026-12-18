@@ -1,0 +1,418 @@
+"""Score library × vocal repertoire V0.2: reverse index, work-tag filter, collections and page wiring.
+
+Formal relations come from repertoire/data/ and data.json. Collection scenarios use the fictional
+tests/fixtures/repertoire/collections.json only.
+Run: python -m unittest tests.test_score_repertoire -v
+"""
+
+import json
+import re
+import shutil
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXTURE = ROOT / "tests/fixtures/repertoire/collections.json"
+
+CORE_PRELUDE = r"""
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+globalThis.RepertoireCore = require(path.resolve('repertoire/repertoire-core.js'));
+const C = globalThis.RepertoireCore;
+const SR = require(path.resolve('js/score-repertoire.js'));
+const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
+const formal = {works: read('works').works, versions: read('versions').versions,
+    composers: read('composers').composers, tags: read('tags')};
+const fixture = JSON.parse(fs.readFileSync('tests/fixtures/repertoire/collections.json', 'utf8'));
+const clone = value => JSON.parse(JSON.stringify(value));
+const rows = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+const people = (() => {
+  const ctx = {console, URL, URLSearchParams}; ctx.window = ctx; vm.createContext(ctx);
+  vm.runInContext(fs.readFileSync('js/composer-index.js', 'utf8'), ctx);
+  return ctx.ComposerIndex.build(rows);
+})();
+const L = SR.build(formal, rows, raw => people.idsFor(raw));
+const titles = items => items.map(item => item.title);
+const run = (tags, mode, items) => SR.filterScores(L, items || rows, tags, mode);
+const U = n => '00000000-0000-4000-8000-0000000000c' + n;
+const F = data => SR.build(data || fixture, fixture.catalog);
+"""
+
+PAGE_PRELUDE = r"""
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const elements = new Map();
+function element(id) {
+  if (!elements.has(id)) elements.set(id, {id, value:'', innerHTML:'', innerText:'', textContent:'', hidden:false, style:{}, dataset:{},
+    classList:{add(){},remove(){},toggle(){},contains(){return false;}},
+    attributes:{},setAttribute(name,value){this.attributes[name]=value;},removeAttribute(name){delete this.attributes[name];},
+    scrollIntoView(){},addEventListener(){},replaceChildren(){},querySelector(){return null;},querySelectorAll(){return [];}});
+  return elements.get(id);
+}
+element('languageSelect').value='all'; element('sortSelect').value='relevance';
+const location = {href:'https://example.test/library/index.html', get search(){return new URL(this.href).search;}};
+const history = {state:null, entries:[],
+  replaceState(state,unused,url){this.state=state;location.href=new URL(url,location.href).href;},
+  pushState(state,unused,url){this.entries.push({state:this.state,url:location.href});this.state=state;location.href=new URL(url,location.href).href;}};
+const context = {URL,URLSearchParams,console,Map,Set,Option:class{},location,history,
+  document:{title:'曲库',getElementById:element,querySelectorAll(){return[];},querySelector(){return null;},addEventListener(){}},
+  localStorage:{getItem(){return null;},setItem(){},removeItem(){}},
+  addEventListener(){}, matchMedia(){return {matches:false};},
+  bootstrap:{Modal:{getInstance(){return null;},getOrCreateInstance(){return {hide(){},show(){}};}}}};
+context.window=context;
+vm.createContext(context);
+for (const file of ['js/composer-index.js','repertoire/repertoire-core.js','js/score-repertoire.js','js/app.js'])
+  vm.runInContext(fs.readFileSync(file,'utf8'),context);
+const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
+context.formal = {works: read('works').works, versions: read('versions').versions, composers: read('composers').composers, tags: read('tags')};
+context.catalog = JSON.parse(fs.readFileSync('data.json','utf8'));
+function evaluate(source){return vm.runInContext(source,context);}
+evaluate('musicData=catalog;initComposerDirectory(musicData);');
+const count = () => Number(element('filteredCount').innerText.split(' ')[0]);
+const ready = () => evaluate(`scoreRepertoire=ScoreRepertoire.build(formal,musicData,composerIdsFor);scoreRepertoireState='ready';`);
+"""
+
+
+def node(test, prelude, script):
+    result = subprocess.run(["node", "-e", prelude + script], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    test.assertEqual(result.returncode, 0, result.stderr or result.stdout)
+
+
+@unittest.skipUnless(shutil.which("node"), "requires Node.js")
+class ScoreReverseIndexTest(unittest.TestCase):
+    def js(self, script):
+        node(self, CORE_PRELUDE, script)
+
+    def test_formal_relations_and_acceptance_table(self):
+        self.js(r"""
+assert.equal(L.scoreCount, 7);
+assert.equal(L.workCount, 6);
+const french = rows.filter(r => r.language === '法语');
+const cases = [
+  [['tag-flowers'], 'all', null, 2], [['tag-longing'], 'all', null, 3],
+  [['tag-flowers', 'tag-longing'], 'all', null, 1], [['tag-flowers', 'tag-longing'], 'any', null, 4],
+  [['tag-longing'], 'all', french, 2], [['tag-emergence-english-pastoralism', 'tag-walking'], 'all', null, 1],
+  [['tag-late-romanticism'], 'all', null, 1], [['tag-post-wagnerianism'], 'all', null, 0]];
+for (const [tags, mode, items, n] of cases) assert.equal(run(tags, mode, items).items.length, n, tags.join('+') + ' ' + mode);
+assert.deepEqual(new Set(run(['tag-flowers', 'tag-longing'], 'all').items.map(r => r.public_id)), new Set(['6c16e1ac-815b-57c1-9913-a999df3fe2fd']));
+assert(titles(run(['tag-emergence-english-pastoralism', 'tag-walking'], 'all').items)[0].includes('vagabond'));
+assert(titles(run(['tag-late-romanticism'], 'all').items)[0].includes('Весенние воды'));
+// Post-Wagnerianism stays in the vocabulary but is not offered by the score library.
+assert(L.index.tags.has('tag-post-wagnerianism'));
+const offered = SR.tagOptions(L).flatMap(g => g.tags.map(t => t.id));
+assert(!offered.includes('tag-post-wagnerianism'));
+assert(offered.includes('tag-emergence-english-pastoralism'));
+const styles = SR.tagOptions(L).find(g => g.category.id === 'styles');
+assert.equal(styles.category.name_zh, '音乐风格与流派');
+// Unknown tag IDs never match, in either mode.
+assert.equal(run(['tag-nope'], 'any').items.length, 0);
+assert.equal(run(['tag-nope', 'tag-flowers'], 'all').items.length, 0);
+assert.equal(run(['tag-nope', 'tag-flowers'], 'any').items.length, 2);
+""")
+
+    def test_two_keys_share_one_set_of_tags(self):
+        self.js(r"""
+const F1 = '33690a6f-d550-5c1b-82b3-a52a12362a97', E1 = 'cdf5f4ee-0878-52b5-bd38-b0e02fe38da0';
+const [a] = SR.linksFor(L, F1), [b] = SR.linksFor(L, E1);
+assert.equal(a.work, b.work);
+assert.equal(a.work.id, 'rep-0003');
+assert.deepEqual([a.version.id, b.version.id], ['rep-0003-v1', 'rep-0003-v2']);
+assert.deepEqual(a.work.tagLinks.map(l => l.tag_id).sort(), ['tag-dream', 'tag-french-melodie', 'tag-longing', 'tag-love']);
+// Changing the work's tags changes both editions; each still points at its own PDF.
+const data = clone(formal);
+data.works.find(w => w.id === 'rep-0003').tags.push({tag_id: 'tag-spring', weight: 'secondary'});
+const L2 = SR.build(data, rows, raw => people.idsFor(raw));
+const spring = SR.filterScores(L2, rows, ['tag-spring'], 'all').items.map(r => r.public_id);
+assert(spring.includes(F1) && spring.includes(E1));
+assert.notEqual(SR.linksFor(L2, F1)[0].version.id, SR.linksFor(L2, E1)[0].version.id);
+// Scores without a relation are untouched.
+const unlinked = rows.find(r => !SR.linksFor(L, r.public_id).length);
+assert.deepEqual(SR.linksFor(L, unlinked.public_id), []);
+assert.equal(L.byScore.size, 7);
+""")
+
+    def test_tag_counts_are_distinct_scores_and_search_covers_names(self):
+        self.js(r"""
+const counts = Object.fromEntries(SR.tagOptions(L).flatMap(g => g.tags.map(t => [t.id, t.count])));
+assert.equal(counts['tag-longing'], 3);
+assert.equal(counts['tag-flowers'], 2);
+assert.equal(counts['tag-dream'], 2);
+const pastoral = SR.tagOptions(L).flatMap(g => g.tags.map(t => [t, g.category])).find(([t]) => t.id === 'tag-emergence-english-pastoralism');
+for (const q of ['英国田园乐派', 'English Pastoralism', 'english pastoral', '音乐风格']) assert(SR.tagMatchesQuery(pastoral[0], pastoral[1], q), q);
+assert(!SR.tagMatchesQuery(pastoral[0], pastoral[1], 'Après un rêve'));
+""")
+
+    def test_url_state_round_trip(self):
+        self.js(r"""
+assert.equal(run([], 'all').items.length, rows.length);
+const many = Array.from({length: 25}, (_, i) => 'example-' + i);
+assert.deepEqual(SR.parseTagState('?tags=' + many.join(',')).tags, many);
+assert.deepEqual(SR.parseTagState('?tags=tag-flowers,tag-longing&tag_mode=any'), {tags: ['tag-flowers', 'tag-longing'], tagMode: 'any'});
+assert.deepEqual(SR.parseTagState('?tags=tag-flowers&tags=tag-flowers'), {tags: ['tag-flowers'], tagMode: 'all'});
+const url = SR.writeTagState(new URL('https://x.test/?composer=a&score=b#mainContentArea'), ['tag-a'], 'all');
+assert.equal(url.search, '?composer=a&score=b&tags=tag-a');
+assert.equal(url.hash, '#mainContentArea');
+assert.equal(SR.writeTagState(url, [], 'any').searchParams.has('tags'), false);
+""")
+
+
+@unittest.skipUnless(shutil.which("node"), "requires Node.js")
+class CollectionFixtureTest(unittest.TestCase):
+    def js(self, script):
+        node(self, CORE_PRELUDE, script)
+
+    def test_fixture_validates_and_keeps_only_verified_links(self):
+        self.js(r"""
+assert.deepEqual(C.validate(fixture), []);
+const X = F();
+assert.deepEqual([...X.byScore.keys()].sort(), [U(1), U(2), U(3)]);
+const statuses = Object.fromEntries([...X.index.works.values()].flatMap(w => w.scoreLinks.map(s => [w.id, s.status])));
+assert.equal(statuses['cw-d'], 'mismatch');   // wrong catalogue number: Op. 9 No. 1 is not in Op. 8
+assert.equal(statuses['cw-e'], 'mismatch');   // wrong composer
+assert.equal(statuses['cw-f'], 'missing');    // delisted: not in the catalogue
+assert.equal(statuses['cw-g'], 'missing');    // duplicate public_id in the catalogue
+assert.equal(statuses['cw-h'], 'mismatch');   // multi-composer collection cannot be confirmed
+// Without a catalogue nothing is verified, so nothing is linked.
+assert.equal(SR.build(fixture, null).scoreCount, 0);
+""")
+
+    def test_collection_numbers_and_multiple_composers(self):
+        self.js(r"""
+const status = (number, composer = 'Clara Beispiel') => {
+    const data = clone(fixture);
+    data.works.find(w => w.id === 'cw-a').catalog_number = number;
+    data.catalog[0].composer = composer;
+    return SR.build(data, data.catalog).index.works.get('cw-a').scoreLinks[0].status;
+};
+assert.equal(status('Op. 3 No. 1'), 'available');
+assert.equal(status('Op. 30 No. 1'), 'mismatch');
+assert.equal(status('Op. 3a No. 1'), 'mismatch');
+assert.equal(status('Op. 3 No. 1', 'Clara Beispiel、Bruno Probe'), 'mismatch');
+const data = clone(fixture);
+data.catalog[0].title = 'Gartenlieder, Op. 3a';
+const lookup = SR.build(data, data.catalog);
+assert.deepEqual(SR.linksFor(lookup, U(1)), []);
+""")
+
+    def test_collection_tags_are_judged_per_work(self):
+        self.js(r"""
+const X = F();
+const pick = (tags, mode) => SR.filterScores(X, fixture.catalog, tags, mode);
+const both = pick(['c-flowers', 'c-longing'], 'all');
+assert.deepEqual(both.items.map(r => r.public_id), [U(2), U(3)]);     // 夜歌 has both itself; the collection does not
+const any = pick(['c-rose', 'c-longing'], 'any');
+assert.deepEqual(any.items.map(r => r.public_id), [U(1), U(2), U(3)]);
+assert.deepEqual(any.matches.get(U(1)).map(l => l.work.id), ['cw-a', 'cw-b']);
+assert.equal(pick(['c-rose', 'c-longing'], 'all').items.length, 0);
+const flowers = pick(['c-flowers'], 'all');                        // parent tag finds 甲 through 玫瑰
+assert.deepEqual(flowers.matches.get(U(1)).map(l => l.work.id), ['cw-a']);
+assert.equal(flowers.items.filter(r => r.public_id === U(1)).length, 1);
+const night = pick(['c-night'], 'all');                             // the set's own tag
+assert.deepEqual(night.matches.get(U(1)).map(l => [l.work.id, l.role]), [['cw-set', 'complete']]);
+const links = SR.linksFor(X, U(1));
+assert.deepEqual(links.map(l => [l.work.id, l.role, l.page_start, l.page_end]),
+  [['cw-set', 'complete', null, null], ['cw-a', 'contained', 2, 3], ['cw-b', 'contained', 4, null]]);
+assert.equal(C.pageLabel(links[1]), 'PDF 第 2–3 页');
+assert.equal(C.pageLabel(links[2]), 'PDF 第 4 页');
+const counts = Object.fromEntries(SR.tagOptions(X).flatMap(g => g.tags.map(t => [t.id, t.count])));
+assert.equal(counts['c-flowers'], 3);
+assert.equal(counts['c-longing'], 3);
+assert.equal(counts['c-unused'], undefined);
+""")
+
+    def test_invalid_relations_are_rejected(self):
+        self.js(r"""
+const bad = (edit, pattern) => {
+  const data = clone(fixture); edit(data);
+  const errors = C.validate(data);
+  assert(errors.some(e => pattern.test(e)), pattern + ' not in ' + errors.join(' | '));
+  assert.throws(() => SR.build(data, fixture.catalog), /未通过校验/);
+};
+const a = data => data.works.find(w => w.id === 'cw-a').scores[0];
+bad(d => { a(d).page_start = 0; }, /起始页须为正整数/);
+bad(d => { a(d).page_start = 2.5; }, /起始页须为正整数/);
+bad(d => { a(d).page_end = 1; }, /结束页不能小于起始页/);
+bad(d => { delete a(d).page_start; }, /有结束页但缺少起始页/);
+bad(d => { a(d).page_end = '3'; }, /结束页须为正整数/);
+bad(d => { a(d).role = 'standalone'; }, /须标为 contained/);
+bad(d => { d.works.find(w => w.id === 'cw-a').scores.push({public_id: U(1), role: 'contained'}); }, /谱件重复/);
+bad(d => { a(d).public_id = 'not-a-uuid'; }, /public_id 无效/);
+bad(d => { a(d).role = 'bundled'; }, /未知谱件类型/);
+bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
+""")
+
+    def test_fixture_names_stay_out_of_formal_data(self):
+        formal = "".join((ROOT / "repertoire/data" / f"{n}.json").read_text(encoding="utf-8")
+                         for n in ("works", "versions", "composers", "tags"))
+        fixture = json.loads(FIXTURE.read_text(encoding="utf-8"))
+        for value in [c["name"] for c in fixture["composers"]] + [w["title_original"] for w in fixture["works"]]:
+            self.assertNotIn(value, formal)
+        self.assertNotIn("00000000-0000-4000-8000", formal)
+        self.assertNotIn('"contained"', formal)
+        self.assertNotIn("page_start", formal)
+
+
+@unittest.skipUnless(shutil.which("node"), "requires Node.js")
+class ScoreLibraryPageTest(unittest.TestCase):
+    def js(self, script):
+        node(self, PAGE_PRELUDE, script)
+
+    def test_tag_filter_combines_with_existing_filters_and_url(self):
+        self.js(r"""
+const total = context.catalog.length;
+evaluate('applyFilters()');
+assert.equal(count(), total);
+ready();
+evaluate(`filters.tags=['tag-flowers','tag-longing'];filters.tagMode='any';applyFilters()`);
+assert.equal(count(), 4);
+assert.match(location.href, /tags=tag-flowers%2Ctag-longing&tag_mode=any/);
+assert.equal(element('recentSection').style.display, 'none');
+evaluate(`document.getElementById('languageSelect').value='法语';applyFilters()`);
+assert.equal(count(), 2);
+evaluate(`document.getElementById('languageSelect').value='all';filters.tagMode='all';applyFilters()`);
+assert.equal(count(), 1);
+assert.match(element('activeFiltersList').innerHTML, /作品标签：花卉/);
+assert.match(element('activeFiltersList').innerHTML, /data-filter-key="tag:tag-longing"/);
+evaluate(`removeActiveFilter('tag:tag-longing')`);
+assert.equal(count(), 2);
+assert.doesNotMatch(location.href, /tag-longing|tag_mode/);
+evaluate(`filters.favoritesOnly=true;applyFilters()`);
+assert.equal(count(), 0);
+evaluate(`clearFiltersAndRetry()`);
+assert.equal(count(), total);
+assert.doesNotMatch(location.href, /tags=/);
+""")
+
+    def test_loading_failure_and_unknown_tags_never_show_the_whole_library(self):
+        self.js(r"""
+history.replaceState(null, '', '?tags=tag-flowers');
+evaluate(`scoreRepertoireState='loading';restoreLibraryView();applyFilters()`);
+assert.deepEqual(Array.from(evaluate('filters.tags')), ['tag-flowers']);
+assert.equal(count(), 0);
+assert.match(element('noResult').innerHTML, /正在加载作品标签/);
+evaluate(`scoreRepertoireState='failed';applyFilters()`);
+assert.equal(count(), 0);
+assert.match(element('noResult').innerHTML, /作品标签暂时无法加载/);
+evaluate(`removeActiveFilter('tags:all')`);
+assert.equal(count(), context.catalog.length);
+// Without tag conditions the library works as before even when tags failed.
+evaluate(`document.getElementById('searchInput').value='Après un rêve';performSearch()`);
+assert(count() >= 2);
+history.replaceState(null, '', '?tags=x%22%3E%3Cimg%20src%3Dx%3E,tag-flowers');
+ready();
+evaluate(`document.getElementById('searchInput').value='';restoreLibraryView();applyFilters()`);
+assert.equal(count(), 0);
+const chips = element('activeFiltersList').innerHTML;
+assert.match(chips, /未知标签 x&quot;&gt;&lt;img/);
+assert.doesNotMatch(chips, /<img/);
+""")
+
+    def test_history_and_tag_links(self):
+        self.js(r"""
+ready();
+evaluate(`currentPage=2;applyFilters()`);
+evaluate(`addTagFilter('tag-longing')`);
+assert.match(location.href, /\?tags=tag-longing#mainContentArea$/);
+assert.equal(history.entries.length, 1);
+assert.equal(history.entries[0].state.libraryView.currentPage, 2);
+assert.equal(history.entries[0].state.libraryView.filters.tags.length, 0);
+assert.equal(evaluate('currentPage'), 1);
+assert.equal(count(), 3);
+const tagged = location.href;
+// Back: the earlier URL and its saved view (page 2, no tags). The URL is left as it was.
+location.href = history.entries[0].url;
+evaluate(`restoreLibraryView(${JSON.stringify(history.entries[0].state.libraryView)});applyFilters()`);
+assert.equal(evaluate('currentPage'), 2);
+assert.equal(evaluate('filters.tags.length'), 0);
+assert.equal(location.href, history.entries[0].url);
+// A link opened without history state must also work from the URL alone.
+location.href = tagged;
+evaluate(`restoreLibraryView();applyFilters()`);
+assert.deepEqual(Array.from(evaluate('filters.tags')), ['tag-longing']);
+assert.equal(count(), 3);
+history.replaceState(null, '', '?tags=tag-longing&composer=gabriel-faure');
+evaluate(`restoreLibraryView();applyFilters()`);
+assert.equal(count(), 2);
+""")
+
+    def test_tag_history_preserves_search_sort_and_active_filters(self):
+        self.js(r"""
+ready();
+evaluate("document.getElementById('searchInput').value='梦后';performSearch();addTagFilter('tag-longing')");
+assert.equal(count(), 2);
+evaluate("document.getElementById('sortSelect').value='title_asc';applyFilters()");
+const forward = {url: location.href, state:history.state};
+function visit(entry) {
+    history.replaceState(entry.state,'',entry.url);
+    evaluate('restoreLibraryView(history.state?.libraryView);applyFilters()');
+}
+visit(history.entries[0]);
+assert.equal(evaluate('filters.tags.length'),0);
+visit(forward);
+assert.equal(element('searchInput').value,'梦后');
+assert.equal(evaluate('sortType'),'title_asc');
+assert.equal(count(), 2);
+evaluate("removeActiveFilter('tag:tag-longing')");
+assert.deepEqual(Array.from(history.state.libraryView.filters.tags), []);
+assert.doesNotMatch(location.href, /tags=/);
+""")
+
+    def test_legacy_id_cannot_substitute_for_public_id(self):
+        self.js(r"""
+ready();
+const legacy = {id:'33690a6f-d550-5c1b-82b3-a52a12362a97',title:'Legacy'};
+assert.equal(evaluate('renderListTags('+JSON.stringify(legacy)+')'),'');
+context.catalog.push(legacy);
+evaluate("filters.tags=['tag-dream'];applyFilters()");
+assert.equal(count(),2);
+""")
+
+    def test_list_and_detail_markup(self):
+        self.js(r"""
+ready();
+const F1 = '33690a6f-d550-5c1b-82b3-a52a12362a97';
+const item = context.catalog.find(r => r.public_id === F1);
+const list = evaluate(`renderListTags(${JSON.stringify(item)})`);
+for (const name of ['梦境', '思念', '爱情', '法国艺术歌曲']) assert(list.includes('>' + name + '</button>'), name);
+assert.match(list, /class="score-tag" data-score-tag="tag-dream"/);
+assert.match(list, /class="score-tag secondary" data-score-tag="tag-longing"/);
+assert.match(list, /href="repertoire\/index.html\?work=rep-0003"/);
+assert.doesNotMatch(list, /onclick/);
+const veilchen = context.catalog.find(r => r.public_id === '204bd0c3-c7b1-5187-8ff6-4216adeaeb04');
+assert.match(evaluate(`renderListTags(${JSON.stringify(veilchen)})`), /另有 1 个/);
+const plain = context.catalog.find(r => !evaluate(`scoreLinksFor(${JSON.stringify(r.public_id)}).length`));
+assert.equal(evaluate(`renderListTags(${JSON.stringify(plain)})`), '');
+evaluate(`renderDetailRepertoire(${JSON.stringify(F1)})`);
+const box = element('mRepertoire');
+assert.equal(box.hidden, false);
+assert.match(box.innerHTML, /href="repertoire\/index.html\?work=rep-0003">曲目详情/);
+assert.match(box.innerHTML, /本谱：F 调/);
+evaluate(`renderDetailRepertoire('2150b5c8-95d6-5ac7-bb49-ef9db9c2e030')`);
+assert.match(box.innerHTML, /英国田园乐派<\/strong>：作曲家风格背景/);
+evaluate(`renderDetailRepertoire(${JSON.stringify(plain.public_id)})`);
+assert.equal(box.innerHTML, '');
+assert.equal(box.hidden, true);
+""")
+
+
+class ScoreLibraryAssetsTest(unittest.TestCase):
+    def test_root_page_loads_only_the_needed_modules(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        scripts = re.findall(r'<script src="([^"?]+)', html)
+        self.assertIn("repertoire/repertoire-core.js", scripts)
+        self.assertIn("js/score-repertoire.js", scripts)
+        self.assertNotIn("repertoire/repertoire.js", scripts)
+        self.assertLess(scripts.index("js/score-repertoire.js"), scripts.index("js/app.js"))
+        for asset in ("css/style.css", "js/app.js", "js/score-repertoire.js", "repertoire/repertoire-core.js"):
+            self.assertRegex(html, re.escape(asset) + r"\?v=20261218-work-tags")
+        self.assertIn('id="scoreTagFilter"', html)
+        self.assertNotRegex(html, r'<details class="score-tag-filter[^"]*"[^>]*\bopen\b')
+        self.assertIn('id="mRepertoire"', html)
+
+
+if __name__ == "__main__":
+    unittest.main()

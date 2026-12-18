@@ -1,4 +1,4 @@
-/* Vocal repertoire V0.1: data model, validation, search and URL state. No DOM access. */
+/* Vocal repertoire V0.2: data model, validation, search and URL state. No DOM access. */
 (function (root, factory) {
     'use strict';
     const api = factory();
@@ -40,7 +40,7 @@
         title: '按标题', 'composer-birth': '按作曲家出生年', year: '按创作年份（早到晚）',
         'year-desc': '按创作年份（晚到早）', difficulty: '按难度（易到难）', 'difficulty-desc': '按难度（难到易）',
     };
-    const SCORE_ROLES = {complete: '整套谱', standalone: '单曲谱', excerpt: '选段'};
+    const SCORE_ROLES = {complete: '整套谱', standalone: '单曲谱', excerpt: '选段', contained: '曲集收录'};
     const UNKNOWN = 'unknown';
 
     const collator = new Intl.Collator('zh-CN', {numeric: true, sensitivity: 'base'});
@@ -226,6 +226,21 @@
                 scoreOwner.set(key, v.id);
             }
         }
+        // One PDF may hold several works only as a collection: every work but at most one must say "contained".
+        const holders = new Map();
+        const hold = (workId, s) => {
+            if (!s || !s.public_id) return;
+            if (!holders.has(s.public_id)) holders.set(s.public_id, new Map());
+            const roles = holders.get(s.public_id);
+            if (!roles.has(workId) || s.role !== 'contained') roles.set(workId, s.role || null);
+        };
+        for (const w of works) list(w.scores).forEach(s => hold(w.id, s));
+        for (const v of versions) list(v.scores).forEach(s => hold(v.work_id, s));
+        for (const [publicId, roles] of holders) {
+            if (roles.size < 2) continue;
+            const outside = [...roles].filter(([, role]) => role !== 'contained').map(([id]) => id);
+            if (outside.length > 1) err('score ' + publicId, '关联多首作品时须标为 contained（曲集收录），现有 ' + outside.join('、'));
+        }
         return errors;
     }
 
@@ -235,7 +250,13 @@
             if (!s || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(s.public_id || '')) err(where, '谱件 public_id 无效');
             else if (seen.has(s.public_id)) err(where, '谱件重复 ' + s.public_id);
             else seen.add(s.public_id);
-            if (s && s.role != null && !SCORE_ROLES[s.role]) err(where, '未知谱件类型 ' + s.role);
+            if (s && s.role != null && !Object.hasOwn(SCORE_ROLES, s.role)) err(where, '未知谱件类型 ' + s.role);
+            // Pages count PDF file pages from 1. Leave them out unless checked against the file.
+            const page = value => Number.isInteger(value) && value >= 1;
+            if (s && s.page_start != null && !page(s.page_start)) err(where, '起始页须为正整数');
+            if (s && s.page_end != null && !page(s.page_end)) err(where, '结束页须为正整数');
+            if (s && s.page_end != null && s.page_start == null) err(where, '有结束页但缺少起始页');
+            if (s && page(s.page_start) && page(s.page_end) && s.page_end < s.page_start) err(where, '结束页不能小于起始页');
         }
     }
 
@@ -362,6 +383,17 @@
         return !number || !work.catalog_number || key(number) === key(work.catalog_number);
     }
 
+    // A collection's own catalogue number (Op. 7) must cover the work's (Op. 7 No. 1). Titles differ by nature.
+    function sameCollection(work, row) {
+        const number = row.bilingual_title?.catalog_number ||
+            String(row.title || '').match(/\b(?:Op|KV?|D)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b/i)?.[0];
+        if (!number || !work.catalog_number) return true;
+        const key = value => normalize(value).replace(/^kv(?=\d)/, 'k');
+        const outer = key(number), inner = key(work.catalog_number);
+        // Only accept a subdivision, not a different opus such as Op. 3a or Op. 30.
+        return inner === outer || (inner.startsWith(outer) && /^no\d+[a-z]?$/.test(inner.slice(outer.length)));
+    }
+
     function collectScores(work, catalog) {
         const seen = new Set();
         const out = [];
@@ -369,14 +401,18 @@
             if (!link || seen.has(link.public_id)) return;
             seen.add(link.public_id);
             const entry = {public_id: link.public_id, role: link.role || (version ? 'standalone' : 'complete'),
-                note: link.note || '', version_id: version ? version.id : null, status: 'unverified', row: null};
+                note: link.note || '', version_id: version ? version.id : null, status: 'unverified', row: null,
+                page_start: link.page_start ?? null, page_end: link.page_end ?? null};
             if (catalog) {
                 const row = catalog.rows.get(link.public_id);
                 const composerKey = work.composer && work.composer.route_key;
                 if (!row || !row.title) entry.status = 'missing';
-                else if (!composerKey || !catalog.composerIdsFor(row.composer).includes(composerKey)) entry.status = 'mismatch';
                 else {
-                    if (entry.role === 'standalone' && !sameSingle(work, row)) entry.status = 'mismatch';
+                    const people = new Set(catalog.composerIdsFor(row.composer));
+                    const collection = entry.role === 'contained' || entry.role === 'complete';
+                    if (!composerKey || !people.has(composerKey)) entry.status = 'mismatch';
+                    else if (entry.role === 'standalone' && !sameSingle(work, row)) entry.status = 'mismatch';
+                    else if (collection && (people.size !== 1 || !sameCollection(work, row))) entry.status = 'mismatch';
                     else { entry.status = 'available'; entry.row = row; }
                 }
             }
@@ -385,6 +421,13 @@
         list(work.scores).forEach(s => add(s, null));
         for (const v of work.versions) list(v.scores).forEach(s => add(s, v));
         return out;
+    }
+
+    // PDF file pages, counted from 1; printed page numbers may differ.
+    function pageLabel(link) {
+        if (!link || link.page_start == null) return '';
+        return link.page_end != null && link.page_end !== link.page_start
+            ? 'PDF 第 ' + link.page_start + '–' + link.page_end + ' 页' : 'PDF 第 ' + link.page_start + ' 页';
     }
 
     function scoreUrl(publicId, base) {
@@ -585,7 +628,7 @@
 
     return {
         LANGUAGES, VOICES, GENRES, PERIODS, TITLE_ZH_STATUS, DIFFICULTY, ASSESSMENTS, TAG_WEIGHTS, REVIEW_STATUS, SORTS, SCORE_ROLES, UNKNOWN,
-        normalize, routeKey, pitchNumber, validate, buildIndex, makeCatalog, scoreUrl,
+        normalize, routeKey, pitchNumber, validate, buildIndex, makeCatalog, scoreUrl, pageLabel,
         parseCriteria, serializeCriteria, isEmptyCriteria, filterWorks, sortWorks, facetOptions, worksForTag,
         composerLabel, authorLabel, authorKey, yearLabel,
     };

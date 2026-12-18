@@ -8,7 +8,7 @@
     <title>征集网站名字中 | 声乐乐谱与音乐文献</title>
     <meta name="description" content="整理声乐、歌剧、艺术歌曲、合唱与大型声乐作品乐谱，支持按作曲家、作品号、声部和原文演唱语言查找，并提供音乐文献与专业资源导航。">
     <link href="css/vendor/bootstrap-5.3.0.min.css" rel="stylesheet">
-    <link href="css/style.css?v=20261211-local-assets" rel="stylesheet">
+    <link href="css/style.css?v=20261218-work-tags" rel="stylesheet">
 </head>
 <body>
 
@@ -153,6 +153,21 @@
                          <button class="btn btn-sm btn-outline-secondary filter-reset-button rounded-pill px-3 w-100" id="filterResetBtn" type="button" onclick="handleFilterReset()" disabled>暂无筛选</button>
                     </div>
                 </div>
+                <details class="score-tag-filter mt-3 pt-3 border-top" id="scoreTagFilter">
+                    <summary><span class="score-tag-filter-title">作品标签</span> <span class="score-tag-filter-summary" id="scoreTagSummary"></span></summary>
+                    <div class="score-tag-filter-body">
+                        <p class="small text-muted mb-2" id="scoreTagNote" aria-live="polite">正在加载作品标签…</p>
+                        <div class="score-tag-filter-tools" id="scoreTagTools" hidden>
+                            <label class="visually-hidden" for="scoreTagSearch">搜索作品标签</label>
+                            <input type="search" id="scoreTagSearch" class="form-control form-control-sm border-0 bg-light" placeholder="搜索标签：中文、英文或别名" autocomplete="off">
+                            <div class="score-tag-mode" role="radiogroup" aria-label="选了多个标签时">
+                                <label><input type="radio" class="form-check-input" name="scoreTagMode" value="all" checked> 全部匹配</label>
+                                <label><input type="radio" class="form-check-input" name="scoreTagMode" value="any"> 任意匹配</label>
+                            </div>
+                        </div>
+                        <div class="score-tag-groups" id="scoreTagGroups"></div>
+                    </div>
+                </details>
                 <div class="active-filters-bar mt-3 pt-3 border-top" id="activeFiltersBar" aria-live="polite" hidden>
                     <span class="active-filters-label">当前筛选：</span>
                     <div class="active-filters-list" id="activeFiltersList"></div>
@@ -237,6 +252,7 @@
                             <div id="mTitleStatus"></div>
                             <p class="mb-4 text-muted fst-italic"><span id="mWork" class="fs-6">-</span></p>
                             <div id="mTitleMetadata"></div>
+                            <section class="score-repertoire card border-0 bg-light rounded-3 p-3 mb-4" id="mRepertoire" aria-label="作品标签与曲目详情" hidden></section>
                             <div class="card mb-4 border-0 bg-light rounded-3 p-3">
                                 <ul class="list-unstyled mb-0 small gap-2 d-flex flex-column">
                                     <li>👤 <strong>作曲家:</strong> <span id="mComposer"></span></li>
@@ -426,6 +442,8 @@
     <script src="js/catalog-source.js?v=20261104-comments"></script>
     <script src="js/composer-index.js?v=1"></script>
     <script src="js/score-comments.js?v=3"></script>
-    <script src="js/app.js?v=20261212-composer-index"></script>
+    <script src="repertoire/repertoire-core.js?v=20261218-work-tags"></script>
+    <script src="js/score-repertoire.js?v=20261218-work-tags"></script>
+    <script src="js/app.js?v=20261218-work-tags"></script>
 </body>
 </html>

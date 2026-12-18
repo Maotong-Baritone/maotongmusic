@@ -1,0 +1,65 @@
+{
+  "note": "虚构测试数据，仅供 tests/test_score_repertoire.py 使用。作曲家、曲名、作品号、页码和谱件 ID 均为编造，不得写入正式数据。",
+  "composers": [
+    {"id": "cc-1", "name": "Clara Beispiel", "name_zh": "贝施皮尔", "birth_year": null},
+    {"id": "cc-2", "name": "Otto Muster", "name_zh": "穆斯特", "birth_year": null}
+  ],
+  "tags": {
+    "categories": [
+      {"id": "nature", "name_en": "Nature", "name_zh": "自然"},
+      {"id": "emotion", "name_en": "Emotion", "name_zh": "情绪"}
+    ],
+    "tags": [
+      {"id": "c-flowers", "category": "nature", "name_zh": "花卉", "name_en": "Flowers", "aliases": ["花"], "definition": "虚构定义：以花为意象。"},
+      {"id": "c-rose", "category": "nature", "name_zh": "玫瑰", "name_en": "Rose", "parent_id": "c-flowers", "definition": "虚构定义：以玫瑰为意象。"},
+      {"id": "c-night", "category": "nature", "name_zh": "夜晚", "name_en": "Night", "definition": "虚构定义：场景在夜间。"},
+      {"id": "c-longing", "category": "emotion", "name_zh": "思念", "name_en": "Longing", "aliases": ["想念"], "definition": "虚构定义：盼望重逢。"},
+      {"id": "c-unused", "category": "emotion", "name_zh": "未用标签", "name_en": "Unused", "definition": "虚构定义：没有作品使用。"}
+    ]
+  },
+  "works": [
+    {"id": "cw-set", "title_original": "Gartenlieder", "title_zh": "花园歌集", "composer_id": "cc-1", "catalog_number": "Op. 3",
+     "genre": "song-cycle", "languages": ["de"], "tags": [{"tag_id": "c-night", "weight": "secondary", "context": "虚构说明：整套的背景。"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "complete"}]},
+    {"id": "cw-a", "title_original": "Die Rose", "title_zh": "甲", "composer_id": "cc-1", "catalog_number": "Op. 3 No. 1",
+     "parent_id": "cw-set", "sequence": 1, "genre": "art-song", "languages": ["de"],
+     "tags": [{"tag_id": "c-rose", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "contained", "page_start": 2, "page_end": 3}]},
+    {"id": "cw-b", "title_original": "Fernweh", "title_zh": "乙", "composer_id": "cc-1", "catalog_number": "Op. 3 No. 2",
+     "parent_id": "cw-set", "sequence": 2, "genre": "art-song", "languages": ["de"],
+     "tags": [{"tag_id": "c-longing", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "contained", "page_start": 4}]},
+    {"id": "cw-c", "title_original": "Nachtlied", "title_zh": "夜歌", "composer_id": "cc-1", "catalog_number": "Op. 5",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}, {"tag_id": "c-longing", "weight": "secondary"}], "scores": []},
+    {"id": "cw-d", "title_original": "Falsches Lied", "composer_id": "cc-1", "catalog_number": "Op. 9 No. 1",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c4", "role": "contained"}]},
+    {"id": "cw-e", "title_original": "Fremdes Lied", "composer_id": "cc-2",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c5", "role": "contained"}]},
+    {"id": "cw-f", "title_original": "Verschwundenes Lied", "composer_id": "cc-1",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c6", "role": "standalone"}]},
+    {"id": "cw-g", "title_original": "Doppeltes Lied", "composer_id": "cc-1",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c7", "role": "standalone"}]},
+    {"id": "cw-h", "title_original": "Sammelband-Lied", "composer_id": "cc-1",
+     "genre": "art-song", "languages": ["de"], "tags": [{"tag_id": "c-flowers", "weight": "core"}],
+     "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c8", "role": "contained"}]}
+  ],
+  "versions": [
+    {"id": "cv-c1", "work_id": "cw-c", "label": "高声版", "voices": [], "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c2", "role": "standalone"}]},
+    {"id": "cv-c2", "work_id": "cw-c", "label": "低声版", "voices": [], "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c3", "role": "standalone"}]}
+  ],
+  "catalog": [
+    {"public_id": "00000000-0000-4000-8000-0000000000c1", "title": "Gartenlieder, Op. 3", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c2", "title": "Nachtlied, Op. 5（高声版）", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c3", "title": "Nachtlied, Op. 5（低声版）", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c4", "title": "Lieder, Op. 8", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c5", "title": "Fremde Sammlung", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c7", "title": "Doppeltes Lied", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c7", "title": "Doppeltes Lied", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c8", "title": "Anthology", "composer": "Various composers", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c9", "title": "Unverbundenes Lied", "composer": "Clara Beispiel", "language": "德语"}
+  ]
+}

@@ -1,7 +1,7 @@
 // 全局变量
 let musicData = [];
 let changeLog = [];
-let filters = { category: 'all', composer: '', composerId: '', language: 'all', voice: '', search: '', favoritesOnly: false, submissionsOnly: false };
+let filters = { category: 'all', composer: '', composerId: '', language: 'all', voice: '', search: '', favoritesOnly: false, submissionsOnly: false, tags: [], tagMode: 'all' };
 let sortType = 'relevance';
 let searchDocuments = new WeakMap();
 let currentPage = 1;
@@ -9,7 +9,13 @@ const itemsPerPage = 15;
 let currentLyricsId = null;
 let currentPdfUrl = '';
 let currentDetailId = null;
+let currentDetailPublicId = null;
 let publishedLyrics = null;
+// Work tags from the vocal repertoire. The score list never waits for them.
+let scoreRepertoire = null;
+let scoreRepertoireState = 'idle';
+let scoreTagOptions = [];
+let currentTagMatches = null;
 
 let favorites = loadStoredFavorites();
 const BASE_PAGE_TITLE = document.title;
@@ -170,8 +176,29 @@ function libraryPageTitle() {
     return composer ? `${composer.name} 的作品 | ${BASE_PAGE_TITLE}` : BASE_PAGE_TITLE;
 }
 
-function saveLibraryViewToHistory() {
-    window.history.replaceState({ ...window.history.state, libraryView: { filters: { ...filters }, currentPage, sortType } }, '', window.location.href);
+function libraryViewSnapshot() {
+    return { filters: { ...filters, tags: [...filters.tags] }, currentPage, sortType };
+}
+
+function saveLibraryViewToHistory(url = window.location.href) {
+    window.history.replaceState({ ...window.history.state, libraryView: libraryViewSnapshot() }, '', url);
+}
+
+function parseTagParams(search) {
+    if (window.ScoreRepertoire) return window.ScoreRepertoire.parseTagState(search);
+    // A missing optional script must not turn a filtered deep link into the full catalogue.
+    const params = new URLSearchParams(search || '');
+    const tags = [...new Set(params.getAll('tags').flatMap(value => value.split(',')).map(value => value.trim()).filter(Boolean))];
+    return { tags, tagMode: params.get('tag_mode') === 'any' ? 'any' : 'all' };
+}
+
+function writeTagParams(url) {
+    if (window.ScoreRepertoire) return window.ScoreRepertoire.writeTagState(url, filters.tags, filters.tagMode);
+    if (filters.tags.length) url.searchParams.set('tags', filters.tags.join(','));
+    else url.searchParams.delete('tags');
+    if (filters.tags.length && filters.tagMode === 'any') url.searchParams.set('tag_mode', 'any');
+    else url.searchParams.delete('tag_mode');
+    return url;
 }
 
 function restoreLibraryView(view) {
@@ -181,6 +208,8 @@ function restoreLibraryView(view) {
     document.getElementById('searchInput').value = '';
     if (view?.filters) {
         filters = { ...filters, ...view.filters };
+        filters.tags = Array.isArray(filters.tags) ? filters.tags.map(String) : [];
+        filters.tagMode = filters.tagMode === 'any' ? 'any' : 'all';
         currentPage = Math.max(1, Number(view.currentPage) || 1);
         sortType = view.sortType || 'relevance';
     } else {
@@ -190,7 +219,9 @@ function restoreLibraryView(view) {
             filters.composerId = composer?.id || route;
             filters.composer = composer?.name || route;
         }
+        Object.assign(filters, parseTagParams(window.location.search));
     }
+    syncTagPicker();
     document.getElementById('searchInput').value = filters.search;
     document.getElementById('composerInput').value = filters.composer;
     document.getElementById('voiceInput').value = filters.voice;
@@ -223,6 +254,8 @@ window.navigateLibraryView = function(view, event) {
     const target = new URL(window.location.href);
     target.searchParams.delete('score');
     target.searchParams.delete('composer');
+    target.searchParams.delete('tags');
+    target.searchParams.delete('tag_mode');
     if (view === 'submissions') target.searchParams.set('view', 'submissions');
     else target.searchParams.delete('view');
     target.hash = 'mainContentArea';
@@ -275,6 +308,15 @@ window.addEventListener('load', () => {
         event.preventDefault();
         navigateToComposer(link.dataset.composerId);
     });
+    document.addEventListener('click', event => {
+        const tag = event.target.closest('button[data-score-tag]');
+        if (tag) { addTagFilter(tag.dataset.scoreTag); return; }
+        const chip = event.target.closest('button[data-filter-key]');
+        if (chip) { removeActiveFilter(chip.dataset.filterKey); return; }
+        const more = event.target.closest('button[data-open-score]');
+        if (more) openDetail(more.dataset.openScore);
+    });
+    initTagPicker();
 });
 
 function initTheme() {
@@ -355,6 +397,7 @@ async function loadData() {
     const listSection = document.getElementById('recentList');
     listSection.innerHTML = '<div class="alert alert-light w-100 text-center font-serif">正在加载数据...</div>';
 
+    const repertoireRequest = requestScoreRepertoire();
     try {
         const config = await loadSiteConfig();
         const published = await WebsiteCatalog.load(config);
@@ -378,14 +421,270 @@ async function loadData() {
         migrateLegacyFavorites();
         initStatsAndDropdowns(); 
         renderRecent(); 
-        restoreLibraryView();
+        restoreLibraryView(window.history.state?.libraryView);
         applyFilters();
         openDetailFromUrl();
+        connectScoreRepertoire(repertoireRequest);
 
     } catch (error) {
         console.error(error);
         listSection.innerHTML = `<div class="alert alert-danger w-100 text-center">数据加载失败: ${escapeHtml(error.message)}<br>请稍后刷新重试。</div>`;
     }
+}
+
+/* ---------- work tags (vocal repertoire) ---------- */
+
+function requestScoreRepertoire() {
+    let request;
+    if (!window.ScoreRepertoire || !window.RepertoireCore) {
+        scoreRepertoireState = 'failed';
+        request = Promise.reject(new Error('曲目库脚本未加载'));
+    } else {
+        scoreRepertoireState = 'loading';
+        request = window.ScoreRepertoire.loadData('repertoire/data/');
+    }
+    // Awaited later; if the score catalogue fails first, nobody awaits it.
+    request.catch(() => {});
+    return request;
+}
+
+// Uses the catalogue this page already loaded; a failure leaves the score library as it was.
+async function connectScoreRepertoire(request) {
+    try {
+        const data = await request;
+        scoreRepertoire = window.ScoreRepertoire.build(data, musicData, composerIdsFor);
+        scoreRepertoireState = 'ready';
+    } catch (error) {
+        console.warn('作品标签暂时无法加载，乐谱检索不受影响。', error);
+        scoreRepertoire = null;
+        scoreRepertoireState = 'failed';
+    }
+    renderTagPicker();
+    applyFilters();
+    if (currentDetailId) renderDetailRepertoire(currentDetailPublicId);
+}
+
+function scoreLinksFor(id) {
+    return scoreRepertoireState === 'ready' ? window.ScoreRepertoire.linksFor(scoreRepertoire, id) : [];
+}
+
+function workTitleText(work) {
+    const zh = work.title_zh && work.title_zh !== work.title_original ? `（${work.title_zh}）` : '';
+    return work.title_original + zh;
+}
+
+function workDetailUrl(work) {
+    return `repertoire/index.html?${new URLSearchParams({ work: work.id })}`;
+}
+
+function tagLabelFor(id) {
+    return scoreRepertoire ? window.ScoreRepertoire.tagLabel(scoreRepertoire, id) : '';
+}
+
+// Tags of one or more works, core first; each tag once.
+function mergedTagLinks(works) {
+    const merged = new Map();
+    for (const work of works) for (const link of work.tagLinks) {
+        const known = merged.get(link.tag_id);
+        if (!known || (known.weight !== 'core' && link.weight === 'core')) merged.set(link.tag_id, link);
+    }
+    return [...merged.values()].sort((a, b) => (a.weight === 'core' ? 0 : 1) - (b.weight === 'core' ? 0 : 1));
+}
+
+function renderTagButton(link) {
+    const tag = scoreRepertoire.index.tags.get(link.tag_id);
+    const selected = filters.tags.includes(tag.id);
+    const weight = link.weight === 'core' ? '核心' : '次要';
+    const title = `${tag.name_zh} · ${tag.name_en} · ${weight}标签${link.context ? ` · ${link.context}` : ''} · ${selected ? '移除此筛选' : '筛选带此标签的乐谱'}`;
+    return `<li><button type="button" class="score-tag${link.weight === 'core' ? '' : ' secondary'}${selected ? ' is-selected' : ''}" data-score-tag="${escapeHtml(tag.id)}" aria-pressed="${selected}" title="${escapeHtml(title)}">${escapeHtml(tag.name_zh)}</button></li>`;
+}
+
+function renderWorkLinks(links) {
+    return links.map(link => `<a href="${escapeHtml(workDetailUrl(link.work))}">${escapeHtml(workTitleText(link.work))}</a>`).join('、');
+}
+
+function renderListTags(item) {
+    const id = item.public_id;
+    const links = scoreLinksFor(id);
+    if (!links.length) return '';
+    const own = links.filter(link => link.role !== 'contained');
+    const contained = links.filter(link => link.role === 'contained');
+    let html = '';
+    if (own.length) {
+        const tagLinks = mergedTagLinks(own.map(link => link.work));
+        const shown = tagLinks.slice(0, 4);
+        const more = tagLinks.length - shown.length;
+        const work = own[0].work;
+        html += `<ul class="score-tags" aria-label="作品标签">${shown.map(renderTagButton).join('')}${more > 0 ? `<li><button type="button" class="score-tag-more" data-open-score="${escapeHtml(id)}" aria-label="另有 ${more} 个标签，查看详情">另有 ${more} 个</button></li>` : ''}
+            <li><a class="score-work-link" href="${escapeHtml(workDetailUrl(work))}" aria-label="曲目详情 · ${escapeHtml(workTitleText(work))}">曲目详情 →</a></li></ul>`;
+    }
+    if (contained.length) {
+        const matched = (currentTagMatches?.get(id) || []).filter(link => link.role === 'contained');
+        const visible = filters.tags.length ? matched : contained;
+        if (visible.length) html += `<p class="score-contained">${matched.length ? '收录的匹配曲目' : '收录曲目'}：${renderWorkLinks(visible)}</p>`;
+    }
+    return `<div class="score-work-tags">${html}</div>`;
+}
+
+function renderWorkBlock(link, showTitle) {
+    const work = link.work;
+    const tagLinks = mergedTagLinks([work]);
+    const notes = tagLinks.filter(tagLink => tagLink.context).map(tagLink =>
+        `<li><strong>${escapeHtml(tagLabelFor(tagLink.tag_id))}</strong>：${escapeHtml(tagLink.context)}</li>`).join('');
+    const details = [link.version?.label ? `本谱：${link.version.label}` : '', window.RepertoireCore.pageLabel(link)].filter(Boolean).join(' · ');
+    return `<div class="score-work-block">
+        ${showTitle ? `<p class="score-work-title">${escapeHtml(workTitleText(work))}</p>` : ''}
+        ${details ? `<p class="score-work-meta">${escapeHtml(details)}</p>` : ''}
+        ${tagLinks.length ? `<ul class="score-tags">${tagLinks.map(renderTagButton).join('')}</ul>` : ''}
+        ${notes ? `<ul class="score-tag-notes">${notes}</ul>` : ''}
+        <a class="score-work-link" href="${escapeHtml(workDetailUrl(work))}">曲目详情 →</a>
+    </div>`;
+}
+
+function renderDetailRepertoire(id) {
+    const box = document.getElementById('mRepertoire');
+    if (!box) return;
+    const links = scoreLinksFor(id);
+    if (!links.length) {
+        box.innerHTML = '';
+        box.hidden = true;
+        return;
+    }
+    const own = links.filter(link => link.role !== 'contained');
+    const contained = links.filter(link => link.role === 'contained');
+    box.innerHTML = `${own.length ? `<h6 class="score-repertoire-heading">作品标签</h6>${own.map(link => renderWorkBlock(link, own.length > 1)).join('')}` : ''}
+        ${contained.length ? `<h6 class="score-repertoire-heading">收录曲目</h6>${contained.map(link => renderWorkBlock(link, true)).join('')}` : ''}`;
+    box.hidden = false;
+}
+
+function tagFilterLabel(id) {
+    const name = tagLabelFor(id);
+    if (name) return name;
+    return scoreRepertoireState === 'ready' ? `未知标签 ${id}` : id;
+}
+
+function addTagFilter(id) {
+    if (!id) return;
+    const tags = filters.tags.includes(id) ? filters.tags.filter(tag => tag !== id) : [...filters.tags, id];
+    changeTagSelection(tags, filters.tagMode, true);
+}
+
+function changeTagSelection(tags, mode, scroll = false) {
+    const modalElement = document.getElementById('detailModal');
+    const fromDetail = Boolean(currentDetailId) && modalElement?.classList.contains('show');
+    // Save the view being left before changing it, so Back restores it exactly.
+    if (!fromDetail) saveLibraryViewToHistory();
+    filters.tags = tags;
+    filters.tagMode = mode;
+    currentPage = 1;
+    const target = writeTagParams(new URL(window.location.href));
+    target.searchParams.delete('score');
+    if (scroll) target.hash = 'mainContentArea';
+    const state = { libraryView: libraryViewSnapshot() };
+    if (fromDetail) {
+        // Replace the detail entry, so Back returns to the list it was opened from rather than reopening it.
+        window.history.replaceState(state, '', target);
+        detailHistoryChangeInProgress = true;
+        bootstrap.Modal.getOrCreateInstance(modalElement).hide();
+    } else {
+        window.history.pushState(state, '', target);
+    }
+    syncTagPicker();
+    applyFilters();
+    if (scroll) document.getElementById('mainContentArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function initTagPicker() {
+    const groups = document.getElementById('scoreTagGroups');
+    if (!groups) return;
+    groups.addEventListener('change', event => {
+        const box = event.target.closest('input[data-tag-option]');
+        if (!box) return;
+        const tags = box.checked ? [...new Set([...filters.tags, box.value])] : filters.tags.filter(id => id !== box.value);
+        changeTagSelection(tags, filters.tagMode);
+    });
+    document.querySelectorAll('input[name="scoreTagMode"]').forEach(input => input.addEventListener('change', () => {
+        const mode = input.value === 'any' ? 'any' : 'all';
+        if (filters.tags.length) changeTagSelection(filters.tags, mode);
+        else filters.tagMode = mode;
+    }));
+    document.getElementById('scoreTagSearch')?.addEventListener('input', filterTagPicker);
+}
+
+function renderTagPicker() {
+    const groups = document.getElementById('scoreTagGroups');
+    const note = document.getElementById('scoreTagNote');
+    const tools = document.getElementById('scoreTagTools');
+    if (!groups || !note) return;
+    if (scoreRepertoireState !== 'ready') {
+        scoreTagOptions = [];
+        note.textContent = scoreRepertoireState === 'failed'
+            ? '作品标签暂时无法加载，乐谱检索和打开不受影响。请稍后刷新重试。' : '正在加载作品标签…';
+        if (tools) tools.hidden = true;
+        groups.innerHTML = '';
+        syncTagPicker();
+        return;
+    }
+    note.textContent = `目前已关联 ${scoreRepertoire.workCount} 首作品、${scoreRepertoire.scoreCount} 份乐谱。标签旁的数字为全库关联谱件数。`;
+    if (tools) tools.hidden = false;
+    scoreTagOptions = window.ScoreRepertoire.tagOptions(scoreRepertoire);
+    groups.innerHTML = scoreTagOptions.map(group => `
+        <fieldset class="score-tag-group" data-tag-group="${escapeHtml(group.category.id)}">
+            <legend>${escapeHtml(group.category.name_zh)}</legend>
+            ${group.tags.map(tag => `<label class="score-tag-option${tag.depth ? ` depth-${Math.min(tag.depth, 2)}` : ''}" data-tag-search="${escapeHtml(tag.id)}">
+                <input type="checkbox" class="form-check-input" value="${escapeHtml(tag.id)}" data-tag-option aria-label="${escapeHtml(tag.label)} · ${escapeHtml(tag.label_en)} · ${tag.count} 份乐谱">
+                <span class="score-tag-option-name">${escapeHtml(tag.label)}</span> <span class="score-tag-option-en">${escapeHtml(tag.label_en)}</span>
+                <span class="score-tag-count" aria-label="${tag.count} 份乐谱">${tag.count}</span>
+            </label>`).join('')}
+        </fieldset>`).join('') + '<p class="score-tag-empty small text-muted" hidden>没有匹配的标签。</p>';
+    syncTagPicker();
+    filterTagPicker();
+}
+
+// Searching the picker only hides options; ticked tags stay ticked.
+function filterTagPicker() {
+    const query = document.getElementById('scoreTagSearch')?.value || '';
+    const matching = new Set();
+    for (const {category, tags} of scoreTagOptions) {
+        for (const tag of tags) {
+            if (!query || window.ScoreRepertoire.tagMatchesQuery(tag, category, query)) matching.add(tag.id);
+        }
+    }
+    let visible = 0;
+    document.querySelectorAll('.score-tag-group').forEach(group => {
+        let shown = 0;
+        group.querySelectorAll('[data-tag-search]').forEach(option => {
+            const hit = matching.has(option.dataset.tagSearch);
+            option.hidden = !hit;
+            if (hit) shown += 1;
+        });
+        group.hidden = !shown;
+        visible += shown;
+    });
+    const empty = document.querySelector('.score-tag-empty');
+    if (empty) empty.hidden = visible > 0;
+}
+
+function syncTagPicker() {
+    document.querySelectorAll('input[data-tag-option]').forEach(box => { box.checked = filters.tags.includes(box.value); });
+    document.querySelectorAll('input[name="scoreTagMode"]').forEach(input => { input.checked = input.value === filters.tagMode; });
+    const summary = document.getElementById('scoreTagSummary');
+    if (summary) summary.textContent = filters.tags.length ? `已选 ${filters.tags.length} 个 · ${filters.tagMode === 'any' ? '任意匹配' : '全部匹配'}` : '';
+}
+
+function clearTagSearch() {
+    const field = document.getElementById('scoreTagSearch');
+    if (field?.value) {
+        field.value = '';
+        filterTagPicker();
+    }
+}
+
+function syncTagUrl() {
+    const url = new URL(window.location.href);
+    const before = url.href;
+    writeTagParams(url);
+    if (url.href !== before || filters.tags.length || window.history.state?.libraryView) saveLibraryViewToHistory(url);
 }
 
 function normalizeStr(str) { if (!str) return ""; return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -641,6 +940,8 @@ function getActiveFilterDescriptors() {
     if (filters.composer.trim()) activeFilters.push({ key: 'composer', label: `作曲家：${filters.composer.trim()}` });
     if (filters.language !== 'all') activeFilters.push({ key: 'language', label: `语言：${filters.language}` });
     if (filters.voice.trim()) activeFilters.push({ key: 'voice', label: `编制：${filters.voice.trim()}` });
+    const tagPrefix = filters.tags.length > 1 && filters.tagMode === 'any' ? '作品标签（任一）' : '作品标签';
+    filters.tags.forEach(id => activeFilters.push({ key: `tag:${id}`, label: `${tagPrefix}：${tagFilterLabel(id)}` }));
     return activeFilters;
 }
 
@@ -652,7 +953,7 @@ function renderActiveFilters() {
 
     bar.hidden = activeFilters.length === 0;
     list.innerHTML = activeFilters.map(filter => `
-        <button type="button" class="active-filter-chip" onclick="removeActiveFilter('${filter.key}')" aria-label="移除${escapeHtml(filter.label)}筛选">
+        <button type="button" class="active-filter-chip" data-filter-key="${escapeHtml(filter.key)}" aria-label="移除${escapeHtml(filter.label)}筛选">
             <span>${escapeHtml(filter.label)}</span><span class="filter-chip-remove" aria-hidden="true">×</span>
         </button>
     `).join('');
@@ -711,16 +1012,20 @@ function clearNonSearchFilters() {
     filters.language = 'all';
     filters.voice = '';
     filters.favoritesOnly = false;
+    filters.tags = [];
+    filters.tagMode = 'all';
     currentPage = 1;
 
     document.getElementById('composerInput').value = '';
     document.getElementById('languageSelect').value = 'all';
     document.getElementById('voiceInput').value = '';
     document.querySelectorAll('.category-group button').forEach(button => button.classList.remove('active-cat'));
+    syncTagPicker();
 }
 
 window.clearFiltersAndRetry = function() {
     clearNonSearchFilters();
+    clearTagSearch();
     applyFilters();
     document.getElementById('mainContentArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -742,6 +1047,11 @@ window.removeActiveFilter = function(key) {
     if (key === 'composer') document.getElementById('composerInput').value = '';
     if (key === 'language') document.getElementById('languageSelect').value = 'all';
     if (key === 'voice') document.getElementById('voiceInput').value = '';
+    if (key === 'tags:all') return changeTagSelection([], 'all');
+    if (String(key).startsWith('tag:')) {
+        const id = String(key).slice(4);
+        return changeTagSelection(filters.tags.filter(tag => tag !== id), filters.tagMode);
+    }
     currentPage = 1;
     applyFilters();
 }
@@ -794,6 +1104,17 @@ function applyFilters() {
                matchesVoiceType(item.voice_types, filters.voice);
     });
 
+    // Work tags: judged per work, then one result per score. While tags are loading or failed, nothing matches.
+    currentTagMatches = null;
+    if (filters.tags.length) {
+        if (scoreRepertoireState === 'ready') {
+            const tagged = window.ScoreRepertoire.filterScores(scoreRepertoire, result, filters.tags, filters.tagMode);
+            result = tagged.items;
+            currentTagMatches = tagged.matches;
+        } else {
+            result = [];
+        }
+    }
     result.sort((a, b) => {
         if (sortType === 'relevance') return (relevance.get(b) || 0) - (relevance.get(a) || 0) || compareByDateDesc(a, b);
         if (sortType === 'date_desc') return compareByDateDesc(a, b);
@@ -807,14 +1128,16 @@ function applyFilters() {
     updateListTitle();
     if (!currentDetailId) document.title = libraryPageTitle();
     renderPaginationTable(result);
-    document.getElementById('recentSection').style.display = (filters.submissionsOnly || filters.search || filters.favoritesOnly || filters.composer || filters.language !== 'all' || filters.voice || filters.category !== 'all') ? 'none' : 'block';
+    syncTagUrl();
+    document.getElementById('recentSection').style.display = (filters.submissionsOnly || filters.search || filters.favoritesOnly || filters.composer || filters.language !== 'all' || filters.voice || filters.category !== 'all' || filters.tags.length) ? 'none' : 'block';
 }
 
 function getCategoryClass(cat) { for (const key in categoryMap) { if (cat.includes(key)) return categoryMap[key]; } return 'bg-other'; }
 
 function renderPaginationTable(data) {
     const total = data.length; const pages = Math.ceil(total / itemsPerPage);
-    if (currentPage > pages) currentPage = pages || 1; if (currentPage < 1) currentPage = 1;
+    if (currentPage > pages && !(filters.tags.length && scoreRepertoireState === 'loading')) currentPage = pages || 1;
+    if (currentPage < 1) currentPage = 1;
     const start = (currentPage - 1) * itemsPerPage; const pageData = data.slice(start, start + itemsPerPage);
     const tbody = document.getElementById('mainTableBody'); document.getElementById('filteredCount').innerText = total + ' 份乐谱资料';
     const mobileList = document.getElementById('mobileScoreList');
@@ -830,6 +1153,12 @@ function renderPaginationTable(data) {
         
         const searchVal = document.getElementById('searchInput').value.trim();
         const activeFilters = getActiveFilterDescriptors();
+        if (filters.tags.length && scoreRepertoireState !== 'ready') {
+            noResult.innerHTML = scoreRepertoireState === 'failed'
+                ? '<div class="fs-1 mb-3">🏷️</div><h4 class="font-serif">作品标签暂时无法加载</h4><p>当前链接带有作品标签条件，暂时无法判断哪些乐谱符合。其他检索不受影响。</p><button type="button" class="btn btn-warning rounded-pill px-4 fw-bold" data-filter-key="tags:all">移除作品标签条件</button>'
+                : '<div class="fs-1 mb-3">🏷️</div><h4 class="font-serif">正在加载作品标签…</h4><p>加载完成后会显示符合标签条件的乐谱。</p>';
+            return;
+        }
         const activeFilterChips = activeFilters.map(filter => `<span class="active-filter-chip is-static">${escapeHtml(filter.label)}</span>`).join('');
         if (searchVal) {
             noResult.innerHTML = `
@@ -894,6 +1223,7 @@ function renderPaginationTable(data) {
         const isFav = favorites.has(stableId);
         const favIcon = isFav ? '❤️' : '🤍';
         const favClass = isFav ? 'text-danger' : 'text-muted';
+        const tagsHtml = renderListTags(item);
 
         html += `<tr class="hover-row">
             <td class="ps-4">
@@ -901,6 +1231,7 @@ function renderPaginationTable(data) {
                     <button class="btn btn-link p-0 me-3 fs-5 text-decoration-none ${favClass}" data-favorite-id="${stableId}" data-favorite-title="${escapeHtml(item.title)}" style="line-height:1;" onclick="toggleFavorite('${stableId}', event)" title="${isFav ? '取消收藏' : '收藏'}" aria-label="${isFav ? '取消收藏' : '收藏'} ${escapeHtml(item.title)}" aria-pressed="${isFav}"><span data-favorite-icon aria-hidden="true">${favIcon}</span></button>
                     <div>
                         <div><button type="button" class="score-title score-title-button fw-bold text-dark" onclick="openDetail('${stableId}')">${escapeHtml(item.title)}</button> ${renderTranslationBadge(item)} ${tonalityBadge} ${voiceBadge} ${lyricIcon}</div>
+                        ${tagsHtml}
                         ${item.work ? `<small class="text-muted fst-italic">选自: ${escapeHtml(item.work)}</small>` : ''}
                         ${renderSubmitterCredit(item)}
                     </div>
@@ -919,6 +1250,7 @@ function renderPaginationTable(data) {
                     <small class="text-muted text-nowrap">${escapeHtml(item.date || '')}</small>
                 </div>
                 <h3 class="h6 mb-2"><button type="button" class="score-title score-title-button fw-bold text-dark text-start" onclick="openDetail('${stableId}')">${escapeHtml(item.title)}</button></h3>
+                ${tagsHtml}
                 <p class="small text-secondary fw-medium mb-1">${renderComposerLinks(item.composer)}</p>
                 ${item.work ? `<p class="small text-muted fst-italic mb-2">选自: ${escapeHtml(item.work)}</p>` : ''}
                 ${renderSubmitterCredit(item)}
@@ -934,8 +1266,10 @@ function renderPaginationTable(data) {
     renderPaginationControls(pages);
 }
 
-window.resetFilters = () => { 
-    currentPage = 1; filters = { category: 'all', composer: '', composerId: '', language: 'all', voice: '', search: '', favoritesOnly: false, submissionsOnly: filters.submissionsOnly };
+window.resetFilters = () => {
+    clearTagSearch();
+    currentPage = 1; filters = { category: 'all', composer: '', composerId: '', language: 'all', voice: '', search: '', favoritesOnly: false, submissionsOnly: filters.submissionsOnly, tags: [], tagMode: 'all' };
+    syncTagPicker();
     sortType = 'relevance'; document.getElementById('sortSelect').value = sortType;
     document.getElementById('searchInput').value = ''; document.getElementById('composerInput').value = ''; 
     document.getElementById('languageSelect').value = 'all'; document.getElementById('voiceInput').value = ''; 
@@ -1106,6 +1440,7 @@ function initDetailNavigation() {
         clearPdfPreview();
         currentPdfUrl = '';
         currentDetailId = null;
+        currentDetailPublicId = null;
         currentLyricsId = null;
         document.title = libraryPageTitle();
 
@@ -1117,7 +1452,7 @@ function initDetailNavigation() {
         const url = new URL(window.location.href);
         if (url.searchParams.has('score')) {
             url.searchParams.delete('score');
-            window.history.replaceState(null, '', url);
+            window.history.replaceState({ libraryView: libraryViewSnapshot() }, '', url);
         }
     });
 
@@ -1184,16 +1519,18 @@ window.openDetail = function(id, { syncUrl = true } = {}) {
     if (!item) return;
 
     currentDetailId = getStableId(item);
+    currentDetailPublicId = item.public_id;
     window.ScoreComments?.select(item);
     if (syncUrl) {
         saveLibraryViewToHistory();
-        window.history.pushState({ scoreId: currentDetailId }, '', detailUrlFor(currentDetailId));
+        window.history.pushState({ scoreId: currentDetailId, libraryView: libraryViewSnapshot() }, '', detailUrlFor(currentDetailId));
     }
     document.title = `${item.title} | ${BASE_PAGE_TITLE}`;
 
     document.getElementById('mTitle').innerText = item.title;
     document.getElementById('mTitleStatus').innerHTML = renderTranslationBadge(item);
     document.getElementById('mTitleMetadata').innerHTML = renderTitleMetadata(item);
+    renderDetailRepertoire(currentDetailPublicId);
     document.getElementById('mComposer').innerHTML = renderComposerLinks(item.composer);
     document.getElementById('mWork').innerText = item.work || "";
     document.getElementById('mLanguage').innerText = item.language || "-";

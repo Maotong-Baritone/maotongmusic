@@ -661,7 +661,7 @@
             const a = el('a', s.row.title);
             a.href = Core.scoreUrl(s.public_id);
             span.append(a);
-            const extra = [role, s.row.voice_types, s.row.tonality, s.note].filter(Boolean).join(' · ');
+            const extra = [role, Core.pageLabel(s), s.row.voice_types, s.row.tonality, s.note].filter(Boolean).join(' · ');
             if (extra) span.append(el('span', ' · ' + extra, 'repertoire-note'));
             return span;
         }
