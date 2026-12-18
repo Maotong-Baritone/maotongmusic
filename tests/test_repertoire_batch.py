@@ -106,6 +106,13 @@ class BatchToolTest(unittest.TestCase):
         self.assertIn('花卉（自然）', ai_input)
         self.assertNotIn('\r\n', (self.batch / 'batch.json').read_bytes().decode('utf-8'))
 
+    def test_set_genre_comes_from_its_collection_scores_not_the_first_row(self):
+        rows = [{**ROWS[0], 'public_id': U(6), 'title': 'Liederkreis, Op. 3（整套）', 'category': '艺术歌曲'}] + ROWS
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        works = {w['key']: w for w in self.export()['works']}
+        self.assertEqual(works['op3']['genre'], 'song-cycle')
+        self.assertEqual([s['public_id'] for s in works['op3']['scores']], [U(6), U(1)])
+
     def test_poet_given_by_reviewer_fills_the_batch_and_refuses_a_different_poet(self):
         args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. 3\b']
         code, out = run(*args, '--poet', 'Max Muster / 马克斯·穆斯特')

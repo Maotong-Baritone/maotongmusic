@@ -367,7 +367,7 @@
       "text_authors": [{"name": "Wilhelm Müller", "name_zh": "威廉·米勒"}],
       "composition_year_start": null, "composition_year_end": null, "catalog_number": "D. 795",
       "parent_id": null, "collection_title": null, "sequence": null,
-      "genre": "art-song", "period": "romantic", "languages": ["de"],
+      "genre": "song-cycle", "period": "romantic", "languages": ["de"],
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": null,

@@ -209,8 +209,14 @@ def export(args) -> Path:
     for p in [p for p in parsed if is_collection(p)]:
         key = slug(p['catalog'] or p['original'])
         work = parents.setdefault(key, {'key': key, 'parent_key': None, 'sequence': None, 'rows': [], 'catalog': p['catalog'],
-                                        'genre': GENRES.get(p['category'], 'song-collection')})
+                                        'genre': None})
         work['rows'].append(p)
+        # A set is a cycle or a collection by whichever of its scores the library files as one; an
+        # 「艺术歌曲」 complete-set row says nothing about the set itself.
+        if work['genre'] is None and p['category'] in COLLECTIONS:
+            work['genre'] = GENRES[p['category']]
+    for work in parents.values():
+        work['genre'] = work['genre'] or 'song-collection'
     children: dict[str, dict] = {}
     for p in [p for p in parsed if not is_collection(p)]:
         key = slug(p['catalog']) if p['catalog'] and 'No.' in p['catalog'] else slug(p['original'])
