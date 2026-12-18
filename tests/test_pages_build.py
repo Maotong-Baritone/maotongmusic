@@ -1,3 +1,4 @@
+import struct
 import subprocess
 import sys
 import tempfile
@@ -37,6 +38,22 @@ class PagesBuildTest(unittest.TestCase):
 
 
 def check_public_assets(output):
+    svg = output / "img/favicon.svg"
+    ico = output / "img/favicon.ico"
+    assert svg.read_text(encoding="utf-8").startswith("<svg ")
+    data = ico.read_bytes()
+    assert struct.unpack_from("<HHH", data) == (0, 1, 4)
+    for index, size in enumerate((16, 32, 48, 64)):
+        width, height, length, offset = struct.unpack_from("<BB6xII", data, 6 + index * 16)
+        assert width == height == size and offset + length <= len(data)
+        assert data[offset:offset + 8] == b"\x89PNG\r\n\x1a\n"
+    for page in output.rglob("*.html"):
+        head = page.read_text(encoding="utf-8").partition("</head>")[0]
+        prefix = "../" * (len(page.relative_to(output).parts) - 1)
+        for icon in (ico, svg):
+            assert any('rel="icon"' in line and f'href="{prefix}img/{icon.name}"' in line
+                       for line in head.splitlines()), (page, icon)
+
     for relative_path in (
         "index.html",
         "contact.html",
