@@ -82,6 +82,12 @@
         categories.forEach((c, i) => { claim(c.id, 'categories[' + i + ']'); categoryIds.add(c.id);
             if (!c.name_zh || !c.name_en) err('category ' + c.id, '缺少中英文名'); });
         const tagById = new Map();
+        const groupIds = new Set();
+        for (const g of list(data.tags?.tag_groups)) {
+            claim(g.id, 'tag_groups');
+            groupIds.add(g.id);
+        }
+        const usedReadings = new Set();
         tags.forEach((t, i) => { claim(t.id, 'tags[' + i + ']'); tagById.set(t.id, t); });
         const conceptKeys = new Map();
         for (const tag of tags) {
@@ -89,6 +95,12 @@
             if (!tag.name_zh || !tag.name_en) err(where, '缺少中英文名');
             if (!tag.definition?.trim()) err(where, '缺少标签定义');
             if (!categoryIds.has(tag.category)) err(where, '未知分类 ' + tag.category);
+            if (tag.group_id && !groupIds.has(tag.group_id)) err(where, '未知标签分组');
+            if (tag.group_id && !tag.reading_id) err(where, '缺少对应的百科条目');
+            if (tag.reading_id) {
+                if (usedReadings.has(tag.reading_id)) err(where, '重复关联百科条目 ' + tag.reading_id);
+                usedReadings.add(tag.reading_id);
+            }
             if (tag.parent_id != null) {
                 const parent = tagById.get(tag.parent_id);
                 if (!parent) err(where, '父标签不存在 ' + tag.parent_id);
@@ -243,6 +255,7 @@
         const tagList = list(data.tags && data.tags.tags);
         const categories = list(data.tags && data.tags.categories);
         const tags = new Map(tagList.map(t => [t.id, {...t, children: []}]));
+        const tagGroups = new Map(list(data.tags?.tag_groups).map(g => [g.id, g]));
         for (const tag of tags.values()) if (tags.has(tag.parent_id)) tags.get(tag.parent_id).children.push(tag);
         function ancestors(id) {
             const out = [];
@@ -322,7 +335,7 @@
             topics.set(entry.id, {...entry, group, guide: row.guide, count: selected.length});
             for (const w of selected) w.topicIds.add(entry.id);
         }
-        return {works, composers, tags, categories, ancestors, encyclopedia, topics, catalogAvailable: !!opts.catalog};
+        return {works, composers, tags, tagGroups, categories, ancestors, encyclopedia, topics, catalogAvailable: !!opts.catalog};
     }
 
     /*
@@ -538,9 +551,9 @@
             voice: Object.keys(VOICES).filter(v => voices.has(v)).map(v => ({value: v, label: VOICES[v], count: voices.get(v)})),
             difficulty: [...Object.keys(DIFFICULTY).filter(d => diffs.has(d)).map(d => ({value: d, label: d + ' · ' + DIFFICULTY[d], count: diffs.get(d)})),
                 ...(unrated ? [{value: UNKNOWN, label: '未定级', count: unrated}] : [])],
-            tags: index.categories.map(cat => ({
+            tags: [...index.categories, ...index.tagGroups.values()].map(cat => ({
                 category: cat,
-                tags: [...index.tags.values()].filter(t => t.category === cat.id && tags.has(t.id))
+                tags: [...index.tags.values()].filter(t => (t.group_id || t.category) === cat.id && tags.has(t.id))
                     .map(t => ({value: t.id, label: t.name_zh, label_en: t.name_en, count: tags.get(t.id), depth: index.ancestors(t.id).length}))
                     .sort((a, b) => a.depth - b.depth || collator.compare(a.label, b.label)),
             })).filter(group => group.tags.length),

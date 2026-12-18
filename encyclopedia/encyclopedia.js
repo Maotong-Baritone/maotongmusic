@@ -422,12 +422,18 @@
             const response = await fetch('../repertoire/data/tags.json', {cache: 'no-cache'});
             if (!response.ok) return;
             const data = await response.json();
-            if (!data.encyclopedia_topics?.some(t => t.category_id === category.id)) return;
-            const link = document.createElement('a');
-            link.className = 'encyclopedia-back-link ms-3';
-            link.textContent = '查找相关声乐曲目 →';
-            link.href = '../repertoire/index.html?' + new URLSearchParams({view: 'list', topic: category.id});
-            location.append(link);
+            const addLink = (label, params) => {
+                const link = document.createElement('a');
+                link.className = 'encyclopedia-back-link ms-3 d-inline-block';
+                link.textContent = label;
+                link.href = '../repertoire/index.html?' + new URLSearchParams(params);
+                location.append(link);
+            };
+            if (data.encyclopedia_topics?.some(t => t.category_id === category.id)) {
+                addLink('查找相关声乐曲目 →', {view: 'list', topic: category.id});
+            }
+            const tag = data.tags?.find(t => t.reading_id === category.id);
+            if (tag) addLink('声乐标签 · ' + tag.name_zh + ' →', {tag: tag.id});
         } catch {
             // The category, references and entries remain usable offline.
         }

@@ -82,6 +82,46 @@ assert.deepEqual(ids(R, 'topic=twelve-tone-technique'), []);
 assert.deepEqual(ids(R, 'tags=tag-twelve-tone'), ['rep-0006']);
 """)
 
+    def test_style_tags_use_canonical_encyclopedia_entries(self):
+        self.node(r"""
+const encyclopedia = JSON.parse(fs.readFileSync('encyclopedia/categories.json', 'utf8')).categories;
+const index = C.buildIndex({...formal, encyclopedia});
+assert.deepEqual(C.validate({...formal, encyclopedia}), []);
+for (const g of index.tagGroups.values()) {
+    const entry = index.encyclopedia.get(g.id);
+    assert.equal(g.name_zh, entry.name_zh);
+    assert.equal(g.name_en, entry.name_en);
+}
+const styles = [...index.tags.values()].filter(t => t.group_id === 'styles');
+assert.ok(styles.length);
+for (const tag of styles) {
+    const entry = index.encyclopedia.get(tag.reading_id);
+    assert.ok(entry && !entry.target_id, tag.id);
+    assert.ok([tag.name_zh, ...tag.aliases].includes(entry.name_zh), tag.id);
+    assert.equal(tag.name_en, entry.name_en);
+    assert.equal(tag.category, 'musical-features');
+}
+const pastoral = styles.find(t => t.name_zh === '英国田园乐派');
+assert.equal(pastoral.reading_id, 'emergence-english-pastoralism');
+assert.deepEqual(C.worksForTag(index, pastoral.id).secondary.map(w => w.id), ['rep-0005']);
+for (const q of ['英国田园乐派', '英国田园乐派的形成', 'English Pastoral School', 'English pastoralism']) {
+    assert.deepEqual(ids(index, 'q=' + q), ['rep-0005']);
+}
+assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-walking&lang=en'), ['rep-0005']);
+assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-flowers'), []);
+assert.equal(ids(index, 'tags=' + pastoral.id + ',tag-flowers&tag_mode=any').length, 3);
+assert.deepEqual(ids(index, 'tags=tag-late-romanticism'), ['rep-0004']);
+assert.deepEqual(ids(index, 'tags=tag-post-wagnerianism'), []);
+assert.ok(index.tags.has('tag-post-wagnerianism'));
+const choices = C.facetOptions(index).tags.flatMap(g => g.tags.map(t => t.value));
+assert.ok(choices.includes(pastoral.id) && !choices.includes('tag-post-wagnerianism'));
+assert.equal(choices.length, new Set(choices).size);
+assert.deepEqual(ids(R, 'tags=' + pastoral.id), ['rep-0005']);
+const bad = clone(formal);
+bad.tags.tags.at(-1).reading_id = pastoral.reading_id;
+assert.ok(C.validate(bad).some(msg => msg.includes('重复关联百科条目')));
+""")
+
     def test_first_samples_counts(self):
         self.node(r"""
 assert.equal(R.works.size, 6);

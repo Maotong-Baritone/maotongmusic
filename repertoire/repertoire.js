@@ -78,7 +78,7 @@
             const tag = state.index.tags.get(l.tag_id);
             const li = el('li');
             const a = link(tag.name_zh, tagUrl(tag.id), 'repertoire-tag' + (l.weight === 'core' ? '' : ' secondary'));
-            a.title = tag.name_en + ' · ' + Core.TAG_WEIGHTS[l.weight] + '标签';
+            a.title = tag.name_en + ' · ' + Core.TAG_WEIGHTS[l.weight] + '标签' + (l.context ? ' · ' + l.context : '');
             li.append(a);
             ul.append(li);
         }
@@ -222,12 +222,15 @@
         }));
         sort.addEventListener('change', () => navigate(listUrl(Core.serializeCriteria(readForm()))));
         const groups = $('[data-checks="tags"]');
-        const compact = o.tags.reduce((n, group) => n + group.tags.length, 0) <= 12;
+        const compact = o.tags.filter(g => !state.index.tagGroups.has(g.category.id))
+            .reduce((n, group) => n + group.tags.length, 0) <= 12;
         const choices = el('div', '', 'repertoire-checks');
         for (const group of o.tags) {
             const details = el('details');
             details.append(el('summary', group.category.name_zh + ' ' + group.category.name_en));
-            const box = compact ? choices : el('div', '', 'repertoire-checks');
+            const subgroup = state.index.tagGroups.has(group.category.id);
+            const box = compact && !subgroup ? choices : el('div', '', 'repertoire-checks');
+            if (subgroup) details.open = group.tags.length <= 8;
             for (const t of group.tags) {
                 const label = el('label', '', 'depth-' + Math.min(t.depth, 2));
                 const input = el('input'); input.type = 'checkbox'; input.name = 'tags'; input.value = t.value;
@@ -235,12 +238,12 @@
                 label.title = group.category.name_zh + ' · ' + t.label_en;
                 box.append(label);
             }
-            if (!compact) {
+            if (box !== choices) {
                 details.append(box);
                 groups.append(details);
             }
         }
-        if (compact) groups.append(choices);
+        if (compact && choices.childElementCount) groups.prepend(choices);
         groups.closest('[data-field]').hidden = !o.tags.length;
 
         const toggle = $('[data-toggle-filters]');
@@ -411,18 +414,23 @@
             section.append(en);
             const used = [...state.index.tags.values()].filter(t => t.category === cat.id && !state.index.tags.has(t.parent_id));
             if (!used.length) section.append(el('p', '暂无标签。', 'none'));
-            const ul = el('ul', '', 'repertoire-tags');
-            const addTag = (tag, depth) => {
+            const addTag = (ul, tag, depth) => {
                 const count = Core.worksForTag(state.index, tag.id);
                 const li = el('li');
                 const a = link((depth ? '└ ' : '') + tag.name_zh + '（' + (count.core.length + count.secondary.length) + '）', tagUrl(tag.id), 'repertoire-tag');
                 a.title = tag.name_en;
                 li.append(a);
                 ul.append(li);
-                tag.children.forEach(child => addTag(child, depth + 1));
+                tag.children.forEach(child => addTag(ul, child, depth + 1));
             };
-            used.forEach(tag => addTag(tag, 0));
-            if (used.length) section.append(ul);
+            for (const group of [null, ...state.index.tagGroups.values()]) {
+                const items = used.filter(t => t.group_id === group?.id);
+                if (!items.length) continue;
+                if (group) section.append(el('h3', group.name_zh, 'repertoire-group-heading'));
+                const ul = el('ul', '', 'repertoire-tags');
+                items.forEach(tag => addTag(ul, tag, 0));
+                section.append(ul);
+            }
             const reading = state.index.encyclopedia.get(cat.reading_id);
             if (reading) section.append(readingLink(reading, '音乐百科 · ' + reading.name_zh + ' ↗'));
             return section;
@@ -442,22 +450,31 @@
         setHeader(tag.name_zh, tag.name_en, tag.definition || '', tag.name_zh);
         const facts = el('dl', '', 'repertoire-facts');
         const fact = (term, value) => { if (value == null || value === '' ) return; facts.append(el('dt', term)); const dd = el('dd'); dd.append(value); facts.append(dd); };
-        fact('分类', cat ? cat.name_zh + ' ' + cat.name_en : tag.category);
+        const group = state.index.tagGroups.get(tag.group_id);
+        fact('分类', group ? cat.name_zh + ' / ' + group.name_zh : cat ? cat.name_zh + ' ' + cat.name_en : tag.category);
         const reading = state.index.encyclopedia.get(tag.reading_id || cat?.reading_id);
         if (reading) fact('音乐百科', readingLink(reading));
         const parent = state.index.tags.get(tag.parent_id);
         if (parent) fact('上级标签', link(parent.name_zh, tagUrl(parent.id)));
         if (tag.children.length) fact('下级标签', joinNodes(el('span'), tag.children.map(t => link(t.name_zh, tagUrl(t.id)))));
-        if ((tag.aliases || []).length) fact('同义词与别名', tag.aliases.join('、'));
+        const aliases = (tag.aliases || []).filter(a => a !== reading?.name_zh);
+        if (aliases.length) fact('同义词与别名', aliases.join('、'));
         box.append(facts);
-        const p = el('p');
-        p.append(link('在检索中按此标签筛选', filterUrl('tags', tag.id)));
-        box.append(p);
         const {core, secondary} = Core.worksForTag(state.index, tag.id);
+        if (core.length || secondary.length) {
+            const p = el('p');
+            p.append(link('在检索中按此标签筛选', filterUrl('tags', tag.id)));
+            box.append(p);
+        }
         const section = (title, works) => {
             box.append(el('h2', title + ' · ' + works.length + ' 首', 'font-serif'));
             const ul = el('ul', '', 'repertoire-list');
-            ul.append(...works.map(work => resultCard(work)));
+            for (const work of works) {
+                const card = resultCard(work);
+                const context = work.tagLinks.find(l => l.tag_id === tag.id)?.context;
+                if (context) card.append(el('p', context, 'repertoire-meta'));
+                ul.append(card);
+            }
             box.append(ul);
         };
         if (core.length) section('核心标签曲目', core);
@@ -548,9 +565,15 @@
 
         if (work.tagLinks.length) { box.append(el('h2', '标签', 'font-serif'), tagChips(work)); box.append(el('p', '实心为核心标签，空心为次要标签。', 'repertoire-note')); }
 
-        if (work.topicIds.size) {
+        const readings = new Set(work.topicIds);
+        for (const l of work.tagLinks) {
+            const tag = state.index.tags.get(l.tag_id);
+            if (l.context) box.append(el('p', tag.name_zh + ' · ' + l.context, 'repertoire-note'));
+            if (state.index.encyclopedia.has(tag.reading_id)) readings.add(tag.reading_id);
+        }
+        if (readings.size) {
             const topics = el('div', '', 'repertoire-readings');
-            for (const id of work.topicIds) topics.append(readingLink(state.index.topics.get(id)));
+            for (const id of readings) topics.append(readingLink(state.index.encyclopedia.get(id)));
             box.append(el('h2', '音乐百科专题', 'font-serif'), topics);
         }
 

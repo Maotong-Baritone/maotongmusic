@@ -12,7 +12,7 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "歌者向阿玛丽莉表白，请她相信自己的真心。这首独唱牧歌收入《Le nuove musiche》，1602 年为文献所载的刊印年份，创作年份待考。",
-      "tags": [{"tag_id": "tag-love", "weight": "core"}],
+      "tags": [{"tag_id": "tag-love", "weight": "core"}, {"tag_id": "tag-early-italian-baroque", "weight": "secondary"}],
       "sources": [
         {"citation": "Bibliothèque nationale de France · Amarilli, mia bella", "url": "https://catalogue.bnf.fr/ark:/12148/cb139100997"},
         {"citation": "耶鲁大学音乐学院 · 唱词与署名", "url": "https://music.yale.edu/sites/default/files/2024-05/2024-05-19-CommencementConcert-fnl.pdf#page=4"}
@@ -29,7 +29,7 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "一朵紫罗兰仰望走过草地的牧羊姑娘，盼她把自己摘下。姑娘没有看见它，一脚踏了过去。莫扎特为歌德的这首诗谱曲。",
-      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-personification", "weight": "core"}, {"tag_id": "tag-love", "weight": "secondary"}, {"tag_id": "tag-walking", "weight": "secondary"}],
+      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-personification", "weight": "core"}, {"tag_id": "tag-love", "weight": "secondary"}, {"tag_id": "tag-walking", "weight": "secondary"}, {"tag_id": "tag-viennese-classicism", "weight": "secondary"}],
       "sources": [{"citation": "Internationale Stiftung Mozarteum · Köchel-Verzeichnis · Das Veilchen KV 476", "url": "https://kv.mozarteum.at/de/work/das-veilchen-5584"}],
       "scores": [], "review_status": "reviewed"
     },
@@ -46,7 +46,7 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "歌者在梦中与爱人一同飞向光明，醒来后却只盼重回梦境。Romain Bussine 将意大利佚名诗改写为法文，福雷为法文谱曲。",
-      "tags": [{"tag_id": "tag-dream", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}, {"tag_id": "tag-love", "weight": "secondary"}],
+      "tags": [{"tag_id": "tag-dream", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}, {"tag_id": "tag-love", "weight": "secondary"}, {"tag_id": "tag-french-melodie", "weight": "secondary"}],
       "sources": [
         {"citation": "Bibliothèque nationale de France · Après un rêve, op. 7 no 1", "url": "https://catalogue.bnf.fr/ark:/12148/cb13912075q"},
         {"citation": "Oxford Song · Après un rêve", "url": "https://oxfordsong.org/song/apr%C3%A8s-un-r%C3%AAve"}
@@ -63,7 +63,7 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "积雪未消，奔流的春水已化作报信的使者，呼喊着春天即将到来。拉赫玛尼诺夫为丘特切夫的诗谱曲。",
-      "tags": [{"tag_id": "tag-spring", "weight": "core"}, {"tag_id": "tag-personification", "weight": "secondary"}],
+      "tags": [{"tag_id": "tag-spring", "weight": "core"}, {"tag_id": "tag-personification", "weight": "secondary"}, {"tag_id": "tag-late-romanticism", "weight": "secondary"}],
       "sources": [
         {"citation": "senar.ru · Рахманинов, «Весенние воды»", "url": "https://senar.ru/works/rachmaninoff-vesennie-vody"},
         {"citation": "Oxford Song · Spring waters", "url": "https://oxfordsong.org/song/jeshchjo-v-poljakh-belejet-sneg"}
@@ -80,8 +80,9 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "《Songs of Travel》的第一首。流浪者把天空当作屋顶，选择沿着大路自由行走。作品目录把整套列于 1904 年，本曲的具体创作年份待考。",
-      "tags": [{"tag_id": "tag-wanderer", "weight": "core"}, {"tag_id": "tag-walking", "weight": "secondary"}],
+      "tags": [{"tag_id": "tag-wanderer", "weight": "core"}, {"tag_id": "tag-walking", "weight": "secondary"}, {"tag_id": "tag-emergence-english-pastoralism", "weight": "secondary", "context": "作曲家风格背景。可从沃恩·威廉姆斯与英国田园传统的联系来选曲。歌曲讲述的是旅人的生活。"}],
       "sources": [
+        {"citation": "Cambridge University Press · Maconchy, Vaughan Williams, and British Pastoralism（作曲家风格背景）", "url": "https://doi.org/10.1017/9781009307130.016"},
         {"citation": "Ralph Vaughan Williams Society · List of works", "url": "https://www.rvwsociety.com/list-of-works/"},
         {"citation": "Oxford Song · The vagabond", "url": "https://oxfordsong.org/song/the-vagabond"}
       ],
@@ -97,7 +98,7 @@
       "original_scoring": null, "duration_minutes": null,
       "voices_designated": [], "voices_recommended": [], "difficulty": null,
       "summary": "诗中人涉水采花，却无法把花送给远方的所思之人。罗忠镕为《古诗十九首》中的这首五言诗谱曲，在十二音序列中融入五声性。",
-      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-twelve-tone", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}],
+      "tags": [{"tag_id": "tag-flowers", "weight": "core"}, {"tag_id": "tag-twelve-tone", "weight": "core"}, {"tag_id": "tag-longing", "weight": "secondary"}, {"tag_id": "tag-twentieth-century-chinese-art-music", "weight": "secondary"}],
       "sources": [
         {"citation": "上海音乐学院研究生部 · 创作年份", "url": "https://yjsb.shcmusic.edu.cn/2016/1220/c152a19370/page.htm"},
         {"citation": "香港中文大学（深圳）音乐学院 · 十二音技法的运用", "url": "https://music.cuhk.edu.cn/article/606"},

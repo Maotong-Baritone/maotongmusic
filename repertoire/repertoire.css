@@ -90,6 +90,7 @@
 .repertoire-categories { display: grid; grid-template-columns: 1fr; gap: 1rem; }
 @media (min-width: 768px) { .repertoire-categories { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .repertoire-category h2 { margin: 0 0 .15rem; font-size: 1.1rem; }
+.repertoire-group-heading { margin: 1rem 0 .4rem; font-size: .95rem; color: var(--text-main); }
 .repertoire-category .en { margin: 0 0 .6rem; color: var(--primary-color); font-family: 'Playfair Display', Georgia, serif; font-size: .95rem; }
 .repertoire-category p.none { margin: 0; color: var(--text-muted); font-size: .86rem; }
 
