@@ -106,6 +106,26 @@ class BatchToolTest(unittest.TestCase):
         self.assertIn('花卉（自然）', ai_input)
         self.assertNotIn('\r\n', (self.batch / 'batch.json').read_bytes().decode('utf-8'))
 
+    def test_poet_given_by_reviewer_fills_the_batch_and_refuses_a_different_poet(self):
+        args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. 3\b']
+        code, out = run(*args, '--poet', 'Max Muster / 马克斯·穆斯特')
+        self.assertEqual(code, 0, out)
+        batch = json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))
+        poet = {'name': 'Max Muster', 'name_zh': '马克斯·穆斯特'}
+        self.assertTrue(all(w['text_authors'] == [poet] for w in batch['works']))
+        self.assertEqual(batch['selection']['poet'], 'Max Muster / 马克斯·穆斯特')
+        code, out = run(*args, '--force', '--poet', 'Otto Anders / 奥托')
+        self.assertNotEqual(code, 0)
+        self.assertIn('与 --poet 不一致', out)
+        # A song that names only a Chinese surname must match the poet too.
+        code, out = run(*[*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel',
+                          '--match', r'Op\. 3 No\. 1\b'], '--force', '--poet', 'Otto Anders / 奥托·安德斯')
+        self.assertNotEqual(code, 0)
+        self.assertIn('op3no1', out)
+        code, out = run(*args, '--force', '--poet', 'Max Muster')
+        self.assertNotEqual(code, 0)
+        self.assertIn('原名 / 中文名', out)
+
     def test_import_follows_review_and_keeps_formal_data(self):
         self.sheets()
         review = rb.read_csv(self.batch / 'review.csv')

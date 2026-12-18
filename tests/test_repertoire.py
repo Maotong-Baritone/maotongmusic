@@ -185,7 +185,8 @@ for (const song of cycle.children) {
     assert.equal(song.versions.length, song.sequence === 7 ? 1 : 3, song.id);
 }
 assert.deepEqual(ids(R, 'q=' + encodeURIComponent('我不怨恨')), ['rep-0014']);
-assert.deepEqual(ids(R, 'tags=tag-german-lied').length, 17);
+const lied = new Set(ids(R, 'tags=tag-german-lied'));
+assert.ok(batch.every(w => lied.has(w.id)));
 assert.ok(ids(R, 'tags=tag-heartbreak').includes('rep-0014'));
 """)
 

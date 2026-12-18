@@ -221,13 +221,27 @@ def export(args) -> Path:
         seq = re.search(r'No\. (\d+)', p['catalog'] or '')
         work['sequence'] = int(seq.group(1)) if seq else None
 
-    set_author = None
+    poet = None
+    if args.poet:
+        name, sep, name_zh = args.poet.partition('/')
+        if not sep or not name.strip() or not name_zh.strip():
+            raise BatchError('--poet 请写成「原名 / 中文名」，如 "Wilhelm Müller / 威廉·米勒"')
+        poet = {'name': name.strip(), 'name_zh': name_zh.strip()}
+    set_author = poet
     works = []
     for work in list(parents.values()) + sorted(children.values(), key=lambda w: (w['parent_key'] or '', w['sequence'] or 0, w['key'])):
         rows_ = work.pop('rows')
         best = next((r for r in rows_ if r['zh_status']), rows_[0])
         author = text_author(rows_)
-        if work['parent_key'] is None and author:
+        if poet:
+            # A poet given on the command line is the reviewer's statement for the whole batch.
+            same = (author['name'] == poet['name']) if author and author.get('name') else (
+                author is None or author.get('name_zh', '') in poet['name_zh'])
+            if not same:
+                raise BatchError(f"{work['key']} 的著录写的诗人是 {author.get('name') or author.get('name_zh')}，"
+                                 f"与 --poet 不一致；请分批导出或去掉 --poet")
+            author = poet
+        elif work['parent_key'] is None and author:
             set_author = author
         if set_author and work.get('parent_key') and (author is None or (
                 'name' not in author and author.get('name_zh') and author['name_zh'] in set_author.get('name_zh', ''))):
@@ -255,7 +269,8 @@ def export(args) -> Path:
         works.append(entry)
 
     batch = {'batch_id': batch_dir.name, 'created': dt.date.today().isoformat(),
-             'selection': {'composer': args.composer, 'match': args.match, 'period': args.period},
+             'selection': {'composer': args.composer, 'match': args.match, 'period': args.period,
+                           **({'poet': args.poet} if args.poet else {})},
              'composer': composer, 'skipped_already_linked': [r['public_id'] for r in skipped], 'works': works}
     write_json(batch_dir / 'batch.json', batch)
     write_text(batch_dir / 'ai_input.md', ai_input(batch, data['tags']))
@@ -591,6 +606,7 @@ def main(argv=None) -> int:
     p.add_argument('--composer', required=True, help='作曲家原名，如 "Robert Schumann"')
     p.add_argument('--match', required=True, help='在标题和作品出处里匹配的正则，如 "Op\\. 48\\b"')
     p.add_argument('--period', default=None, help='统一著录的时期 id，如 romantic；不确定就不填')
+    p.add_argument('--poet', default=None, help='整批同一诗人时，由审核人写明，如 "Wilhelm Müller / 威廉·米勒"')
     p.add_argument('--force', action='store_true')
     p = sub.add_parser('sheet')
     p.add_argument('--batch', required=True)

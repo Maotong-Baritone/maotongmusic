@@ -57,6 +57,13 @@
     {"id": "tag-death", "category": "theme", "name_zh": "死亡", "name_en": "Death", "parent_id": null, "aliases": ["坟墓", "葬礼"], "definition": "以死亡、坟墓或埋葬为重要内容或意象。"},
     {"id": "tag-irony", "category": "literary-features", "name_zh": "反讽", "name_en": "Irony", "parent_id": null, "aliases": ["讽刺"], "definition": "字面意思与真实情感相反，或用轻快、夸张的口吻写痛苦。"},
     {"id": "tag-tears", "category": "imagery-symbolism", "name_zh": "泪水", "name_en": "Tears", "parent_id": null, "aliases": ["眼泪", "哭泣"], "definition": "以眼泪或哭泣作为表达情感的重要意象。"},
-    {"id": "tag-birds", "category": "nature", "name_zh": "鸟", "name_en": "Birds", "parent_id": null, "aliases": ["鸟儿", "夜莺"], "definition": "以鸟或鸟鸣为重要意象，如夜莺、云雀。"}
+    {"id": "tag-birds", "category": "nature", "name_zh": "鸟", "name_en": "Birds", "parent_id": null, "aliases": ["鸟儿", "夜莺"], "definition": "以鸟或鸟鸣为重要意象，如夜莺、云雀。"},
+    {"id": "tag-rivers", "category": "nature", "name_zh": "河流", "name_en": "Rivers and Streams", "parent_id": null, "aliases": ["小溪", "溪流", "流水"], "definition": "歌词以河流、溪水或流水为重要意象或叙述对象。"},
+    {"id": "tag-unspoken-love", "category": "emotion", "name_zh": "暗恋", "name_en": "Unspoken Love", "parent_id": null, "aliases": ["单恋"], "definition": "心怀爱慕却未曾表白，或不确定对方是否回应。"},
+    {"id": "tag-joy", "category": "emotion", "name_zh": "喜悦", "name_en": "Joy", "parent_id": null, "aliases": ["欢乐", "欢欣"], "definition": "以欢乐、兴奋或幸福感为主要情绪。"},
+    {"id": "tag-jealousy", "category": "emotion", "name_zh": "嫉妒", "name_en": "Jealousy", "parent_id": null, "aliases": ["妒忌"], "definition": "因所爱的人可能被他人夺走而生出的妒意与不安。"},
+    {"id": "tag-music-making", "category": "theme", "name_zh": "音乐与歌唱", "name_en": "Music and Singing", "parent_id": null, "aliases": ["歌唱", "乐器"], "definition": "以歌唱、乐器或音乐本身为题材或重要意象。"},
+    {"id": "tag-colour-symbolism", "category": "imagery-symbolism", "name_zh": "色彩象征", "name_en": "Colour Symbolism", "parent_id": null, "aliases": ["颜色"], "definition": "以某种颜色象征情感、人物或命运，如绿色、蓝色。"},
+    {"id": "tag-hunters", "category": "character", "name_zh": "猎人", "name_en": "Hunters", "parent_id": null, "aliases": ["狩猎", "猎号"], "definition": "以猎人或狩猎为重要人物或情节。"}
   ]
 }

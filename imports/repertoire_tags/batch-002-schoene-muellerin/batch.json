@@ -1,0 +1,978 @@
+{
+  "batch_id": "batch-002-schoene-muellerin",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. 795\\b",
+    "period": "romantic",
+    "poet": "Wilhelm Müller / 威廉·米勒"
+  },
+  "composer": {
+    "status": "new",
+    "name": "Franz Schubert",
+    "name_zh": "舒伯特",
+    "route_key": "franz-schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d795",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die schöne Müllerin",
+      "title_zh": "美丽的磨坊女",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "美丽的磨坊少女"
+      ],
+      "catalog_number": "D. 795",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "complete"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "d795no1",
+      "parent_key": "d795",
+      "sequence": 1,
+      "title_original": "Das Wandern",
+      "title_zh": "流浪",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "遨游"
+      ],
+      "catalog_number": "D. 795 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cf85f8c3-fa83-55ce-aff0-da6a5bb4e7be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no2",
+      "parent_key": "d795",
+      "sequence": 2,
+      "title_original": "Wohin?",
+      "title_zh": "何处去？",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "何往？"
+      ],
+      "catalog_number": "D. 795 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b4d4d636-4041-5dbe-8d1b-5f30879f0b40",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no3",
+      "parent_key": "d795",
+      "sequence": 3,
+      "title_original": "Halt!",
+      "title_zh": "停步！",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "驻足！"
+      ],
+      "catalog_number": "D. 795 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a2558e6-38ef-5be6-839c-1de9d5162f9c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no4",
+      "parent_key": "d795",
+      "sequence": 4,
+      "title_original": "Danksagung an den Bach",
+      "title_zh": "感谢小溪",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d6b6ffee-ec56-5765-9217-2a4387ba44eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no5",
+      "parent_key": "d795",
+      "sequence": 5,
+      "title_original": "Am Feierabend",
+      "title_zh": "工余",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "歇工后"
+      ],
+      "catalog_number": "D. 795 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a76274c-139b-5e03-9409-f9c7501e076f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no6",
+      "parent_key": "d795",
+      "sequence": 6,
+      "title_original": "Der Neugierige",
+      "title_zh": "疑问",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "猜测的心"
+      ],
+      "catalog_number": "D. 795 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "856f5071-1f7e-5686-9dff-5181227986a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no7",
+      "parent_key": "d795",
+      "sequence": 7,
+      "title_original": "Ungeduld",
+      "title_zh": "焦急",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "忍不住"
+      ],
+      "catalog_number": "D. 795 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "832de38e-e919-5bba-b7db-33cfcbeed0be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no8",
+      "parent_key": "d795",
+      "sequence": 8,
+      "title_original": "Morgengruß",
+      "title_zh": "清晨的问候",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "早晨的问候"
+      ],
+      "catalog_number": "D. 795 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "98b87c3b-5080-5984-8ee8-fedfbd0475da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no9",
+      "parent_key": "d795",
+      "sequence": 9,
+      "title_original": "Des Müllers Blumen",
+      "title_zh": "磨工之花",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "磨坊少年的花朵",
+        "磨坊工的花",
+        "磨坊工的花朵"
+      ],
+      "catalog_number": "D. 795 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1e232e13-6478-52ba-a94e-638ee938ceb4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "78aa91bf-9c95-5b0c-ab8b-f7bebcd8609e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no10",
+      "parent_key": "d795",
+      "sequence": 10,
+      "title_original": "Tränenregen",
+      "title_zh": "泪雨",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6b3f17e1-c9f8-5cf5-b7a3-d9ebfcc40ac1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no11",
+      "parent_key": "d795",
+      "sequence": 11,
+      "title_original": "Mein!",
+      "title_zh": "我的！",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b204780-f065-509d-8857-c01ee153cf15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no12",
+      "parent_key": "d795",
+      "sequence": 12,
+      "title_original": "Pause",
+      "title_zh": "休止",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3bcbff8a-c349-54a3-a1e4-1d24887d9b8f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no13",
+      "parent_key": "d795",
+      "sequence": 13,
+      "title_original": "Mit dem grünen Lautenbande",
+      "title_zh": "绿色的琴带",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "绿色的鲁特琴丝带"
+      ],
+      "catalog_number": "D. 795 No. 13",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b3b8457-117c-534b-a054-c47273c7013f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no14",
+      "parent_key": "d795",
+      "sequence": 14,
+      "title_original": "Der Jäger",
+      "title_zh": "猎人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 14",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9181e9ee-598e-5175-893c-202c4b94d6f7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no15",
+      "parent_key": "d795",
+      "sequence": 15,
+      "title_original": "Eifersucht und Stolz",
+      "title_zh": "嫉妒与骄傲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 795 No. 15",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3c615ade-d618-59c1-9fd4-22faabd5ce68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no16",
+      "parent_key": "d795",
+      "sequence": 16,
+      "title_original": "Die liebe Farbe",
+      "title_zh": "可爱的颜色",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "喜爱的颜色"
+      ],
+      "catalog_number": "D. 795 No. 16",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "94d2916c-09e9-5e4b-b080-c6c929e4325f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no17",
+      "parent_key": "d795",
+      "sequence": 17,
+      "title_original": "Die böse Farbe",
+      "title_zh": "可憎的颜色",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "讨厌的颜色"
+      ],
+      "catalog_number": "D. 795 No. 17",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "399e4e66-7b8d-5c58-9f23-4a266cb17379",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no18",
+      "parent_key": "d795",
+      "sequence": 18,
+      "title_original": "Trockne Blumen",
+      "title_zh": "枯萎的花",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "憔悴的花朵"
+      ],
+      "catalog_number": "D. 795 No. 18",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "132d5d9e-9a5c-505a-80c3-43e53a011a96",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no19",
+      "parent_key": "d795",
+      "sequence": 19,
+      "title_original": "Der Müller und der Bach",
+      "title_zh": "磨工与小溪",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "磨坊少年与小溪"
+      ],
+      "catalog_number": "D. 795 No. 19",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7d3d5699-2669-58fd-83a4-cb0884e0efd9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d795no20",
+      "parent_key": "d795",
+      "sequence": 20,
+      "title_original": "Des Baches Wiegenlied",
+      "title_zh": "小溪的摇篮曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "小溪催眠曲"
+      ],
+      "catalog_number": "D. 795 No. 20",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f895920-8a7d-5c3e-982e-8728fa51abd8",
+          "role": "contained"
+        },
+        {
+          "public_id": "69f3bd00-7aa6-5dc9-91cd-86106b1d8f29",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b542aba-2073-523f-9bd4-42f64b573d3f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
