@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import repertoire_batch as rb  # noqa: E402
 
 U = '00000000-0000-4000-8000-0000000000d{}'.format
+V = '00000000-0000-4000-8000-0000000000e{}'.format
 SET_DESC = '诗人：Max Muster / 马克斯·穆斯特 1. Erstes Lied 2. Zweites Lied'
 ROWS = [
     {'public_id': U(1), 'title': 'Liederkreis, Op. 3/歌集', 'work': '', 'category': '声乐套曲', 'voice_types': '',
@@ -113,6 +114,100 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(works['op3']['genre'], 'song-cycle')
         self.assertEqual([s['public_id'] for s in works['op3']['scores']], [U(6), U(1)])
 
+    def test_sets_without_single_scores_are_split_by_their_own_track_lists(self):
+        sets = [
+            {'public_id': U(7), 'title': 'Abendkreis/晚歌集', 'work': '', 'category': '声乐套曲', 'voice_types': '', 'tonality': '',
+             'language': '英语', 'composer': 'Clara Beispiel/克拉拉', 'description': '诗人：M. A. Muster / M. A. 穆斯特\n1. Abendlied\n2. Nachtlied'},
+            {'public_id': U(8), 'title': 'Abendkreis/晚歌集', 'work': '', 'category': '声乐套曲', 'voice_types': '', 'tonality': '降调',
+             'language': '英语', 'composer': 'Clara Beispiel/克拉拉', 'description': '1. Abendlied\n2. Nachtlied\n3. Zugabe'},
+            {'public_id': U(9), 'title': 'Morgenkreis', 'work': '', 'category': '声乐套曲', 'voice_types': '', 'tonality': '',
+             'language': '英语', 'composer': 'Clara Beispiel/克拉拉', 'description': '诗人：Otto Anders / 奥托·安德斯\nFrühlied no.1\nTaglied no.2'},
+            # A single without numbers names its set in 「work」; the set lists no songs, so no contained link is made.
+            {'public_id': V(1), 'title': 'Einzellied（单曲）', 'work': 'Liederbuch', 'category': '艺术歌曲', 'voice_types': '独唱、钢琴',
+             'tonality': '', 'language': '英语', 'composer': 'Clara Beispiel/克拉拉', 'description': ''},
+            {'public_id': V(2), 'title': 'Liederbuch（歌曲集）', 'work': '', 'category': '声乐套曲', 'voice_types': '', 'tonality': '',
+             'language': '英语', 'composer': 'Clara Beispiel/克拉拉', 'description': '按现存谱页收录。'},
+        ]
+        self.catalog.write_text(json.dumps(sets, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', 'kreis|lied')
+        self.assertEqual(code, 0, out)
+        works = {w['key']: w for w in json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']}
+        song = lambda key: (works[key]['parent_key'], works[key]['sequence'], [s['public_id'] for s in works[key]['scores']])
+        self.assertEqual(song('abendlied'), ('abendkreis', 1, [U(7), U(8)]))
+        self.assertEqual(song('zugabe'), ('abendkreis', 3, [U(8)]))   # only the edition that lists it
+        self.assertEqual(song('fruhlied'), ('morgenkreis', 1, [U(9)]))
+        # Each set passes its own poet to its songs.
+        self.assertEqual(works['nachtlied']['text_authors'], [{'name': 'M. A. Muster', 'name_zh': 'M. A. 穆斯特'}])
+        self.assertEqual(works['taglied']['text_authors'], [{'name': 'Otto Anders', 'name_zh': '奥托·安德斯'}])
+        self.assertEqual(works['einzellied']['parent_key'], 'liederbuch')
+        self.assertEqual(works['einzellied']['text_authors'], [])
+        # The reviewer can name one set's poet; its songs follow, the other sets keep their own.
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--force', '--composer', 'Clara Beispiel',
+                        '--match', 'kreis|lied', '--poet', 'Liederbuch = Ida Dichter / 伊达·迪希特',
+                        '--period', '20th-early', '--period', 'Morgenkreis=20th-late')
+        self.assertEqual(code, 0, out)
+        named = {w['key']: w for w in json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']}
+        self.assertEqual(named['einzellied']['text_authors'], [{'name': 'Ida Dichter', 'name_zh': '伊达·迪希特'}])
+        self.assertEqual(named['taglied']['text_authors'], works['taglied']['text_authors'])
+        # A period given for one set reaches the set and the songs split from its track list; the rest keep the batch's.
+        self.assertEqual({k: named[k]['period'] for k in ('morgenkreis', 'fruhlied', 'taglied', 'abendkreis', 'zugabe', 'einzellied')},
+                         {'morgenkreis': '20th-late', 'fruhlied': '20th-late', 'taglied': '20th-late',
+                          'abendkreis': '20th-early', 'zugabe': '20th-early', 'einzellied': '20th-early'})
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--force', '--composer', 'Clara Beispiel',
+                        '--match', 'kreis|lied', '--period', 'Morgenkreis=1950s')
+        self.assertNotEqual(code, 0)
+        self.assertIn('不是已有的时期 id', out)
+        for poet, message in (('Nirgendwo=Ida Dichter / 伊达', '不在本批'), ('Morgenkreis=Ida Dichter / 伊达', '与 --poet 不一致')):
+            code, out = run(*self.base, 'export', '--batch', str(self.batch), '--force', '--composer', 'Clara Beispiel',
+                            '--match', 'kreis|lied', '--poet', poet)
+            self.assertNotEqual(code, 0)
+            self.assertIn(message, out)
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--force', '--composer', 'Clara Beispiel',
+                        '--match', 'kreis|lied', '--poet', 'Liederbuch = Ida Dichter / 伊达·迪希特')
+        self.assertEqual(works['einzellied']['scores'], [])
+        self.assertEqual((works['liederbuch']['title_zh'], works['einzellied']['title_zh']), ('歌曲集', '单曲'))
+        (self.batch / 'suggestions.json').write_text(json.dumps({'batch': {}, 'works': {}, 'new_tags': []}), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(self.batch))[0], 0)
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes', '--out', str(self.tmp / 'out'))
+        self.assertEqual(code, 0, out)
+        self.assertIn('谱件关联 12 条，可用 12 条', out)
+
+    def test_an_existing_song_is_hung_under_its_new_set_and_nothing_else_changes(self):
+        first = self.tmp / 'batch-first'
+        code, out = run(*self.base, 'export', '--batch', str(first), '--composer', 'Clara Beispiel', '--match', 'Erstes Lied')
+        self.assertEqual(code, 0, out)
+        (first / 'suggestions.json').write_text(json.dumps(
+            {'batch': {}, 'works': {'op3no1': {'core': ['花卉'], 'secondary': [], 'reason': '花。'}}, 'new_tags': []},
+            ensure_ascii=False), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(first))[0], 0)
+        edit_csv(first / 'review.csv', {'op3no1': {'确认': 'y'}})
+        code, out = run(*self.base, 'import', '--batch', str(first), '--write')
+        self.assertEqual(code, 0, out)
+        before = (self.data / 'works.json').read_text(encoding='utf-8')
+        song = json.loads(before)['works'][-1]
+        self.assertIsNone(song['parent_id'])
+
+        batch = self.export()
+        self.assertEqual(batch['attach'], [{'id': song['id'], 'title_original': 'Erstes Lied', 'parent_key': 'op3'}])
+        self.assertEqual([w['key'] for w in batch['works']], ['op3', 'op3no2'])
+        rest = {**SUGGESTIONS, 'works': {'op3no2': SUGGESTIONS['works']['op3no2']}}
+        (self.batch / 'suggestions.json').write_text(json.dumps(rest, ensure_ascii=False), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(self.batch))[0], 0)
+        edit_csv(self.batch / 'review.csv', {'op3': {'改后核心标签': '爱情'}, 'op3no2': {'确认': 'y'}})
+        edit_csv(self.batch / 'new_tags.csv', {'tag-new-sorrow': {'确认': 'n'}, 'tag-style-a': {'确认': 'y'}})
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--write')
+        self.assertEqual(code, 0, out)
+        after = (self.data / 'works.json').read_text(encoding='utf-8')
+        works = {w['id']: w for w in json.loads(after)['works']}
+        cycle = next(w for w in works.values() if w['title_original'] == 'Liederkreis')
+        self.assertIn(f"挂到 {cycle['id']} 之下", out)
+        self.assertEqual(works[song['id']], {**song, 'parent_id': cycle['id']})
+        self.assertEqual(song['collection_title'], 'Liederkreis, Op. 3')  # kept from the first batch
+        # Only that one value changed in the existing text; the new records follow it.
+        patched = rb.set_parent(before, song['id'], cycle['id'])
+        self.assertEqual(sum(x != y for x, y in zip(before.splitlines(), patched.splitlines())), 1)
+        self.assertTrue(after.startswith(patched.rsplit('\n    }', 1)[0]))
+
     def test_poet_given_by_reviewer_fills_the_batch_and_refuses_a_different_poet(self):
         args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. 3\b']
         code, out = run(*args, '--poet', 'Max Muster / 马克斯·穆斯特')
@@ -120,7 +215,7 @@ class BatchToolTest(unittest.TestCase):
         batch = json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))
         poet = {'name': 'Max Muster', 'name_zh': '马克斯·穆斯特'}
         self.assertTrue(all(w['text_authors'] == [poet] for w in batch['works']))
-        self.assertEqual(batch['selection']['poet'], 'Max Muster / 马克斯·穆斯特')
+        self.assertEqual(batch['selection']['poet'], ['Max Muster / 马克斯·穆斯特'])
         code, out = run(*args, '--force', '--poet', 'Otto Anders / 奥托')
         self.assertNotEqual(code, 0)
         self.assertIn('与 --poet 不一致', out)

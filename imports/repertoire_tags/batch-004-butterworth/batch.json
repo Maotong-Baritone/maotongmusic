@@ -1,0 +1,244 @@
+{
+  "batch_id": "batch-004-butterworth",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "George Butterworth",
+    "match": "Shropshire",
+    "period": [
+      "20th-early"
+    ]
+  },
+  "composer": {
+    "status": "new",
+    "name": "George Butterworth",
+    "name_zh": null,
+    "route_key": "george-butterworth"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "ashropshirelad",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "A Shropshire Lad",
+      "title_zh": "什罗普郡小伙子",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "complete"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "loveliestoftrees",
+      "parent_key": "ashropshirelad",
+      "sequence": 1,
+      "title_original": "Loveliest of trees",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "wheniwasoneandtwenty",
+      "parent_key": "ashropshirelad",
+      "sequence": 2,
+      "title_original": "When I was one-and-twenty",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "looknotinmyeyes",
+      "parent_key": "ashropshirelad",
+      "sequence": 3,
+      "title_original": "Look not in my eyes",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "thinknomorelad",
+      "parent_key": "ashropshirelad",
+      "sequence": 4,
+      "title_original": "Think no more, lad",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "theladsintheirhundreds",
+      "parent_key": "ashropshirelad",
+      "sequence": 5,
+      "title_original": "The lads in their hundreds",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "ismyteamploughing",
+      "parent_key": "ashropshirelad",
+      "sequence": 6,
+      "title_original": "Is my team ploughing?",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "A. E. Housman",
+          "name_zh": "A. E. 豪斯曼"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8756f01-76c3-5971-91bf-41a78e59748b",
+          "role": "contained"
+        },
+        {
+          "public_id": "991f631a-6a1a-5fd7-bc27-09b1c6bd4669",
+          "role": "contained"
+        }
+      ]
+    }
+  ]
+}

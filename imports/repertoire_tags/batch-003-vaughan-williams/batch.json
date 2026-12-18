@@ -1,0 +1,634 @@
+{
+  "batch_id": "batch-003-vaughan-williams",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Ralph Vaughan Williams",
+    "match": "Songs of Travel|House of Life|Blake Songs",
+    "period": [
+      "20th-early",
+      "Ten Blake Songs=20th-late"
+    ],
+    "poet": [
+      "Songs of Travel=Robert Louis Stevenson / 罗伯特·路易斯·史蒂文森"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0005",
+    "name": "Ralph Vaughan Williams"
+  },
+  "skipped_already_linked": [
+    "2150b5c8-95d6-5ac7-bb49-ef9db9c2e030"
+  ],
+  "works": [
+    {
+      "key": "songsoftravel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Songs of Travel",
+      "title_zh": "旅行之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Louis Stevenson",
+          "name_zh": "罗伯特·路易斯·史蒂文森"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2773160e-4ea9-5275-9c90-e1931219c4d7",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "thehouseoflife",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The House of Life",
+      "title_zh": "生命之屋",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "tenblakesongs",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ten Blake Songs",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "theinfiniteshiningheavens",
+      "parent_key": "songsoftravel",
+      "sequence": null,
+      "title_original": "The infinite shining heavens",
+      "title_zh": "无尽闪耀的天堂",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Louis Stevenson",
+          "name_zh": "罗伯特·路易斯·史蒂文森"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb99dc87-3821-5cee-a498-0c232d0a80de",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "youthandlove",
+      "parent_key": "songsoftravel",
+      "sequence": null,
+      "title_original": "Youth and love",
+      "title_zh": "青春和爱情",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Louis Stevenson",
+          "name_zh": "罗伯特·路易斯·史蒂文森"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff0eae18-bed9-54d5-97af-ccb092dfd2ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lovesight",
+      "parent_key": "thehouseoflife",
+      "sequence": 1,
+      "title_original": "Love Sight",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "silentnoon",
+      "parent_key": "thehouseoflife",
+      "sequence": 2,
+      "title_original": "Silent Noon",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "lovesminstrels",
+      "parent_key": "thehouseoflife",
+      "sequence": 3,
+      "title_original": "Love's Minstrels",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "heartshaven",
+      "parent_key": "thehouseoflife",
+      "sequence": 4,
+      "title_original": "Heart's Haven",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "deathinlove",
+      "parent_key": "thehouseoflife",
+      "sequence": 5,
+      "title_original": "Death in Love",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "loveslastgift",
+      "parent_key": "thehouseoflife",
+      "sequence": 6,
+      "title_original": "Love's Last Gift",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Gabriel Rossetti",
+          "name_zh": "但丁·加布里埃尔·罗塞蒂"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ce20cab3-daea-590a-a97d-c1a0096a847c",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "infantjoy",
+      "parent_key": "tenblakesongs",
+      "sequence": 1,
+      "title_original": "Infant Joy",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "apoisontree",
+      "parent_key": "tenblakesongs",
+      "sequence": 2,
+      "title_original": "A Poison Tree",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "thepiper",
+      "parent_key": "tenblakesongs",
+      "sequence": 3,
+      "title_original": "The Piper",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "london",
+      "parent_key": "tenblakesongs",
+      "sequence": 4,
+      "title_original": "London",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "thelamb",
+      "parent_key": "tenblakesongs",
+      "sequence": 5,
+      "title_original": "The Lamb",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "theshepherd",
+      "parent_key": "tenblakesongs",
+      "sequence": 6,
+      "title_original": "The Shepherd",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "ahsunflower",
+      "parent_key": "tenblakesongs",
+      "sequence": 7,
+      "title_original": "Ah, sunflower",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "crueltyhasahumanheart",
+      "parent_key": "tenblakesongs",
+      "sequence": 8,
+      "title_original": "Cruelty has a human heart",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "thedivineimage",
+      "parent_key": "tenblakesongs",
+      "sequence": 9,
+      "title_original": "The Divine Image",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "eternity",
+      "parent_key": "tenblakesongs",
+      "sequence": 10,
+      "title_original": "Eternity",
+      "title_zh": null,
+      "title_zh_status": null,
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+          "role": "contained"
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-0005",
+      "title_original": "The vagabond",
+      "parent_key": "songsoftravel"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿确认,中文名,英文名,分类,别名,定义,分组,百科条目,用到的作品数,AI建议,id
+y,对话体,Dialogue,literary-features,问答体,诗歌以两个角色的问答或对话展开，演唱时要区分不同的声音。,,,2,推荐,tag-dialogue
+y,孩童,Children,character,儿童、婴儿,以孩童或婴儿为叙述者或重要人物。,,,3,推荐,tag-children
+y,田园景象,Pastoral Scenes,nature,乡村、田野、牧场,歌词描绘田野、牧场、羊群或耕作等乡村景象。与风格标签「英国田园乐派」不同，这里只看诗的内容。,,,4,推荐,tag-pastoral-scenes
+y,夜晚,Night,nature,黑夜、黄昏、星空,歌词以夜晚、黄昏或星空为重要场景或意象。,,,3,推荐,tag-night
+y,善与恶,Good and Evil,theme,美德、罪恶,以美德与恶行的对照，或人心中的善恶为主题。,,,3,推荐,tag-good-and-evil
+y,信仰,Faith,theme,宗教、上帝,以宗教信仰、上帝或基督为重要内容。,,,3,推荐,tag-faith
+y,英国音乐复兴,English Musical Renaissance,musical-features,English Musical Renaissance,19 世纪末至 20 世纪初英国艺术音乐的复兴，包括帕里、斯坦福一代的作曲与音乐教育传统。这里标记作品的风格背景。,styles,english-musical-renaissance,7,推荐,tag-english-musical-renaissance
+y,调式写法,Modal Writing,musical-features,调式旋律、modal,旋律或和声以教会调式、民歌调式等非大小调音阶为基础。只标具体写法，不代表某一时期风格。,,scales-modes,11,可选,tag-modal-writing

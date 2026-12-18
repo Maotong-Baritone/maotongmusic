@@ -321,7 +321,8 @@
             if (parent) { parent.children.push(work); work.parent = parent; }
         }
         for (const work of works.values()) {
-            work.children.sort((a, b) => a.sequence - b.sequence);
+            // Songs whose place in the set is not yet sourced follow the numbered ones, in data order.
+            work.children.sort((a, b) => (a.sequence == null) - (b.sequence == null) || (a.sequence || 0) - (b.sequence || 0));
             const c = work.composer || {};
             const collection = work.parent ? [work.parent.title_original, work.parent.title_zh] : [work.collection_title, work.collection_title_zh];
             work.titleKeys = [work.title_original, work.title_zh, ...list(work.aliases)].filter(Boolean).map(normalize);

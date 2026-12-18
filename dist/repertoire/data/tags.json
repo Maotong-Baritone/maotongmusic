@@ -64,6 +64,15 @@
     {"id": "tag-jealousy", "category": "emotion", "name_zh": "嫉妒", "name_en": "Jealousy", "parent_id": null, "aliases": ["妒忌"], "definition": "因所爱的人可能被他人夺走而生出的妒意与不安。"},
     {"id": "tag-music-making", "category": "theme", "name_zh": "音乐与歌唱", "name_en": "Music and Singing", "parent_id": null, "aliases": ["歌唱", "乐器"], "definition": "以歌唱、乐器或音乐本身为题材或重要意象。"},
     {"id": "tag-colour-symbolism", "category": "imagery-symbolism", "name_zh": "色彩象征", "name_en": "Colour Symbolism", "parent_id": null, "aliases": ["颜色"], "definition": "以某种颜色象征情感、人物或命运，如绿色、蓝色。"},
-    {"id": "tag-hunters", "category": "character", "name_zh": "猎人", "name_en": "Hunters", "parent_id": null, "aliases": ["狩猎", "猎号"], "definition": "以猎人或狩猎为重要人物或情节。"}
+    {"id": "tag-hunters", "category": "character", "name_zh": "猎人", "name_en": "Hunters", "parent_id": null, "aliases": ["狩猎", "猎号"], "definition": "以猎人或狩猎为重要人物或情节。"},
+    {"id": "tag-dialogue", "category": "literary-features", "name_zh": "对话体", "name_en": "Dialogue", "parent_id": null, "aliases": ["问答体"], "definition": "诗歌以两个角色的问答或对话展开，演唱时要区分不同的声音。"},
+    {"id": "tag-children", "category": "character", "name_zh": "孩童", "name_en": "Children", "parent_id": null, "aliases": ["儿童", "婴儿"], "definition": "以孩童或婴儿为叙述者或重要人物。"},
+    {"id": "tag-pastoral-scenes", "category": "nature", "name_zh": "田园景象", "name_en": "Pastoral Scenes", "parent_id": null, "aliases": ["乡村", "田野", "牧场"], "definition": "歌词描绘田野、牧场、羊群或耕作等乡村景象。与风格标签「英国田园乐派」不同，这里只看诗的内容。"},
+    {"id": "tag-night", "category": "nature", "name_zh": "夜晚", "name_en": "Night", "parent_id": null, "aliases": ["黑夜", "黄昏", "星空"], "definition": "歌词以夜晚、黄昏或星空为重要场景或意象。"},
+    {"id": "tag-good-and-evil", "category": "theme", "name_zh": "善与恶", "name_en": "Good and Evil", "parent_id": null, "aliases": ["美德", "罪恶"], "definition": "以美德与恶行的对照，或人心中的善恶为主题。"},
+    {"id": "tag-faith", "category": "theme", "name_zh": "信仰", "name_en": "Faith", "parent_id": null, "aliases": ["宗教", "上帝"], "definition": "以宗教信仰、上帝或基督为重要内容。"},
+    {"id": "tag-english-musical-renaissance", "category": "musical-features", "name_zh": "英国音乐复兴", "name_en": "English Musical Renaissance", "parent_id": null, "aliases": ["English", "Musical", "Renaissance"], "definition": "19 世纪末至 20 世纪初英国艺术音乐的复兴，包括帕里、斯坦福一代的作曲与音乐教育传统。这里标记作品的风格背景。", "group_id": "styles", "reading_id": "english-musical-renaissance"},
+    {"id": "tag-modal-writing", "category": "musical-features", "name_zh": "调式写法", "name_en": "Modal Writing", "parent_id": null, "aliases": ["调式旋律", "modal"], "definition": "旋律或和声以教会调式、民歌调式等非大小调音阶为基础。只标具体写法，不代表某一时期风格。", "reading_id": "scales-modes"},
+    {"id": "tag-youth", "category": "theme", "name_zh": "青春", "name_en": "Youth", "parent_id": null, "aliases": ["少年", "青春易逝"], "definition": "以青春年华、年轻人的心境或青春易逝为主题。"}
   ]
 }

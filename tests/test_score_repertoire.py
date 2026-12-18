@@ -9,6 +9,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -28,7 +29,8 @@ const formalAll = {works: read('works').works, versions: read('versions').versio
     composers: read('composers').composers, tags: read('tags')};
 // The V0.2 acceptance table is written against the six V0.1 samples; tag batches are checked on formalAll.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
-const formal = {...formalAll, works: formalAll.works.filter(w => SAMPLE.has(w.id)),
+// A sample later hung under a batch's cycle (rep-0005 under Songs of Travel) keeps its V0.1 shape here.
+const formal = {...formalAll, works: formalAll.works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}),
     versions: formalAll.versions.filter(v => SAMPLE.has(v.work_id))};
 const fixture = JSON.parse(fs.readFileSync('tests/fixtures/repertoire/collections.json', 'utf8'));
 const clone = value => JSON.parse(JSON.stringify(value));
@@ -74,7 +76,7 @@ for (const file of ['js/composer-index.js','repertoire/repertoire-core.js','js/s
 const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
 // Page cases count the six V0.1 samples only, as in the V0.2 acceptance table.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
-context.formal = {works: read('works').works.filter(w => SAMPLE.has(w.id)), versions: read('versions').versions.filter(v => SAMPLE.has(v.work_id)),
+context.formal = {works: read('works').works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}), versions: read('versions').versions.filter(v => SAMPLE.has(v.work_id)),
   composers: read('composers').composers, tags: read('tags')};
 context.catalog = JSON.parse(fs.readFileSync('data.json','utf8'));
 function evaluate(source){return vm.runInContext(source,context);}
@@ -280,6 +282,9 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         self.assertNotIn("page_start", formal)
 
     def test_formal_contained_links_point_at_their_own_complete_set(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import repertoire_batch as rb
+        rows = {r["public_id"]: r for r in json.loads((ROOT / "data.json").read_text(encoding="utf-8"))}
         works = {w["id"]: w for w in json.loads((ROOT / "repertoire/data/works.json").read_text(encoding="utf-8"))["works"]}
         for work in works.values():
             for score in work.get("scores", []):
@@ -288,7 +293,13 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                 with self.subTest(work=work["id"], score=score["public_id"]):
                     parent = works[work["parent_id"]]
                     self.assertIn(score["public_id"], {s["public_id"] for s in parent["scores"] if s.get("role") == "complete"})
-                    self.assertTrue(work["catalog_number"].startswith(parent["catalog_number"] + " No. "), work["catalog_number"])
+                    if work.get("catalog_number") or parent.get("catalog_number"):
+                        self.assertTrue((work.get("catalog_number") or "").startswith(parent["catalog_number"] + " No. "),
+                                        work.get("catalog_number"))
+                    else:
+                        # Without numbers, the complete score's own track list names the song at its place.
+                        listed = {(n, rb.title_key(t)) for n, t in rb.contents(rows[score["public_id"]]["description"])}
+                        self.assertIn((work["sequence"], rb.title_key(work["title_original"])), listed)
                     self.assertNotIn("page_start", score)
 
 

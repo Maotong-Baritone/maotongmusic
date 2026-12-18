@@ -37,7 +37,7 @@ const F = C.buildIndex(fixture);
 const R = C.buildIndex(formal);
 // The six V0.1 samples, indexed alone: their handoff expectations stay fixed as tag batches are added.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
-const S = C.buildIndex({...formal, works: formal.works.filter(w => SAMPLE.has(w.id)),
+const S = C.buildIndex({...formal, works: formal.works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}),
     versions: formal.versions.filter(v => SAMPLE.has(v.work_id))});
 """
 
@@ -72,7 +72,8 @@ for (const row of topics) {
     for (const id of row.match.tag_ids || []) assert.ok(index.tags.has(id));
     assert.equal(ids(index, 'topic=' + t.id).length, t.count);
 }
-assert.ok([...index.works.values()].every(w => w.topicIds.size));
+// The fifteen topics were chosen for the V0.1 samples; batch works join one only where a topic's rule reaches them.
+assert.ok([...index.works.values()].filter(w => SAMPLE.has(w.id)).every(w => w.topicIds.size));
 assert.equal(C.facetOptions(index).topic.length, topics.length);
 assert.deepEqual(ids(index, 'topic=twelve-tone-technique'), ['rep-0006']);
 assert.deepEqual(ids(index, 'topic=music-poetry-relations&tags=tag-flowers&lang=de'), ['rep-0002']);
@@ -107,22 +108,24 @@ for (const tag of styles) {
 }
 const pastoral = styles.find(t => t.name_zh === '英国田园乐派');
 assert.equal(pastoral.reading_id, 'emergence-english-pastoralism');
-assert.deepEqual(C.worksForTag(index, pastoral.id).secondary.map(w => w.id), ['rep-0005']);
+// Among the V0.1 samples only rep-0005 carries the style; tag batches add English songs of their own.
+const inSample = list => list.filter(id => SAMPLE.has(id));
+assert.deepEqual(inSample(C.worksForTag(index, pastoral.id).secondary.map(w => w.id)), ['rep-0005']);
 for (const q of ['英国田园乐派', '英国田园乐派的形成', 'English Pastoral School', 'English pastoralism']) {
-    assert.deepEqual(ids(index, 'q=' + q), ['rep-0005']);
+    assert.deepEqual(new Set(ids(index, 'q=' + q)), new Set(ids(index, 'tags=' + pastoral.id)));
 }
-assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-walking&lang=en'), ['rep-0005']);
-assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-flowers'), []);
+assert.deepEqual(inSample(ids(index, 'tags=' + pastoral.id + ',tag-walking&lang=en')), ['rep-0005']);
+assert.deepEqual(inSample(ids(index, 'tags=' + pastoral.id + ',tag-flowers')), []);
 const either = ids(index, 'tags=' + pastoral.id + ',tag-flowers&tag_mode=any');
 assert.deepEqual(new Set(either), new Set([...ids(index, 'tags=' + pastoral.id), ...ids(index, 'tags=tag-flowers')]));
 assert.equal(either.filter(id => SAMPLE.has(id)).length, 3);
-assert.deepEqual(ids(index, 'tags=tag-late-romanticism'), ['rep-0004']);
+assert.deepEqual(inSample(ids(index, 'tags=tag-late-romanticism')), ['rep-0004']);
 assert.deepEqual(ids(index, 'tags=tag-post-wagnerianism'), []);
 assert.ok(index.tags.has('tag-post-wagnerianism'));
 const choices = C.facetOptions(index).tags.flatMap(g => g.tags.map(t => t.value));
 assert.ok(choices.includes(pastoral.id) && !choices.includes('tag-post-wagnerianism'));
 assert.equal(choices.length, new Set(choices).size);
-assert.deepEqual(ids(R, 'tags=' + pastoral.id), ['rep-0005']);
+assert.deepEqual(inSample(ids(R, 'tags=' + pastoral.id)), ['rep-0005']);
 const bad = clone(formal);
 bad.tags.tags.at(-1).reading_id = pastoral.reading_id;
 assert.ok(C.validate(bad).some(msg => msg.includes('重复关联百科条目')));
@@ -257,8 +260,10 @@ assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
 assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
 // Composers without a sourced birth year sort after every dated one.
 const byBirth = ids(R, 'sort=composer-birth');
-assert.deepEqual(byBirth.slice(0, 5), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006']);
-assert.ok(byBirth.slice(5).every(id => R.works.get(id).composer.birth_year == null));
+const years = byBirth.map(id => R.works.get(id).composer.birth_year);
+const dated = years.filter(y => y != null);
+assert.deepEqual(years.slice(0, dated.length), [...dated].sort((x, y) => x - y));
+assert.deepEqual(byBirth.filter(id => SAMPLE.has(id)).slice(0, 5), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006']);
 assert.equal(C.serializeCriteria(C.parseCriteria('tag_mode=any')), 'tag_mode=any');
 assert.equal(C.serializeCriteria(C.parseCriteria('year_from=179&year_to=2110&sort=constructor')), '');
 assert.ok(C.worksForTag(R,'tag-love').secondary.length > 0);
@@ -289,6 +294,9 @@ assert.deepEqual(ids(F, 'sort=title'), ['fw-1','fw-2','fw-4','fw-3','fw-6','fw-5
 const cycle = F.works.get('fw-3'), song = F.works.get('fw-4');
 assert.equal(song.parent, cycle);
 assert.deepEqual(cycle.children.map(w => w.sequence), [1, 2]);
+const loose = clone(fixture);
+loose.works.find(w => w.parent_id === 'fw-3' && w.sequence === 1).sequence = null;
+assert.deepEqual(C.buildIndex(loose).works.get('fw-3').children.map(w => w.sequence), [2, null]);
 assert.deepEqual(song.versions.map(v => v.key), ['G 调', '降 E 调']);
 assert.deepEqual(song.difficulties, [1, 3]);
 assert.deepEqual([...song.voicesRecommended].sort(), ['high', 'low']);

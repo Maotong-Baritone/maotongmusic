@@ -1,0 +1,36 @@
+{
+  "batch": {"core": [], "secondary": []},
+  "works": {
+    "songsoftravel": {"core": ["流浪者"], "secondary": ["行走", "英国田园乐派"], "reason": "史蒂文森诗中的旅人一路远行，整套以漂泊为线索。"},
+    "thehouseoflife": {"core": ["爱情"], "secondary": ["晚期浪漫主义", "英国音乐复兴"], "reason": "六首罗塞蒂十四行诗都写爱情；音乐沿帕里一脉的晚期浪漫语言。"},
+    "tenblakesongs": {"core": [], "secondary": ["调式写法"], "reason": "各首取自布莱克不同诗作，主题各异；整套是人声与双簧管的调式线条写法。"},
+    "theinfiniteshiningheavens": {"core": ["夜晚"], "secondary": ["英国田园乐派"], "reason": "旅人夜夜在忧伤中望着海上的星空，直到一颗星降到身边。"},
+    "youthandlove": {"core": ["流浪者", "行走"], "secondary": ["爱情", "英国田园乐派"], "reason": "少年一路远行，只向园门边的她匆匆道别。"},
+    "lovesight": {"core": ["爱情"], "secondary": ["夜晚", "晚期浪漫主义", "英国音乐复兴"], "reason": "问何时最能看见爱人：在光中，还是暮色里两人独处时。"},
+    "silentnoon": {"core": ["爱情"], "secondary": ["田园景象", "花卉", "晚期浪漫主义", "英国音乐复兴"], "reason": "恋人午间躺在草地上，四周是金凤花田与山楂树篱。"},
+    "lovesminstrels": {"core": ["爱情", "音乐与歌唱"], "secondary": ["拟人", "晚期浪漫主义", "英国音乐复兴"], "reason": "爱的激情与崇敬化作吹双簧管与弹竖琴的两位乐师。"},
+    "heartshaven": {"core": ["爱情"], "secondary": ["泪水", "晚期浪漫主义", "英国音乐复兴"], "reason": "她有时像受惊的孩子，含泪躲进爱人怀里。"},
+    "deathinlove": {"core": ["死亡", "爱情"], "secondary": ["拟人", "晚期浪漫主义", "英国音乐复兴"], "reason": "蒙面女子收起爱的旗帜，说她与爱合一，她就是死亡。"},
+    "loveslastgift": {"core": ["爱情"], "secondary": ["拟人", "晚期浪漫主义", "英国音乐复兴"], "reason": "爱神把月桂叶交给他的歌者，作为最后的赠礼。"},
+    "infantjoy": {"core": ["孩童", "喜悦"], "secondary": ["对话体", "调式写法"], "reason": "两天大的婴儿说自己名叫“喜悦”，与母亲一问一答。"},
+    "apoisontree": {"core": ["善与恶"], "secondary": ["死亡", "调式写法"], "reason": "怒气藏而不发，长成结毒果的树，仇人倒毙树下。"},
+    "thepiper": {"core": ["音乐与歌唱", "孩童"], "secondary": ["对话体", "田园景象", "调式写法"], "reason": "吹笛人在山谷吹奏，云端的孩子请他吹一支羔羊之歌。"},
+    "london": {"core": ["行走"], "secondary": ["夜晚", "调式写法"], "reason": "诗人走过伦敦街巷，听见午夜街头的哭声与诅咒。"},
+    "thelamb": {"core": ["信仰", "孩童"], "secondary": ["田园景象", "调式写法"], "reason": "孩子问羔羊是谁造了你，答案是自称羔羊的那一位。"},
+    "theshepherd": {"core": ["田园景象"], "secondary": ["信仰", "调式写法"], "reason": "牧人整日随羊群而行，口中满是赞美。"},
+    "ahsunflower": {"core": ["花卉"], "secondary": ["拟人", "死亡", "调式写法"], "reason": "厌倦时光的向日葵数着太阳的脚步，向往金色之境。"},
+    "crueltyhasahumanheart": {"core": ["善与恶"], "secondary": ["拟人", "调式写法"], "reason": "残忍、嫉妒、恐惧、隐秘各有一副人的心、脸与形体。"},
+    "thedivineimage": {"core": ["信仰", "善与恶"], "secondary": ["拟人", "调式写法"], "reason": "怜悯、同情、和平、爱有人的形体，那里便有上帝。"},
+    "eternity": {"core": [], "secondary": ["调式写法"], "reason": "四行箴言，讲拥抱稍纵即逝的欢乐；内容标签都不贴切，只标写法。"}
+  },
+  "new_tags": [
+    {"id": "tag-dialogue", "name_zh": "对话体", "name_en": "Dialogue", "category": "literary-features", "aliases": ["问答体"], "definition": "诗歌以两个角色的问答或对话展开，演唱时要区分不同的声音。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-children", "name_zh": "孩童", "name_en": "Children", "category": "character", "aliases": ["儿童", "婴儿"], "definition": "以孩童或婴儿为叙述者或重要人物。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-pastoral-scenes", "name_zh": "田园景象", "name_en": "Pastoral Scenes", "category": "nature", "aliases": ["乡村", "田野", "牧场"], "definition": "歌词描绘田野、牧场、羊群或耕作等乡村景象。与风格标签「英国田园乐派」不同，这里只看诗的内容。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-night", "name_zh": "夜晚", "name_en": "Night", "category": "nature", "aliases": ["黑夜", "黄昏", "星空"], "definition": "歌词以夜晚、黄昏或星空为重要场景或意象。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-good-and-evil", "name_zh": "善与恶", "name_en": "Good and Evil", "category": "theme", "aliases": ["美德", "罪恶"], "definition": "以美德与恶行的对照，或人心中的善恶为主题。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-faith", "name_zh": "信仰", "name_en": "Faith", "category": "theme", "aliases": ["宗教", "上帝"], "definition": "以宗教信仰、上帝或基督为重要内容。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-english-musical-renaissance", "name_zh": "英国音乐复兴", "name_en": "English Musical Renaissance", "category": "musical-features", "aliases": ["English Musical Renaissance"], "definition": "19 世纪末至 20 世纪初英国艺术音乐的复兴，包括帕里、斯坦福一代的作曲与音乐教育传统。这里标记作品的风格背景。", "group_id": "styles", "reading_id": "english-musical-renaissance", "recommend": true},
+    {"id": "tag-modal-writing", "name_zh": "调式写法", "name_en": "Modal Writing", "category": "musical-features", "aliases": ["调式旋律", "modal"], "definition": "旋律或和声以教会调式、民歌调式等非大小调音阶为基础。只标具体写法，不代表某一时期风格。", "group_id": null, "reading_id": "scales-modes", "recommend": false}
+  ]
+}

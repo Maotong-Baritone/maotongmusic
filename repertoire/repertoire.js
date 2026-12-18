@@ -553,14 +553,17 @@
 
         if (work.children.length) {
             box.append(el('h2', '所含曲目 · ' + work.children.length + ' 首', 'font-serif'));
-            const ol = el('ol');
+            // Number the list only when every song's place is known; otherwise say it where it is.
+            const numbered = work.children.every(child => child.sequence);
+            const list = el(numbered ? 'ol' : 'ul');
             for (const child of work.children) {
                 const li = el('li');
-                if (child.sequence) li.value = child.sequence;
+                if (numbered) li.value = child.sequence;
                 li.append(link(child.title_original + (zhTitle(child) ? ' / ' + zhTitle(child) : ''), workUrl(child.id)));
-                ol.append(li);
+                if (!numbered && child.sequence) li.append(' · 第 ' + child.sequence + ' 首');
+                list.append(li);
             }
-            box.append(ol);
+            box.append(list);
         }
 
         if (work.tagLinks.length) { box.append(el('h2', '标签', 'font-serif'), tagChips(work)); box.append(el('p', '实心为核心标签，空心为次要标签。', 'repertoire-note')); }
