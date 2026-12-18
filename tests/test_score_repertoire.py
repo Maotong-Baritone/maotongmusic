@@ -24,8 +24,12 @@ globalThis.RepertoireCore = require(path.resolve('repertoire/repertoire-core.js'
 const C = globalThis.RepertoireCore;
 const SR = require(path.resolve('js/score-repertoire.js'));
 const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
-const formal = {works: read('works').works, versions: read('versions').versions,
+const formalAll = {works: read('works').works, versions: read('versions').versions,
     composers: read('composers').composers, tags: read('tags')};
+// The V0.2 acceptance table is written against the six V0.1 samples; tag batches are checked on formalAll.
+const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
+const formal = {...formalAll, works: formalAll.works.filter(w => SAMPLE.has(w.id)),
+    versions: formalAll.versions.filter(v => SAMPLE.has(v.work_id))};
 const fixture = JSON.parse(fs.readFileSync('tests/fixtures/repertoire/collections.json', 'utf8'));
 const clone = value => JSON.parse(JSON.stringify(value));
 const rows = JSON.parse(fs.readFileSync('data.json', 'utf8'));
@@ -68,7 +72,10 @@ vm.createContext(context);
 for (const file of ['js/composer-index.js','repertoire/repertoire-core.js','js/score-repertoire.js','js/app.js'])
   vm.runInContext(fs.readFileSync(file,'utf8'),context);
 const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
-context.formal = {works: read('works').works, versions: read('versions').versions, composers: read('composers').composers, tags: read('tags')};
+// Page cases count the six V0.1 samples only, as in the V0.2 acceptance table.
+const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
+context.formal = {works: read('works').works.filter(w => SAMPLE.has(w.id)), versions: read('versions').versions.filter(v => SAMPLE.has(v.work_id)),
+  composers: read('composers').composers, tags: read('tags')};
 context.catalog = JSON.parse(fs.readFileSync('data.json','utf8'));
 function evaluate(source){return vm.runInContext(source,context);}
 evaluate('musicData=catalog;initComposerDirectory(musicData);');
@@ -144,6 +151,24 @@ assert.equal(counts['tag-dream'], 2);
 const pastoral = SR.tagOptions(L).flatMap(g => g.tags.map(t => [t, g.category])).find(([t]) => t.id === 'tag-emergence-english-pastoralism');
 for (const q of ['英国田园乐派', 'English Pastoralism', 'english pastoral', '音乐风格']) assert(SR.tagMatchesQuery(pastoral[0], pastoral[1], q), q);
 assert(!SR.tagMatchesQuery(pastoral[0], pastoral[1], 'Après un rêve'));
+""")
+
+    def test_tag_batches_reach_the_score_library(self):
+        self.js(r"""
+const A = SR.build(formalAll, rows, raw => people.idsFor(raw));
+const listed = new Set([...formalAll.versions.flatMap(v => v.scores), ...formalAll.works.flatMap(w => w.scores || [])].map(s => s.public_id));
+assert.equal(A.scoreCount, listed.size);
+assert([...A.index.works.values()].flatMap(w => w.scoreLinks).every(l => l.status === 'available'));
+// A complete Dichterliebe PDF carries the set itself and all sixteen songs.
+const SET = '2e34f304-c4d0-5c1e-948c-d5e62097c8cf', GROLLE = 'edc6aecc-f77b-5a3a-9096-b33883603fe8';
+assert.deepEqual(SR.linksFor(A, SET).map(l => l.role).sort(), ['complete', ...Array(16).fill('contained')].sort());
+// A song's tag reaches its own score and the complete set that contains it.
+const pick = (lookup, tags) => SR.filterScores(lookup, rows, tags, 'all').items.map(r => r.public_id);
+const irony = pick(A, ['tag-irony']);
+assert(irony.includes(GROLLE) && irony.includes(SET));
+// Batch tags add to what the samples already matched; they never take a sample score away.
+const before = pick(L, ['tag-flowers']), after = pick(A, ['tag-flowers']);
+assert(before.every(id => after.includes(id)) && after.length > before.length);
 """)
 
     def test_url_state_round_trip(self):
@@ -252,8 +277,19 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         for value in [c["name"] for c in fixture["composers"]] + [w["title_original"] for w in fixture["works"]]:
             self.assertNotIn(value, formal)
         self.assertNotIn("00000000-0000-4000-8000", formal)
-        self.assertNotIn('"contained"', formal)
         self.assertNotIn("page_start", formal)
+
+    def test_formal_contained_links_point_at_their_own_complete_set(self):
+        works = {w["id"]: w for w in json.loads((ROOT / "repertoire/data/works.json").read_text(encoding="utf-8"))["works"]}
+        for work in works.values():
+            for score in work.get("scores", []):
+                if score.get("role") != "contained":
+                    continue
+                with self.subTest(work=work["id"], score=score["public_id"]):
+                    parent = works[work["parent_id"]]
+                    self.assertIn(score["public_id"], {s["public_id"] for s in parent["scores"] if s.get("role") == "complete"})
+                    self.assertTrue(work["catalog_number"].startswith(parent["catalog_number"] + " No. "), work["catalog_number"])
+                    self.assertNotIn("page_start", score)
 
 
 @unittest.skipUnless(shutil.which("node"), "requires Node.js")

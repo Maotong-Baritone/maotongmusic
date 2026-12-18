@@ -1,0 +1,36 @@
+{
+  "batch": {"core": [], "secondary": ["德国艺术歌曲"]},
+  "works": {
+    "op48": {"core": ["爱情", "失恋"], "secondary": ["梦境"], "reason": "从五月里萌生的爱情写到被弃与梦醒，最后把爱与痛一起埋葬。"},
+    "op48no1": {"core": ["春天", "爱情"], "secondary": ["思念"], "reason": "五月花蕾绽放，爱情在心中萌生，向她吐露渴望与思慕。"},
+    "op48no2": {"core": ["花卉", "爱情"], "secondary": ["泪水", "鸟"], "reason": "泪水化作花朵，叹息化作夜莺的合唱，都愿献给所爱的人。"},
+    "op48no3": {"core": ["爱情", "花卉"], "secondary": [], "reason": "从前爱玫瑰、百合、鸽子和太阳，如今只爱她一人。"},
+    "op48no4": {"core": ["爱情"], "secondary": ["泪水"], "reason": "凝视她的双眼，痛苦全消；听她说爱我，却忍不住痛哭。"},
+    "op48no5": {"core": ["花卉", "爱情"], "secondary": ["拟人"], "reason": "把灵魂浸入百合花萼，让百合吐出一首关于爱人的歌。"},
+    "op48no6": {"core": ["爱情"], "secondary": [], "reason": "莱茵河倒映科隆大教堂，圣母像的眉眼与爱人相像。"},
+    "op48no7": {"core": ["失恋"], "secondary": ["反讽", "梦境"], "reason": "一再说「我不怨恨」，心却已碎；梦中看见她心里的黑暗。"},
+    "op48no8": {"core": ["失恋", "花卉"], "secondary": ["拟人", "鸟"], "reason": "花儿、夜莺和星星若知我心伤都会来安慰，撕碎我心的却是她。"},
+    "op48no9": {"core": ["失恋"], "secondary": [], "reason": "笛子和提琴声中，心上人正在婚礼上跳舞，新郎不是我。"},
+    "op48no10": {"core": ["思念", "失恋"], "secondary": ["泪水"], "reason": "听到她曾唱过的小曲，满腔痛苦，跑到林间山上化作泪水。"},
+    "op48no11": {"core": ["失恋"], "secondary": ["反讽", "爱情"], "reason": "用老故事的轻快口吻讲三角恋，结尾说遇上的人心就碎了。"},
+    "op48no12": {"core": ["花卉", "拟人"], "secondary": ["行走", "失恋"], "reason": "夏日清晨在花园里默默走着，花儿低声劝他别怨她们的姐妹。"},
+    "op48no13": {"core": ["梦境", "失恋"], "secondary": ["泪水", "死亡"], "reason": "三次在梦中落泪：梦见她躺进坟墓、离我而去、仍然爱我。"},
+    "op48no14": {"core": ["梦境", "思念"], "secondary": ["泪水", "失恋"], "reason": "每夜梦见她，醒来时她给的柏枝不见了，那句话也忘了。"},
+    "op48no15": {"core": ["梦境"], "secondary": ["花卉"], "reason": "古老童话里招手的仙境，夜里常在梦中看见，天一亮就化成泡沫。"},
+    "op48no16": {"core": ["失恋", "死亡"], "secondary": ["反讽", "梦境"], "reason": "把旧歌和噩梦装进巨棺沉入大海，连同爱与痛一起埋葬。"}
+  },
+  "new_tags": [
+    {"id": "tag-heartbreak", "name_zh": "失恋", "name_en": "Heartbreak", "category": "emotion", "aliases": ["心碎"],
+     "definition": "爱情落空、被辜负或被抛弃后的痛苦与失落。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-german-lied", "name_zh": "德国艺术歌曲", "name_en": "German Lied", "category": "musical-features", "aliases": ["Lied", "德奥艺术歌曲"],
+     "definition": "以德语诗歌与钢琴伴奏紧密结合的独唱歌曲传统，在 19 世纪浪漫主义时期达到高峰。", "group_id": "styles", "reading_id": "german-lied", "recommend": true},
+    {"id": "tag-death", "name_zh": "死亡", "name_en": "Death", "category": "theme", "aliases": ["坟墓", "葬礼"],
+     "definition": "以死亡、坟墓或埋葬为重要内容或意象。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-irony", "name_zh": "反讽", "name_en": "Irony", "category": "literary-features", "aliases": ["讽刺"],
+     "definition": "字面意思与真实情感相反，或用轻快、夸张的口吻写痛苦。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-tears", "name_zh": "泪水", "name_en": "Tears", "category": "imagery-symbolism", "aliases": ["眼泪", "哭泣"],
+     "definition": "以眼泪或哭泣作为表达情感的重要意象。", "group_id": null, "reading_id": null, "recommend": false},
+    {"id": "tag-birds", "name_zh": "鸟", "name_en": "Birds", "category": "nature", "aliases": ["鸟儿", "夜莺"],
+     "definition": "以鸟或鸟鸣为重要意象，如夜莺、云雀。", "group_id": null, "reading_id": null, "recommend": false}
+  ]
+}

@@ -21,7 +21,7 @@
     {"id": "cw-set", "title_original": "Gartenlieder", "title_zh": "花园歌集", "composer_id": "cc-1", "catalog_number": "Op. 3",
      "genre": "song-cycle", "languages": ["de"], "tags": [{"tag_id": "c-night", "weight": "secondary", "context": "虚构说明：整套的背景。"}],
      "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "complete"}]},
-    {"id": "cw-a", "title_original": "Die Rose", "title_zh": "甲", "composer_id": "cc-1", "catalog_number": "Op. 3 No. 1",
+    {"id": "cw-a", "title_original": "Die Proberose", "title_zh": "甲", "composer_id": "cc-1", "catalog_number": "Op. 3 No. 1",
      "parent_id": "cw-set", "sequence": 1, "genre": "art-song", "languages": ["de"],
      "tags": [{"tag_id": "c-rose", "weight": "core"}],
      "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "contained", "page_start": 2, "page_end": 3}]},

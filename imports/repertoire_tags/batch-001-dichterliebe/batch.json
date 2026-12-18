@@ -1,0 +1,1217 @@
+{
+  "batch_id": "batch-001-dichterliebe",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 48\\b",
+    "period": "romantic"
+  },
+  "composer": {
+    "status": "new",
+    "name": "Robert Schumann",
+    "name_zh": "舒曼",
+    "route_key": "robert-schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op48",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dichterliebe",
+      "title_zh": "诗人之恋",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 48",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "complete"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op48no1",
+      "parent_key": "op48",
+      "sequence": 1,
+      "title_original": "Im wunderschönen Monat Mai",
+      "title_zh": "在那美丽的五月",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在可爱的五月中",
+        "在无比美丽的五月",
+        "在美丽的五月"
+      ],
+      "catalog_number": "Op. 48 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "19bfbb2b-4462-5354-b881-d5e982734898",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "5df5e4e2-a983-5513-9947-c136ad9e38fe",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "297b8400-666d-5033-a846-3841c1a88a20",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no2",
+      "parent_key": "op48",
+      "sequence": 2,
+      "title_original": "Aus meinen Tränen sprießen",
+      "title_zh": "从我的眼泪里长出",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在我泪光中",
+        "我的泪水涌出"
+      ],
+      "catalog_number": "Op. 48 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "323da0c8-639e-5fe1-a4e3-28a4a0cf006b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ef6186fd-3a33-5102-869a-0a3c25187db1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "534f4835-4209-5e77-91d0-4bfe99f3fc23",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no3",
+      "parent_key": "op48",
+      "sequence": 3,
+      "title_original": "Die Rose, die Lilie, die Taube, die Sonne",
+      "title_zh": "玫瑰、百合、鸽子、太阳",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "玫瑰百合鸽子太阳"
+      ],
+      "catalog_number": "Op. 48 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "35298817-1344-55ba-a349-3bfce4e76b57",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "a70a6e48-1369-56ee-a0f3-3e86b84130fb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2820419d-1270-5ccc-be06-1c6d438b10bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no4",
+      "parent_key": "op48",
+      "sequence": 4,
+      "title_original": "Wenn ich in deine Augen seh’",
+      "title_zh": "当我凝视你的双眼",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "当我凝视你的双眸",
+        "当我注视你的双眸"
+      ],
+      "catalog_number": "Op. 48 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e2bba1d7-9137-5609-8426-32954d8b8308",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "8d65dea1-c999-59f3-82b4-456fc35094e5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f8722c58-77a3-5464-8a28-864523a02cd2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no5",
+      "parent_key": "op48",
+      "sequence": 5,
+      "title_original": "Ich will meine Seele tauchen",
+      "title_zh": "我要将我的灵魂浸入",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我愿我的灵魂醉倒",
+        "我愿沉浸我的灵魂"
+      ],
+      "catalog_number": "Op. 48 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "de5c54bd-a309-5a29-999a-e34cf63c7393",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "52d1e1db-58d9-512f-80d2-1f741e11fcaa",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1cfaf3b9-05d2-50b0-a01b-8741795be2b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no6",
+      "parent_key": "op48",
+      "sequence": 6,
+      "title_original": "Im Rhein, im heiligen Strome",
+      "title_zh": "在莱茵河，在那神圣的河流中",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在莱茵河",
+        "莱茵河，圣洁之河"
+      ],
+      "catalog_number": "Op. 48 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e56c382e-c9f8-562a-adae-13789161541e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "20d80a10-cea1-5b47-a3b4-8147c55e0cd4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3548c5a6-0783-5ca0-9951-4c2871a8ae7d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no7",
+      "parent_key": "op48",
+      "sequence": 7,
+      "title_original": "Ich grolle nicht",
+      "title_zh": "我不怨恨",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我毫无怨恨"
+      ],
+      "catalog_number": "Op. 48 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "edc6aecc-f77b-5a3a-9096-b33883603fe8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no8",
+      "parent_key": "op48",
+      "sequence": 8,
+      "title_original": "Und wüssten’s die Blumen, die kleinen",
+      "title_zh": "如果小花儿知道",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "若小花们知道",
+        "那小白花儿若知道"
+      ],
+      "catalog_number": "Op. 48 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dd964e18-072b-5d71-8331-40cdfdfa6270",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "20413b19-ca99-5faf-8219-acd8f1742e5f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d3e65be8-cd03-5190-84b0-45f6da03da4a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no9",
+      "parent_key": "op48",
+      "sequence": 9,
+      "title_original": "Das ist ein Flöten und Geigen",
+      "title_zh": "笛子与提琴",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "那是长笛和提琴的声音",
+        "长笛与提琴"
+      ],
+      "catalog_number": "Op. 48 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bb656c5e-4538-5e58-b659-e2fc0fd3236d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "d5bdc34a-716b-52ca-9756-f0295616b4c3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3d518e54-0c5b-56a3-b796-67f6a1085b5a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no10",
+      "parent_key": "op48",
+      "sequence": 10,
+      "title_original": "Hör’ ich das Liedchen klingen",
+      "title_zh": "当我听到那小歌响起",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "当我听那小曲响起",
+        "我听到那歌声"
+      ],
+      "catalog_number": "Op. 48 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0be8b4c3-c941-5d2d-aab5-af7ed1c60fd0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "875e4672-38b9-55a7-b896-b46887cbfd06",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2733d130-f4c6-52e0-aba1-7e6f981538dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no11",
+      "parent_key": "op48",
+      "sequence": 11,
+      "title_original": "Ein Jüngling liebt ein Mädchen",
+      "title_zh": "一个青年爱上一个姑娘",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e3dad2bc-169a-51d1-b27e-33873ac512ab",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "4d85261d-b164-55fb-8eb4-fb98d640e486",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "31569a1d-4d38-54b9-b888-f953819f0d52",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no12",
+      "parent_key": "op48",
+      "sequence": 12,
+      "title_original": "Am leuchtenden Sommermorgen",
+      "title_zh": "在灿烂的夏日清晨",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "一个明朗的夏日早晨",
+        "在明朗的夏日清晨"
+      ],
+      "catalog_number": "Op. 48 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e551e479-e7e1-5bcc-8f00-ce115c5c8e1d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "6eeb9ddd-51d8-566d-8609-7114e2f460df",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a49fee43-8475-504b-904f-39bca0c60974",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no13",
+      "parent_key": "op48",
+      "sequence": 13,
+      "title_original": "Ich hab’ im Traum geweinet",
+      "title_zh": "我在梦中哭泣",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我在梦里哭泣",
+        "我曾在梦中哭泣"
+      ],
+      "catalog_number": "Op. 48 No. 13",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7a9fffe6-e225-5e26-a35d-093ffa70eca7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "09971593-0158-5367-8bec-db575a547ce3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ce2b135a-a679-54d5-b1a3-bd9b8a310129",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no14",
+      "parent_key": "op48",
+      "sequence": 14,
+      "title_original": "Allnächtlich im Traume",
+      "title_zh": "每晚在梦里见到你",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "每夜在梦中",
+        "每夜在梦里见到你"
+      ],
+      "catalog_number": "Op. 48 No. 14",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4229d510-379c-503c-ae69-c58c59ad752a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "0299377c-4d5a-5c66-8443-5ea62752160f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "87d39630-3191-5409-aaf0-6c5600251f41",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no15",
+      "parent_key": "op48",
+      "sequence": 15,
+      "title_original": "Aus alten Märchen",
+      "title_zh": "从古老的童话中招手",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "从古老的童话",
+        "古老传说"
+      ],
+      "catalog_number": "Op. 48 No. 15",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b7440a3d-2ffc-5e90-982c-bb84a130ea52",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "7a3f9b6b-0f80-5b10-94ab-e883c5702c18",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fb5cfb59-cf68-5090-bcd7-2c8f1c5b1a4d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no16",
+      "parent_key": "op48",
+      "sequence": 16,
+      "title_original": "Die alten, bösen Lieder",
+      "title_zh": "那些古老而邪恶的歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "古老而邪恶的歌"
+      ],
+      "catalog_number": "Op. 48 No. 16",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2e34f304-c4d0-5c1e-948c-d5e62097c8cf",
+          "role": "contained"
+        },
+        {
+          "public_id": "c9b977df-8463-545b-a9df-ca217187cebc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0938af94-ecf4-5b35-ad9e-60e7809ccd8c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "041c32f3-d63a-58ed-96e7-b53c71acc516",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "be728d5a-bdec-598c-97d5-b437ad986868",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

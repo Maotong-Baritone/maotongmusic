@@ -7,6 +7,7 @@
     {"id": "composer-0003", "name": "Gabriel Fauré", "name_zh": "福雷", "route_key": "gabriel-faure", "birth_year": 1845, "birth_year_source": "https://oxfordsong.org/composer/gabriel-faur%C3%A9"},
     {"id": "composer-0004", "name": "Sergei Rachmaninoff", "name_zh": "拉赫玛尼诺夫", "aliases": ["Rachmaninov", "Сергей Рахманинов"], "route_key": "sergei-rachmaninoff", "birth_year": 1873, "birth_year_source": "https://oxfordsong.org/composer/sergei-rachmaninov"},
     {"id": "composer-0005", "name": "Ralph Vaughan Williams", "name_zh": "沃恩·威廉姆斯", "route_key": "ralph-vaughan-williams", "birth_year": 1872, "birth_year_source": "https://www.rvwsociety.com/short-biography/"},
-    {"id": "composer-0006", "name": "罗忠镕", "route_key": "罗忠镕", "birth_year": 1924, "birth_year_source": "https://eaiapp.ccom.edu.cn/wap/material?id=43467"}
+    {"id": "composer-0006", "name": "罗忠镕", "route_key": "罗忠镕", "birth_year": 1924, "birth_year_source": "https://eaiapp.ccom.edu.cn/wap/material?id=43467"},
+    {"id": "composer-0007", "name": "Robert Schumann", "name_zh": "舒曼", "route_key": "robert-schumann", "birth_year": null, "birth_year_source": null}
   ]
 }

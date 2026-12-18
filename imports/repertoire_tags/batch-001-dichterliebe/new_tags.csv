@@ -1,0 +1,7 @@
+﻿确认,中文名,英文名,分类,别名,定义,分组,百科条目,用到的作品数,AI建议,id
+y,失恋,Heartbreak,emotion,心碎,爱情落空、被辜负或被抛弃后的痛苦与失落。,,,10,推荐,tag-heartbreak
+y,德国艺术歌曲,German Lied,musical-features,Lied、德奥艺术歌曲,以德语诗歌与钢琴伴奏紧密结合的独唱歌曲传统，在 19 世纪浪漫主义时期达到高峰。,styles,german-lied,17,推荐,tag-german-lied
+y,死亡,Death,theme,坟墓、葬礼,以死亡、坟墓或埋葬为重要内容或意象。,,,2,推荐,tag-death
+y,反讽,Irony,literary-features,讽刺,字面意思与真实情感相反，或用轻快、夸张的口吻写痛苦。,,,3,推荐,tag-irony
+y,泪水,Tears,imagery-symbolism,眼泪、哭泣,以眼泪或哭泣作为表达情感的重要意象。,,,5,可选,tag-tears
+y,鸟,Birds,nature,鸟儿、夜莺,以鸟或鸟鸣为重要意象，如夜莺、云雀。,,,2,可选,tag-birds

@@ -35,6 +35,10 @@ const clone = value => JSON.parse(JSON.stringify(value));
 const ids = (index, search) => C.filterWorks(index, C.parseCriteria(search)).map(w => w.id);
 const F = C.buildIndex(fixture);
 const R = C.buildIndex(formal);
+// The six V0.1 samples, indexed alone: their handoff expectations stay fixed as tag batches are added.
+const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
+const S = C.buildIndex({...formal, works: formal.works.filter(w => SAMPLE.has(w.id)),
+    versions: formal.versions.filter(v => SAMPLE.has(v.work_id))});
 """
 
 
@@ -109,7 +113,9 @@ for (const q of ['英国田园乐派', '英国田园乐派的形成', 'English P
 }
 assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-walking&lang=en'), ['rep-0005']);
 assert.deepEqual(ids(index, 'tags=' + pastoral.id + ',tag-flowers'), []);
-assert.equal(ids(index, 'tags=' + pastoral.id + ',tag-flowers&tag_mode=any').length, 3);
+const either = ids(index, 'tags=' + pastoral.id + ',tag-flowers&tag_mode=any');
+assert.deepEqual(new Set(either), new Set([...ids(index, 'tags=' + pastoral.id), ...ids(index, 'tags=tag-flowers')]));
+assert.equal(either.filter(id => SAMPLE.has(id)).length, 3);
 assert.deepEqual(ids(index, 'tags=tag-late-romanticism'), ['rep-0004']);
 assert.deepEqual(ids(index, 'tags=tag-post-wagnerianism'), []);
 assert.ok(index.tags.has('tag-post-wagnerianism'));
@@ -124,25 +130,26 @@ assert.ok(C.validate(bad).some(msg => msg.includes('重复关联百科条目')))
 
     def test_first_samples_counts(self):
         self.node(r"""
-assert.equal(R.works.size, 6);
-assert.equal(new Set([...R.works.values()].map(w => w.composer_id)).size, 6);
-assert.deepEqual([...new Set([...R.works.values()].flatMap(w => w.languages))].sort(), ['de','en','fr','it','ru','zh']);
-const scores = [...R.works.values()].flatMap(w => w.scoreLinks.map(s => s.public_id));
+assert.equal(S.works.size, 6);
+assert.equal(new Set([...S.works.values()].map(w => w.composer_id)).size, 6);
+assert.deepEqual([...new Set([...S.works.values()].flatMap(w => w.languages))].sort(), ['de','en','fr','it','ru','zh']);
+const scores = [...S.works.values()].flatMap(w => w.scoreLinks.map(s => s.public_id));
 assert.equal(scores.length, 7);
 assert.equal(new Set(scores).size, 7);
 // Route keys must equal the site's composer IDs from the handoff.
-assert.deepEqual(formal.composers.map(c => C.routeKey(c.name)), ['giulio-caccini','wolfgang-amadeus-mozart',
+assert.deepEqual(formal.composers.slice(0, 6).map(c => C.routeKey(c.name)), ['giulio-caccini','wolfgang-amadeus-mozart',
     'gabriel-faure','sergei-rachmaninoff','ralph-vaughan-williams','罗忠镕']);
+assert.ok(formal.composers.every(c => c.route_key === C.routeKey(c.name)));
 """)
 
     def test_first_samples_handoff_checks(self):
         self.node(r"""
-const title = (search) => ids(R, search).map(id => R.works.get(id).title_original);
+const title = (search) => ids(S, search).map(id => S.works.get(id).title_original);
 assert.deepEqual(title('tags=tag-flowers,tag-twelve-tone&tag_mode=any').sort(), ['Das Veilchen', '涉江采芙蓉'].sort());
 assert.deepEqual(title('tags=tag-flowers,tag-twelve-tone'), ['涉江采芙蓉']);
 assert.deepEqual(title('tags=tag-flowers&lang=de'), ['Das Veilchen']);
 for (const q of ['梦后', 'Après un rêve', 'apres un reve', 'Op. 7 No. 1']) assert.deepEqual(title('q=' + encodeURIComponent(q)), ['Après un rêve'], q);
-const reve = R.works.get(ids(R, 'q=梦后')[0]);
+const reve = S.works.get(ids(S, 'q=梦后')[0]);
 assert.equal(reve.versions.length, 2);
 assert.equal(reve.scoreLinks.length, 2);
 // Cyrillic and Chinese find the same work; so do poet spellings.
@@ -152,12 +159,34 @@ assert.deepEqual(title('q=' + encodeURIComponent('K. 476')), ['Das Veilchen']);
 assert.deepEqual(title('q=' + encodeURIComponent('Songs of Travel')), ['The vagabond']);
 // Anonymous texts are searchable but never grouped as one author option.
 assert.equal(C.facetOptions(R).author.some(a => a.label.includes('佚名')), false);
-assert.equal(ids(R, 'q=' + encodeURIComponent('佚名')).length, 2);
+assert.equal(ids(S, 'q=' + encodeURIComponent('佚名')).length, 2);
 // Version voices come from score records and stay out of composer-designated voices.
-const rach = R.works.get('rep-0004');
+const rach = S.works.get('rep-0004');
 assert.deepEqual([...rach.voicesDesignated], []);
-assert.deepEqual(ids(R, 'voice=baritone&voice_source=designated'), []);
-assert.deepEqual(ids(R, 'voice=baritone'), ['rep-0004']);
+assert.deepEqual(ids(S, 'voice=baritone&voice_source=designated'), []);
+assert.deepEqual(ids(S, 'voice=baritone'), ['rep-0004']);
+""")
+
+    def test_dichterliebe_batch(self):
+        self.node(r"""
+const batch = [...R.works.values()].filter(w => w.batch_id === 'batch-001-dichterliebe');
+assert.equal(batch.length, 17);
+assert.ok(batch.every(w => w.review_status === 'pending' && w.tagLinks.length));
+const cycle = R.works.get('rep-0007');
+assert.equal(cycle.title_original, 'Dichterliebe');
+assert.equal(cycle.composer.name, 'Robert Schumann');
+assert.equal(cycle.composer.birth_year, null);
+assert.deepEqual(cycle.children.map(w => w.sequence), Array.from({length: 16}, (_, i) => i + 1));
+const sets = cycle.scoreLinks.map(s => s.public_id).sort();
+assert.equal(sets.length, 2);
+for (const song of cycle.children) {
+    assert.equal(song.catalog_number, 'Op. 48 No. ' + song.sequence);
+    assert.deepEqual(song.scoreLinks.filter(s => s.role === 'contained').map(s => s.public_id).sort(), sets, song.id);
+    assert.equal(song.versions.length, song.sequence === 7 ? 1 : 3, song.id);
+}
+assert.deepEqual(ids(R, 'q=' + encodeURIComponent('我不怨恨')), ['rep-0014']);
+assert.deepEqual(ids(R, 'tags=tag-german-lied').length, 17);
+assert.ok(ids(R, 'tags=tag-heartbreak').includes('rep-0014'));
 """)
 
     def test_chinese_and_latin_search(self):
@@ -219,12 +248,16 @@ assert.deepEqual(ids(F, 'genre=aria&tags=t-sea&lang=it&voice=soprano'), ['fw-2']
         self.node(r"""
 assert.equal(R.categories.length, 10);
 assert.ok([...R.works.values()].every(w => w.tagLinks.length));
-assert.deepEqual(ids(R, 'q=flowers').sort(), ['rep-0002','rep-0006']);
+assert.deepEqual(ids(S, 'q=flowers').sort(), ['rep-0002','rep-0006']);
 assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
 assert.deepEqual(ids(R, 'q=歌德'), ['rep-0002']);
 assert.deepEqual(ids(R, 'q=Op.+14+No.+1'), []);
 assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
-assert.deepEqual(ids(R, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
+assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
+// Composers without a sourced birth year sort after every dated one.
+const byBirth = ids(R, 'sort=composer-birth');
+assert.deepEqual(byBirth.slice(0, 5), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006']);
+assert.ok(byBirth.slice(5).every(id => R.works.get(id).composer.birth_year == null));
 assert.equal(C.serializeCriteria(C.parseCriteria('tag_mode=any')), 'tag_mode=any');
 assert.equal(C.serializeCriteria(C.parseCriteria('year_from=179&year_to=2110&sort=constructor')), '');
 assert.ok(C.worksForTag(R,'tag-love').secondary.length > 0);
@@ -337,8 +370,9 @@ const rows = JSON.parse(fs.readFileSync('data.json','utf8'));
 const people = ComposerIndex.build(rows);
 const build = () => C.buildIndex(formal, {catalog:C.makeCatalog(rows, people.idsFor)});
 const all = [...build().works.values()].flatMap(w=>w.scoreLinks);
-assert.equal(all.length, 7);
-assert.ok(all.every(link => link.status === 'available'));
+const listed = formal.versions.flatMap(v => v.scores).length + formal.works.flatMap(w => w.scores || []).length;
+assert.equal(all.length, listed);
+assert.ok(all.every(link => link.status === 'available'), JSON.stringify(all.filter(l => l.status !== 'available').map(l => [l.public_id, l.status])));
 const mozart = build().works.get('rep-0002').scoreLinks[0].row;
 const status = () => build().works.get('rep-0002').scoreLinks[0].status;
 mozart.title = 'Der Zauberer（魔术师）, K.472';
@@ -384,10 +418,13 @@ class RepertoireDataTest(unittest.TestCase):
                 row = rows[score["public_id"]]
                 name = composers[work["composer_id"]]["name"]
                 self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
-                self.assertEqual(row["category"], "艺术歌曲")
+                self.assertIn(row["category"], {"艺术歌曲", "声乐套曲"})
                 number = (row.get("bilingual_title") or {}).get("catalog_number")
                 if number and work.get("catalog_number"):
-                    self.assertEqual(number, work["catalog_number"])
+                    if score.get("role") == "contained":
+                        self.assertTrue(work["catalog_number"].startswith(number + " "), (number, work["catalog_number"]))
+                    else:
+                        self.assertEqual(number, work["catalog_number"])
 
     def test_sample_rows_keep_site_titles_and_languages(self):
         rows = {row["public_id"]: row for row in self.catalogue if row.get("public_id")}
@@ -430,7 +467,9 @@ class RepertoireDataTest(unittest.TestCase):
         for version in self.data["versions"]:
             for key in ("range_low", "range_high", "tessitura_low", "tessitura_high", "difficulty"):
                 self.assertIsNone(version[key])
-        no_year = {w["title_original"] for w in self.data["works"] if w["composition_year_start"] is None}
+        # Tag-batch records are light: their years wait for a cited source.
+        no_year = {w["title_original"] for w in self.data["works"]
+                   if w["composition_year_start"] is None and not w.get("batch_id")}
         self.assertEqual(no_year, {"Amarilli, mia bella", "The vagabond"})
 
     def test_fixture_names_never_reach_formal_data(self):

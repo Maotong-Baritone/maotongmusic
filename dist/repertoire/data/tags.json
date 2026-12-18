@@ -51,6 +51,12 @@
     {"id": "tag-musical-impressionism", "category": "musical-features", "group_id": "styles", "reading_id": "musical-impressionism", "name_zh": "法国印象主义音乐", "name_en": "Musical Impressionism", "parent_id": null, "aliases": ["法国印象派音乐"], "definition": "世纪之交法国音乐中对音响色彩、调式、和声与织体的探索。"},
     {"id": "tag-musical-symbolism", "category": "musical-features", "group_id": "styles", "reading_id": "musical-symbolism", "name_zh": "音乐中的象征主义", "name_en": "Musical Symbolism", "parent_id": null, "aliases": [], "definition": "象征主义诗歌、美学和戏剧思想在音乐中的体现，常借暗示和文学意象展开。"},
     {"id": "tag-early-expressionism", "category": "musical-features", "group_id": "styles", "reading_id": "early-expressionism", "name_zh": "早期表现主义", "name_en": "Early Expressionism", "parent_id": null, "aliases": [], "definition": "20 世纪初侧重内在心理体验、情感冲突与新表达方式的音乐思潮。"},
-    {"id": "tag-neoclassicism", "category": "musical-features", "group_id": "styles", "reading_id": "neoclassicism", "name_zh": "新古典主义", "name_en": "Neoclassicism", "parent_id": null, "aliases": [], "definition": "20 世纪作曲家用现代音乐语言重新诠释历史体裁、形式与对位传统的创作倾向。"}
+    {"id": "tag-neoclassicism", "category": "musical-features", "group_id": "styles", "reading_id": "neoclassicism", "name_zh": "新古典主义", "name_en": "Neoclassicism", "parent_id": null, "aliases": [], "definition": "20 世纪作曲家用现代音乐语言重新诠释历史体裁、形式与对位传统的创作倾向。"},
+    {"id": "tag-heartbreak", "category": "emotion", "name_zh": "失恋", "name_en": "Heartbreak", "parent_id": null, "aliases": ["心碎"], "definition": "爱情落空、被辜负或被抛弃后的痛苦与失落。"},
+    {"id": "tag-german-lied", "category": "musical-features", "name_zh": "德国艺术歌曲", "name_en": "German Lied", "parent_id": null, "aliases": ["Lied", "德奥艺术歌曲"], "definition": "以德语诗歌与钢琴伴奏紧密结合的独唱歌曲传统，在 19 世纪浪漫主义时期达到高峰。", "group_id": "styles", "reading_id": "german-lied"},
+    {"id": "tag-death", "category": "theme", "name_zh": "死亡", "name_en": "Death", "parent_id": null, "aliases": ["坟墓", "葬礼"], "definition": "以死亡、坟墓或埋葬为重要内容或意象。"},
+    {"id": "tag-irony", "category": "literary-features", "name_zh": "反讽", "name_en": "Irony", "parent_id": null, "aliases": ["讽刺"], "definition": "字面意思与真实情感相反，或用轻快、夸张的口吻写痛苦。"},
+    {"id": "tag-tears", "category": "imagery-symbolism", "name_zh": "泪水", "name_en": "Tears", "parent_id": null, "aliases": ["眼泪", "哭泣"], "definition": "以眼泪或哭泣作为表达情感的重要意象。"},
+    {"id": "tag-birds", "category": "nature", "name_zh": "鸟", "name_en": "Birds", "parent_id": null, "aliases": ["鸟儿", "夜莺"], "definition": "以鸟或鸟鸣为重要意象，如夜莺、云雀。"}
   ]
 }
