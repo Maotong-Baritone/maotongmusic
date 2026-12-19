@@ -90,6 +90,8 @@
     {"id": "tag-legend", "category": "theme", "name_zh": "传说", "name_en": "Legend", "parent_id": null, "aliases": ["神话", "民间传说", "超自然"], "definition": "以传说、神话或民间故事中的人物与奇异情节为题材，如魔女罗蕾莱、化作石像的骑士。"},
     {"id": "tag-fear", "category": "emotion", "name_zh": "恐惧", "name_en": "Fear", "parent_id": null, "aliases": ["害怕", "惊惧"], "definition": "人物感到害怕、惊惶或毛骨悚然。"},
     {"id": "tag-weddings", "category": "theme", "name_zh": "婚礼", "name_en": "Weddings", "parent_id": null, "aliases": ["新娘", "婚约", "订婚"], "definition": "以婚礼、订婚或新娘为重要情节或意象。"},
-    {"id": "tag-female-narrator", "category": "character", "name_zh": "女性叙述者", "name_en": "Female narrator", "parent_id": null, "aliases": ["女性视角"], "definition": "诗以女性的口吻第一人称叙述。选曲时可作参考，不限定演唱者的性别或声部。"}
+    {"id": "tag-female-narrator", "category": "character", "name_zh": "女性叙述者", "name_en": "Female narrator", "parent_id": null, "aliases": ["女性视角"], "definition": "诗以女性的口吻第一人称叙述。选曲时可作参考，不限定演唱者的性别或声部。"},
+    {"id": "tag-farewell", "category": "theme", "name_zh": "离别", "name_en": "Farewell", "parent_id": null, "aliases": ["告别", "道别", "别离"], "definition": "人物与恋人、亲友或故乡告别。"},
+    {"id": "tag-scripture", "category": "literary-features", "name_zh": "圣经经文", "name_en": "Scripture", "parent_id": null, "aliases": ["经文", "圣经"], "definition": "歌词取自《圣经》经文，多为散文体，而非诗人所写的诗。"}
   ]
 }

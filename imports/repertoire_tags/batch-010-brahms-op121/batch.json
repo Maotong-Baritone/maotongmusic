@@ -1,0 +1,252 @@
+{
+  "batch_id": "batch-010-brahms-op121",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. 121\\b",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "new",
+    "name": "Johannes Brahms",
+    "name_zh": "勃拉姆斯",
+    "route_key": "johannes-brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op121",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier ernste Gesänge",
+      "title_zh": "四首严肃的歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "四首严肃之歌",
+        "四首庄严的歌"
+      ],
+      "catalog_number": "Op. 121",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5ac8cc91-f689-49a4-8fa9-1803fa61249d",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op121no1",
+      "parent_key": "op121",
+      "sequence": 1,
+      "title_original": "Denn es gehet dem Menschen wie dem Vieh",
+      "title_zh": "人类的遭遇和野兽一样",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 121 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5ac8cc91-f689-49a4-8fa9-1803fa61249d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "50200b91-2261-4efe-93c3-10650724dfd4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b65252a4-ff51-4ec8-8509-8fa6421b2cf3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op121no2",
+      "parent_key": "op121",
+      "sequence": 2,
+      "title_original": "Ich wandte mich und sahe an alle",
+      "title_zh": "我转身看见",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我转过身"
+      ],
+      "catalog_number": "Op. 121 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5ac8cc91-f689-49a4-8fa9-1803fa61249d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cf2b2782-2818-4c4b-873d-3363985650bc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6db4befa-6d0d-4103-8415-e20efa737e87",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op121no3",
+      "parent_key": "op121",
+      "sequence": 3,
+      "title_original": "O Tod, wie bitter bist du",
+      "title_zh": "死亡，多么痛苦",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "噢死亡，你是多么痛苦"
+      ],
+      "catalog_number": "Op. 121 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5ac8cc91-f689-49a4-8fa9-1803fa61249d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3869d2bb-e364-4c85-af0e-94df56b59529",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e7dd2620-f4d7-4ecb-a820-e1d5eab4ee86",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op121no4",
+      "parent_key": "op121",
+      "sequence": 4,
+      "title_original": "Wenn ich mit Menschen- und mit Engelszungen redete",
+      "title_zh": "我若能说万人的方言",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "尽管我以人或天使的舌头讲话"
+      ],
+      "catalog_number": "Op. 121 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5ac8cc91-f689-49a4-8fa9-1803fa61249d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7bcf287d-da2c-4a4e-8ab1-35cd27dd59d6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "151ad2c3-fd55-4c60-8074-38a153bc991a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

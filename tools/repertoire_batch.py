@@ -51,7 +51,7 @@ CJK_RE = re.compile(r'[\u4e00-\u9fff]')
 LATIN_RE = re.compile(r'[A-Za-z\u00c0-\u024f]')
 EDITION_WORDS = r'版|调|声部|整套|整册|钢琴|独唱|合唱|选|册|总谱|缩编|附'
 CONTENTS_RES = (re.compile(r'^\s*(\d+)\s*[.、]\s*(\S.*?)\s*$'), re.compile(r'^\s*(\S.*?)\s+no\.?\s*(\d+)\s*$', re.I))
-KEY_RE = re.compile(r'^(?:降|升)?[A-G](?:[#b♯♭])?(?:大|小)?调$')
+KEY_RE = re.compile(r'^(降|升)?([A-Ga-g][#b♯♭]?)(大|小)?调$')
 SPLIT_RE = re.compile(r'[、,，;；/\s]+')
 REVIEW_FIELDS = ['确认', '编号', '序号', '原题', '中文题', '谱件', '建议核心标签', '建议次要标签', '依据',
                  '改后核心标签', '改后次要标签', '备注']
@@ -184,7 +184,9 @@ def parse_row(row: dict) -> dict:
     tonality = (row.get('tonality') or '').strip()
     parts = [p for p in (row.get('voice_types') or '').split('、') if p]
     voice = parts[0] if parts and parts[0] in VOICES else None
-    key = re.sub(r'调$', ' 调', tonality) if KEY_RE.match(tonality) else None
+    m = KEY_RE.match(tonality)
+    # Spaced like the rest of the site, 「降 E 调」: 「降E大调」 -> 「降 E 大调」, 「d小调」 -> 「d 小调」.
+    key = ' '.join(x for x in (m.group(1), m.group(2), (m.group(3) or '') + '调') if x) if m else None
     label = [voice + '版'] if voice else []
     label += [key or tonality] if (key or tonality) else []
     label += ['独唱与钢琴'] if '钢琴' in parts else []

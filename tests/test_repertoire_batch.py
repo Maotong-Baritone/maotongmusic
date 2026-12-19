@@ -107,6 +107,12 @@ class BatchToolTest(unittest.TestCase):
         self.assertIn('花卉（自然）', ai_input)
         self.assertNotIn('\r\n', (self.batch / 'batch.json').read_bytes().decode('utf-8'))
 
+    def test_keys_are_spaced_like_the_rest_of_the_site(self):
+        key = lambda t: rb.parse_row({'public_id': None, 'title': 'X', 'tonality': t})['key']
+        self.assertEqual([key(t) for t in ('C调', '降E调', '降E大调', 'd小调', 'F#小调')],
+                         ['C 调', '降 E 调', '降 E 大调', 'd 小调', 'F# 小调'])
+        self.assertIsNone(key('e小调转E大调'))  # a key change is printed as the catalogue writes it
+
     def test_set_genre_comes_from_its_collection_scores_not_the_first_row(self):
         rows = [{**ROWS[0], 'public_id': U(6), 'title': 'Liederkreis, Op. 3（整套）', 'category': '艺术歌曲'}] + ROWS
         self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')

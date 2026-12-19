@@ -12,6 +12,7 @@
     {"id": "composer-0008", "name": "Franz Schubert", "name_zh": "舒伯特", "route_key": "franz-schubert", "birth_year": 1797, "birth_year_source": "https://oxfordsong.org/composer/franz-schubert"},
     {"id": "composer-0009", "name": "George Butterworth", "name_zh": "巴特沃斯", "route_key": "george-butterworth", "birth_year": 1885, "birth_year_source": "https://oxfordsong.org/composer/george-butterworth"},
     {"id": "composer-0010", "name": "Maurice Ravel", "name_zh": "拉威尔", "route_key": "maurice-ravel", "birth_year": 1875, "birth_year_source": "https://oxfordsong.org/composer/maurice-ravel"},
-    {"id": "composer-0011", "name": "Jacques Ibert", "name_zh": "伊贝尔", "route_key": "jacques-ibert", "birth_year": 1890, "birth_year_source": "https://oxfordsong.org/composer/jacques-ibert"}
+    {"id": "composer-0011", "name": "Jacques Ibert", "name_zh": "伊贝尔", "route_key": "jacques-ibert", "birth_year": 1890, "birth_year_source": "https://oxfordsong.org/composer/jacques-ibert"},
+    {"id": "composer-0012", "name": "Johannes Brahms", "name_zh": "勃拉姆斯", "route_key": "johannes-brahms", "birth_year": null, "birth_year_source": null}
   ]
 }

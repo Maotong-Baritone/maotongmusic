@@ -1,0 +1,614 @@
+{
+  "batch_id": "batch-009-schumann-op24",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 24\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Heinrich Heine / 海因里希·海涅"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op24",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liederkreis",
+      "title_zh": "海涅联篇歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "海涅歌曲集",
+        "海涅联篇歌集",
+        "联篇歌曲",
+        "联篇歌集"
+      ],
+      "catalog_number": "Op. 24",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "complete"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op24no1",
+      "parent_key": "op24",
+      "sequence": 1,
+      "title_original": "Morgens steh’ ich auf und frage",
+      "title_zh": "我早晨起身便问到",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "清晨起身我便问"
+      ],
+      "catalog_number": "Op. 24 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "97c279c0-efd6-502f-80ca-32f8662af0b1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "41c8644c-11a7-523b-8de2-3723f02a7457",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no2",
+      "parent_key": "op24",
+      "sequence": 2,
+      "title_original": "Es treibt mich hin",
+      "title_zh": "我心神不宁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "它驱使我去那里",
+        "我坐立不安"
+      ],
+      "catalog_number": "Op. 24 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "eec20c83-5bc8-57f4-af7c-5dbaaa5932ab",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "6bb29649-5a9e-5853-a2fa-a5312796bde0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no3",
+      "parent_key": "op24",
+      "sequence": 3,
+      "title_original": "Ich wandelte unter den Bäumen",
+      "title_zh": "我在树群下漫步",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我在树下漫步"
+      ],
+      "catalog_number": "Op. 24 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5bc81f9a-48ee-5e68-aa33-94d0fb09ac9d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "3efb562a-d951-506f-aedd-b1847374fd5f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no4",
+      "parent_key": "op24",
+      "sequence": 4,
+      "title_original": "Lieb’ Liebchen, leg’s Händchen",
+      "title_zh": "亲爱的，把手放在我心上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亲爱的人儿",
+        "把手放在我心上"
+      ],
+      "catalog_number": "Op. 24 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8b49651d-79ca-5c47-8202-79b451e1f65a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "074effde-428a-5503-b00c-1755cc9dce15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no5",
+      "parent_key": "op24",
+      "sequence": 5,
+      "title_original": "Schöne Wiege meiner Leiden",
+      "title_zh": "我苦痛的美丽摇篮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我苦难的美丽摇篮",
+        "美丽的摇篮"
+      ],
+      "catalog_number": "Op. 24 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "478b8c13-7112-5412-86e1-c6a472e19a5a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b37226cf-7f82-5247-bc0a-9d405549b0da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no6",
+      "parent_key": "op24",
+      "sequence": 6,
+      "title_original": "Warte, warte, wilder Schiffmann",
+      "title_zh": "等等，狂野的船夫",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "等一等，船夫",
+        "等等，粗犷的船夫"
+      ],
+      "catalog_number": "Op. 24 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2361f6c5-58df-57d1-9849-337fc31e7931",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "f8afb9fe-00c7-5ab7-be89-1bcff1b4d8b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no7",
+      "parent_key": "op24",
+      "sequence": 7,
+      "title_original": "Berg’ und Burgen schau’n herunter",
+      "title_zh": "群山和城堡俯瞰莱茵河",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "山峦与城堡",
+        "群山与城堡俯瞰"
+      ],
+      "catalog_number": "Op. 24 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c3ca9717-1c92-500e-9303-ac7f74ae1eb0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "58498006-604e-587e-b396-f07fc1128ed5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no8",
+      "parent_key": "op24",
+      "sequence": 8,
+      "title_original": "Anfangs wollt’ ich fast verzagen",
+      "title_zh": "起初我几乎绝望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "起先我几乎失去勇气"
+      ],
+      "catalog_number": "Op. 24 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d80ce758-8666-55df-8e8b-03c2d4fff984",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "dde22f3d-df23-59c0-b0e1-e63a998da89c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op24no9",
+      "parent_key": "op24",
+      "sequence": 9,
+      "title_original": "Mit Myrten und Rosen",
+      "title_zh": "以桃金娘与玫瑰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "桃金娘与玫瑰",
+        "用桃金娘和玫瑰"
+      ],
+      "catalog_number": "Op. 24 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5847a81a-413f-5407-a0cd-2c6d2fa4ec4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "dc3d0f2b-3980-5e9f-b130-2a32489bef6b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1b335b03-20cc-524a-9e34-41b6b6a87872",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ec9e5d88-34e1-567b-bd76-36b4b7560427",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

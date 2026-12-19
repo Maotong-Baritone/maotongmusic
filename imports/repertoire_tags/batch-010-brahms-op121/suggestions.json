@@ -1,0 +1,14 @@
+{
+  "batch": {"core": [], "secondary": ["德国艺术歌曲"]},
+  "works": {
+    "op121": {"core": ["死亡", "信仰"], "secondary": ["圣经经文"], "reason": "四首都取自《圣经》经文，从人与兽同归尘土、死亡的苦与甜，写到爱是最大的。"},
+    "op121no1": {"core": ["死亡", "信仰"], "secondary": ["圣经经文"], "reason": "人和牲畜一样都要死，同归尘土；谁知道人的灵魂是否升天？不如享受劳作。"},
+    "op121no2": {"core": ["死亡", "绝望"], "secondary": ["泪水", "圣经经文"], "reason": "他看见受欺压者流泪无人安慰，便称赞已死的人比活着的更有福。"},
+    "op121no3": {"core": ["死亡"], "secondary": ["圣经经文"], "reason": "对安享富足的人，死亡多么苦涩；对贫弱衰老的人，死亡却是好的。"},
+    "op121no4": {"core": ["信仰"], "secondary": ["圣经经文"], "reason": "若没有爱，说万人方言也只是鸣锣响钹；信、望、爱三者，最大的是爱。"}
+  },
+  "new_tags": [
+    {"id": "tag-scripture", "name_zh": "圣经经文", "name_en": "Scripture", "category": "literary-features", "aliases": ["经文", "圣经"],
+     "definition": "歌词取自《圣经》经文，多为散文体，而非诗人所写的诗。", "group_id": null, "reading_id": null, "recommend": true}
+  ]
+}
