@@ -24,8 +24,19 @@
     "TURNSTILE_SITE_KEY": "0x4AAAAAAFzwTWGEnqqc73a8",
     "UPLOAD_MAX_MB": "95",
     "DAILY_UPLOAD_LIMIT": "100",
-    "IP_DAILY_LIMIT": "5"
+    "IP_DAILY_LIMIT": "5",
+    "NOTIFY_ENABLED": "true",
+    "NOTIFY_FROM": "notify@maotong.me",
+    "NOTIFY_FROM_NAME": "猫桐音乐投稿通知",
+    "NOTIFY_SITE_NAME": "猫桐音乐",
+    "NOTIFY_HOURLY_LIMIT": "20",
+    "NOTIFY_DAILY_LIMIT": "60"
   },
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ],
   "d1_databases": [
     {
       "binding": "DB",
@@ -42,7 +53,8 @@
   ],
   "triggers": {
     "crons": [
-      "17 5 * * *"
+      "17 5 * * *",
+      "*/15 * * * *"
     ]
   },
   "observability": {

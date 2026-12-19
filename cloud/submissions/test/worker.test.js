@@ -15,7 +15,8 @@ beforeEach(async()=>{
     compatibilityDate:'2026-08-01',
     modules:[
       {type:'ESModule',path:path.resolve('test-entry.js'),contents:"import {createHandler,cleanup} from './src/worker.js'; const app=createHandler({checkToken:async(_r,_e,t)=>t==='valid-test-token'}); export default {async fetch(r,e,c){if(new URL(r.url).pathname==='/__test/cleanup'){await cleanup(e);return new Response('ok');}return app.fetch(r,e,c);}};"},
-      {type:'ESModule',path:path.resolve('src/worker.js'),contents:await readFile('src/worker.js','utf8')}
+      {type:'ESModule',path:path.resolve('src/worker.js'),contents:await readFile('src/worker.js','utf8')},
+    {type:'ESModule',path:path.resolve('src/notify.js'),contents:await readFile('src/notify.js','utf8')}
     ],
     bindings:{PUBLIC_ORIGIN:ORIGIN,ADMIN_TOKEN:ADMIN,TURNSTILE_SECRET:'test-secret',TURNSTILE_SITE_KEY:'test-site-key',IP_DAILY_LIMIT:'5',DAILY_UPLOAD_LIMIT:'100'},
     d1Databases:['DB'],r2Buckets:['PENDING']

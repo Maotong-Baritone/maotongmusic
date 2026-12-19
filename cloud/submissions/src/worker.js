@@ -1,6 +1,8 @@
+import {queueNewSubmission, processNotifications, cleanupNotifications} from './notify.js';
 const CATEGORIES = ['歌剧咏叹调','歌剧重唱','宗教声乐作品','艺术歌曲','音乐剧选段','合唱作品','音乐会咏叹调/世俗康塔塔','声乐套曲','乐谱书/曲集','器乐独奏','器乐分谱','室内乐','歌剧总谱','管弦乐/交响曲','协奏曲总谱','宗教声乐作品总谱','其他'];
 const encoder = new TextEncoder();
 const DAY = 86400000;
+export const CLEANUP_CRON = '17 5 * * *';
 // Stay below the Free zone's 100 MB request-body limit, including decimal MB.
 const MAX_UPLOAD_MIB = 95;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
@@ -130,7 +132,7 @@ async function reserve(request, env, checkToken) {
       await sha256(secret),`pending/${id}.pdf`,now,new Date(Date.now()+3600000).toISOString()).run();
   return json({id,token:secret,upload_url:`/api/submissions/${id}/file`,expires_at:new Date(Date.now()+3600000).toISOString()},201);
 }
-async function upload(request, env, id) {
+async function upload(request, env, id, ctx) {
   origin(request,env);
   const row = await authorizeSubmission(request,env,id);
   if(row.status === 'pending') return json({id,status:'pending'});
@@ -151,13 +153,23 @@ async function upload(request, env, id) {
     const result = await env.DB.prepare("UPDATE submissions SET status='pending',uploaded_at=?,expires_at=? WHERE id=? AND status='uploading'")
       .bind(new Date().toISOString(),new Date(Date.now()+90*DAY).toISOString(),id).run();
     if(result.meta.changes !== 1) throw new HttpError(409,'上传已过期，请重新投稿');
-    return json({id,status:'pending'},201);
   } catch(error) {
     await env.PENDING.delete(row.object_key);
     await env.DB.prepare("UPDATE submissions SET status='awaiting_upload' WHERE id=? AND status='uploading'").bind(id).run();
     if(error instanceof HttpError) throw error;
     throw new HttpError(400,'文件传输或校验失败，请重新上传');
   }
+  // The submission is committed. Notification work stays outside the try block above, so an
+  // email or queue failure can never delete the PDF or roll the status back.
+  await notifyAfterUpload(env,id,ctx);
+  return json({id,status:'pending'},201);
+}
+async function notifyAfterUpload(env,id,ctx) {
+  try {
+    if(!await queueNewSubmission(env,id)) return;
+    const work = processNotifications(env,{only:`new:${id}`});
+    if(ctx?.waitUntil) ctx.waitUntil(work); else await work;
+  } catch(error) { console.error('notify scheduling failed',error?.name || 'Error'); }
 }
 async function status(request,env,id) {
   const row = await authorizeSubmission(request,env,id);
@@ -214,7 +226,7 @@ export async function cleanup(env) {
 }
 export function createHandler({checkToken = verifyTurnstile} = {}) {
   return {
-    async fetch(request,env) {
+    async fetch(request,env,ctx) {
       const path = new URL(request.url).pathname;
       try {
         if(!path.startsWith('/api/')) return env.ASSETS ? env.ASSETS.fetch(request) : new Response('Not found',{status:404});
@@ -222,14 +234,19 @@ export function createHandler({checkToken = verifyTurnstile} = {}) {
         if(path.startsWith('/api/admin/')) return await adminRoute(request,env,path);
         if(path === '/api/submissions' && request.method === 'POST') return await reserve(request,env,checkToken);
         const match = path.match(/^\/api\/submissions\/([a-f0-9-]+)\/(file|status)$/);
-        if(match && match[2] === 'file' && request.method === 'PUT') return await upload(request,env,match[1]);
+        if(match && match[2] === 'file' && request.method === 'PUT') return await upload(request,env,match[1],ctx);
         if(match && match[2] === 'status' && request.method === 'GET') return await status(request,env,match[1]);
         throw new HttpError(404,'未找到请求');
       } catch(error) {
         return json({error:error instanceof HttpError ? error.message : '服务暂时不可用，请稍后重试'},error instanceof HttpError ? error.status : 503);
       }
     },
-    async scheduled(_event,env,ctx) { ctx.waitUntil(cleanup(env)); }
+    async scheduled(event,env,ctx) {
+      // CLEANUP_CRON keeps the original daily cleanup; every tick also retries notifications
+      // and, at 09:00 Beijing, queues the overdue-review reminder.
+      if(event.cron === CLEANUP_CRON) ctx.waitUntil(cleanup(env).finally(()=>cleanupNotifications(env)));
+      ctx.waitUntil(processNotifications(env,{now:event.scheduledTime || Date.now()}));
+    }
   };
 }
 export default createHandler();
