@@ -78,6 +78,12 @@
     {"id": "tag-humour", "category": "literary-features", "name_zh": "幽默", "name_en": "Humour", "parent_id": null, "aliases": ["诙谐", "滑稽"], "definition": "以诙谐、夸张或滑稽的口吻引人发笑。与「反讽」不同，不要求字面与本意相反。"},
     {"id": "tag-speech-like-declamation", "category": "musical-features", "name_zh": "口语化朗诵", "name_en": "Speech-like declamation", "parent_id": null, "aliases": ["说话式朗诵", "parlando"], "definition": "旋律贴近日常说话的节奏与语调，字词按口语处理，而不按诗歌朗诵或歌唱的习惯。", "reading_id": "vocal-text-prosody"},
     {"id": "tag-folk-song-arrangement", "category": "musical-features", "name_zh": "民歌改编", "name_en": "Folk-song arrangement", "parent_id": null, "aliases": ["民歌编配"], "definition": "旋律取自现成的民间曲调，由作曲家配写伴奏或改编，而非原创。"},
-    {"id": "tag-dance-rhythms", "category": "musical-features", "name_zh": "舞曲节奏", "name_en": "Dance rhythms", "parent_id": null, "aliases": ["舞曲风格"], "definition": "旋律或伴奏以某种舞曲的节奏型为基础，如霍塔、华尔兹。只标具体写法，不代表作品本身是舞曲。"}
+    {"id": "tag-dance-rhythms", "category": "musical-features", "name_zh": "舞曲节奏", "name_en": "Dance rhythms", "parent_id": null, "aliases": ["舞曲风格"], "definition": "旋律或伴奏以某种舞曲的节奏型为基础，如霍塔、华尔兹。只标具体写法，不代表作品本身是舞曲。"},
+    {"id": "tag-winter", "category": "nature", "name_zh": "冬天", "name_en": "Winter", "parent_id": null, "aliases": ["冬季", "冰雪", "严寒"], "definition": "歌词描绘冬季的冰雪、严寒或寒风等景象。"},
+    {"id": "tag-loneliness", "category": "emotion", "name_zh": "孤独", "name_en": "Loneliness", "parent_id": null, "aliases": ["寂寞", "孤寂"], "definition": "人物独自一人，或身在人群中却感到隔绝、无人理解。"},
+    {"id": "tag-despair", "category": "emotion", "name_zh": "绝望", "name_en": "Despair", "parent_id": null, "aliases": ["无望"], "definition": "人物放弃希望，认为处境不会好转，有时转而盼望死亡。"},
+    {"id": "tag-illusion", "category": "imagery-symbolism", "name_zh": "幻象", "name_en": "Illusion", "parent_id": null, "aliases": ["幻影", "幻觉", "鬼火"], "definition": "以鬼火、幻日或远处的灯光等虚幻景象，象征诱人却终会落空的希望。"},
+    {"id": "tag-wind", "category": "nature", "name_zh": "风", "name_en": "Wind", "parent_id": null, "aliases": ["风暴", "寒风"], "definition": "以风、暴风或风雨为重要意象。"},
+    {"id": "tag-trees", "category": "nature", "name_zh": "树木", "name_en": "Trees", "parent_id": null, "aliases": ["树", "树叶"], "definition": "以具体的树或树叶为重要意象或叙述对象。"}
   ]
 }
