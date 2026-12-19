@@ -8,10 +8,10 @@
     {"id": "composer-0004", "name": "Sergei Rachmaninoff", "name_zh": "拉赫玛尼诺夫", "aliases": ["Rachmaninov", "Сергей Рахманинов"], "route_key": "sergei-rachmaninoff", "birth_year": 1873, "birth_year_source": "https://oxfordsong.org/composer/sergei-rachmaninov"},
     {"id": "composer-0005", "name": "Ralph Vaughan Williams", "name_zh": "沃恩·威廉姆斯", "route_key": "ralph-vaughan-williams", "birth_year": 1872, "birth_year_source": "https://www.rvwsociety.com/short-biography/"},
     {"id": "composer-0006", "name": "罗忠镕", "route_key": "罗忠镕", "birth_year": 1924, "birth_year_source": "https://eaiapp.ccom.edu.cn/wap/material?id=43467"},
-    {"id": "composer-0007", "name": "Robert Schumann", "name_zh": "舒曼", "route_key": "robert-schumann", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0008", "name": "Franz Schubert", "name_zh": "舒伯特", "route_key": "franz-schubert", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0009", "name": "George Butterworth", "route_key": "george-butterworth", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0010", "name": "Maurice Ravel", "name_zh": "拉威尔", "route_key": "maurice-ravel", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0011", "name": "Jacques Ibert", "name_zh": "伊贝尔", "route_key": "jacques-ibert", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0007", "name": "Robert Schumann", "name_zh": "舒曼", "route_key": "robert-schumann", "birth_year": 1810, "birth_year_source": "https://oxfordsong.org/composer/robert-schumann"},
+    {"id": "composer-0008", "name": "Franz Schubert", "name_zh": "舒伯特", "route_key": "franz-schubert", "birth_year": 1797, "birth_year_source": "https://oxfordsong.org/composer/franz-schubert"},
+    {"id": "composer-0009", "name": "George Butterworth", "name_zh": "巴特沃斯", "route_key": "george-butterworth", "birth_year": 1885, "birth_year_source": "https://oxfordsong.org/composer/george-butterworth"},
+    {"id": "composer-0010", "name": "Maurice Ravel", "name_zh": "拉威尔", "route_key": "maurice-ravel", "birth_year": 1875, "birth_year_source": "https://oxfordsong.org/composer/maurice-ravel"},
+    {"id": "composer-0011", "name": "Jacques Ibert", "name_zh": "伊贝尔", "route_key": "jacques-ibert", "birth_year": 1890, "birth_year_source": "https://oxfordsong.org/composer/jacques-ibert"}
   ]
 }
