@@ -1,0 +1,619 @@
+{
+  "batch_id": "batch-011-schwanengesang",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. 957\\b",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d957d965a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schwanengesang",
+      "title_zh": "天鹅之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957、D. 965A",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "complete"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "d957no1",
+      "parent_key": "d957d965a",
+      "sequence": 1,
+      "title_original": "Liebesbotschaft",
+      "title_zh": "爱的信息",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5f700807-308e-584e-9b29-7f967f1ba9c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no2",
+      "parent_key": "d957d965a",
+      "sequence": 2,
+      "title_original": "Kriegers Ahnung",
+      "title_zh": "战士的预感",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "289207be-0888-57fb-a726-83b9e736e562",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no3",
+      "parent_key": "d957d965a",
+      "sequence": 3,
+      "title_original": "Frühlingssehnsucht",
+      "title_zh": "春天的渴望",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "春之渴望"
+      ],
+      "catalog_number": "D. 957 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "593a2e39-24c8-5204-9d77-30219bc0872d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no4",
+      "parent_key": "d957d965a",
+      "sequence": 4,
+      "title_original": "Ständchen",
+      "title_zh": "小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7edc3890-3b85-54b8-9744-9c58b8285d31",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no5",
+      "parent_key": "d957d965a",
+      "sequence": 5,
+      "title_original": "Aufenthalt",
+      "title_zh": "归宿",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "住所"
+      ],
+      "catalog_number": "D. 957 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "43d8048e-57f3-56fb-a639-48aaac10b018",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no6",
+      "parent_key": "d957d965a",
+      "sequence": 6,
+      "title_original": "In der Ferne",
+      "title_zh": "在异乡",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "从远处"
+      ],
+      "catalog_number": "D. 957 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "81491925-ea76-560a-a586-bd074680c47a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no7",
+      "parent_key": "d957d965a",
+      "sequence": 7,
+      "title_original": "Abschied",
+      "title_zh": "告别",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e67a3706-73b4-5598-ac1b-e27886df8c98",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no8",
+      "parent_key": "d957d965a",
+      "sequence": 8,
+      "title_original": "Der Atlas",
+      "title_zh": "阿特拉斯",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10eed33c-1739-5738-b487-a97e05b7eb3b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no9",
+      "parent_key": "d957d965a",
+      "sequence": 9,
+      "title_original": "Ihr Bild",
+      "title_zh": "她的画像",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 957 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec3a266b-4e93-56c4-a158-6a1fb7c05351",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no10",
+      "parent_key": "d957d965a",
+      "sequence": 10,
+      "title_original": "Das Fischermädchen",
+      "title_zh": "渔家少女",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "捕鱼女"
+      ],
+      "catalog_number": "D. 957 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "956af39f-8a35-592a-9726-d354c7837d3a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no11",
+      "parent_key": "d957d965a",
+      "sequence": 11,
+      "title_original": "Die Stadt",
+      "title_zh": "城镇",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "市镇"
+      ],
+      "catalog_number": "D. 957 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "40df6e32-13c9-5126-8cb3-98a1590ecd22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no12",
+      "parent_key": "d957d965a",
+      "sequence": 12,
+      "title_original": "Am Meer",
+      "title_zh": "在海边",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "海边"
+      ],
+      "catalog_number": "D. 957 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0698b673-2eb8-5141-838c-892e023925a2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 A 大调",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "112482b7-021d-5652-89d7-84a8cee21f6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d957no13",
+      "parent_key": "d957d965a",
+      "sequence": 13,
+      "title_original": "Der Doppelgänger",
+      "title_zh": "分身",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "鬼魅的影子"
+      ],
+      "catalog_number": "D. 957 No. 13",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36eb6043-a3b8-5767-8b15-353b162ae15d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dietaubenpost",
+      "parent_key": "d957d965a",
+      "sequence": 14,
+      "title_original": "Die Taubenpost",
+      "title_zh": "信鸽",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "传信鸽"
+      ],
+      "catalog_number": "D. 965A",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6571f4e0-0059-5c52-b483-628a4f56f0bd",
+          "role": "contained"
+        },
+        {
+          "public_id": "c7f8e854-cc11-5306-b153-f1763eb30f42",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "220bbb79-75ef-549b-9ec5-a781c3ec53b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

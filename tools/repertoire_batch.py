@@ -216,6 +216,13 @@ def contents(description: str) -> list[tuple[int, str]]:
     return found if len(found) >= 2 and len(set(numbers)) == len(numbers) else []
 
 
+def nests(catalog: str | None, set_catalog: str | None) -> bool:
+    """D. 957 No. 4 sits in D. 957. A set filed under more than one number, 「D. 957、D. 965A」, also holds the
+    song whose whole number is one of them (D. 965A)."""
+    parts = [c.strip() for c in (set_catalog or '').split('、') if c.strip()]
+    return bool(catalog) and (any(catalog.startswith(c + ' No.') for c in parts) or (len(parts) > 1 and catalog in parts))
+
+
 def title_key(text: str | None) -> str:
     return route_key(text or '').replace('-', '')
 
@@ -267,7 +274,7 @@ def export(args) -> Path:
     catalogs = {p['catalog'] for p in parsed if p['catalog']}
     def is_collection(p):
         return p['category'] in COLLECTIONS or (p['catalog'] and 'No.' not in p['catalog']
-                                                and any(c.startswith(p['catalog'] + ' No.') for c in catalogs))
+                                                and any(' No.' in c and nests(c, p['catalog']) for c in catalogs))
     parents: dict[str, dict] = {}
     for p in [p for p in parsed if is_collection(p)]:
         key = slug(p['catalog'] or p['original'])
@@ -287,7 +294,7 @@ def export(args) -> Path:
         if is_collection(p) or not p['catalog'] or ' No.' not in p['catalog']:
             continue
         base = p['catalog'].split(' No.')[0]
-        if not any(w['catalog'] == base for w in parents.values()):
+        if not any(nests(p['catalog'], w['catalog']) for w in parents.values()):
             nested.setdefault(base, []).append(p)
     scoreless = []
     for base, songs in nested.items():
@@ -307,7 +314,7 @@ def export(args) -> Path:
 
     def parent_for(p):
         """(parent, by_number): Op. 48 No. 7 sits in Op. 48; a row without numbers names its set in 「work」."""
-        by_number = next((w for w in parents.values() if w['catalog'] and p['catalog'] and p['catalog'].startswith(w['catalog'] + ' No.')), None)
+        by_number = next((w for w in parents.values() if nests(p['catalog'], w['catalog'])), None)
         if by_number:
             return by_number, True
         return (by_title.get(title_key(plain_title(split_title(p['work'])[0]))) if p['work'] else None), False
@@ -319,7 +326,8 @@ def export(args) -> Path:
         work['rows'].append(p)
         parent, by_number = parent_for(p)
         work['parent_key'], work['by_number'] = (parent['key'] if parent else None), by_number
-        seq = re.search(r'No\. (\d+)', p['catalog'] or '')
+        # Its place is its number, or failing one the place its title states: 「D. 965A（《天鹅之歌》第14首）」.
+        seq = re.search(r'No\. (\d+)', p['catalog'] or '') or (re.search(r'[（(][^（）()]*第(\d+)首', p['title']) if parent else None)
         work['sequence'] = int(seq.group(1)) if seq else None
 
     # A set is split by its own track list, never by matching titles elsewhere. A set whose songs hang in it by

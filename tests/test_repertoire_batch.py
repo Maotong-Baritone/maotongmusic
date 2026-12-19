@@ -214,6 +214,37 @@ class BatchToolTest(unittest.TestCase):
         self.assertNotEqual(code, 0)
         self.assertIn('不在这套谱自带的曲目表里', out)
 
+    def test_a_set_filed_under_two_numbers_holds_the_songs_of_both(self):
+        song = {'category': '艺术歌曲', 'voice_types': '', 'tonality': '', 'language': '德语', 'composer': 'Clara Beispiel/克拉拉',
+                'description': '', 'work': 'Probe / 测试集, Op. 5、Op. 6'}
+        # The catalogue keeps a number like 「Op. 5、Op. 6」 whole only in the bilingual title.
+        whole = {'work': '', 'bilingual_title': {'original_title': 'Probe', 'title_zh': '测试集', 'catalog_number': 'Op. 5、Op. 6',
+                                                'translation_status': 'legacy'}}
+        rows = [
+            {**song, **whole, 'public_id': V(1), 'title': 'Probe / 测试集, Op. 5、Op. 6（整套）'},
+            {**song, **whole, 'public_id': V(2), 'title': 'Probe / 测试集, Op. 5、Op. 6（整套，高音调）', 'category': '乐谱书/曲集'},
+            {**song, 'public_id': V(3), 'title': 'Erstes Lied / 第一首, Op. 5 No. 1'},
+            {**song, 'public_id': V(4), 'title': 'Zweites Lied / 第二首, Op. 5 No. 2'},
+            # Published as the last song of the set, under a number of its own.
+            {**song, 'public_id': V(6), 'title': 'Spätes Lied / 晚来的歌, Op. 6（《测试集》第3首）'},
+        ]
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. [56]\b')
+        self.assertEqual(code, 0, out)
+        self.assertNotIn('不关联谱件', out)
+        works = {w['key']: w for w in json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']}
+        self.assertEqual(sorted(works), ['op5no1', 'op5no2', 'op5op6', 'spateslied'])
+        self.assertEqual(([s['public_id'] for s in works['op5op6']['scores']], works['op5op6']['genre']), ([V(1), V(2)], 'song-collection'))
+        self.assertEqual([(works[k]['parent_key'], works[k]['sequence']) for k in ('op5no1', 'op5no2', 'spateslied')],
+                         [('op5op6', 1), ('op5op6', 2), ('op5op6', 3)])
+        self.assertEqual([s['role'] for s in works['spateslied']['scores']], ['contained', 'contained'])
+        # The site's own check takes both complete scores as holding all three songs.
+        (self.batch / 'suggestions.json').write_text(json.dumps({'batch': {}, 'works': {}, 'new_tags': []}), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(self.batch))[0], 0)
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes', '--out', str(self.tmp / 'out'))
+        self.assertEqual(code, 0, out)
+        self.assertIn('谱件关联 11 条，可用 11 条', out)
+
     def test_a_set_without_its_own_score_heads_songs_that_nest_in_it_by_number(self):
         song = {'work': 'Probezyklus / 测试套曲, Op. 9', 'category': '艺术歌曲', 'voice_types': '中声部、钢琴', 'tonality': '',
                 'language': '德语', 'composer': 'Clara Beispiel/克拉拉'}

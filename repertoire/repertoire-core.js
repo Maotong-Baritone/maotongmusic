@@ -390,9 +390,13 @@
             String(row.title || '').match(/\b(?:Op|KV?|D)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b/i)?.[0];
         if (!number || !work.catalog_number) return true;
         const key = value => normalize(value).replace(/^kv(?=\d)/, 'k');
-        const outer = key(number), inner = key(work.catalog_number);
-        // Only accept a subdivision, not a different opus such as Op. 3a or Op. 30.
-        return inner === outer || (inner.startsWith(outer) && /^no\d+[a-z]?$/.test(inner.slice(outer.length)));
+        const inner = key(work.catalog_number);
+        if (inner === key(number)) return true;
+        // Only accept a subdivision, not a different opus such as Op. 3a or Op. 30. A collection filed under more
+        // than one number, 「D. 957、D. 965A」, holds the songs of each: D. 957 No. 4, and D. 965A itself.
+        const parts = String(number).split('、').map(key).filter(Boolean);
+        return parts.some(outer => (parts.length > 1 && inner === outer) ||
+            (inner.startsWith(outer) && /^no\d+[a-z]?$/.test(inner.slice(outer.length))));
     }
 
     function collectScores(work, catalog) {

@@ -365,6 +365,14 @@ const rows = [
 const index = C.buildIndex(fixture, {catalog: C.makeCatalog(rows)});
 const links = Object.fromEntries(index.works.get('fw-4').scoreLinks.map(s => [s.public_id.slice(-1), s.status]));
 assert.deepEqual(links, {c: 'missing', a: 'available', b: 'mismatch'});
+// A complete set filed under two numbers holds the songs of both, and nothing else.
+const pair = clone(rows); pair[0].bilingual_title.catalog_number = 'Op. 9、Op. 10';
+const roles = clone(fixture); roles.versions.forEach(v => v.scores.forEach(s => { s.role = 'contained'; }));
+const statusFor = number => { const r = clone(pair); r[0].bilingual_title.catalog_number = number;
+    return C.buildIndex(roles, {catalog: C.makeCatalog(r)}).works.get('fw-4').scoreLinks.find(s => s.public_id.endsWith('a')).status; };
+assert.equal(statusFor('Op. 9、Op. 10'), 'available');
+assert.equal(statusFor('Op. 8、Op. 10'), 'mismatch');
+assert.equal(statusFor('Op. 90、Op. 10'), 'mismatch');
 // Standalone score with another catalogue number is rejected.
 const other = clone(rows); other[0].bilingual_title.catalog_number = 'Op. 9 No. 2';
 assert.equal(C.buildIndex(fixture, {catalog: C.makeCatalog(other)}).works.get('fw-4').scoreLinks.find(s => s.version_id === 'fv-4a').status, 'mismatch');
@@ -429,11 +437,14 @@ class RepertoireDataTest(unittest.TestCase):
                 row = rows[score["public_id"]]
                 name = composers[work["composer_id"]]["name"]
                 self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
-                self.assertIn(row["category"], {"艺术歌曲", "声乐套曲"})
+                self.assertIn(row["category"], {"艺术歌曲", "声乐套曲", "乐谱书/曲集"})
                 number = (row.get("bilingual_title") or {}).get("catalog_number")
                 if number and work.get("catalog_number"):
                     if score.get("role") == "contained":
-                        self.assertTrue(work["catalog_number"].startswith(number + " "), (number, work["catalog_number"]))
+                        # 「D. 957、D. 965A」 holds D. 957 No. 4 and D. 965A.
+                        parts = number.split("、")
+                        self.assertTrue(any(work["catalog_number"].startswith(p + " ") or (len(parts) > 1 and work["catalog_number"] == p)
+                                            for p in parts), (number, work["catalog_number"]))
                     else:
                         self.assertEqual(number, work["catalog_number"])
 
