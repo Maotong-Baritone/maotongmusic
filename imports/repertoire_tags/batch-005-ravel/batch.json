@@ -1,0 +1,450 @@
+{
+  "batch_id": "batch-005-ravel",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Maurice Ravel",
+    "match": "Histoires naturelles|populaires grecques|Don Quichotte",
+    "period": [
+      "20th-early"
+    ]
+  },
+  "composer": {
+    "status": "new",
+    "name": "Maurice Ravel",
+    "name_zh": "拉威尔",
+    "route_key": "maurice-ravel"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "ma9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cinq mélodies populaires grecques",
+      "title_zh": "五首希腊民歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "M. A 9",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "m84",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Don Quichotte à Dulcinée",
+      "title_zh": "堂吉诃德致杜尔西内亚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "M. 84",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Morand",
+          "name_zh": "保罗·莫朗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7401fb56-5f38-5b6c-9b86-8de1bd43e0d2",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "m50",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Histoires naturelles",
+      "title_zh": "自然的故事",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "M. 50",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "lereveildelamariee",
+      "parent_key": "ma9",
+      "sequence": 1,
+      "title_original": "Le Réveil de la mariée",
+      "title_zh": "新娘醒来",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "labasversleglise",
+      "parent_key": "ma9",
+      "sequence": 2,
+      "title_original": "Là-bas, vers l'église",
+      "title_zh": "那边，在教堂旁",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "quelgalantmestcomparable",
+      "parent_key": "ma9",
+      "sequence": 3,
+      "title_original": "Quel galant m'est comparable",
+      "title_zh": "哪个小伙子能与我相比",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansondescueilleusesdelentisque",
+      "parent_key": "ma9",
+      "sequence": 4,
+      "title_original": "Chanson des cueilleuses de lentisques",
+      "title_zh": "采乳香姑娘之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "toutgai",
+      "parent_key": "ma9",
+      "sequence": 5,
+      "title_original": "Tout gai!",
+      "title_zh": "大家快乐！",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "3ffb0888-8e4f-5bc8-879e-1a59e9a5c3aa",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansonromantique",
+      "parent_key": "m84",
+      "sequence": 1,
+      "title_original": "Chanson romantique",
+      "title_zh": "浪漫曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Morand",
+          "name_zh": "保罗·莫朗"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "7401fb56-5f38-5b6c-9b86-8de1bd43e0d2",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansonepique",
+      "parent_key": "m84",
+      "sequence": 2,
+      "title_original": "Chanson épique",
+      "title_zh": "史诗曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Morand",
+          "name_zh": "保罗·莫朗"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "7401fb56-5f38-5b6c-9b86-8de1bd43e0d2",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansonaboire",
+      "parent_key": "m84",
+      "sequence": 3,
+      "title_original": "Chanson à boire",
+      "title_zh": "饮酒歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Morand",
+          "name_zh": "保罗·莫朗"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "7401fb56-5f38-5b6c-9b86-8de1bd43e0d2",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "lepaon",
+      "parent_key": "m50",
+      "sequence": 1,
+      "title_original": "Le Paon",
+      "title_zh": "孔雀",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cf87657d-2d6a-5b2b-86ed-f5c88f54b1e6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "legrillon",
+      "parent_key": "m50",
+      "sequence": 2,
+      "title_original": "Le Grillon",
+      "title_zh": "蟋蟀",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "lecygne",
+      "parent_key": "m50",
+      "sequence": 3,
+      "title_original": "Le Cygne",
+      "title_zh": "天鹅",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "lemartinpecheur",
+      "parent_key": "m50",
+      "sequence": 4,
+      "title_original": "Le Martin-Pêcheur",
+      "title_zh": "翠鸟",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "lapintade",
+      "parent_key": "m50",
+      "sequence": 5,
+      "title_original": "La Pintade",
+      "title_zh": "珍珠鸡",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jules Renard",
+          "name_zh": "朱尔·勒纳尔"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "fb422b81-179b-5162-a4a1-6859ce597205",
+          "role": "contained"
+        }
+      ]
+    }
+  ]
+}

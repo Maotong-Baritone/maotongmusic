@@ -1,0 +1,11 @@
+{
+  "batch": {"core": [], "secondary": ["法国艺术歌曲"]},
+  "works": {
+    "quatrechansonsdedonquichotte": {"core": ["骑士"], "secondary": ["爱情", "死亡"], "reason": "堂吉诃德从出发、思慕、颂扬他的夫人，一直唱到临终。"},
+    "chansondudepart": {"core": ["骑士"], "secondary": ["爱情"], "reason": "爱神筑起的城堡，只有英勇而多情的骑士才能攻下。"},
+    "chansonadulcinee": {"core": ["爱情", "思念"], "secondary": ["骑士"], "reason": "见不到杜尔西内亚，一天长如一年。"},
+    "chansonduduc": {"core": ["爱情"], "secondary": ["骑士"], "reason": "为“梦中的夫人”历险、降服魔法师，要天下向她致敬。"},
+    "chansondelamort": {"core": ["死亡"], "secondary": ["泪水", "骑士"], "reason": "临终的堂吉诃德劝桑丘别哭，说自己去了幸福的岛。"}
+  },
+  "new_tags": []
+}

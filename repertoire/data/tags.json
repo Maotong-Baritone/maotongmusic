@@ -73,6 +73,11 @@
     {"id": "tag-faith", "category": "theme", "name_zh": "信仰", "name_en": "Faith", "parent_id": null, "aliases": ["宗教", "上帝"], "definition": "以宗教信仰、上帝或基督为重要内容。"},
     {"id": "tag-english-musical-renaissance", "category": "musical-features", "name_zh": "英国音乐复兴", "name_en": "English Musical Renaissance", "parent_id": null, "aliases": ["English", "Musical", "Renaissance"], "definition": "19 世纪末至 20 世纪初英国艺术音乐的复兴，包括帕里、斯坦福一代的作曲与音乐教育传统。这里标记作品的风格背景。", "group_id": "styles", "reading_id": "english-musical-renaissance"},
     {"id": "tag-modal-writing", "category": "musical-features", "name_zh": "调式写法", "name_en": "Modal Writing", "parent_id": null, "aliases": ["调式旋律", "modal"], "definition": "旋律或和声以教会调式、民歌调式等非大小调音阶为基础。只标具体写法，不代表某一时期风格。", "reading_id": "scales-modes"},
-    {"id": "tag-youth", "category": "theme", "name_zh": "青春", "name_en": "Youth", "parent_id": null, "aliases": ["少年", "青春易逝"], "definition": "以青春年华、年轻人的心境或青春易逝为主题。"}
+    {"id": "tag-youth", "category": "theme", "name_zh": "青春", "name_en": "Youth", "parent_id": null, "aliases": ["少年", "青春易逝"], "definition": "以青春年华、年轻人的心境或青春易逝为主题。"},
+    {"id": "tag-knights", "category": "character", "name_zh": "骑士", "name_en": "Knights", "parent_id": null, "aliases": ["骑士精神"], "definition": "以骑士或骑士式的冒险、效忠与爱慕为主要人物或题材，如堂吉诃德。"},
+    {"id": "tag-humour", "category": "literary-features", "name_zh": "幽默", "name_en": "Humour", "parent_id": null, "aliases": ["诙谐", "滑稽"], "definition": "以诙谐、夸张或滑稽的口吻引人发笑。与「反讽」不同，不要求字面与本意相反。"},
+    {"id": "tag-speech-like-declamation", "category": "musical-features", "name_zh": "口语化朗诵", "name_en": "Speech-like declamation", "parent_id": null, "aliases": ["说话式朗诵", "parlando"], "definition": "旋律贴近日常说话的节奏与语调，字词按口语处理，而不按诗歌朗诵或歌唱的习惯。", "reading_id": "vocal-text-prosody"},
+    {"id": "tag-folk-song-arrangement", "category": "musical-features", "name_zh": "民歌改编", "name_en": "Folk-song arrangement", "parent_id": null, "aliases": ["民歌编配"], "definition": "旋律取自现成的民间曲调，由作曲家配写伴奏或改编，而非原创。"},
+    {"id": "tag-dance-rhythms", "category": "musical-features", "name_zh": "舞曲节奏", "name_en": "Dance rhythms", "parent_id": null, "aliases": ["舞曲风格"], "definition": "旋律或伴奏以某种舞曲的节奏型为基础，如霍塔、华尔兹。只标具体写法，不代表作品本身是舞曲。"}
   ]
 }

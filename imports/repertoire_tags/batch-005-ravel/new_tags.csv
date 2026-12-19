@@ -1,0 +1,6 @@
+﻿确认,中文名,英文名,分类,别名,定义,分组,百科条目,用到的作品数,AI建议,id
+y,骑士,Knights,character,骑士精神,以骑士或骑士式的冒险、效忠与爱慕为主要人物或题材，如堂吉诃德。,,,4,推荐,tag-knights
+y,幽默,Humour,literary-features,诙谐、滑稽,以诙谐、夸张或滑稽的口吻引人发笑。与「反讽」不同，不要求字面与本意相反。,,,5,推荐,tag-humour
+y,口语化朗诵,Speech-like declamation,musical-features,说话式朗诵、parlando,旋律贴近日常说话的节奏与语调，字词按口语处理，而不按诗歌朗诵或歌唱的习惯。,,vocal-text-prosody,6,推荐,tag-speech-like-declamation
+y,民歌改编,Folk-song arrangement,musical-features,民歌编配,旋律取自现成的民间曲调，由作曲家配写伴奏或改编，而非原创。,,,6,推荐,tag-folk-song-arrangement
+y,舞曲节奏,Dance rhythms,musical-features,舞曲风格,旋律或伴奏以某种舞曲的节奏型为基础，如霍塔、华尔兹。只标具体写法，不代表作品本身是舞曲。,,,4,推荐,tag-dance-rhythms

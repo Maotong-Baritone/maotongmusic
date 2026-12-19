@@ -1,0 +1,135 @@
+{
+  "batch_id": "batch-006-ibert",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Jacques Ibert",
+    "match": "Don Quichotte",
+    "period": [
+      "20th-early"
+    ]
+  },
+  "composer": {
+    "status": "new",
+    "name": "Jacques Ibert",
+    "name_zh": "伊贝尔",
+    "route_key": "jacques-ibert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "quatrechansonsdedonquichotte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Quatre Chansons de Don Quichotte",
+      "title_zh": "堂吉诃德的四首歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "98eff9d6-eee6-5725-98c6-b1b200f05082",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "chansondudepart",
+      "parent_key": "quatrechansonsdedonquichotte",
+      "sequence": 1,
+      "title_original": "Chanson du départ",
+      "title_zh": "出发之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "98eff9d6-eee6-5725-98c6-b1b200f05082",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansonadulcinee",
+      "parent_key": "quatrechansonsdedonquichotte",
+      "sequence": 2,
+      "title_original": "Chanson à Dulcinée",
+      "title_zh": "致杜尔西内亚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "98eff9d6-eee6-5725-98c6-b1b200f05082",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansonduduc",
+      "parent_key": "quatrechansonsdedonquichotte",
+      "sequence": 3,
+      "title_original": "Chanson du Duc",
+      "title_zh": "公爵之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "98eff9d6-eee6-5725-98c6-b1b200f05082",
+          "role": "contained"
+        }
+      ]
+    },
+    {
+      "key": "chansondelamort",
+      "parent_key": "quatrechansonsdedonquichotte",
+      "sequence": 4,
+      "title_original": "Chanson de la mort",
+      "title_zh": "死亡之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "98eff9d6-eee6-5725-98c6-b1b200f05082",
+          "role": "contained"
+        }
+      ]
+    }
+  ]
+}

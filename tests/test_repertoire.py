@@ -81,7 +81,7 @@ assert.deepEqual(ids(index, 'topic=music-poetry-relations&tags=tag-flowers,tag-l
 assert.equal(ids(index, 'topic=music-poetry-relations&tags=tag-flowers,tag-longing&tag_mode=any').length, 2);
 const c = C.parseCriteria('topic=french-melodie,art-song-genre&lang=fr');
 assert.deepEqual(C.parseCriteria(C.serializeCriteria(c)), c);
-assert.equal(C.filterWorks(index, c).length, 1);
+assert.deepEqual(C.filterWorks(index, c).map(w => w.id).filter(id => SAMPLE.has(id)), ['rep-0003']);
 assert.deepEqual(ids(index, 'topic=unknown'), []);
 assert.deepEqual(ids(R, 'topic=twelve-tone-technique'), []);
 assert.deepEqual(ids(R, 'tags=tag-twelve-tone'), ['rep-0006']);

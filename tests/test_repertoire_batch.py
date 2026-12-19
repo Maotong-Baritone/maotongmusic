@@ -172,6 +172,42 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertIn('谱件关联 12 条，可用 12 条', out)
 
+    def test_a_single_takes_its_place_in_its_sets_bilingual_track_list(self):
+        rows = [
+            {'public_id': U(7), 'title': 'Tiergeschichten, M. 50/动物故事', 'work': '', 'category': '声乐套曲', 'voice_types': '',
+             'tonality': '', 'language': '法语', 'composer': 'Clara Beispiel/克拉拉',
+             'description': '1. Le Paon / 孔雀\r\n2. Le Grillon / 蟋蟀\r\n\r\n诗人：Jules Muster / 朱尔·穆斯特\r\n'},
+            # A legacy single written Chinese first, naming its set with the number spelt another way.
+            {'public_id': V(1), 'title': '孔雀/Le Paon', 'work': 'Tiergeschichten, M.50/动物故事', 'category': '艺术歌曲',
+             'voice_types': '', 'tonality': '', 'language': '法语', 'composer': 'Clara Beispiel/克拉拉', 'description': ''},
+        ]
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', 'Tiergeschichten|Paon']
+        code, out = run(*args)
+        self.assertEqual(code, 0, out)
+        works = json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']
+        self.assertEqual([w['key'] for w in works], ['m50', 'lepaon', 'legrillon'])
+        cycle, paon, grillon = works
+        self.assertEqual((cycle['title_original'], cycle['title_zh'], cycle['catalog_number']), ('Tiergeschichten', '动物故事', 'M. 50'))
+        self.assertEqual((paon['parent_key'], paon['sequence'], paon['title_original'], paon['title_zh']), ('m50', 1, 'Le Paon', '孔雀'))
+        self.assertEqual(paon['scores'], [{'public_id': U(7), 'role': 'contained'}])
+        self.assertEqual([s['public_id'] for v in paon['versions'] for s in v['scores']], [V(1)])
+        self.assertEqual((grillon['sequence'], grillon['title_original'], grillon['title_zh'], grillon['title_zh_status']),
+                         (2, 'Le Grillon', '蟋蟀', 'legacy'))
+        self.assertEqual(paon['text_authors'], grillon['text_authors'])
+        self.assertEqual(grillon['text_authors'], [{'name': 'Jules Muster', 'name_zh': '朱尔·穆斯特'}])
+        (self.batch / 'suggestions.json').write_text(json.dumps({'batch': {}, 'works': {}, 'new_tags': []}), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(self.batch))[0], 0)
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes', '--out', str(self.tmp / 'out'))
+        self.assertEqual(code, 0, out)
+        self.assertIn('谱件关联 4 条，可用 4 条', out)
+        # A single that names the set but is missing from the set's own list is not guessed into place.
+        rows.append({**rows[1], 'public_id': V(2), 'title': '蝉/La Cigale'})
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*args[:-1], 'Tiergeschichten|Paon|Cigale', '--force')
+        self.assertNotEqual(code, 0)
+        self.assertIn('不在这套谱自带的曲目表里', out)
+
     def test_an_existing_song_is_hung_under_its_new_set_and_nothing_else_changes(self):
         first = self.tmp / 'batch-first'
         code, out = run(*self.base, 'export', '--batch', str(first), '--composer', 'Clara Beispiel', '--match', 'Erstes Lied')

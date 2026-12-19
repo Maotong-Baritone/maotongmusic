@@ -293,12 +293,14 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                 with self.subTest(work=work["id"], score=score["public_id"]):
                     parent = works[work["parent_id"]]
                     self.assertIn(score["public_id"], {s["public_id"] for s in parent["scores"] if s.get("role") == "complete"})
-                    if work.get("catalog_number") or parent.get("catalog_number"):
-                        self.assertTrue((work.get("catalog_number") or "").startswith(parent["catalog_number"] + " No. "),
+                    if work.get("catalog_number"):
+                        self.assertTrue(work["catalog_number"].startswith((parent.get("catalog_number") or "") + " No. "),
                                         work.get("catalog_number"))
                     else:
-                        # Without numbers, the complete score's own track list names the song at its place.
-                        listed = {(n, rb.title_key(t)) for n, t in rb.contents(rows[score["public_id"]]["description"])}
+                        # Without a number of its own (Histoires naturelles, M. 50 numbers only the set), the complete
+                        # score's own track list names the song at its place.
+                        listed = {(n, rb.title_key(rb.track_title(t)[0]))
+                                  for n, t in rb.contents(rows[score["public_id"]]["description"])}
                         self.assertIn((work["sequence"], rb.title_key(work["title_original"])), listed)
                     self.assertNotIn("page_start", score)
 

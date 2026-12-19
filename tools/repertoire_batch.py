@@ -42,7 +42,11 @@ PERIODS = {'renaissance', 'early-baroque', 'baroque', 'classical', 'romantic', '
            'contemporary'}  # the ids RepertoireCore labels
 GENRES = {'艺术歌曲': 'art-song', '声乐套曲': 'song-cycle', '乐谱书/曲集': 'song-collection'}
 COLLECTIONS = {'声乐套曲', '乐谱书/曲集'}
-CATALOG_RE = re.compile(r'\b(?:Op|KV?|D|BWV|Hob|WoO)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b', re.I)
+# Marnat numbers for Ravel need their dot (「M. 50」, 「M. A 9」), so a stray 「M 5」 is not taken for one.
+CATALOG_RE = re.compile(r'\b(?:(?:Op|KV?|D|BWV|Hob|WoO)\.?\s*|M\.\s*(?:A\s*)?)\d+[a-z]?(?:\s*No\.?\s*\d+)?\b', re.I)
+TITLE_CATALOG_RE = re.compile(r',\s*(?:(?:Op|K|KV|D)\.?\s*|M\.\s*(?:A\s*)?)\d.*$', re.I)
+CJK_RE = re.compile(r'[\u4e00-\u9fff]')
+LATIN_RE = re.compile(r'[A-Za-z\u00c0-\u024f]')
 EDITION_WORDS = r'版|调|声部|整套|整册|钢琴|独唱|合唱|选|册|总谱|缩编|附'
 CONTENTS_RES = (re.compile(r'^\s*(\d+)\s*[.、]\s*(\S.*?)\s*$'), re.compile(r'^\s*(\S.*?)\s+no\.?\s*(\d+)\s*$', re.I))
 KEY_RE = re.compile(r'^(?:降|升)?[A-G](?:[#b♯♭])?(?:大|小)?调$')
@@ -73,6 +77,7 @@ def norm_catalog(text: str | None) -> str | None:
     if not text:
         return None
     text = re.sub(r'(?i)\b(op|no)\.?\s*(?=\d)', lambda m: m.group(1).capitalize() + '. ', text)
+    text = re.sub(r'\bM\.\s*(?=(?:A\s*)?\d)', 'M. ', text)
     return re.sub(r'\s+', ' ', text).strip()
 
 
@@ -138,11 +143,32 @@ def linked_ids(data: dict) -> set[str]:
 
 # ---------- export ----------
 
+def split_title(title: str) -> tuple[str, str]:
+    """「Original/中文」 -> (head, tail). Legacy rows written 「孔雀/Le Paon」 are turned round."""
+    head, sep, tail = (title or '').partition('/')
+    if sep and CJK_RE.search(head) and not LATIN_RE.search(head) and LATIN_RE.search(tail) and not CJK_RE.search(tail):
+        head, tail = tail, head
+    return head, tail
+
+
+def plain_title(head: str) -> str:
+    """The title before an edition note or catalogue number: 「Histoires naturelles, M. 50」 -> 「Histoires naturelles」."""
+    return TITLE_CATALOG_RE.sub('', re.split(r'[（(]', head)[0]).strip()
+
+
+def track_title(text: str) -> tuple[str, str | None]:
+    """A track-list line 「Le Paon / 孔雀」 -> ('Le Paon', '孔雀'); one without a Chinese half stays whole."""
+    head, sep, tail = text.partition('/')
+    if sep and CJK_RE.search(tail) and not CJK_RE.search(head) and head.strip():
+        return head.strip(), tail.strip()
+    return text.strip(), None
+
+
 def parse_row(row: dict) -> dict:
     bt = row.get('bilingual_title') or {}
     title = row.get('title') or ''
-    head, _, tail = title.partition('/')
-    original = bt.get('original_title') or re.sub(r',\s*(?:Op|K|KV|D)\.?\s*\d.*$', '', re.split(r'[（(]', head)[0], flags=re.I).strip()
+    head, tail = split_title(title)
+    original = bt.get('original_title') or plain_title(head)
     zh = bt.get('title_zh')
     if not zh and re.search(r'[\u4e00-\u9fff]', tail):
         zh = re.split(r'[（(,，]', tail)[0].strip() or None
@@ -247,14 +273,15 @@ def export(args) -> Path:
     for work in parents.values():
         work['genre'] = work['genre'] or 'song-collection'
     by_title = {title_key(w['rows'][0]['original']): w for w in parents.values()}
-    listed = {r['public_id']: {title_key(t) for _, t in contents(r['description'])} for w in parents.values() for r in w['rows']}
+    listed = {r['public_id']: {title_key(track_title(t)[0]) for _, t in contents(r['description'])}
+              for w in parents.values() for r in w['rows']}
 
     def parent_for(p):
         """(parent, by_number): Op. 48 No. 7 sits in Op. 48; a row without numbers names its set in 「work」."""
         by_number = next((w for w in parents.values() if w['catalog'] and p['catalog'] and p['catalog'].startswith(w['catalog'] + ' No.')), None)
         if by_number:
             return by_number, True
-        return (by_title.get(title_key(p['work'])) if p['work'] else None), False
+        return (by_title.get(title_key(plain_title(split_title(p['work'])[0]))) if p['work'] else None), False
 
     children: dict[str, dict] = {}
     for p in [p for p in parsed if not is_collection(p)]:
@@ -266,20 +293,30 @@ def export(args) -> Path:
         seq = re.search(r'No\. (\d+)', p['catalog'] or '')
         work['sequence'] = int(seq.group(1)) if seq else None
 
-    # A set with no single scores of its own songs is split by its own track list, never by matching titles elsewhere.
+    # A set is split by its own track list, never by matching titles elsewhere. A set whose songs hang in it by
+    # number (Op. 48 No. 7) keeps to its numbers. A single that names its set in 「work」 takes its place in the
+    # set's list, and must be on it.
     track_lists = {}
     for w in parents.values():
-        if any(c['parent_key'] == w['key'] for c in children.values()):
+        mine = [c for c in children.values() if c['parent_key'] == w['key']]
+        if any(c['by_number'] for c in mine):
             continue
         songs: dict[str, dict] = {}
         for r in w['rows']:
-            for number, title in contents(r['description']):
-                song = songs.setdefault(title_key(title), {'sequence': number, 'title': title, 'ids': []})
+            for number, line in contents(r['description']):
+                title, zh = track_title(line)
+                song = songs.setdefault(title_key(title), {'sequence': number, 'title': title, 'zh': zh, 'ids': []})
                 if song['sequence'] != number:
                     raise BatchError(f"{w['key']} 的两份整套谱曲序不一致：{title}")
                 song['ids'].append(r['public_id'])
-        if songs:
-            track_lists[w['key']] = sorted(songs.values(), key=lambda song: song['sequence'])
+        if not songs:
+            continue
+        for c in mine:
+            song = songs.get(title_key(c['rows'][0]['original']))
+            if song is None:
+                raise BatchError(f"单曲 {c['rows'][0]['title']} 注明属于 {w['key']}，但不在这套谱自带的曲目表里，请核对")
+            c['sequence'], song['single'] = song['sequence'], c['key']
+        track_lists[w['key']] = sorted(songs.values(), key=lambda song: song['sequence'])
 
     def per_set(values, flag, parse) -> dict:
         """「值」 covers the whole batch; 「套曲名=值」 covers one set and its songs."""
@@ -368,13 +405,20 @@ def export(args) -> Path:
     for parent_key, songs in track_lists.items():
         parent = next(w for w in works if w['key'] == parent_key)
         for song in songs:
+            if song.get('single'):
+                # The single keeps its own scores and titles; it only moves into its place in the list.
+                entry = next(w for w in works if w['key'] == song['single'])
+                works.remove(entry)
+                works.append(entry)
+                continue
             key = slug(song['title'])
             if key in used:
                 key = slug(parent_key + song['title'])
             used.add(key)
             works.append({
                 'key': key, 'parent_key': parent_key, 'sequence': song['sequence'],
-                'title_original': song['title'], 'title_zh': None, 'title_zh_status': None, 'aliases': [],
+                'title_original': song['title'], 'title_zh': song['zh'], 'title_zh_status': 'legacy' if song['zh'] else None,
+                'aliases': [],
                 'catalog_number': None, 'genre': 'art-song', 'period': parent['period'], 'languages': parent['languages'],
                 'text_authors': parent['text_authors'], 'versions': [],
                 'scores': [{'public_id': pid, 'role': 'contained'} for pid in song['ids']],

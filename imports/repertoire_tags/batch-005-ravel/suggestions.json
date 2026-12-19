@@ -1,0 +1,34 @@
+{
+  "batch": {"core": [], "secondary": ["法国艺术歌曲"]},
+  "works": {
+    "m50": {"core": ["拟人", "鸟"], "secondary": ["幽默", "口语化朗诵"], "reason": "勒纳尔笔下五种动物各有人的脾性，四首写鸟；全套贴着说话的语调写。"},
+    "lepaon": {"core": ["鸟", "拟人"], "secondary": ["幽默", "口语化朗诵"], "reason": "孔雀盛装等新娘，新娘始终没来，它仍端着架子。"},
+    "legrillon": {"core": ["拟人", "夜晚"], "secondary": ["口语化朗诵"], "reason": "蟋蟀回家收拾、给小表上弦后入地，田野静下来，杨树指着月亮。"},
+    "lecygne": {"core": ["鸟", "反讽"], "secondary": ["幽默", "口语化朗诵"], "reason": "天鹅追逐云影似要为幻想而死，结尾却说它肥得像鹅。"},
+    "lemartinpecheur": {"core": ["鸟"], "secondary": ["喜悦", "口语化朗诵"], "reason": "翠鸟落在钓竿上，“我”屏住气，为被当作一棵树而自豪。"},
+    "lapintade": {"core": ["鸟", "拟人"], "secondary": ["幽默", "口语化朗诵"], "reason": "珍珠鸡是院子里的驼背泼妇，无端追打鸡群、大喊大叫。"},
+    "ma9": {"core": ["民歌改编"], "secondary": [], "reason": "拉威尔为五首希腊民歌曲调配写钢琴伴奏，用卡尔沃科雷西的法译。"},
+    "lereveildelamariee": {"core": ["爱情", "喜悦"], "secondary": ["民歌改编"], "reason": "婚礼清晨，小伙子唤醒他的“小鹧鸪”新娘。"},
+    "labasversleglise": {"core": ["信仰"], "secondary": ["民歌改编"], "reason": "教堂之名与对圣母的呼告反复出现，勇士们在那里聚集。"},
+    "quelgalantmestcomparable": {"core": ["爱情"], "secondary": ["民歌改编"], "reason": "小伙子夸耀佩枪与弯刀，最后说出“我爱的是你”。"},
+    "chansondescueilleusesdelentisque": {"core": ["爱情"], "secondary": ["民歌改编"], "reason": "全诗是对“心中的欢乐”、比天使还美的恋人的倾诉。"},
+    "toutgai": {"core": ["喜悦"], "secondary": ["民歌改编"], "reason": "通篇是欢快的叠句，连碗碟都跟着跳起舞来。"},
+    "m84": {"core": ["骑士", "爱情"], "secondary": ["舞曲节奏"], "reason": "堂吉诃德三次向杜尔西内亚表白、祈祷、祝酒，三首各用一种舞曲节奏。"},
+    "chansonromantique": {"core": ["爱情", "骑士"], "secondary": ["舞曲节奏"], "reason": "骑士愿为心上人差遣桑丘、令大地停转；伴奏用瓜希拉节奏。"},
+    "chansonepique": {"core": ["信仰"], "secondary": ["骑士", "爱情", "舞曲节奏"], "reason": "向圣米迦勒、圣乔治祈祷，求赐福他的剑与他的夫人；五拍的索尔济科节奏。"},
+    "chansonaboire": {"core": ["喜悦"], "secondary": ["幽默", "舞曲节奏", "骑士"], "reason": "醉醺醺的骑士举杯“为欢乐干杯”；霍塔舞曲节奏。"}
+  },
+  "new_tags": [
+    {"id": "tag-knights", "name_zh": "骑士", "name_en": "Knights", "category": "character", "aliases": ["骑士精神"],
+     "definition": "以骑士或骑士式的冒险、效忠与爱慕为主要人物或题材，如堂吉诃德。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-humour", "name_zh": "幽默", "name_en": "Humour", "category": "literary-features", "aliases": ["诙谐", "滑稽"],
+     "definition": "以诙谐、夸张或滑稽的口吻引人发笑。与「反讽」不同，不要求字面与本意相反。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-speech-like-declamation", "name_zh": "口语化朗诵", "name_en": "Speech-like declamation", "category": "musical-features",
+     "aliases": ["说话式朗诵", "parlando"], "definition": "旋律贴近日常说话的节奏与语调，字词按口语处理，而不按诗歌朗诵或歌唱的习惯。",
+     "group_id": null, "reading_id": "vocal-text-prosody", "recommend": true},
+    {"id": "tag-folk-song-arrangement", "name_zh": "民歌改编", "name_en": "Folk-song arrangement", "category": "musical-features",
+     "aliases": ["民歌编配"], "definition": "旋律取自现成的民间曲调，由作曲家配写伴奏或改编，而非原创。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-dance-rhythms", "name_zh": "舞曲节奏", "name_en": "Dance rhythms", "category": "musical-features", "aliases": ["舞曲风格"],
+     "definition": "旋律或伴奏以某种舞曲的节奏型为基础，如霍塔、华尔兹。只标具体写法，不代表作品本身是舞曲。", "group_id": null, "reading_id": null, "recommend": true}
+  ]
+}
