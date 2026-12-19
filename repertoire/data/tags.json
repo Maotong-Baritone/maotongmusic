@@ -84,6 +84,12 @@
     {"id": "tag-despair", "category": "emotion", "name_zh": "绝望", "name_en": "Despair", "parent_id": null, "aliases": ["无望"], "definition": "人物放弃希望，认为处境不会好转，有时转而盼望死亡。"},
     {"id": "tag-illusion", "category": "imagery-symbolism", "name_zh": "幻象", "name_en": "Illusion", "parent_id": null, "aliases": ["幻影", "幻觉", "鬼火"], "definition": "以鬼火、幻日或远处的灯光等虚幻景象，象征诱人却终会落空的希望。"},
     {"id": "tag-wind", "category": "nature", "name_zh": "风", "name_en": "Wind", "parent_id": null, "aliases": ["风暴", "寒风"], "definition": "以风、暴风或风雨为重要意象。"},
-    {"id": "tag-trees", "category": "nature", "name_zh": "树木", "name_en": "Trees", "parent_id": null, "aliases": ["树", "树叶"], "definition": "以具体的树或树叶为重要意象或叙述对象。"}
+    {"id": "tag-trees", "category": "nature", "name_zh": "树木", "name_en": "Trees", "parent_id": null, "aliases": ["树", "树叶"], "definition": "以具体的树或树叶为重要意象或叙述对象。"},
+    {"id": "tag-forests", "category": "nature", "name_zh": "森林", "name_en": "Forests", "parent_id": null, "aliases": ["树林", "林间"], "definition": "歌词以森林、林间为重要场景或意象。与「树木」不同，这里指整片林地。"},
+    {"id": "tag-foreign-lands", "category": "theme", "name_zh": "异乡", "name_en": "Foreign lands", "parent_id": null, "aliases": ["他乡", "思乡", "故乡"], "definition": "人物身处他乡，感到陌生、孤单，或怀念故乡。"},
+    {"id": "tag-legend", "category": "theme", "name_zh": "传说", "name_en": "Legend", "parent_id": null, "aliases": ["神话", "民间传说", "超自然"], "definition": "以传说、神话或民间故事中的人物与奇异情节为题材，如魔女罗蕾莱、化作石像的骑士。"},
+    {"id": "tag-fear", "category": "emotion", "name_zh": "恐惧", "name_en": "Fear", "parent_id": null, "aliases": ["害怕", "惊惧"], "definition": "人物感到害怕、惊惶或毛骨悚然。"},
+    {"id": "tag-weddings", "category": "theme", "name_zh": "婚礼", "name_en": "Weddings", "parent_id": null, "aliases": ["新娘", "婚约", "订婚"], "definition": "以婚礼、订婚或新娘为重要情节或意象。"},
+    {"id": "tag-female-narrator", "category": "character", "name_zh": "女性叙述者", "name_en": "Female narrator", "parent_id": null, "aliases": ["女性视角"], "definition": "诗以女性的口吻第一人称叙述。选曲时可作参考，不限定演唱者的性别或声部。"}
   ]
 }

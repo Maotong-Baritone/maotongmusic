@@ -208,6 +208,58 @@ class BatchToolTest(unittest.TestCase):
         self.assertNotEqual(code, 0)
         self.assertIn('不在这套谱自带的曲目表里', out)
 
+    def test_a_set_without_its_own_score_heads_songs_that_nest_in_it_by_number(self):
+        song = {'work': 'Probezyklus / 测试套曲, Op. 9', 'category': '艺术歌曲', 'voice_types': '中声部、钢琴', 'tonality': '',
+                'language': '德语', 'composer': 'Clara Beispiel/克拉拉'}
+        rows = [
+            {**song, 'public_id': V(3), 'title': 'Erstes Lied / 第一首, Op. 9 No. 1（中声部版）', 'description': '穆斯特词，测试套曲第1首。'},
+            {**song, 'public_id': V(4), 'title': 'Zweites Lied / 第二首, Op. 9 No. 2（中声部版）', 'description': '穆斯特词，测试套曲第2首。'},
+            # A choral arrangement of the whole cycle is another work's score, not the set's own.
+            {**song, 'public_id': V(5), 'title': 'Probezyklus / 测试套曲, Op. 9（混声合唱改编）', 'work': '', 'category': '合唱作品',
+             'description': ''},
+            # One song alone is not enough to stand for its set.
+            {**song, 'public_id': V(6), 'title': 'Drittes Lied, Op. 11 No. 1', 'work': 'Anderes Heft, Op. 11', 'description': ''},
+        ]
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. (9|11)\b']
+        code, out = run(*args, '--genre', 'Probezyklus=song-cycle')
+        self.assertEqual(code, 0, out)
+        self.assertIn('不是独唱谱，没有收入', out)
+        self.assertIn('不关联谱件', out)
+        batch = json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))
+        self.assertEqual([r['public_id'] for r in batch['skipped_not_solo']], [V(5)])
+        works = {w['key']: w for w in batch['works']}
+        self.assertEqual(sorted(works), ['op11no1', 'op9', 'op9no1', 'op9no2'])
+        cycle = works['op9']
+        self.assertEqual((cycle['title_original'], cycle['title_zh'], cycle['catalog_number'], cycle['genre'], cycle['languages']),
+                         ('Probezyklus', '测试套曲', 'Op. 9', 'song-cycle', ['de']))
+        self.assertEqual((cycle['scores'], cycle['versions']), ([], []))
+        self.assertEqual(cycle['text_authors'], [{'name_zh': '穆斯特'}])  # every song names the same poet
+        first = works['op9no1']
+        self.assertEqual((first['parent_key'], first['sequence'], first['scores']), ('op9', 1, []))
+        self.assertEqual([s['public_id'] for v in first['versions'] for s in v['scores']], [V(3)])
+        self.assertEqual((works['op11no1']['parent_key'], works['op11no1']['collection_title']), (None, 'Anderes Heft, Op. 11'))
+        (self.batch / 'suggestions.json').write_text(json.dumps({'batch': {}, 'works': {}, 'new_tags': []}), encoding='utf-8')
+        self.assertEqual(run(*self.base, 'sheet', '--batch', str(self.batch))[0], 0)
+        with (self.batch / 'review.csv').open(encoding='utf-8-sig') as fh:
+            self.assertEqual({r['编号']: r['谱件'] for r in csv.DictReader(fh)}['op9'], '乐谱库暂无整套谱')
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes', '--out', str(self.tmp / 'out'))
+        self.assertEqual(code, 0, out)
+        self.assertIn('谱件关联 3 条，可用 3 条', out)
+        imported = json.loads((self.tmp / 'out' / 'works.json').read_text(encoding='utf-8'))['works']
+        parent = next(w for w in imported if w['title_original'] == 'Probezyklus')
+        self.assertEqual(parent['scores'], [])
+        self.assertEqual(sorted(w['sequence'] for w in imported if w.get('parent_id') == parent['id']), [1, 2])
+        # Without --genre such a set is only a collection; the reviewer never overrides what a set's own scores say.
+        code, out = run(*args, '--force')
+        self.assertEqual(code, 0, out)
+        self.assertEqual(json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works'][0]['genre'], 'song-collection')
+        self.catalog.write_text(json.dumps(ROWS, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. 3\b',
+                        '--force', '--genre', 'Liederkreis=song-collection')
+        self.assertNotEqual(code, 0)
+        self.assertIn('与 --genre song-collection 不一致', out)
+
     def test_an_existing_song_is_hung_under_its_new_set_and_nothing_else_changes(self):
         first = self.tmp / 'batch-first'
         code, out = run(*self.base, 'export', '--batch', str(first), '--composer', 'Clara Beispiel', '--match', 'Erstes Lied')
@@ -235,7 +287,8 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(code, 0, out)
         after = (self.data / 'works.json').read_text(encoding='utf-8')
         works = {w['id']: w for w in json.loads(after)['works']}
-        cycle = next(w for w in works.values() if w['title_original'] == 'Liederkreis')
+        # The formal data copied in has Schumann's own Liederkreis, so the fictional one is told by its number too.
+        cycle = next(w for w in works.values() if w['title_original'] == 'Liederkreis' and w['catalog_number'] == 'Op. 3')
         self.assertIn(f"挂到 {cycle['id']} 之下", out)
         self.assertEqual(works[song['id']], {**song, 'parent_id': cycle['id']})
         self.assertEqual(song['collection_title'], 'Liederkreis, Op. 3')  # kept from the first batch

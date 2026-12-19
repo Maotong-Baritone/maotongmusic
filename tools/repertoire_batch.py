@@ -42,6 +42,8 @@ PERIODS = {'renaissance', 'early-baroque', 'baroque', 'classical', 'romantic', '
            'contemporary'}  # the ids RepertoireCore labels
 GENRES = {'艺术歌曲': 'art-song', '声乐套曲': 'song-cycle', '乐谱书/曲集': 'song-collection'}
 COLLECTIONS = {'声乐套曲', '乐谱书/曲集'}
+SOLO = {'艺术歌曲'} | COLLECTIONS  # the categories a batch takes scores from
+SET_GENRES = {'song-cycle', 'song-collection'}
 # Marnat numbers for Ravel need their dot (「M. 50」, 「M. A 9」), so a stray 「M 5」 is not taken for one.
 CATALOG_RE = re.compile(r'\b(?:(?:Op|KV?|D|BWV|Hob|WoO)\.?\s*|M\.\s*(?:A\s*)?)\d+[a-z]?(?:\s*No\.?\s*\d+)?\b', re.I)
 TITLE_CATALOG_RE = re.compile(r',\s*(?:(?:Op|K|KV|D)\.?\s*|M\.\s*(?:A\s*)?)\d.*$', re.I)
@@ -238,10 +240,14 @@ def export(args) -> Path:
     taken = linked_ids(data)
     pattern = re.compile(args.match, re.I)
     wanted = route_key(args.composer)
-    picked, skipped = [], []
+    picked, skipped, not_solo = [], [], []
     for row in rows:
         people = [route_key(p.split('/')[0]) for p in (row.get('composer') or '').split('、')]
         if wanted not in people or not pattern.search(f"{row.get('title', '')} {row.get('work') or ''}"):
+            continue
+        if (row.get('category') or '') not in SOLO:
+            # A choral arrangement of a cycle is another work's score: it is listed, never taken for the set.
+            not_solo.append(row)
             continue
         (skipped if row['public_id'] in taken else picked).append(row)
     if not picked:
@@ -272,7 +278,28 @@ def export(args) -> Path:
             work['genre'] = GENRES[p['category']]
     for work in parents.values():
         work['genre'] = work['genre'] or 'song-collection'
-    by_title = {title_key(w['rows'][0]['original']): w for w in parents.values()}
+    # A set the library holds no score of still heads its songs when every one of them nests in it by number
+    # (Op. 42 No. 1 in Op. 42) and names it, with that number, in 「work」. It links no score, since none holds it.
+    nested: dict[str, list] = {}
+    for p in parsed:
+        if is_collection(p) or not p['catalog'] or ' No.' not in p['catalog']:
+            continue
+        base = p['catalog'].split(' No.')[0]
+        if not any(w['catalog'] == base for w in parents.values()):
+            nested.setdefault(base, []).append(p)
+    scoreless = []
+    for base, songs in nested.items():
+        named = {p['work'] for p in songs}
+        if len(named) != 1 or len({p['catalog'] for p in songs}) < 2:
+            continue
+        head = parse_row({'public_id': None, 'title': named.pop()})
+        if head['catalog'] != base:
+            continue
+        key = slug(base)
+        parents[key] = {'key': key, 'parent_key': None, 'sequence': None, 'rows': [], 'catalog': base,
+                        'genre': 'song-collection', 'named': head, 'song_rows': songs}
+        scoreless.append(f"{head['original']}（{base}）")
+    by_title = {title_key((w['rows'][0] if w['rows'] else w['named'])['original']): w for w in parents.values()}
     listed = {r['public_id']: {title_key(track_title(t)[0]) for _, t in contents(r['description'])}
               for w in parents.values() for r in w['rows']}
 
@@ -345,8 +372,14 @@ def export(args) -> Path:
             raise BatchError(f'--period「{period.strip()}」不是已有的时期 id：' + '、'.join(sorted(PERIODS)))
         return period.strip()
 
+    def parse_genre(genre):
+        if genre.strip() not in SET_GENRES:
+            raise BatchError(f'--genre「{genre.strip()}」只能是 ' + ' 或 '.join(sorted(SET_GENRES)))
+        return genre.strip()
+
     poets = per_set(args.poet, '--poet', parse_poet)
     periods = per_set(args.period, '--period', parse_period)
+    genres = per_set(getattr(args, 'genre', None), '--genre', parse_genre)
 
     def check_poet(key, author, poet):
         same = (author['name'] == poet['name']) if author and author.get('name') else (
@@ -359,8 +392,13 @@ def export(args) -> Path:
     works = []
     for work in list(parents.values()) + sorted(children.values(), key=lambda w: (w['parent_key'] or '', w['sequence'] or 0, w['key'])):
         rows_ = work.pop('rows')
-        best = next((r for r in rows_ if r['zh_status']), rows_[0])
+        named, song_rows = work.pop('named', None), work.pop('song_rows', None)
+        best = next((r for r in rows_ if r['zh_status']), rows_[0]) if rows_ else named
         author = text_author(rows_)
+        if song_rows:
+            # A set with no score of its own names its poet only where all of its songs name the same one.
+            said = [text_author([r]) for r in song_rows]
+            author = said[0] if said[0] and all(a == said[0] for a in said) else None
         set_key = work['key'] if work['key'] in parents else work.get('parent_key')
         poet = poets.get(set_key) or poets.get('*')
         if poet:
@@ -375,12 +413,20 @@ def export(args) -> Path:
             if inherited and (author is None or ('name' not in author and author.get('name_zh')
                                                  and author['name_zh'] in inherited.get('name_zh', ''))):
                 author = inherited  # the cycle names its poet once; songs say only 「海涅词」 or nothing
-        languages = sorted({r['language'] for r in rows_ if r['language']})
+        languages = sorted({r['language'] for r in rows_ or song_rows or [] if r['language']})
+        genre = work['genre']
+        stated = (genres.get(work['key']) or genres.get('*')) if work['key'] in parents else None
+        if stated:
+            # The reviewer settles a set's genre only where no score of it says; the catalogue's word stands.
+            filed = next((GENRES[r['category']] for r in rows_ if r['category'] in COLLECTIONS), None)
+            if filed and filed != stated:
+                raise BatchError(f"{work['key']} 的整套谱著录为 {filed}，与 --genre {stated} 不一致")
+            genre = stated
         entry = {
             'key': work['key'], 'parent_key': work.get('parent_key'), 'sequence': work.get('sequence'),
             'title_original': best['original'], 'title_zh': best['zh'], 'title_zh_status': best['zh_status'],
             'aliases': sorted({a for r in rows_ for a in r['aliases']}), 'catalog_number': work['catalog'],
-            'genre': work['genre'], 'period': periods.get(set_key) or periods.get('*'), 'languages': languages,
+            'genre': genre, 'period': periods.get(set_key) or periods.get('*'), 'languages': languages,
             'text_authors': [author] if author else [], 'scores': [], 'versions': [],
         }
         if not entry['parent_key'] and best['work'] and work['key'] not in parents:
@@ -443,13 +489,21 @@ def export(args) -> Path:
 
     batch = {'batch_id': batch_dir.name, 'created': dt.date.today().isoformat(),
              'selection': {'composer': args.composer, 'match': args.match, 'period': args.period,
-                           **({'poet': args.poet} if args.poet else {})},
-             'composer': composer, 'skipped_already_linked': [r['public_id'] for r in skipped], 'works': works,
+                           **({'poet': args.poet} if args.poet else {}),
+                           **({'genre': args.genre} if getattr(args, 'genre', None) else {})},
+             'composer': composer, 'skipped_already_linked': [r['public_id'] for r in skipped],
+             **({'skipped_not_solo': [{'public_id': r['public_id'], 'title': r.get('title'), 'category': r.get('category')}
+                                      for r in not_solo]} if not_solo else {}),
+             'works': works,
              **({'attach': attach} if attach else {})}
     write_json(batch_dir / 'batch.json', batch)
     write_text(batch_dir / 'ai_input.md', ai_input(batch, data['tags']))
     scores = sum(len([s for s in w['scores'] if s['role'] != 'contained']) + sum(len(v['scores']) for v in w['versions']) for w in works)
     print(f'导出 {len(works)} 首作品、{scores} 份谱到 {batch_dir}；已关联而跳过 {len(skipped)} 份。')
+    for r in not_solo:
+        print(f"不是独唱谱，没有收入：{r.get('title')}（{r.get('category')}）")
+    for s in scoreless:
+        print(f'乐谱库没有 {s} 的整套谱：按单曲的作品号和作品出处建立上级作品，不关联谱件')
     for a in attach:
         print(f"已有作品 {a['id']}（{a['title_original']}）将挂到 {a['parent_key']} 之下")
     return batch_dir
@@ -533,7 +587,8 @@ def sheet(args) -> None:
         count = len([x for x in w['scores'] if x['role'] != 'contained']) + sum(len(v['scores']) for v in w['versions'])
         within = len(w['scores']) - len([x for x in w['scores'] if x['role'] != 'contained'])
         rows.append({'确认': '', '编号': w['key'], '序号': w['sequence'] or '', '原题': w['title_original'],
-                     '中文题': w['title_zh'] or '', '谱件': f'{count} 份' if count or not within else f'收在整套谱里（{within} 份）',
+                     '中文题': w['title_zh'] or '',
+                     '谱件': f'{count} 份' if count else f'收在整套谱里（{within} 份）' if within else '乐谱库暂无整套谱',
                      '建议核心标签': show(s.get('core', [])),
                      '建议次要标签': show(s.get('secondary', [])), '依据': s.get('reason', ''),
                      '改后核心标签': '', '改后次要标签': '', '备注': ''})
@@ -814,6 +869,9 @@ def main(argv=None) -> int:
                    help='著录的时期 id，如 romantic；只管一部套曲写 "套曲名=20th-late"，可写多次；不确定就不填')
     p.add_argument('--poet', action='append', default=None,
                    help='由审核人写明诗人：整批写 "Wilhelm Müller / 威廉·米勒"；只管一部套曲写 "套曲名=原名 / 中文名"，可写多次')
+    p.add_argument('--genre', action='append', default=None,
+                   help='由审核人写明套曲体裁：song-cycle 或 song-collection；只管一部写 "套曲名=song-cycle"，可写多次。'
+                        '只用于乐谱库没有声乐套曲类整套谱、体裁无从判断的套曲')
     p.add_argument('--force', action='store_true')
     p = sub.add_parser('sheet')
     p.add_argument('--batch', required=True)

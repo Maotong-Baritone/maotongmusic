@@ -1,0 +1,41 @@
+{
+  "batch": {"core": [], "secondary": ["德国艺术歌曲"]},
+  "works": {
+    "op39": {"core": ["森林", "夜晚", "异乡"], "secondary": ["思念"], "reason": "艾兴多夫的十二首诗，在林间、月夜与异乡之间，交织着怀乡、爱情与不安。"},
+    "op42": {"core": ["爱情", "女性叙述者"], "secondary": ["婚礼", "孩童", "死亡"], "reason": "一位女子自述一生的爱情：初见、订婚、成婚、做母亲，直到丈夫去世。"},
+    "op39no1": {"core": ["异乡", "孤独", "死亡"], "secondary": ["森林", "思念"], "reason": "家乡父母早亡，异乡无人相识；他想不久自己也将长眠在幽静林间。"},
+    "op39no2": {"core": ["爱情"], "secondary": ["音乐与歌唱", "喜悦"], "reason": "恋人的倩影藏在心底，心里唱着一首古老的歌，飞向她身边。"},
+    "op39no3": {"core": ["对话体", "传说"], "secondary": ["森林", "恐惧"], "reason": "夜里林中骑行的男子遇见美丽女子，认出她是魔女罗蕾莱，再也走不出森林。"},
+    "op39no4": {"core": ["喜悦", "暗恋"], "secondary": ["鸟"], "reason": "没有人知道他有多快乐，只盼那一个人知道；愿化作小鸟飞越大海。"},
+    "op39no5": {"core": ["夜晚", "拟人"], "secondary": ["森林", "田园景象", "梦境"], "reason": "天空仿佛轻吻大地，微风拂过麦田，林声低语，灵魂展翅飞向家乡。"},
+    "op39no6": {"core": ["异乡", "夜晚", "喜悦"], "secondary": ["树木"], "reason": "异乡夜里树梢沙沙，仿佛众神在废墟间巡行，夜色预言着未来的幸福。"},
+    "op39no7": {"core": ["骑士", "传说"], "secondary": ["婚礼", "河流", "泪水"], "reason": "老骑士在古堡中化作石像沉睡；山下莱茵河上婚船经过，新娘在哭泣。"},
+    "op39no8": {"core": ["异乡", "思念", "死亡"], "secondary": ["森林", "河流", "鸟"], "reason": "林中溪水潺潺，他不知身在何处，仿佛回到从前，可她早已死去。"},
+    "op39no9": {"core": ["音乐与歌唱", "反讽"], "secondary": ["泪水", "鸟"], "reason": "他有时能唱得像很快乐，泪水却悄悄流下，就像笼中夜莺唱出渴望。"},
+    "op39no10": {"core": ["夜晚", "恐惧"], "secondary": ["猎人", "森林"], "reason": "暮色张开翅膀，树木战栗；猎人在林中游荡，朋友也不可信，要时刻警醒。"},
+    "op39no11": {"core": ["森林", "婚礼", "猎人"], "secondary": ["夜晚", "恐惧", "鸟"], "reason": "婚礼行列沿山而过，猎号响起；转眼一切消失，夜色中林声令他心惊。"},
+    "op39no12": {"core": ["春天", "喜悦", "爱情"], "secondary": ["鸟", "夜晚"], "reason": "春夜里听见候鸟飞过，花开了；月亮和星星都在说：她是你的！"},
+    "op42no1": {"core": ["暗恋"], "secondary": ["泪水", "梦境", "女性叙述者"], "reason": "自从见了他，她仿佛失明，眼前只有他的身影，宁愿独自在房中哭泣。"},
+    "op42no2": {"core": ["暗恋"], "secondary": ["女性叙述者"], "reason": "他是最出色的人，像遥远的明星；她只愿默默仰望，祝他另选佳偶。"},
+    "op42no3": {"core": ["爱情", "喜悦"], "secondary": ["梦境", "女性叙述者"], "reason": "她不敢相信他选中了自己，怀疑这是一场梦，愿永远属于他。"},
+    "op42no4": {"core": ["爱情", "婚礼"], "secondary": ["女性叙述者"], "reason": "她把手上的戒指贴在唇边，决心一心侍奉他、为他而活。"},
+    "op42no5": {"core": ["婚礼", "喜悦"], "secondary": ["花卉", "女性叙述者"], "reason": "姐妹们帮新娘戴上桃金娘，撒下花朵迎接新郎；她欢喜又不舍地告别。"},
+    "op42no6": {"core": ["喜悦", "泪水"], "secondary": ["孩童", "爱情", "女性叙述者"], "reason": "她含着喜悦的泪，悄悄告诉丈夫：家里将添一个孩子。"},
+    "op42no7": {"core": ["孩童", "喜悦"], "secondary": ["女性叙述者"], "reason": "她把孩子抱在胸前，说只有做了母亲，才懂得爱与幸福。"},
+    "op42no8": {"core": ["死亡", "孤独"], "secondary": ["思念", "女性叙述者"], "reason": "丈夫长眠不醒，带给她第一次痛苦；她退回内心，守着失去的幸福。"}
+  },
+  "new_tags": [
+    {"id": "tag-forests", "name_zh": "森林", "name_en": "Forests", "category": "nature", "aliases": ["树林", "林间"],
+     "definition": "歌词以森林、林间为重要场景或意象。与「树木」不同，这里指整片林地。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-foreign-lands", "name_zh": "异乡", "name_en": "Foreign lands", "category": "theme", "aliases": ["他乡", "思乡", "故乡"],
+     "definition": "人物身处他乡，感到陌生、孤单，或怀念故乡。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-legend", "name_zh": "传说", "name_en": "Legend", "category": "theme", "aliases": ["神话", "民间传说", "超自然"],
+     "definition": "以传说、神话或民间故事中的人物与奇异情节为题材，如魔女罗蕾莱、化作石像的骑士。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-fear", "name_zh": "恐惧", "name_en": "Fear", "category": "emotion", "aliases": ["害怕", "惊惧"],
+     "definition": "人物感到害怕、惊惶或毛骨悚然。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-weddings", "name_zh": "婚礼", "name_en": "Weddings", "category": "theme", "aliases": ["新娘", "婚约", "订婚"],
+     "definition": "以婚礼、订婚或新娘为重要情节或意象。", "group_id": null, "reading_id": null, "recommend": true},
+    {"id": "tag-female-narrator", "name_zh": "女性叙述者", "name_en": "Female narrator", "category": "character", "aliases": ["女性视角"],
+     "definition": "诗以女性的口吻第一人称叙述。选曲时可作参考，不限定演唱者的性别或声部。", "group_id": null, "reading_id": null, "recommend": true}
+  ]
+}

@@ -1,0 +1,1573 @@
+{
+  "batch_id": "batch-008-schumann-op39-op42",
+  "created": "2026-12-18",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. (39|42)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Liederkreis=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Frauenliebe und Leben=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索"
+    ],
+    "genre": [
+      "Frauenliebe und Leben=song-cycle"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "skipped_not_solo": [
+    {
+      "public_id": "a5005b7e-e3c8-5eb1-8517-b57b4be6453e",
+      "title": "Frauenliebe und -leben / 女人的爱情与生活, Op. 42（Nam-gyu Jung混声合唱改编，全八首）",
+      "category": "合唱作品"
+    }
+  ],
+  "works": [
+    {
+      "key": "op39",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liederkreis",
+      "title_zh": "艾兴多夫联篇歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "联篇歌曲",
+        "联篇歌集",
+        "艾兴多夫歌曲集",
+        "艾兴多夫联篇歌集"
+      ],
+      "catalog_number": "Op. 39",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "complete"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "complete"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op42",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Frauenliebe und Leben",
+      "title_zh": "女人的爱情与生活",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 42",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "op39no1",
+      "parent_key": "op39",
+      "sequence": 1,
+      "title_original": "In der Fremde",
+      "title_zh": "在异乡",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在异乡 I",
+        "在异乡（一）"
+      ],
+      "catalog_number": "Op. 39 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c621b0e3-d173-592f-80ca-1bdd8e0fd4be",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "e767197f-7328-598c-944f-c32a409e63b1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "81d514e3-ba9b-549b-ac9f-b401eb629cb2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no2",
+      "parent_key": "op39",
+      "sequence": 2,
+      "title_original": "Intermezzo",
+      "title_zh": "间奏曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "间奏"
+      ],
+      "catalog_number": "Op. 39 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "20a343bd-0805-572b-8106-9980d3f248e3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "452442fd-281b-5952-9bb1-702620d2eb48",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "76bf31e0-7566-5cec-b288-2c94c3641ca6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no3",
+      "parent_key": "op39",
+      "sequence": 3,
+      "title_original": "Waldesgespräch",
+      "title_zh": "林间对话",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "林中对话",
+        "森林对话"
+      ],
+      "catalog_number": "Op. 39 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "aad63b27-c148-57f8-af4f-8a80ef1adb27",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "aa6a9677-d3e7-5dd2-8868-534c506adccb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "137978e5-a58c-539f-8f29-c8c0347447ca",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no4",
+      "parent_key": "op39",
+      "sequence": 4,
+      "title_original": "Die Stille",
+      "title_zh": "寂静",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "寂",
+        "静默"
+      ],
+      "catalog_number": "Op. 39 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b6ea1754-c1ac-57cd-b69f-b875b446387f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "70ee0f59-0ad2-5b96-a507-8c698e768b5a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cecfd10a-ec95-5668-abbd-18879809ffd6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no5",
+      "parent_key": "op39",
+      "sequence": 5,
+      "title_original": "Mondnacht",
+      "title_zh": "月夜",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "月之夜",
+        "月光之夜"
+      ],
+      "catalog_number": "Op. 39 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7cafe10e-17d6-5063-947a-9b83fd7f78de",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "88baff9b-5e4a-5431-b302-133fdc36da13",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9f2a9f31-6411-5c32-9c39-32fa191b622a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no6",
+      "parent_key": "op39",
+      "sequence": 6,
+      "title_original": "Schöne Fremde",
+      "title_zh": "美丽的异乡",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "美丽的异地"
+      ],
+      "catalog_number": "Op. 39 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4aac31f6-8039-52e8-90be-8c86b76a709a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "0a7cde5b-19cd-597f-b6c9-7c949b9e0a66",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9d02d4b9-344c-545f-a302-5b00a08794d5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no7",
+      "parent_key": "op39",
+      "sequence": 7,
+      "title_original": "Auf einer Burg",
+      "title_zh": "城堡里",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "古堡",
+        "古堡上",
+        "在城堡中"
+      ],
+      "catalog_number": "Op. 39 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "19248b9b-cfbc-53c1-883c-dc9dd8ec1e98",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "d4820dab-07c8-57cf-aa9d-d34cef4c9f6a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "65128f5c-a67d-56e6-ac95-c1abf9853bac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no8",
+      "parent_key": "op39",
+      "sequence": 8,
+      "title_original": "In der Fremde",
+      "title_zh": "在异乡",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在异乡 II",
+        "在异乡（二）"
+      ],
+      "catalog_number": "Op. 39 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7529b466-2927-5137-ab72-ff3dcb9b9fdb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "0df90896-fd55-5bab-a641-9f6f647483c1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4850fb56-a0af-5323-96e7-5a2fc0c38622",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no9",
+      "parent_key": "op39",
+      "sequence": 9,
+      "title_original": "Wehmut",
+      "title_zh": "哀愁",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "忧愁",
+        "惆怅"
+      ],
+      "catalog_number": "Op. 39 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c7c89c4c-e522-5a49-aa95-607fe42cbaea",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "4ad0a40e-a56f-5256-aa85-85c8e119b803",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0c9d7a73-ad25-5f1f-968c-e32b63f2c2b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no10",
+      "parent_key": "op39",
+      "sequence": 10,
+      "title_original": "Zwielicht",
+      "title_zh": "暮光",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "暮色",
+        "黄昏"
+      ],
+      "catalog_number": "Op. 39 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e50eea20-7577-5997-a710-4f3c0ea1af29",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "6e6d9843-c769-5d78-955e-455ab2371e32",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2a46a36c-6949-5b53-87ad-ab87abb12201",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no11",
+      "parent_key": "op39",
+      "sequence": 11,
+      "title_original": "Im Walde",
+      "title_zh": "林间",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在森林里",
+        "林中",
+        "森林里"
+      ],
+      "catalog_number": "Op. 39 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0a972c46-c637-5fc5-a1db-cec45e6e0ff5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "c7ae6797-19a6-5336-a5e4-c6c266d73194",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6ef76b19-77d0-5a79-8776-ba26edfc7064",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op39no12",
+      "parent_key": "op39",
+      "sequence": 12,
+      "title_original": "Frühlingsnacht",
+      "title_zh": "春夜",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "春之夜",
+        "春天的夜晚"
+      ],
+      "catalog_number": "Op. 39 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a8a8082f-998a-5e71-96db-33f16ef87ce2",
+          "role": "contained"
+        },
+        {
+          "public_id": "00fb8c13-1572-5c9e-b6fc-da0712046e85",
+          "role": "contained"
+        },
+        {
+          "public_id": "7caac412-6451-5113-9e60-dfb8b093cbdc",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8447e09a-930f-5a5a-addc-9a6a10f01f33",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "1131203f-8133-5643-94ff-06682e0ee006",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "16ea9280-f986-5dca-9e8f-79f6f2170619",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no1",
+      "parent_key": "op42",
+      "sequence": 1,
+      "title_original": "Seit ich ihn gesehen",
+      "title_zh": "自从遇见他",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "自从初次遇见他",
+        "自从见到他",
+        "自从遇见了他"
+      ],
+      "catalog_number": "Op. 42 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "317372bd-6687-52af-9c46-d4c5da5a6abe",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "42b88e0e-cfa5-5975-837d-7e66f3da98cf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "31f5dbd2-6cc2-5617-aaf2-f65246ca0ad7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no2",
+      "parent_key": "op42",
+      "sequence": 2,
+      "title_original": "Er, der Herrlichste von allen",
+      "title_zh": "超越一切的他",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "他是最光荣的",
+        "他，所有人中最尊贵的"
+      ],
+      "catalog_number": "Op. 42 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e15363ff-f030-53dd-b730-b1802740e05a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "94af643e-baf4-5639-b3de-73edaba14857",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ddc26dfc-4910-5c4b-a244-cdb5e1ffe9c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no3",
+      "parent_key": "op42",
+      "sequence": 3,
+      "title_original": "Ich kann’s nicht fassen, nicht glauben",
+      "title_zh": "我不能理解，不能相信",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我不能理解，也不敢相信",
+        "我没有把握，我不敢相信"
+      ],
+      "catalog_number": "Op. 42 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3d8eb1fd-1b4e-5da4-9eaf-2ab1b5b96753",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "52f23d6f-8fad-5eca-9d3a-b9eb4a4d1184",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "64259cfc-1b62-5780-9640-e0fdb5b91a65",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no4",
+      "parent_key": "op42",
+      "sequence": 4,
+      "title_original": "Du Ring an meinem Finger",
+      "title_zh": "你，我手上的戒指",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "你给我戴上戒指",
+        "我手指上的戒指",
+        "手指上的戒指"
+      ],
+      "catalog_number": "Op. 42 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "583511a4-3bf3-593a-9fb1-5111c7710028",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "27177bfc-8d3f-5f21-b824-4fc580a0c75f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ecad244e-a1d8-5661-a50e-1ebb9556b677",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no5",
+      "parent_key": "op42",
+      "sequence": 5,
+      "title_original": "Helft mir, ihr Schwestern",
+      "title_zh": "帮助我，姐妹们",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "姐妹们，请帮助我"
+      ],
+      "catalog_number": "Op. 42 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3f94360e-e36c-5266-bde3-a55167ae90b4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "864f084f-36f8-5536-8639-15b048d3fa61",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4ebe3f2b-afef-5285-bbb4-41c5489287c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no6",
+      "parent_key": "op42",
+      "sequence": 6,
+      "title_original": "Süßer Freund, du blickest",
+      "title_zh": "甜蜜的朋友，你看",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "亲爱的朋友",
+        "亲爱的朋友，你的眼神"
+      ],
+      "catalog_number": "Op. 42 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "163e0888-ef3e-5950-8c65-92f98bc54ce3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "48102d42-d3c4-586a-ac28-b42f9b23b568",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7bb8f3b9-8133-5267-aa51-9d126692e0ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no7",
+      "parent_key": "op42",
+      "sequence": 7,
+      "title_original": "An meinem Herzen, an meiner Brust",
+      "title_zh": "在我心中，在我怀里",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在我的心中，在我的胸前"
+      ],
+      "catalog_number": "Op. 42 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3755e116-4e1e-5ca1-a1d3-231acd203472",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "73c6b97e-b427-5983-bbb0-b2de4ef62690",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fbbb9f57-95ad-5f0e-bcf1-dad1fed95525",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op42no8",
+      "parent_key": "op42",
+      "sequence": 8,
+      "title_original": "Nun hast du mir den ersten Schmerz getan",
+      "title_zh": "如今你让我第一次痛苦",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "如今你第一次带给我痛苦",
+        "如今，你初次令我痛苦"
+      ],
+      "catalog_number": "Op. 42 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e8ad8d93-cc50-5f90-b92c-3c7938245803",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "33549714-00b9-5ab0-9dc0-7d331cf2da8e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "666665a2-d4b6-5ba1-a5a4-e0059a2a55d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
