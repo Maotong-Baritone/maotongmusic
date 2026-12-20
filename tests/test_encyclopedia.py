@@ -40,6 +40,35 @@ class EncyclopediaTests(unittest.TestCase):
         self.store.transition("approve", identifier, revision, reviewer="测试审核人")
         self.store.transition("publish", identifier, revision)
 
+    def test_composer_profile_is_versioned_and_private_until_publication(self):
+        work = dict(id="song", title_original="Sample", title_zh=None, translation_status="pending",
+                    status="manuscript", category_ids=["baroque"], score_ids=[SCORE])
+        section = dict(id="genre", label="分类", works=[work])
+        book = dict(id="album", title_zh="测试", title_original="Test", note="资料", sections=[section])
+        profile = dict(key="test-person", facts=[], timeline=[], people=[], collections=[book])
+        item = bundle(A, "profile", type="composer", status="draft", composer=profile, body="{{catalogue}}")
+        self.store.import_entry(item)
+        self.store.transition("list", A, 1)
+        self.assertNotIn("composer", snapshot(self.store)["entries"][0])
+        self.publish(A)
+        self.assertEqual(snapshot(self.store)["entries"][0]["composer"], profile)
+        with self.assertRaises(EncyclopediaError):
+            self.store.import_entry(bundle(B, "duplicate", type="composer", composer=profile))
+        item["entry"]["revision"] = 1
+        for field, value in (("id", "genre"), ("status", "unknown"), ("category_ids", ["missing"]),
+                             ("related_ids", ["missing"]), ("premiere_year", "1601")):
+            bad = copy.deepcopy(item)
+            bad["entry"]["composer"]["collections"][0]["sections"][0]["works"][0][field] = value
+            with self.subTest(field=field), self.assertRaises(EncyclopediaError):
+                self.store.import_entry(bad, update=True)
+        section["links"] = ["missing"]
+        with self.assertRaises(EncyclopediaError):
+            self.store.import_entry(item, update=True)
+        del section["links"]
+        work["title_original"] = "Private change"
+        self.store.import_entry(item, update=True)
+        self.assertNotIn("Private change", json.dumps(snapshot(self.store)))
+
     def test_create_update_dry_run_and_multiple_categories(self):
         original = bundle(A, "fixture", category_ids=["studies", "history", "guided-listening"])
         self.assertEqual(self.store.import_entry(original, dry_run=True)["status"], "planned")

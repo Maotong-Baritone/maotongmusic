@@ -52,6 +52,8 @@ def snapshot(store, catalog=None):
             if not version["reviewed_at"] or not version["reviewer"]:
                 raise EncyclopediaError("已发布修订缺少审核记录")
             source_revisions[identifier] = source
+            if "composer" in source:
+                entry["composer"] = source["composer"]
             html, toc = render_markdown(source["body"])
             entry.update({key: source[key] for key in ("slug", "title_original", "aliases", "summary", "tags", "author")})
             entry.update({

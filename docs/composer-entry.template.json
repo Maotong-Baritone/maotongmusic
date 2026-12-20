@@ -1,0 +1,68 @@
+{
+  "entry": {
+    "id": null,
+    "slug": "",
+    "type": "composer",
+    "title_zh": "",
+    "title_en": "",
+    "title_original": "",
+    "aliases": [],
+    "summary": "",
+    "category_ids": ["composer-index"],
+    "tags": [],
+    "status": "draft",
+    "author": "",
+    "revision": null,
+    "references": [],
+    "relations": [],
+    "resources": [],
+    "composer": {
+      "key": "",
+      "facts": [["", ""]],
+      "timeline": [["", ""]],
+      "people": [
+        {"key": "", "name_original": "", "name_zh": "", "relationship": "", "catalog": false}
+      ],
+      "collections": [
+        {
+          "id": "",
+          "title_original": "",
+          "title_zh": "",
+          "note": "",
+          "composition_year": null,
+          "imprint_year": null,
+          "publication_year": null,
+          "premiere_year": null,
+          "sections": [
+            {
+              "id": "",
+              "label": "",
+              "links": [],
+              "works": [
+                {
+                  "id": "",
+                  "title_original": "",
+                  "title_zh": null,
+                  "translation_status": "pending",
+                  "aliases": [],
+                  "status": "",
+                  "number": "",
+                  "note": "",
+                  "composition_year": null,
+                  "imprint_year": null,
+                  "publication_year": null,
+                  "premiere_year": null,
+                  "category_ids": [],
+                  "tags": [],
+                  "score_ids": [],
+                  "related_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "bibliography": []
+}

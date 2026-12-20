@@ -16,6 +16,94 @@ DETAIL_FIELDS = {
 }
 
 
+def validate_composer(profile, categories):
+    """Only these editorial fields may travel with an approved composer revision."""
+    ids = set()
+
+    def check(ok):
+        if not ok:
+            raise ValueError("作曲家资料、目录标识、状态或关联无效")
+
+    def record(item, required, optional=()):
+        check(isinstance(item, dict) and set(required) <= item.keys() <= set(required) | set(optional))
+
+    def string(value):
+        check(isinstance(value, str) and 0 < len(value.strip()) <= 2000)
+
+    def key(value):
+        string(value)
+        check(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", value))
+        check(value not in ids)
+        ids.add(value)
+
+    def series(value):
+        check(isinstance(value, list))
+        return value
+
+    def dates(row):
+        for field in years:
+            value = row.get(field)
+            check(value is None or (type(value) is int and 0 < value < 10000))
+
+    record(profile, ["key", "facts", "timeline", "people", "collections"], ["repertoire_id"])
+    if "repertoire_id" in profile:
+        string(profile["repertoire_id"])
+        check(re.fullmatch(r"composer-\d+", profile["repertoire_id"]))
+    key(profile["key"])
+    for field in ("facts", "timeline"):
+        for pair in series(profile[field]):
+            check(isinstance(pair, list) and len(pair) == 2)
+            for value in pair:
+                string(value)
+    for person in series(profile["people"]):
+        record(person, ["key", "name_zh", "name_original", "relationship"], ["catalog"])
+        key(person["key"])
+        for field in ("name_zh", "name_original", "relationship"):
+            string(person[field])
+        check(type(person.get("catalog", False)) is bool)
+    years = {"composition_year", "publication_year", "premiere_year", "imprint_year"}
+    for book in series(profile["collections"]):
+        record(book, ["id", "title_zh", "title_original", "note", "sections"], years)
+        key(book["id"])
+        dates(book)
+        for field in ("title_zh", "title_original", "note"):
+            string(book[field])
+        for section in series(book["sections"]):
+            record(section, ["id", "label", "works"], ["links"])
+            key(section["id"])
+            string(section["label"])
+            for work in series(section["works"]):
+                record(work, ["id", "title_original", "title_zh", "status", "translation_status"],
+                       years | {"number", "note", "aliases", "category_ids", "tags", "score_ids", "related_ids"})
+                key(work["id"])
+                dates(work)
+                string(work["title_original"])
+                if work["title_zh"] is not None:
+                    string(work["title_zh"])
+                check(work["status"] in ("extant", "partial", "lost", "uncertain", "misattributed",
+                                          "excluded", "manuscript", "arrangement", "example"))
+                check(work["translation_status"] in ("reference", "legacy", "provisional", "pending"))
+                for field in ("number", "note"):
+                    if field in work:
+                        string(work[field])
+                for field in ("aliases", "tags", "category_ids", "score_ids", "related_ids"):
+                    for value in series(work.get(field, [])):
+                        string(value)
+                check(set(work.get("category_ids", [])) <= categories)
+                for value in work.get("score_ids", []):
+                    check(re.fullmatch(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}", value))
+    works = {w["id"] for b in profile["collections"] for s in b["sections"] for w in s["works"]}
+    people = {p["key"] for p in profile["people"]}
+    for book in profile["collections"]:
+        for section in book["sections"]:
+            links = series(section.get("links", []))
+            check(all(isinstance(link, str) and link in works for link in links))
+            check(len(set(links)) == len(links))
+            for work in section["works"]:
+                targets = set(work.get("related_ids", []))
+                check(work["id"] not in targets and targets <= works | people)
+
+
 def validate_category_sources(sources, identifier):
     if not isinstance(sources, list) or not sources:
         raise ValueError(f"分类依据必须是非空列表 {identifier}")
@@ -107,7 +195,11 @@ def validate_snapshot(snapshot, category_ids):
             raise ValueError("公开目录含重复 ID 或无效分类")
         seen.add(entry["id"])
         if entry["status"] == "published":
-            if (entry.keys() != LISTING_FIELDS | DETAIL_FIELDS or not entry["reviewer"]
+            extra = set()
+            if entry["type"] == "composer" and "composer" in entry:
+                validate_composer(entry["composer"], category_ids)
+                extra.add("composer")
+            if (entry.keys() != LISTING_FIELDS | DETAIL_FIELDS | extra or not entry["reviewer"]
                     or not entry["published_at"] or not entry["body_html"]):
                 raise ValueError("公开正文缺少审核或发布信息")
             published.add(entry["id"])

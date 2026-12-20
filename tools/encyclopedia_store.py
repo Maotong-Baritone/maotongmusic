@@ -11,7 +11,7 @@ from pathlib import Path
 from uuid import UUID
 
 from .encyclopedia_markdown import render_markdown, web_url
-from .encyclopedia_snapshot import validate_category_rows
+from .encyclopedia_snapshot import validate_category_rows, validate_composer
 
 
 ENTRY_TYPES = {"period", "style", "composer", "technique", "genre", "aesthetics", "work", "study"}
@@ -194,7 +194,7 @@ def relation_key(relation):
 
 def normalize_entry(record, categories, entry_ids, reference_ids):
     fields(record, {"id", "slug", "type", "aliases", "category_ids", "tags", "status", "revision",
-                    "references", "relations", "resources", "body", *ENTRY_TEXT, *MANAGED_FIELDS}, "词条")
+                    "references", "relations", "resources", "body", "composer", *ENTRY_TEXT, *MANAGED_FIELDS}, "词条")
     if any(record.get(key) is not None for key in MANAGED_FIELDS):
         raise EncyclopediaError("审核人和时间由管理命令记录")
     identifier = uuid_text(record.get("id"), "词条 ID")
@@ -212,6 +212,14 @@ def normalize_entry(record, categories, entry_ids, reference_ids):
     if body is not None and (not isinstance(body, str) or len(body) > 200_000):
         raise EncyclopediaError("Markdown 正文须为文本，最多 200000 字符")
     entry["body"] = body or ""
+    if "composer" in record:
+        if entry["type"] != "composer":
+            raise EncyclopediaError("只有作曲家词条可填写 composer")
+        try:
+            validate_composer(record["composer"], categories)
+        except ValueError as exc:
+            raise EncyclopediaError(str(exc)) from exc
+        entry["composer"] = record["composer"]
 
     citations = []
     seen = set()
@@ -329,6 +337,13 @@ class EncyclopediaStore:
                     raise EncyclopediaError(f"文献 ID 已被另一条记录使用 {key}")
                 additions[key] = data
             entry = normalize_entry(source, self.categories, set(entries), stored.keys() | additions.keys())
+            if entry.get("composer") or old:
+                key = entry.get("composer", {}).get("key")
+                for row in db.execute("""SELECT e.id, json_extract(r.data, '$.composer.key') AS person
+                                         FROM entries e JOIN revisions r ON r.entry_id=e.id AND r.number=e.head
+                                         WHERE e.id=? OR json_extract(r.data, '$.composer.key')=?""", (identifier, key)):
+                    if row["person"] and ((row["id"] == identifier) != (row["person"] == key)):
+                        raise EncyclopediaError("作曲家索引键已使用或被修改")
             if any(row["id"] != identifier and row["slug"] == entry["slug"] for row in entries.values()):
                 raise EncyclopediaError("slug 已被其他词条使用")
             self.check_duplicate_relations(db, entry)

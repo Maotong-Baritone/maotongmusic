@@ -82,7 +82,7 @@
         return `index.html?${query}`;
     }
 
-    function showCatalogPanel(category, map) {
+    function showCatalogPanel(category, map, entries) {
         const useMap = Boolean(map);
         const modes = document.getElementById('encyclopedia-browse-modes');
         const alternateMode = useMap ? modes.querySelector('[data-directory-mode]') :
@@ -124,6 +124,7 @@
         }
 
         window.EncyclopediaComposerWorks.mount(catalogPanel, {
+            entries,
             isIndex,
             composerId: composer,
             composerUrl,
@@ -168,7 +169,7 @@
         return isCatalog(item.id) ? mapUrl(item.id) : browseUrl(item);
     }
 
-    function renderBrowseHome(categories, useMap) {
+    function renderBrowseHome(categories, useMap, entries) {
         const modes = document.getElementById('encyclopedia-browse-modes');
         const panel = document.getElementById('encyclopedia-mind-map');
         const directoryLink = modes.querySelector('[data-directory-mode]');
@@ -183,6 +184,8 @@
             try {
                 const mapCategories = categories.map(item => isCatalog(item.id) ?
                     {...item, browse_label: item.id === workIndexId ? '作品索引 ↗' : '馆藏索引 ↗'} : item);
+                const published = entries.filter(item => item.status === 'published');
+                mapCategories.push(...window.EncyclopediaComposerView.mapNodes(published, categoryId === composerIndexId));
                 const map = window.EncyclopediaMindMap(panel, mapCategories, {
                     categoryUrl: mapNodeUrl,
                     locate: category?.id,
@@ -199,7 +202,7 @@
                 modes.hidden = false;
                 if (scopedCatalog) {
                     catalogJump.hidden = false;
-                    showCatalogPanel(category, map);
+                    showCatalogPanel(category, map, entries);
                 }
                 return;
             } catch (error) {
@@ -451,9 +454,10 @@
             if (entryId !== null) {
                 const entries = await entryView.load();
                 const entry = entries.find(item => item.id === entryId && item.status === 'published');
-                entryView.renderEntry(entry, categories, categoryUrl, renderBreadcrumb);
+                entryView.renderEntry(entry, categories, categoryUrl, renderBreadcrumb, entries);
             } else if (categoryId === null || view === 'map') {
-                renderBrowseHome(categories, view !== 'directory');
+                const entries = view === 'directory' ? [] : await entryView.load().catch(() => []);
+                renderBrowseHome(categories, view !== 'directory', entries);
             } else {
                 const requested = categories.find(item => item.id === categoryId);
                 const via = categories.find(item => item.id === route.get('via'));
@@ -480,9 +484,10 @@
                 mapLocation.querySelector('a').href = mapUrl(reference?.id ?? category.id);
                 mapLocation.hidden = false;
                 showRepertoireLink(category, mapLocation);
-                if (showCatalog) showCatalogPanel(category);
+                const records = entryView.load();
+                if (showCatalog) showCatalogPanel(category, null, records.catch(() => []));
                 try {
-                    const entries = await entryView.load();
+                    const entries = await records;
                     if (entryView.renderCategoryEntries(entries, category.id)) {
                         document.getElementById('encyclopedia-status-title').hidden = true;
                         categoryPanel.removeAttribute('aria-labelledby');

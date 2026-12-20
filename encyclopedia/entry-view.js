@@ -100,7 +100,7 @@
         }
     }
 
-    function renderEntry(entry, categories, categoryUrl, breadcrumb) {
+    function renderEntry(entry, categories, categoryUrl, breadcrumb, entries = []) {
         const title = entry?.title_zh || '词条暂未公开';
         byId('encyclopedia-title').textContent = title;
         byId('encyclopedia-nav-link').setAttribute('aria-current', 'location');
@@ -120,7 +120,7 @@
             return;
         }
         const original = byId('encyclopedia-entry-original');
-        if (entry.title_original) {
+        if (entry.title_original && entry.title_original !== entry.title_en) {
             original.textContent = entry.title_original;
             original.hidden = false;
         }
@@ -135,6 +135,9 @@
             row.append(labelOrLink(item.title, safeUrl(`#${item.id}`)));
         });
         appendBody(byId('encyclopedia-entry-body'), entry.body_html);
+        if (entry.composer) {
+            window.EncyclopediaComposerView.render(byId('encyclopedia-entry-body'), entry, entries, categoryUrl, byCategory);
+        }
         function drawRelation(row, edge) {
             row.append(`${edge.label} · `, labelOrLink(edge.title_zh, entryUrl(edge.entry_id)));
             if (edge.description) row.append(` · ${edge.description}`);

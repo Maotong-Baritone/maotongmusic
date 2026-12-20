@@ -587,3 +587,66 @@
     margin: 1.5rem 0 0;
     color: var(--text-muted);
 }
+
+.encyclopedia-entry-body :is(h2, h3) {
+    margin-block: 1.65em .65em;
+}
+
+.encyclopedia-entry-body dl {
+    display: grid;
+    grid-template-columns: minmax(6em, 23%) 1fr;
+    margin-block: 1rem;
+}
+
+.encyclopedia-entry-body :is(dt, dd),
+.composer-catalogue section > div {
+    margin: 0;
+    padding: .65rem .4rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.composer-catalogue input {
+    width: 100%;
+    padding: .7rem 1rem;
+    font: inherit;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.composer-catalogue details {
+    margin-block: .75rem;
+    padding: .75rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.composer-catalogue summary,
+.composer-catalogue h4,
+.encyclopedia-entry-body dt {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.composer-catalogue summary { cursor: pointer; }
+.composer-catalogue small { display: block; color: var(--text-muted); }
+.composer-catalogue a { margin-inline-end: 1em; font-size: .9em; }
+.composer-catalogue :target { outline: 2px solid var(--primary-color); }
+.composer-tags { font-size: .94em; color: var(--text-muted); }
+#encyclopedia-entry:has(.composer-catalogue) :is(#encyclopedia-entry-aliases, #encyclopedia-entry-categories) ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.15rem;
+    list-style: none;
+    padding: 0;
+}
+#encyclopedia-entry:has(.composer-catalogue) :is(#encyclopedia-entry-aliases, #encyclopedia-entry-categories) li {
+    margin: 0;
+}
+#encyclopedia-entry:has(.composer-catalogue) #encyclopedia-entry-toc ol {
+    list-style: none;
+    padding-inline-start: 0;
+}
+@media (min-width: 768px) {
+    #encyclopedia-entry:has(.composer-catalogue) #encyclopedia-entry-toc ol { columns: 2; }
+}
+#encyclopedia-entry-references ul { list-style: decimal; padding-inline-start: 1.7em; }

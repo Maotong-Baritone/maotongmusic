@@ -61,11 +61,12 @@
         }
         item.append(link);
         list.append(item);
+        return item;
     }
 
     async function mount(panel, {
         isIndex, composerId, composerUrl, directoryUrl, directoryTitle,
-        initialFilter, initialPage, updateView, updateMap,
+        initialFilter, initialPage, updateView, updateMap, entries = [],
     }) {
         const part = name => panel.querySelector(`[data-catalog-${name}]`);
         const status = part('status');
@@ -90,7 +91,15 @@
         }
 
         try {
-            const {composers, byComposer, exactComposer} = buildIndex(await loadScores());
+            const [scores, articles] = await Promise.all([loadScores(), entries]);
+            const {composers, byComposer, exactComposer} = buildIndex(scores);
+            const profiles = new Map(articles.filter(item => item.status === 'published' && item.composer)
+                .map(item => [item.composer.key, item]));
+            for (const {person, keys} of composers) {
+                const article = profiles.get(person.id);
+                if (article) keys.push(...[article.title_zh, article.title_en, article.title_original,
+                    ...article.aliases].filter(Boolean).map(root.ComposerIndex.normalizeName));
+            }
             const selected = composerId ? exactComposer(composerId) : null;
             if (composerId !== null && !selected) {
                 status.textContent = '当前馆藏中没有这个作曲家的索引。';
@@ -144,7 +153,14 @@
                             row.bilingual_title?.version_label, row.tonality].filter(Boolean).join(' · ');
                         appendResult(list, row.title, libraryUrl('score', row.public_id), detail);
                     } else {
-                        appendResult(list, person.name, composerUrl(person.id), `${byComposer.get(person.id).length} 份乐谱`);
+                        const li = appendResult(list, person.name, composerUrl(person.id), `${byComposer.get(person.id).length} 份乐谱`);
+                        const article = profiles.get(person.id);
+                        if (article) {
+                            const link = document.createElement('a');
+                            link.href = 'index.html?' + new URLSearchParams({entry: article.id});
+                            link.textContent = '阅读词条 · ' + article.title_zh;
+                            li.append(link);
+                        }
                     }
                 }
                 status.textContent = matches.length ?
