@@ -1,0 +1,801 @@
+{
+  "batch_id": "batch-014-schumann-op35",
+  "created": "2026-12-19",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 35\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Justinus Kerner / 尤斯提努斯·凯尔纳"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op35",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwölf Gedichte",
+      "title_zh": "十二首凯尔纳之诗",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "凯尔纳诗歌十二首",
+        "十二首凯尔纳歌曲",
+        "十二首诗"
+      ],
+      "catalog_number": "Op. 35",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "complete"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op35no1",
+      "parent_key": "op35",
+      "sequence": 1,
+      "title_original": "Lust der Sturmnacht",
+      "title_zh": "风雨之夜的乐趣",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "暴风雨之夜的乐趣",
+        "风雨之夜"
+      ],
+      "catalog_number": "Op. 35 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "6a02c935-0c04-5d35-8fd9-6cf02e3b3bc6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a3b9f9ad-ab68-5a8b-ba19-8b3f2bed2839",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no2",
+      "parent_key": "op35",
+      "sequence": 2,
+      "title_original": "Stirb, Lieb’ und Freud’!",
+      "title_zh": "再见了，爱与欢乐！",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "爱与欢乐，消逝吧"
+      ],
+      "catalog_number": "Op. 35 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cbd31f0f-4465-5657-8d95-752c63a5ea00",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3f6b8059-0c30-55b1-824a-2ccf7c4a24ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no3",
+      "parent_key": "op35",
+      "sequence": 3,
+      "title_original": "Wanderlied",
+      "title_zh": "流浪之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "旅行之歌",
+        "漫游之歌"
+      ],
+      "catalog_number": "Op. 35 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "02c2330d-e4a8-5c44-ac36-1cfa9b004809",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e8149793-49bc-5416-9298-55b98d50c850",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no4",
+      "parent_key": "op35",
+      "sequence": 4,
+      "title_original": "Erstes Grün",
+      "title_zh": "初绿",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "初生的新绿",
+        "第一抹绿"
+      ],
+      "catalog_number": "Op. 35 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2ea966d8-7b01-507b-8b48-322f89827bb3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "688140e8-8599-57d7-912c-ff7e836c3008",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no5",
+      "parent_key": "op35",
+      "sequence": 5,
+      "title_original": "Sehnsucht nach der Waldgegend",
+      "title_zh": "渴望森林",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "向往森林",
+        "对林野的思念"
+      ],
+      "catalog_number": "Op. 35 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "53dca708-2b7c-56c1-93fb-440004d58968",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d1fd9cd0-d214-5aed-a4fe-c0597071043b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no6",
+      "parent_key": "op35",
+      "sequence": 6,
+      "title_original": "Auf das Trinkglas eines verstorbenen Freundes",
+      "title_zh": "敬亡友之杯",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "亡友的酒杯",
+        "献给亡友的酒杯"
+      ],
+      "catalog_number": "Op. 35 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "11b0167d-428a-54d6-a785-1975ea50abae",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f42bf499-6fc4-586f-9f94-7e45eb32d119",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no7",
+      "parent_key": "op35",
+      "sequence": 7,
+      "title_original": "Wanderung",
+      "title_zh": "流浪",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "漫游",
+        "远行"
+      ],
+      "catalog_number": "Op. 35 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "841c6e1f-a1b4-5514-a03f-285a0ffdf82a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b687168d-7f7a-5e69-99aa-94aef80b5fd8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no8",
+      "parent_key": "op35",
+      "sequence": 8,
+      "title_original": "Stille Liebe",
+      "title_zh": "无声的爱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "寂静的爱",
+        "静默的爱"
+      ],
+      "catalog_number": "Op. 35 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "348a3963-6a61-5309-b943-879ff10fa289",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7d816176-3d16-516a-889b-686471f9a368",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no9",
+      "parent_key": "op35",
+      "sequence": 9,
+      "title_original": "Frage",
+      "title_zh": "问",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "一问",
+        "问题"
+      ],
+      "catalog_number": "Op. 35 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "20038c52-5a81-5f74-9633-6833f1cf31af",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2f97404e-fdda-5769-b7d0-77346bb566ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no10",
+      "parent_key": "op35",
+      "sequence": 10,
+      "title_original": "Stille Tränen",
+      "title_zh": "沉默的泪",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "无声的泪水",
+        "沉默的眼泪"
+      ],
+      "catalog_number": "Op. 35 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e2dbcc81-4153-5831-bb36-1c5d8cbf5f07",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3beda255-12d6-56ea-88a6-121c40642a0a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no11",
+      "parent_key": "op35",
+      "sequence": 11,
+      "title_original": "Wer machte dich so krank?",
+      "title_zh": "谁令你憔悴？",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "谁使你病成这样",
+        "谁让你如此憔悴"
+      ],
+      "catalog_number": "Op. 35 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "954e27a3-a5cf-5832-85cf-2d26d1aa3b42",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f0c727b5-6693-56b9-b95c-d5c328b847d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op35no12",
+      "parent_key": "op35",
+      "sequence": 12,
+      "title_original": "Alte Laute",
+      "title_zh": "旧日的声响",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "往日的声响",
+        "旧日之声"
+      ],
+      "catalog_number": "Op. 35 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "72052282-ad6d-5055-b481-027316d12850",
+          "role": "contained"
+        },
+        {
+          "public_id": "993ee24f-fa2d-58e3-ab40-9bd73e3ea969",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "115e7fd8-7709-5b16-b64c-95bda9bad780",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f88390bb-5ffa-56d8-930b-8602389bc8d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

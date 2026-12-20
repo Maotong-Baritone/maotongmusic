@@ -1,0 +1,652 @@
+{
+  "batch_id": "batch-013-brahms-magelone",
+  "created": "2026-12-19",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. 33\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Ludwig Tieck / 路德维希·蒂克"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op33",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "15 Romanzen aus L. Tiecks Magelone",
+      "title_zh": "玛格洛娜的浪漫曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "玛格萝娜"
+      ],
+      "catalog_number": "Op. 33",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op33no1",
+      "parent_key": "op33",
+      "sequence": 1,
+      "title_original": "Keinen hat es noch gereut",
+      "title_zh": "还没有谁为此后悔",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d443d7cc-5b47-4006-8eb2-2e3e8e0184f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no2",
+      "parent_key": "op33",
+      "sequence": 2,
+      "title_original": "Traun! Bogen und Pfeil sind gut für den Feind",
+      "title_zh": "的确，弓箭正好用来迎敌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7d969f52-7479-40e8-9817-cc8f8e21497d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no3",
+      "parent_key": "op33",
+      "sequence": 3,
+      "title_original": "Sind es Schmerzen, sind es Freuden",
+      "title_zh": "是痛苦，还是欢愉？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07296197-9c24-441b-a215-365ace2636f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no4",
+      "parent_key": "op33",
+      "sequence": 4,
+      "title_original": "Liebe kam aus fernen Landen",
+      "title_zh": "爱情从远方而来",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "92c1b25f-2b81-4849-8b5e-55ed18f8fb04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no5",
+      "parent_key": "op33",
+      "sequence": 5,
+      "title_original": "So willst du des Armen",
+      "title_zh": "你肯怜惜我这可怜人吗？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d5b6fd45-f2de-4d56-9264-26bf0aedfdba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no6",
+      "parent_key": "op33",
+      "sequence": 6,
+      "title_original": "Wie soll ich die Freude, die Wonne denn tragen?",
+      "title_zh": "这般喜悦，我如何承受？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b08fd6a-33d0-4bfb-8ce8-50a245593a9f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no7",
+      "parent_key": "op33",
+      "sequence": 7,
+      "title_original": "War es dir, dem diese Lippen bebten",
+      "title_zh": "这双唇是为你颤抖的吗？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5c3f11b1-2ade-4339-9237-c65c9080f7cb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no8",
+      "parent_key": "op33",
+      "sequence": 8,
+      "title_original": "Wir müssen uns trennen",
+      "title_zh": "我们必须分别",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1ccdbc9f-146e-4020-aaec-c6bd9e4180c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no9",
+      "parent_key": "op33",
+      "sequence": 9,
+      "title_original": "Ruhe, Süßliebchen",
+      "title_zh": "安歇吧，亲爱的",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4582fd04-8661-4f9a-87a2-634f254c1d99",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no10",
+      "parent_key": "op33",
+      "sequence": 10,
+      "title_original": "Verzweiflung",
+      "title_zh": "绝望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c854e93a-7d20-407d-9430-1323c353e504",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no11",
+      "parent_key": "op33",
+      "sequence": 11,
+      "title_original": "Wie schnell verschwindet so Licht als Glanz",
+      "title_zh": "光与辉彩消逝得多快",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 11",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecdadf62-627a-4c54-9858-894c30564e0a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no12",
+      "parent_key": "op33",
+      "sequence": 12,
+      "title_original": "Muß es eine Trennung geben",
+      "title_zh": "难道一定要分离",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 12",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5d06bc59-4bd6-4339-8402-e87c20463aa6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no13",
+      "parent_key": "op33",
+      "sequence": 13,
+      "title_original": "Sulima",
+      "title_zh": "苏莉玛",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 13",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4de7408d-d3b9-4422-bf9a-9e623a098df4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no14",
+      "parent_key": "op33",
+      "sequence": 14,
+      "title_original": "Wie froh und frisch",
+      "title_zh": "多么欢快，多么轻盈",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 14",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ea7ed691-fd64-4b3a-a806-070b4581777f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op33no15",
+      "parent_key": "op33",
+      "sequence": 15,
+      "title_original": "Treue Liebe dauert lange",
+      "title_zh": "忠贞的爱历久不衰",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 33 No. 15",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Tieck",
+          "name_zh": "路德维希·蒂克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b721e4f5-0afb-447d-89aa-494df8147e41",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "41168f34-e3a1-4253-b6e9-b4d5e4741fa8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
