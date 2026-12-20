@@ -93,6 +93,8 @@
     {"id": "tag-female-narrator", "category": "character", "name_zh": "女性叙述者", "name_en": "Female narrator", "parent_id": null, "aliases": ["女性视角"], "definition": "诗以女性的口吻第一人称叙述。选曲时可作参考，不限定演唱者的性别或声部。"},
     {"id": "tag-farewell", "category": "theme", "name_zh": "离别", "name_en": "Farewell", "parent_id": null, "aliases": ["告别", "道别", "别离"], "definition": "人物与恋人、亲友或故乡告别。"},
     {"id": "tag-scripture", "category": "literary-features", "name_zh": "圣经经文", "name_en": "Scripture", "parent_id": null, "aliases": ["经文", "圣经"], "definition": "歌词取自《圣经》经文，多为散文体，而非诗人所写的诗。"},
-    {"id": "tag-sea", "category": "nature", "name_zh": "海洋", "name_en": "Sea", "parent_id": null, "aliases": ["大海", "海边", "海浪"], "definition": "歌词以大海、海边或海浪为重要场景或意象。"}
+    {"id": "tag-sea", "category": "nature", "name_zh": "海洋", "name_en": "Sea", "parent_id": null, "aliases": ["大海", "海边", "海浪"], "definition": "歌词以大海、海边或海浪为重要场景或意象。"},
+    {"id": "tag-wine", "category": "theme", "name_zh": "饮酒", "name_en": "Wine and drinking", "parent_id": null, "aliases": ["酒", "酒宴", "劝酒"], "definition": "以饮酒、酒或酒宴为重要内容。"},
+    {"id": "tag-war", "category": "theme", "name_zh": "战争", "name_en": "War", "parent_id": null, "aliases": ["战场", "出征", "士兵"], "definition": "以战争、战场或出征的士兵为重要内容。"}
   ]
 }
