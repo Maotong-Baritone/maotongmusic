@@ -1,0 +1,428 @@
+{
+  "batch_id": "batch-019-schumann-op36",
+  "created": "2026-12-21",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 36\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Robert Reinick / 罗伯特·莱尼克"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op36",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gedichte aus dem Liederbuch eines Malers",
+      "title_zh": "画家歌集中的六首诗",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "画家歌集六首诗",
+        "画家的诗歌集"
+      ],
+      "catalog_number": "Op. 36",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "complete"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op36no1",
+      "parent_key": "op36",
+      "sequence": 1,
+      "title_original": "Sonntags am Rhein",
+      "title_zh": "莱茵河畔的星期日",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "星期日的莱茵河",
+        "莱茵河畔的周日"
+      ],
+      "catalog_number": "Op. 36 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "36d681dc-e102-57e0-b725-720a5fdccaa8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "02ddd904-de8a-5de8-b79f-d11aff40e412",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op36no2",
+      "parent_key": "op36",
+      "sequence": 2,
+      "title_original": "Ständchen",
+      "title_zh": "小夜曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜曲"
+      ],
+      "catalog_number": "Op. 36 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "33416b52-a8f7-54a7-9433-b3f642152e8b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "d577dc10-89af-517c-891a-1f739cf66a88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op36no3",
+      "parent_key": "op36",
+      "sequence": 3,
+      "title_original": "Nichts Schöneres",
+      "title_zh": "再美不过",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "无比美好",
+        "没有更美的"
+      ],
+      "catalog_number": "Op. 36 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2d8a6892-16fb-5fb6-a411-1a8c4755fb21",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "af9a3b50-ef5d-5890-a795-5c621b216d2f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op36no4",
+      "parent_key": "op36",
+      "sequence": 4,
+      "title_original": "An den Sonnenschein",
+      "title_zh": "致阳光",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给阳光",
+        "阳光"
+      ],
+      "catalog_number": "Op. 36 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1b5dcdbf-11cc-5f49-9c74-45e028634565",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2d500053-62ac-5ca6-8c0c-258516d507ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op36no5",
+      "parent_key": "op36",
+      "sequence": 5,
+      "title_original": "Dichters Genesung",
+      "title_zh": "诗人的康复",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "诗人痊愈",
+        "诗人的痊愈"
+      ],
+      "catalog_number": "Op. 36 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "abb81480-f792-5ac4-b2a8-60ccf9594571",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "1ffc3faf-d908-5f3e-9027-d1e2d87c3f36",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op36no6",
+      "parent_key": "op36",
+      "sequence": 6,
+      "title_original": "Liebesbotschaft",
+      "title_zh": "爱的讯息",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情的讯息",
+        "爱的信息"
+      ],
+      "catalog_number": "Op. 36 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "12d42066-8ee2-5488-9fce-61513f5050aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "eb77db57-ca74-5df7-bf84-be4a79e05e93",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "f4eb8069-05b3-5793-8aa2-b361f3ef8b4a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

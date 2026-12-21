@@ -108,6 +108,7 @@
     {"id": "tag-strophic-writing", "category": "musical-features", "name_zh": "分节写作", "name_en": "Strophic Setting", "parent_id": null, "aliases": ["分节歌", "分节形式", "strophic form"], "definition": "多节歌词共用或变化复用一套音乐框架。仅有分段、诗节或反复句不足以认定。"},
     {"id": "tag-sonnet", "category": "literary-features", "name_zh": "十四行诗", "name_en": "Sonnet", "parent_id": null, "aliases": ["十四行体", "商籁体", "sonetto"], "definition": "歌词采用十四行诗的分行与诗节组织，按原诗判断，演唱中的词句反复不另计行数。"},
     {"id": "tag-dawn", "category": "nature", "name_zh": "黎明", "name_en": "Dawn", "parent_id": null, "aliases": ["晨曦", "曙光", "破晓", "aurora"], "definition": "破晓、晨光或人格化的晨曦构成诗中的主要景象，或用来比拟人物的光彩。"},
-    {"id": "tag-role-song", "category": "literary-features", "name_zh": "角色歌", "name_en": "Role song", "parent_id": null, "aliases": ["Rollenlied", "角色唱段"], "definition": "歌词出自小说或戏剧，由其中某个角色演唱或以其口吻写成，如歌德小说中的迷娘与竖琴师。"}
+    {"id": "tag-role-song", "category": "literary-features", "name_zh": "角色歌", "name_en": "Role song", "parent_id": null, "aliases": ["Rollenlied", "角色唱段"], "definition": "歌词出自小说或戏剧，由其中某个角色演唱或以其口吻写成，如歌德小说中的迷娘与竖琴师。"},
+    {"id": "tag-family", "category": "theme", "name_zh": "亲情", "name_en": "Family bonds", "parent_id": null, "aliases": ["母亲", "父母", "家人"], "definition": "以父母、子女或兄弟姐妹之间的感情为重要内容。与「爱情」不同，这里指家人之间。"}
   ]
 }
