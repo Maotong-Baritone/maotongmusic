@@ -441,6 +441,9 @@ class RepertoireDataTest(unittest.TestCase):
                 self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
                 if work["genre"] == "sacred-song" and score["role"] == "standalone":
                     self.assertEqual(row["category"], "宗教声乐作品")
+                elif work["id"] == "rep-0239" and score["role"] == "excerpt":
+                    self.assertEqual(row["category"], "合唱作品")
+                    self.assertIn("Ineffabile ardore", row["title"])
                 else:
                     self.assertIn(row["category"], {"艺术歌曲", "声乐套曲", "乐谱书/曲集"})
                 number = (row.get("bilingual_title") or {}).get("catalog_number")

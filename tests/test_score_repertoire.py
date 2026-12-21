@@ -167,6 +167,15 @@ for (const [book, count] of [['rep-0227', 23], ['rep-0250', 29]]) {
 const amarilli = A.index.works.get('rep-0001');
 assert.equal(amarilli.parent_id, 'rep-0227');
 assert.equal(amarilli.sequence, 8);
+const finale = A.index.works.get('rep-0239');
+assert.deepEqual(finale.scoreLinks.map(x => x.role).sort(), ['contained', 'excerpt']);
+const third = A.index.works.get('rep-0253');
+assert.deepEqual(third.scoreLinks.map(x => x.role).sort(), ['excerpt', 'standalone']);
+assert.match(third.scoreLinks.find(x => x.role === 'excerpt').row.title, /样张.*第 1 页.*共 4 页/);
+assert.match(third.scoreLinks.find(x => x.role === 'standalone').row.title, /DVG/);
+const editions = A.index.works.get('rep-0233').scoreLinks.filter(x => x.role === 'standalone');
+assert(editions.some(x => x.row.title.includes('原调版')));
+assert(editions.some(x => x.row.title.includes('降全音版')));
 const bookId = A.index.works.get('rep-0227').scoreLinks[0].public_id;
 assert.deepEqual(SR.linksFor(A, bookId).map(x => x.role).sort(), ['complete', ...Array(23).fill('contained')]);
 const matches = SR.filterScores(A, rows, ['tag-early-italian-baroque','tag-basso-continuo'], 'all').items;

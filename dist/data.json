@@ -1,5 +1,334 @@
 [
     {
+        "id": 1797830449608,
+        "public_id": "3dfa27f3-f145-5d13-80ee-f73b7e41e664",
+        "title": "Queste lagrim’amare / 这些苦涩的泪水（André Vierendeels 2016 版）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "女高音、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 2 项。André Vierendeels 2016 版。谱面保留 ScoreTail 标记。本文件 5 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/3dfa27f3-f145-5d13-80ee-f73b7e41e664.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Queste lagrim’amare",
+            "title_zh": "这些苦涩的泪水",
+            "aliases_zh": [],
+            "aliases_original": [],
+            "source_title": "Queste lagrim’amare",
+            "version_label": "André Vierendeels 2016 版",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a02",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/3d/3dfa27f3-f145-5d13-80ee-f73b7e41e664.pdf",
+        "storage_sha256": "89037baba551467447c8ca7b293be7a60caeeeafb4a419592898ffbbcefb7176",
+        "storage_size": 1693303,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449607,
+        "public_id": "6680eebd-987b-5bfb-9a81-049baee3e3a2",
+        "title": "Dolcissimo sospiro / 最甜美的叹息（André Vierendeels 2015 版，首页标题重叠）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "女高音、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 3 项。André Vierendeels 2015 版，首页标题重叠。首页曲题与编订说明有排版重叠。本文件 5 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/6680eebd-987b-5bfb-9a81-049baee3e3a2.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Dolcissimo sospiro",
+            "title_zh": "最甜美的叹息",
+            "aliases_zh": [],
+            "aliases_original": [],
+            "source_title": "Dolcissimo sospiro",
+            "version_label": "André Vierendeels 2015 版，首页标题重叠",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a03",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/66/6680eebd-987b-5bfb-9a81-049baee3e3a2.pdf",
+        "storage_sha256": "41a94f1e6fe2595c144d364ac3b6ab06e8584009b6ebc10a09b11159146d0641",
+        "storage_size": 67493,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449606,
+        "public_id": "ba9370af-1872-532b-b760-b0703787ae68",
+        "title": "Amor, io parto / 爱神，我要离去了（Walter Heeroma 2021 男高音版）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "男高音、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 4 项。Walter Heeroma 2021 男高音版。原谱标注 © Walter Heeroma 2021。本文件 2 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/ba9370af-1872-532b-b760-b0703787ae68.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Amor, io parto",
+            "title_zh": "爱神，我要离去了",
+            "aliases_zh": [
+                "爱神，我要离去"
+            ],
+            "aliases_original": [],
+            "source_title": "Amor, io parto",
+            "version_label": "Walter Heeroma 2021 男高音版",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a04",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/ba/ba9370af-1872-532b-b760-b0703787ae68.pdf",
+        "storage_sha256": "923221dccb9d634a0ce7b5deb510656c9fc16501ad0789cfd5cfbc16331915c9",
+        "storage_size": 57177,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449605,
+        "public_id": "2f23ccc3-0b0a-5e41-bb41-a332038dcfb8",
+        "title": "Perfidissimo volto / 最负心的面容（Patrick Aubailly 原调版）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "独唱、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 6 项。Patrick Aubailly 原调版。谱面标注 ton original，调号为一个降号。本文件 4 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/2f23ccc3-0b0a-5e41-bb41-a332038dcfb8.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Perfidissimo volto",
+            "title_zh": "最负心的面容",
+            "aliases_zh": [],
+            "aliases_original": [],
+            "source_title": "Perfidissimo volto",
+            "version_label": "Patrick Aubailly 原调版",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a06",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/2f/2f23ccc3-0b0a-5e41-bb41-a332038dcfb8.pdf",
+        "storage_sha256": "3c9329c7da990a494903f04288445eaee525b1e567044bae0ed744ca3a9d6bee",
+        "storage_size": 309036,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449604,
+        "public_id": "1ac2d97d-c0df-5eed-829a-48a2768f378d",
+        "title": "Perfidissimo volto / 最负心的面容（Patrick Aubailly 降全音版）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "独唱、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 6 项。Patrick Aubailly 降全音版。谱面标注 transposé un ton ↓，调号为三个降号。本文件 4 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/1ac2d97d-c0df-5eed-829a-48a2768f378d.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Perfidissimo volto",
+            "title_zh": "最负心的面容",
+            "aliases_zh": [],
+            "aliases_original": [],
+            "source_title": "Perfidissimo volto",
+            "version_label": "Patrick Aubailly 降全音版",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a06",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/1a/1ac2d97d-c0df-5eed-829a-48a2768f378d.pdf",
+        "storage_sha256": "f0d00bea3f1a7d5561b52a62504650241182815c43cc1ff64fc2c39e9b3a5e81",
+        "storage_size": 313839,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449603,
+        "public_id": "de34dd65-4cc5-5313-950f-59305c4bc228",
+        "title": "Dovrò dunque morire? / 难道我就得死去？（André Vierendeels 2015 女高音版）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "女高音、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 11 项。André Vierendeels 2015 女高音版。谱面题作 Dovro dunque。本文件 3 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/de34dd65-4cc5-5313-950f-59305c4bc228.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Dovrò dunque morire?",
+            "title_zh": "难道我就得死去？",
+            "aliases_zh": [],
+            "aliases_original": [
+                "Dovro dunque"
+            ],
+            "source_title": "Dovro dunque",
+            "version_label": "André Vierendeels 2015 女高音版",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a11",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/de/de34dd65-4cc5-5313-950f-59305c4bc228.pdf",
+        "storage_sha256": "f3a5807de9a2f6ef96192a7eef054da7295616cedcbcdf494ae36de67e68084b",
+        "storage_size": 79393,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449602,
+        "public_id": "2c76f734-f948-51f1-8e72-c521088267c0",
+        "title": "Ultimo coro del Rapimento di Cefalo / 《劫夺刻法洛斯》终曲（Ineffabile ardore，第 13a 段合唱节选，附法译）",
+        "work": "Le nuove musiche / 新音乐",
+        "category": "合唱作品",
+        "sub_category": "",
+        "voice_types": "六声部合唱、通奏低音",
+        "voice_count": "6",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐》第 13 项。Ineffabile ardore，第 13a 段合唱节选，附法译。仅收录终曲开头的合唱段 Ineffabile ardore，附法文译文。其余四段见《新音乐》整集。本文件 1 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "合唱作品/2c76f734-f948-51f1-8e72-c521088267c0.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Ultimo coro del Rapimento di Cefalo",
+            "title_zh": "《劫夺刻法洛斯》终曲",
+            "aliases_zh": [],
+            "aliases_original": [
+                "Ineffabile ardore",
+                "Ineffable ardeur"
+            ],
+            "source_title": "Ineffabile ardore",
+            "version_label": "Ineffabile ardore，第 13a 段合唱节选，附法译",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-a13",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/2c/2c76f734-f948-51f1-8e72-c521088267c0.pdf",
+        "storage_sha256": "38340094dbe1ae8c96ac92508c9eeb6cf3f80880470159aded5c340e2758c79f",
+        "storage_size": 280468,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
+        "id": 1797830449601,
+        "public_id": "4e91cb43-a970-5318-955a-80f510d5371c",
+        "title": "Se in questo scolorito languido volto / 若在这苍白憔悴的脸上（A-R Editions 1978 样张，仅第 1 页，共 4 页）",
+        "work": "Nuove musiche e nuova maniera di scriverle / 新音乐及其新的写作方法",
+        "category": "艺术歌曲",
+        "sub_category": "",
+        "voice_types": "独唱、通奏低音",
+        "voice_count": "1",
+        "tonality": "",
+        "language": "意大利语",
+        "composer": "Giulio Caccini/朱利奥·卡契尼",
+        "description": "《新音乐及其新的写作方法》第 3 项。A-R Editions 1978 样张，仅第 1 页，共 4 页。出版商样张，原页标注 Page 1 of 4。仅有首页，完整单曲另见同曲 DVG 2017 版。© 1978 by A-R Editions, Inc. All rights reserved。本文件 1 页。来源为站主提供的谱件，保留原署名和版本标记。再传播许可待核。",
+        "filename": "艺术歌曲/4e91cb43-a970-5318-955a-80f510d5371c.pdf",
+        "date": "2026-12-20",
+        "has_lyrics": false,
+        "import_batch_id": "caccini-supplement-20261220",
+        "bilingual_title": {
+            "original_title": "Se in questo scolorito languido volto",
+            "title_zh": "若在这苍白憔悴的脸上",
+            "aliases_zh": [],
+            "aliases_original": [
+                "Se in questo scolorito"
+            ],
+            "source_title": "Se in questo scolorito languido volto",
+            "version_label": "A-R Editions 1978 样张，仅第 1 页，共 4 页",
+            "catalog_number": "",
+            "translation_status": "provisional",
+            "translation_sources": [
+                {
+                    "label": "卡契尼声乐作品目录",
+                    "url": "https://maotong.me/maotongmusic/encyclopedia/index.html?entry=e488a123-251f-46a4-bf33-a5d30b59edfa#composer-gc-b03",
+                    "access_note": "沿用本站目录暂译。"
+                }
+            ],
+            "notes": "沿用原作品身份，版本范围按所附谱面著录。"
+        },
+        "storage_key": "scores/4e/4e91cb43-a970-5318-955a-80f510d5371c.pdf",
+        "storage_sha256": "a5bfeb2573ca5a966a15d5f356609ed2cc59cfc14a0982ebba6a519535a66bbd",
+        "storage_size": 659000,
+        "storage_synced_at": "2026-12-21T05:21:22+00:00"
+    },
+    {
         "id": 1797822386350,
         "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
         "title": "Le nuove musiche / 新音乐（Lorenzo Girodo、Alessandra Milesi 2025 转写版）",
