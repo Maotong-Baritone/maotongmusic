@@ -35,7 +35,7 @@ const clone = value => JSON.parse(JSON.stringify(value));
 const ids = (index, search) => C.filterWorks(index, C.parseCriteria(search)).map(w => w.id);
 const F = C.buildIndex(fixture);
 const R = C.buildIndex(formal);
-// The six V0.1 samples, indexed alone: their handoff expectations stay fixed as tag batches are added.
+// The six V0.1 works, indexed alone with all their available editions.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
 const S = C.buildIndex({...formal, works: formal.works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}),
     versions: formal.versions.filter(v => SAMPLE.has(v.work_id))});
@@ -137,8 +137,10 @@ assert.equal(S.works.size, 6);
 assert.equal(new Set([...S.works.values()].map(w => w.composer_id)).size, 6);
 assert.deepEqual([...new Set([...S.works.values()].flatMap(w => w.languages))].sort(), ['de','en','fr','it','ru','zh']);
 const scores = [...S.works.values()].flatMap(w => w.scoreLinks.map(s => s.public_id));
-assert.equal(scores.length, 7);
-assert.equal(new Set(scores).size, 7);
+assert.equal(scores.length, 10);
+assert.equal(new Set(scores).size, 10);
+assert.deepEqual(S.works.get('rep-0001').scoreLinks.map(s => s.role).sort(),
+    ['contained', 'standalone', 'standalone', 'standalone']);
 // Route keys must equal the site's composer IDs from the handoff.
 assert.deepEqual(formal.composers.slice(0, 6).map(c => C.routeKey(c.name)), ['giulio-caccini','wolfgang-amadeus-mozart',
     'gabriel-faure','sergei-rachmaninoff','ralph-vaughan-williams','罗忠镕']);
@@ -437,7 +439,10 @@ class RepertoireDataTest(unittest.TestCase):
                 row = rows[score["public_id"]]
                 name = composers[work["composer_id"]]["name"]
                 self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
-                self.assertIn(row["category"], {"艺术歌曲", "声乐套曲", "乐谱书/曲集"})
+                if work["genre"] == "sacred-song" and score["role"] == "standalone":
+                    self.assertEqual(row["category"], "宗教声乐作品")
+                else:
+                    self.assertIn(row["category"], {"艺术歌曲", "声乐套曲", "乐谱书/曲集"})
                 number = (row.get("bilingual_title") or {}).get("catalog_number")
                 if number and work.get("catalog_number"):
                     if score.get("role") == "contained":

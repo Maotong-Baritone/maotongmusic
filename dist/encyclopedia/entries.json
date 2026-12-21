@@ -30,6 +30,7 @@
             "imprint_year": 1601,
             "note": "佛罗伦萨。按校订本计23项，含22首独唱曲和1部有合唱、独唱的终曲。S、T、B 沿用附件转写谱的声部标记。见文献 1、3。",
             "publication_year": 1602,
+            "repertoire_id": "rep-0227",
             "sections": [
               {
                 "id": "nuove-1602-1",
@@ -43,6 +44,11 @@
                     "id": "gc-a01",
                     "note": "独唱牧歌 · S。",
                     "number": "01",
+                    "repertoire_id": "rep-0228",
+                    "score_ids": [
+                      "f7957dca-7c51-5e88-95e3-6080fdd56cff",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -60,6 +66,10 @@
                     "id": "gc-a02",
                     "note": "独唱牧歌 · S。",
                     "number": "02",
+                    "repertoire_id": "rep-0229",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -77,6 +87,10 @@
                     "id": "gc-a03",
                     "note": "独唱牧歌 · S。",
                     "number": "03",
+                    "repertoire_id": "rep-0230",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -94,6 +108,10 @@
                     "id": "gc-a04",
                     "note": "独唱牧歌 · T。",
                     "number": "04",
+                    "repertoire_id": "rep-0231",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -111,6 +129,11 @@
                     "id": "gc-a05",
                     "note": "独唱牧歌 · T。",
                     "number": "05",
+                    "repertoire_id": "rep-0232",
+                    "score_ids": [
+                      "bd144780-536b-5eca-b356-eef8a6b9d613",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -128,6 +151,10 @@
                     "id": "gc-a06",
                     "note": "独唱牧歌 · T。",
                     "number": "06",
+                    "repertoire_id": "rep-0233",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -145,6 +172,11 @@
                     "id": "gc-a07",
                     "note": "独唱牧歌 · S。",
                     "number": "07",
+                    "repertoire_id": "rep-0234",
+                    "score_ids": [
+                      "e3459cb0-11e4-5d74-8950-ddf1b377c7a6",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -166,8 +198,12 @@
                     "id": "rep-0001",
                     "note": "独唱牧歌 · S。",
                     "number": "08",
+                    "repertoire_id": "rep-0001",
                     "score_ids": [
-                      "04737fcf-bdcc-5c83-9320-762bb3376dbe"
+                      "04737fcf-bdcc-5c83-9320-762bb3376dbe",
+                      "2d2e3276-f189-5c86-a6b8-cbcaea5c9f4e",
+                      "de8fb607-9608-54f0-a8af-bae06fb51a34",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
                     ],
                     "status": "extant",
                     "tags": [
@@ -189,6 +225,11 @@
                     "id": "gc-a09",
                     "note": "独唱牧歌 · S。",
                     "number": "09",
+                    "repertoire_id": "rep-0235",
+                    "score_ids": [
+                      "d049cb5e-cc35-53e7-9944-2144586f5798",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -206,6 +247,10 @@
                     "id": "gc-a10",
                     "note": "独唱牧歌 · S。",
                     "number": "10",
+                    "repertoire_id": "rep-0236",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -223,6 +268,10 @@
                     "id": "gc-a11",
                     "note": "独唱牧歌 · S。",
                     "number": "11",
+                    "repertoire_id": "rep-0237",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -240,6 +289,11 @@
                     "id": "gc-a12",
                     "note": "独唱牧歌 · S。",
                     "number": "12",
+                    "repertoire_id": "rep-0238",
+                    "score_ids": [
+                      "54fae0a9-0f39-5f78-a740-5d371b80b2e7",
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -267,6 +321,10 @@
                     "related_ids": [
                       "gc-c05"
                     ],
+                    "repertoire_id": "rep-0239",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "戏剧终曲",
@@ -291,6 +349,10 @@
                     "id": "gc-a14",
                     "note": "Aria I · S。",
                     "number": "14",
+                    "repertoire_id": "rep-0240",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -307,6 +369,10 @@
                     "id": "gc-a15",
                     "note": "Aria II · S。",
                     "number": "15",
+                    "repertoire_id": "rep-0241",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -323,6 +389,10 @@
                     "id": "gc-a16",
                     "note": "Aria III · S。",
                     "number": "16",
+                    "repertoire_id": "rep-0242",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -339,6 +409,10 @@
                     "id": "gc-a17",
                     "note": "Aria IV · S。",
                     "number": "17",
+                    "repertoire_id": "rep-0243",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -355,6 +429,10 @@
                     "id": "gc-a18",
                     "note": "Aria V · S。",
                     "number": "18",
+                    "repertoire_id": "rep-0244",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -371,6 +449,10 @@
                     "id": "gc-a19",
                     "note": "Aria VI · S。",
                     "number": "19",
+                    "repertoire_id": "rep-0245",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -387,6 +469,10 @@
                     "id": "gc-a20",
                     "note": "Aria VII · S。",
                     "number": "20",
+                    "repertoire_id": "rep-0246",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -403,6 +489,10 @@
                     "id": "gc-a21",
                     "note": "Aria VIII · S。",
                     "number": "21",
+                    "repertoire_id": "rep-0247",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -423,6 +513,10 @@
                     "id": "gc-a22",
                     "note": "Aria IX · S。亦作 Belle rose purpurine。",
                     "number": "22",
+                    "repertoire_id": "rep-0248",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -439,6 +533,10 @@
                     "id": "gc-a23",
                     "note": "Aria X · B。",
                     "number": "23",
+                    "repertoire_id": "rep-0249",
+                    "score_ids": [
+                      "c0e7e872-bae8-5ada-9afc-c84357d44d42"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -458,6 +556,7 @@
             "id": "nuove-1614",
             "note": "佛罗伦萨。按校订本计29首。第16、18、19首各含4、4、2段，分段计数共36项。“谱”指分段序号。见文献 2、4。",
             "publication_year": 1614,
+            "repertoire_id": "rep-0250",
             "sections": [
               {
                 "id": "nuove-1614-1",
@@ -471,6 +570,10 @@
                     "id": "gc-b01",
                     "note": "独唱牧歌。",
                     "number": "01 · 谱  1",
+                    "repertoire_id": "rep-0251",
+                    "score_ids": [
+                      "dbbf1b11-37be-519d-8307-54e058b115fe"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -488,6 +591,11 @@
                     "id": "gc-b02",
                     "note": "独唱牧歌。",
                     "number": "02 · 谱  2",
+                    "repertoire_id": "rep-0252",
+                    "score_ids": [
+                      "b4d9961e-0b1b-5f7c-8eec-ee6688d2d79c",
+                      "14e952e8-7a4c-5b82-b63a-539d43f44d08"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -505,6 +613,10 @@
                     "id": "gc-b03",
                     "note": "独唱牧歌。",
                     "number": "03 · 谱  3",
+                    "repertoire_id": "rep-0253",
+                    "score_ids": [
+                      "9b634ba6-1cbe-5f89-be91-baf7050e0852"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -522,6 +634,10 @@
                     "id": "gc-b04",
                     "note": "独唱牧歌。",
                     "number": "04 · 谱  4",
+                    "repertoire_id": "rep-0254",
+                    "score_ids": [
+                      "4fc997df-dda6-5f4b-8276-608dc92bc3e8"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -539,6 +655,10 @@
                     "id": "gc-b05",
                     "note": "独唱牧歌。另见 Brunelli 合集第 21 首。",
                     "number": "05 · 谱  5",
+                    "repertoire_id": "rep-0255",
+                    "score_ids": [
+                      "56fc39c6-552c-5380-9c0e-f1f951526c93"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -556,6 +676,10 @@
                     "id": "gc-b06",
                     "note": "独唱牧歌。",
                     "number": "06 · 谱  6",
+                    "repertoire_id": "rep-0256",
+                    "score_ids": [
+                      "bdf0eda4-a3b8-56bb-93c4-ae277bc4e77d"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -573,6 +697,10 @@
                     "id": "gc-b07",
                     "note": "独唱牧歌。",
                     "number": "07 · 谱  7",
+                    "repertoire_id": "rep-0257",
+                    "score_ids": [
+                      "900ed50d-aa60-529e-a311-dc2f55b2b0db"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -590,6 +718,10 @@
                     "id": "gc-b08",
                     "note": "独唱牧歌。",
                     "number": "08 · 谱  8",
+                    "repertoire_id": "rep-0258",
+                    "score_ids": [
+                      "e83ad11f-a27d-5869-acba-075e520e6b68"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -607,6 +739,10 @@
                     "id": "gc-b09",
                     "note": "独唱牧歌。",
                     "number": "09 · 谱  9",
+                    "repertoire_id": "rep-0259",
+                    "score_ids": [
+                      "bf877f5b-d6fa-55cd-8972-11cb7fa535a2"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -627,6 +763,10 @@
                     "id": "gc-b10",
                     "note": "独唱牧歌。Hor 亦作 Or。",
                     "number": "10 · 谱  10",
+                    "repertoire_id": "rep-0260",
+                    "score_ids": [
+                      "07f0efe6-c53d-51c7-b342-9ec62aed5c96"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -644,6 +784,10 @@
                     "id": "gc-b11",
                     "note": "独唱牧歌。",
                     "number": "11 · 谱  11",
+                    "repertoire_id": "rep-0261",
+                    "score_ids": [
+                      "66e9c306-ab24-55da-a33c-625b96f27f96"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -661,6 +805,10 @@
                     "id": "gc-b12",
                     "note": "独唱牧歌。",
                     "number": "12 · 谱  12",
+                    "repertoire_id": "rep-0262",
+                    "score_ids": [
+                      "38d0f6aa-4723-5f97-8313-6fca2eeefb6a"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -678,6 +826,10 @@
                     "id": "gc-b13",
                     "note": "独唱牧歌。",
                     "number": "13 · 谱  13",
+                    "repertoire_id": "rep-0263",
+                    "score_ids": [
+                      "f983e889-cd16-5315-998f-1dd74b65f7e4"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -695,6 +847,10 @@
                     "id": "gc-b14",
                     "note": "独唱牧歌。",
                     "number": "14 · 谱  14",
+                    "repertoire_id": "rep-0264",
+                    "score_ids": [
+                      "bf0da633-1cb0-5350-b353-4775e58723f7"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -712,6 +868,10 @@
                     "id": "gc-b15",
                     "note": "独唱牧歌。",
                     "number": "15 · 谱  15",
+                    "repertoire_id": "rep-0265",
+                    "score_ids": [
+                      "24934980-a6b8-531c-bb76-1b204fade6cc"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -729,6 +889,10 @@
                     "id": "gc-b16",
                     "note": "十四行诗 · 4 段。彼特拉克诗。后续各段为 In tristo umor ／ Lasso, che pur ／ Più l’altrui fallo。",
                     "number": "16 · 谱  16–19",
+                    "repertoire_id": "rep-0266",
+                    "score_ids": [
+                      "a32d5f73-9312-5fad-a4a5-23edf9ab16f2"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -751,6 +915,10 @@
                     "id": "gc-b17",
                     "note": "Romanesca。",
                     "number": "17 · 谱  20",
+                    "repertoire_id": "rep-0267",
+                    "score_ids": [
+                      "2b67a825-6dc4-5eba-bb29-ebdeb37891ba"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -773,6 +941,10 @@
                     "id": "gc-b18",
                     "note": "宽音域独唱 · 4 段。宗教十四行诗。后续各段为 Di seguir falso duce ／ E poi ch’a mortal rischio ／ Reggami per pietà。",
                     "number": "18 · 谱  21–24",
+                    "repertoire_id": "rep-0268",
+                    "score_ids": [
+                      "2f89bf3f-3e30-52cc-b707-76ca4f03fab4"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -789,6 +961,10 @@
                     "id": "gc-b19",
                     "note": "宽音域独唱 · 2 段。第二段为 Già non l’allaccia。",
                     "number": "19 · 谱  25–26",
+                    "repertoire_id": "rep-0269",
+                    "score_ids": [
+                      "b032013b-3165-5996-b6f0-a730a1642470"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -811,6 +987,10 @@
                     "id": "gc-b20",
                     "note": "Aria。",
                     "number": "20 · 谱  27",
+                    "repertoire_id": "rep-0270",
+                    "score_ids": [
+                      "10502f7f-fd8b-5c3c-a410-d792c9ed0c02"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -827,6 +1007,10 @@
                     "id": "gc-b21",
                     "note": "Aria。",
                     "number": "21 · 谱  28",
+                    "repertoire_id": "rep-0271",
+                    "score_ids": [
+                      "9eb8553a-a724-563f-b839-c319f785353e"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -843,6 +1027,10 @@
                     "id": "gc-b22",
                     "note": "Aria。",
                     "number": "22 · 谱  29",
+                    "repertoire_id": "rep-0272",
+                    "score_ids": [
+                      "01cf4670-a4ea-52b6-ac38-ff79f8443aa4"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -859,6 +1047,10 @@
                     "id": "gc-b23",
                     "note": "Aria。",
                     "number": "23 · 谱  30",
+                    "repertoire_id": "rep-0273",
+                    "score_ids": [
+                      "c48baf66-f349-5d8b-993b-992e6ecfd9a8"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -875,6 +1067,10 @@
                     "id": "gc-b24",
                     "note": "Aria。",
                     "number": "24 · 谱  31",
+                    "repertoire_id": "rep-0274",
+                    "score_ids": [
+                      "639f9c07-9768-5590-8b93-128f9edc682f"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -891,6 +1087,11 @@
                     "id": "gc-b25",
                     "note": "Aria。",
                     "number": "25 · 谱  32",
+                    "repertoire_id": "rep-0275",
+                    "score_ids": [
+                      "6173a42e-3576-5642-85a5-0fbe11749950",
+                      "500ded78-e562-58eb-a94c-befa309f9442"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -907,6 +1108,10 @@
                     "id": "gc-b26",
                     "note": "Aria。",
                     "number": "26 · 谱  33",
+                    "repertoire_id": "rep-0276",
+                    "score_ids": [
+                      "a0757be5-9977-5f1f-ad45-c471e69a51b1"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -923,6 +1128,10 @@
                     "id": "gc-b27",
                     "note": "Aria。手稿另见第二部分 Ecco ’l mio ben che ritorna。",
                     "number": "27 · 谱  34",
+                    "repertoire_id": "rep-0277",
+                    "score_ids": [
+                      "b2beb520-4de0-5631-a673-dce95ff7acd8"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -939,6 +1148,10 @@
                     "id": "gc-b28",
                     "note": "Aria。",
                     "number": "28 · 谱  35",
+                    "repertoire_id": "rep-0278",
+                    "score_ids": [
+                      "bf9f5a7b-7146-58b3-ab5a-b21edf51c97b"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -955,6 +1168,10 @@
                     "id": "gc-b29",
                     "note": "Aria。",
                     "number": "29 · 谱  36",
+                    "repertoire_id": "rep-0279",
+                    "score_ids": [
+                      "a33fd10c-a7ff-52df-90d7-edabab40b393"
+                    ],
                     "status": "extant",
                     "tags": [
                       "独唱与通奏低音",
@@ -1621,7 +1838,7 @@
       },
       "created_at": "2026-12-20T16:20:56+00:00",
       "id": "e488a123-251f-46a4-bf33-a5d30b59edfa",
-      "published_at": "2026-12-20T19:41:25+00:00",
+      "published_at": "2026-12-21T03:14:08+00:00",
       "references": [
         {
           "URL": "https://imslp.org/wiki/Le_nuove_musiche_(Caccini,_Giulio)",
@@ -1848,11 +2065,206 @@
           "title": "Ave Maria · 瓦维洛夫《圣母颂》（误署辨析）",
           "type": "score",
           "url": "../index.html?score=10621410-3538-5b95-977e-85e40f5b03c5"
+        },
+        {
+          "title": "Le nuove musiche / 新音乐（Lorenzo Girodo、Alessandra Milesi 2025 转写版）",
+          "type": "score",
+          "url": "../index.html?score=c0e7e872-bae8-5ada-9afc-c84357d44d42"
+        },
+        {
+          "title": "Movetevi a pietà / 求你怜悯我的痛苦（Valter Carignano 通奏低音实现版）",
+          "type": "score",
+          "url": "../index.html?score=f7957dca-7c51-5e88-95e3-6080fdd56cff"
+        },
+        {
+          "title": "Non più guerra, pietate! / 别再争战了，发发慈悲吧！（Jacob Doherty 附英译）",
+          "type": "score",
+          "url": "../index.html?score=bd144780-536b-5eca-b356-eef8a6b9d613"
+        },
+        {
+          "title": "Vedrò ’l mio sol / 我将见到我的太阳（Moose Celery Moons 独唱与通奏低音）",
+          "type": "score",
+          "url": "../index.html?score=e3459cb0-11e4-5d74-8950-ddf1b377c7a6"
+        },
+        {
+          "title": "Amarilli, mia bella / 阿玛丽莉，我的美人（g小调，Giovanni Vianini 男高音版）",
+          "type": "score",
+          "url": "../index.html?score=2d2e3276-f189-5c86-a6b8-cbcaea5c9f4e"
+        },
+        {
+          "title": "Amarilli, mia bella / 阿玛丽莉，我的美人（Rubens Russomanno Ricciardi 通奏低音实现版）",
+          "type": "score",
+          "url": "../index.html?score=de8fb607-9608-54f0-a8af-bae06fb51a34"
+        },
+        {
+          "title": "Sfogava con le stelle / 他向星辰倾诉（Paul-Gustav Feller 2015 版）",
+          "type": "score",
+          "url": "../index.html?score=d049cb5e-cc35-53e7-9944-2144586f5798"
+        },
+        {
+          "title": "Filli, mirando il cielo / 菲莉仰望天空（Lorenzo Girodo、Alessandra Milesi 整集摘谱，第 58–59 页）",
+          "type": "score",
+          "url": "../index.html?score=54fae0a9-0f39-5f78-a740-5d371b80b2e7"
+        },
+        {
+          "title": "A quei sospir ardenti / 对那些炽热的叹息（DVG 2017）",
+          "type": "score",
+          "url": "../index.html?score=dbbf1b11-37be-519d-8307-54e058b115fe"
+        },
+        {
+          "title": "Alme luci beate / 赐福的明眸（d小调，Jürgen Knuth 女高音版）",
+          "type": "score",
+          "url": "../index.html?score=b4d9961e-0b1b-5f7c-8eec-ee6688d2d79c"
+        },
+        {
+          "title": "Alme luci beate / 赐福的明眸（c小调，Jürgen Knuth 男中音版）",
+          "type": "score",
+          "url": "../index.html?score=14e952e8-7a4c-5b82-b63a-539d43f44d08"
+        },
+        {
+          "title": "Se in questo scolorito languido volto / 若在这苍白憔悴的脸上（DVG 2017）",
+          "type": "score",
+          "url": "../index.html?score=9b634ba6-1cbe-5f89-be91-baf7050e0852"
+        },
+        {
+          "title": "S’io vivo, anima mia / 倘若我还活着，我的爱人（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=4fc997df-dda6-5f4b-8276-608dc92bc3e8"
+        },
+        {
+          "title": "Se ridete gioiose / 若你们欢欣地笑起来（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=56fc39c6-552c-5380-9c0e-f1f951526c93"
+        },
+        {
+          "title": "Ohimè, begli occhi / 唉，美丽的眼睛（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=bdf0eda4-a3b8-56bb-93c4-ae277bc4e77d"
+        },
+        {
+          "title": "Dite, o del foco mio / 请说吧，啊，我的爱火……（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=900ed50d-aa60-529e-a311-dc2f55b2b0db"
+        },
+        {
+          "title": "O dolce fonte del mio pianto / 啊，我泪水的甘甜源泉（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=e83ad11f-a27d-5869-acba-075e520e6b68"
+        },
+        {
+          "title": "Ch’io non t’ami, cor mio / 我怎么会不爱你，我的心上人？（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=bf877f5b-d6fa-55cd-8972-11cb7fa535a2"
+        },
+        {
+          "title": "Hor che lungi da voi / 如今我远离了你（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=07f0efe6-c53d-51c7-b342-9ec62aed5c96"
+        },
+        {
+          "title": "Pien d’amoroso affetto / 满怀爱意（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=66e9c306-ab24-55da-a33c-625b96f27f96"
+        },
+        {
+          "title": "Amor l’ali m’impenna / 爱神为我添上羽翼（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=38d0f6aa-4723-5f97-8313-6fca2eeefb6a"
+        },
+        {
+          "title": "Se voi lagrime a pieno / 若你们尽情流泪（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=f983e889-cd16-5315-998f-1dd74b65f7e4"
+        },
+        {
+          "title": "Vaga su spin’ascosa / 藏在荆棘间的美人儿（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=bf0da633-1cb0-5350-b353-4775e58723f7"
+        },
+        {
+          "title": "La bella man vi stringo / 我握着你美丽的手（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=24934980-a6b8-531c-bb76-1b204fade6cc"
+        },
+        {
+          "title": "Tutto ’l dì piango / 我整日哭泣（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=a32d5f73-9312-5fad-a4a5-23edf9ab16f2"
+        },
+        {
+          "title": "Torna, deh torna / 回来吧，快回来吧（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=2b67a825-6dc4-5eba-bb29-ebdeb37891ba"
+        },
+        {
+          "title": "Io, che l’età solea viver nel fango / 我曾在泥淖中度日（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=2f89bf3f-3e30-52cc-b707-76ca4f03fab4"
+        },
+        {
+          "title": "Deh, chi d’alloro / 啊，谁用月桂为我编织花冠？（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=b032013b-3165-5996-b6f0-a730a1642470"
+        },
+        {
+          "title": "Mentre che fra doglie e pene / 在悲痛与苦难之间（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=10502f7f-fd8b-5c3c-a410-d792c9ed0c02"
+        },
+        {
+          "title": "Non ha ’l ciel cotanti lumi / 天上也没有这样多的星光（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=9eb8553a-a724-563f-b839-c319f785353e"
+        },
+        {
+          "title": "Amor, ch’attendi? / 爱神，你还在等什么？（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=01cf4670-a4ea-52b6-ac38-ff79f8443aa4"
+        },
+        {
+          "title": "O piante, o selve ombrose / 啊，树木，啊，荫翳的树林（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=c48baf66-f349-5d8b-993b-992e6ecfd9a8"
+        },
+        {
+          "title": "Tu ch’hai le penne, Amore / 爱神啊，你有翅膀（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=639f9c07-9768-5590-8b93-128f9edc682f"
+        },
+        {
+          "title": "Al fonte, al prato / 到泉边去，到草地去（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=6173a42e-3576-5642-85a5-0fbe11749950"
+        },
+        {
+          "title": "Al fonte, al prato / 到泉边去，到草地去（Anton Höger 女高音与鲁特琴指法谱）",
+          "type": "score",
+          "url": "../index.html?score=500ded78-e562-58eb-a94c-befa309f9442"
+        },
+        {
+          "title": "Aur’amorosa / 多情的微风（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=a0757be5-9977-5f1f-ad45-c471e69a51b1"
+        },
+        {
+          "title": "O che felice giorno / 啊，多么幸福的一天（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=b2beb520-4de0-5631-a673-dce95ff7acd8"
+        },
+        {
+          "title": "Dalla porta d’oriente / 从东方之门（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=bf9f5a7b-7146-58b3-ab5a-b21edf51c97b"
+        },
+        {
+          "title": "Con le luci d’un bel ciglio / 凭着一双美目的光芒（DVG 2019）",
+          "type": "score",
+          "url": "../index.html?score=a33fd10c-a7ff-52df-90d7-edabab40b393"
         }
       ],
       "reverse_relations": [],
-      "reviewer": "Codex（站主授权发布，技术核对）",
-      "revision": 2,
+      "reviewer": "Codex（按站主授权核对乐谱和曲目库关联）",
+      "revision": 3,
       "slug": "giulio-caccini",
       "status": "published",
       "summary": "在佛罗伦萨宫廷，卡契尼既为诗歌谱曲，也教人如何唱出诗句的语气。两册《新音乐》留下了他的独唱作品，也保存了歌唱者处理节奏、力度和装饰音的具体方法。",
@@ -1991,7 +2403,7 @@
         }
       ],
       "type": "composer",
-      "updated_at": "2026-12-20T19:41:25+00:00"
+      "updated_at": "2026-12-21T03:14:07+00:00"
     }
   ],
   "schema_version": 1

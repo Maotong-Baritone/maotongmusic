@@ -61,10 +61,16 @@ def validate_composer(profile, categories):
         for field in ("name_zh", "name_original", "relationship"):
             string(person[field])
         check(type(person.get("catalog", False)) is bool)
+    def repertoire_link(row):
+        if "repertoire_id" in row:
+            string(row["repertoire_id"])
+            check(re.fullmatch(r"rep-\d+", row["repertoire_id"]))
+
     years = {"composition_year", "publication_year", "premiere_year", "imprint_year"}
     for book in series(profile["collections"]):
-        record(book, ["id", "title_zh", "title_original", "note", "sections"], years)
+        record(book, ["id", "title_zh", "title_original", "note", "sections"], years | {"repertoire_id"})
         key(book["id"])
+        repertoire_link(book)
         dates(book)
         for field in ("title_zh", "title_original", "note"):
             string(book[field])
@@ -74,8 +80,9 @@ def validate_composer(profile, categories):
             string(section["label"])
             for work in series(section["works"]):
                 record(work, ["id", "title_original", "title_zh", "status", "translation_status"],
-                       years | {"number", "note", "aliases", "category_ids", "tags", "score_ids", "related_ids"})
+                       years | {"number", "note", "aliases", "category_ids", "tags", "score_ids", "related_ids", "repertoire_id"})
                 key(work["id"])
+                repertoire_link(work)
                 dates(work)
                 string(work["title_original"])
                 if work["title_zh"] is not None:

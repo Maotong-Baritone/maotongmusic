@@ -95,6 +95,8 @@
     {"id": "tag-scripture", "category": "literary-features", "name_zh": "圣经经文", "name_en": "Scripture", "parent_id": null, "aliases": ["经文", "圣经"], "definition": "歌词取自《圣经》经文，多为散文体，而非诗人所写的诗。"},
     {"id": "tag-sea", "category": "nature", "name_zh": "海洋", "name_en": "Sea", "parent_id": null, "aliases": ["大海", "海边", "海浪"], "definition": "歌词以大海、海边或海浪为重要场景或意象。"},
     {"id": "tag-wine", "category": "theme", "name_zh": "饮酒", "name_en": "Wine and drinking", "parent_id": null, "aliases": ["酒", "酒宴", "劝酒"], "definition": "以饮酒、酒或酒宴为重要内容。"},
-    {"id": "tag-war", "category": "theme", "name_zh": "战争", "name_en": "War", "parent_id": null, "aliases": ["战场", "出征", "士兵"], "definition": "以战争、战场或出征的士兵为重要内容。"}
+    {"id": "tag-war", "category": "theme", "name_zh": "战争", "name_en": "War", "parent_id": null, "aliases": ["战场", "出征", "士兵"], "definition": "以战争、战场或出征的士兵为重要内容。"},
+    {"id": "tag-basso-continuo", "category": "musical-features", "name_zh": "通奏低音", "name_en": "Basso continuo", "parent_id": null, "aliases": ["持续低音伴奏", "Continuo"], "definition": "声乐作品中由低音线与依托低音实现的和声构成伴奏。按作品的写作方式标注，具体演奏编制见各版本。"},
+    {"id": "tag-love-god", "category": "character", "name_zh": "爱神", "name_en": "God of Love", "parent_id": null, "aliases": ["丘比特", "Cupid", "Amore", "personificato"], "definition": "诗中作为可呼告或能行动的人物出现的爱神，如执弓或有翼的阿莫尔。泛指爱情时不使用。"}
   ]
 }

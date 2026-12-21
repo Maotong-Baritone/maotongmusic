@@ -98,7 +98,7 @@ class ScoreReverseIndexTest(unittest.TestCase):
 
     def test_formal_relations_and_acceptance_table(self):
         self.js(r"""
-assert.equal(L.scoreCount, 7);
+assert.equal(L.scoreCount, 10);
 assert.equal(L.workCount, 6);
 const french = rows.filter(r => r.language === '法语');
 const cases = [
@@ -141,7 +141,7 @@ assert.notEqual(SR.linksFor(L2, F1)[0].version.id, SR.linksFor(L2, E1)[0].versio
 // Scores without a relation are untouched.
 const unlinked = rows.find(r => !SR.linksFor(L, r.public_id).length);
 assert.deepEqual(SR.linksFor(L, unlinked.public_id), []);
-assert.equal(L.byScore.size, 7);
+assert.equal(L.byScore.size, 10);
 """)
 
     def test_tag_counts_are_distinct_scores_and_search_covers_names(self):
@@ -153,6 +153,26 @@ assert.equal(counts['tag-dream'], 2);
 const pastoral = SR.tagOptions(L).flatMap(g => g.tags.map(t => [t, g.category])).find(([t]) => t.id === 'tag-emergence-english-pastoralism');
 for (const q of ['英国田园乐派', 'English Pastoralism', 'english pastoral', '音乐风格']) assert(SR.tagMatchesQuery(pastoral[0], pastoral[1], q), q);
 assert(!SR.tagMatchesQuery(pastoral[0], pastoral[1], 'Après un rêve'));
+""")
+
+    def test_caccini_editions_and_contained_songs(self):
+        self.js(r"""
+const A = SR.build(formalAll, rows, raw => people.idsFor(raw));
+const songs = [...A.index.works.values()].filter(w => ['rep-0227', 'rep-0250'].includes(w.parent_id));
+for (const [book, count] of [['rep-0227', 23], ['rep-0250', 29]]) {
+    const children = songs.filter(w => w.parent_id === book).sort((a,b) => a.sequence - b.sequence);
+    assert.deepEqual(children.map(w => w.sequence), Array.from({length:count}, (_,i) => i+1));
+    assert(children.every(w => w.scoreLinks.length && w.expandedTags.has('tag-basso-continuo')));
+}
+const amarilli = A.index.works.get('rep-0001');
+assert.equal(amarilli.parent_id, 'rep-0227');
+assert.equal(amarilli.sequence, 8);
+const bookId = A.index.works.get('rep-0227').scoreLinks[0].public_id;
+assert.deepEqual(SR.linksFor(A, bookId).map(x => x.role).sort(), ['complete', ...Array(23).fill('contained')]);
+const matches = SR.filterScores(A, rows, ['tag-early-italian-baroque','tag-basso-continuo'], 'all').items;
+const ids = new Set(matches.map(s => s.public_id));
+assert(songs.every(w => w.scoreLinks.every(s => ids.has(s.public_id))));
+assert(!ids.has('10621410-3538-5b95-977e-85e40f5b03c5')); // Vavilov
 """)
 
     def test_tag_batches_reach_the_score_library(self):

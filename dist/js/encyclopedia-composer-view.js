@@ -125,6 +125,9 @@
             const summary = append(details, 'summary', book.title_zh + ' · ' + book.title_original);
             if (dateText(book)) append(summary, 'small', dateText(book));
             append(details, 'p', book.note);
+            if (/^rep-\d+$/.test(book.repertoire_id)) {
+                append(details, 'a', '曲目库查看整册 ↗', '../repertoire/index.html?work=' + book.repertoire_id);
+            }
             const sections = [];
             groups.push({details, sections});
             for (const section of book.sections) {
@@ -147,16 +150,22 @@
                     append(row, 'small', info.filter(Boolean).join(' · '));
                     if (work.note) append(row, 'div', work.note);
                     crossLinks(row, work.related_ids);
-                    if (/^rep-\d+$/.test(work.id)) {
-                        append(row, 'a', '声乐曲目库 ↗', '../repertoire/index.html?work=' + work.id);
+                    const repertoireId = work.repertoire_id || work.id;
+                    if (/^rep-\d+$/.test(repertoireId)) {
+                        append(row, 'a', '声乐曲目库 ↗', '../repertoire/index.html?work=' + repertoireId);
                     }
                     for (const id of work.category_ids || []) {
                         if (!common.includes(id) && categories.has(id)) append(row, 'a', categories.get(id).name_zh, categoryUrl(id));
                     }
                     for (const id of work.score_ids || []) {
                         const url = '../index.html?score=' + id;
-                        if (entry.resources.some(item => item.type === 'score' && item.url === url)) {
-                            append(row, 'a', '查看乐谱 ↗', url);
+                        const resource = entry.resources.find(item => item.type === 'score' && item.url === url);
+                        if (resource) {
+                            const version = work.score_ids.length > 1 && resource.title?.match(/（([^（）]+)）$/)?.[1];
+                            const label = resource.title?.startsWith(book.title_original + ' / ')
+                                ? '《' + book.title_zh + '》整集'
+                                : version || '查看乐谱';
+                            append(row, 'a', label + ' ↗', url);
                         }
                     }
                     const terms = [title, work.note, labels[work.status], section.label, book.title_zh,

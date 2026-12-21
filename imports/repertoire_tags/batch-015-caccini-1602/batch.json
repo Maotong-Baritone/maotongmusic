@@ -1,0 +1,730 @@
+{
+  "batch_id": "batch-015-caccini-1602",
+  "created": "2026-12-20",
+  "selection": {
+    "composer": "Giulio Caccini",
+    "source": "nuove-1602",
+    "period": [
+      "early-baroque"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0001",
+    "name": "Giulio Caccini"
+  },
+  "works": [
+    {
+      "key": "nuove-1602",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le nuove musiche",
+      "title_zh": "新音乐",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": null,
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "complete",
+          "note": "Girodo、Milesi 2025 转写版，目录在 PDF 第 7 页。"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a01",
+      "parent_key": "nuove-1602",
+      "sequence": 1,
+      "title_original": "Movetevi a pietà",
+      "title_zh": "求你怜悯我的痛苦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "求你怜悯"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第33页起"
+        }
+      ],
+      "versions": [
+        {
+          "label": "Valter Carignano 通奏低音实现版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7957dca-7c51-5e88-95e3-6080fdd56cff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-a02",
+      "parent_key": "nuove-1602",
+      "sequence": 2,
+      "title_original": "Queste lagrim’amare",
+      "title_zh": "这些苦涩的泪水",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第35页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a03",
+      "parent_key": "nuove-1602",
+      "sequence": 3,
+      "title_original": "Dolcissimo sospiro",
+      "title_zh": "最甜美的叹息",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第38页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a04",
+      "parent_key": "nuove-1602",
+      "sequence": 4,
+      "title_original": "Amor, io parto",
+      "title_zh": "爱神，我要离去了",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第40页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a05",
+      "parent_key": "nuove-1602",
+      "sequence": 5,
+      "title_original": "Non più guerra, pietate!",
+      "title_zh": "别再争战了，发发慈悲吧！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "别再争战了，请怜悯我"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第43页起"
+        }
+      ],
+      "versions": [
+        {
+          "label": "Jacob Doherty 附英译",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd144780-536b-5eca-b356-eef8a6b9d613",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-a06",
+      "parent_key": "nuove-1602",
+      "sequence": 6,
+      "title_original": "Perfidissimo volto",
+      "title_zh": "最负心的面容",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Giovanni Battista Guarini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第45页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a07",
+      "parent_key": "nuove-1602",
+      "sequence": 7,
+      "title_original": "Vedrò ’l mio sol",
+      "title_zh": "我将见到我的太阳",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我将见到我的太阳 g"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Alessandro Guarini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第47页起"
+        }
+      ],
+      "versions": [
+        {
+          "label": "Moose Celery Moons 独唱与通奏低音",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3459cb0-11e4-5d74-8950-ddf1b377c7a6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-a09",
+      "parent_key": "nuove-1602",
+      "sequence": 9,
+      "title_original": "Sfogava con le stelle",
+      "title_zh": "他向星辰倾诉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向星辰倾诉"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第52页起"
+        }
+      ],
+      "versions": [
+        {
+          "label": "Paul-Gustav Feller 2015 版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d049cb5e-cc35-53e7-9944-2144586f5798",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-a10",
+      "parent_key": "nuove-1602",
+      "sequence": 10,
+      "title_original": "Fortunato augellino",
+      "title_zh": "幸运的小鸟",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第54页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a11",
+      "parent_key": "nuove-1602",
+      "sequence": 11,
+      "title_original": "Dovrò dunque morire?",
+      "title_zh": "难道我就得死去？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第56页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a12",
+      "parent_key": "nuove-1602",
+      "sequence": 12,
+      "title_original": "Filli, mirando il cielo",
+      "title_zh": "菲莉仰望天空",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Filli miramdo il cielo"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第58页起"
+        }
+      ],
+      "versions": [
+        {
+          "label": "Lorenzo Girodo、Alessandra Milesi 整集摘谱，第 58–59 页",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "54fae0a9-0f39-5f78-a740-5d371b80b2e7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-a13",
+      "parent_key": "nuove-1602",
+      "sequence": 13,
+      "title_original": "Ultimo coro del Rapimento di Cefalo",
+      "title_zh": "《劫夺刻法洛斯》终曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": null,
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Gabriello Chiabrera"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第61页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a14",
+      "parent_key": "nuove-1602",
+      "sequence": 14,
+      "title_original": "Io parto, amati lumi",
+      "title_zh": "我要走了，心爱的双眸",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第72页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a15",
+      "parent_key": "nuove-1602",
+      "sequence": 15,
+      "title_original": "Ardi, cor mio",
+      "title_zh": "燃烧吧，我的心",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第76页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a16",
+      "parent_key": "nuove-1602",
+      "sequence": 16,
+      "title_original": "Ard’il mio petto misero",
+      "title_zh": "我可怜的胸膛在燃烧",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Gabriello Chiabrera"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第79页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a17",
+      "parent_key": "nuove-1602",
+      "sequence": 17,
+      "title_original": "Fere selvaggie",
+      "title_zh": "荒野的走兽",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Francesco Cini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第81页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a18",
+      "parent_key": "nuove-1602",
+      "sequence": 18,
+      "title_original": "Fillide mia",
+      "title_zh": "我的菲莉德",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第84页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a19",
+      "parent_key": "nuove-1602",
+      "sequence": 19,
+      "title_original": "Udite, udite, amanti",
+      "title_zh": "听吧，听吧，恋人们",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第86页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a20",
+      "parent_key": "nuove-1602",
+      "sequence": 20,
+      "title_original": "Occh’immortali",
+      "title_zh": "不朽的眼眸",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ottavio Rinuccini"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第87页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a21",
+      "parent_key": "nuove-1602",
+      "sequence": 21,
+      "title_original": "Odi, Euterpe, il dolce canto",
+      "title_zh": "欧忒耳佩，听这甜美的歌声",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Ansaldo Cebà"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第88页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a22",
+      "parent_key": "nuove-1602",
+      "sequence": 22,
+      "title_original": "Belle rose porporine",
+      "title_zh": "绯红的美丽玫瑰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Belle rose purpurine",
+        "美丽的绯红玫瑰"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Gabriello Chiabrera"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第91页起"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "gc-a23",
+      "parent_key": "nuove-1602",
+      "sequence": 23,
+      "title_original": "Chi mi confort’ahimè",
+      "title_zh": "唉，谁来安慰我？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Le nuove musiche",
+      "text_authors": [
+        {
+          "name": "Gabriello Chiabrera"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c0e7e872-bae8-5ada-9afc-c84357d44d42",
+          "role": "contained",
+          "note": "PDF 第93页起"
+        }
+      ],
+      "versions": []
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-0001",
+      "parent_key": "nuove-1602"
+    }
+  ]
+}

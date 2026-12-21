@@ -1,0 +1,984 @@
+{
+  "batch_id": "batch-016-caccini-1614",
+  "created": "2026-12-20",
+  "selection": {
+    "composer": "Giulio Caccini",
+    "source": "nuove-1614",
+    "period": [
+      "early-baroque"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0001",
+    "name": "Giulio Caccini"
+  },
+  "works": [
+    {
+      "key": "nuove-1614",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nuove musiche e nuova maniera di scriverle",
+      "title_zh": "新音乐及其新的写作方法",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": null,
+      "text_authors": [],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "gc-b01",
+      "parent_key": "nuove-1614",
+      "sequence": 1,
+      "title_original": "A quei sospir ardenti",
+      "title_zh": "对那些炽热的叹息",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2017",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dbbf1b11-37be-519d-8307-54e058b115fe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b02",
+      "parent_key": "nuove-1614",
+      "sequence": 2,
+      "title_original": "Alme luci beate",
+      "title_zh": "赐福的明眸",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Alme luce beate"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "d小调，Jürgen Knuth 女高音版",
+          "key": "d小调",
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "b4d9961e-0b1b-5f7c-8eec-ee6688d2d79c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "c小调，Jürgen Knuth 男中音版",
+          "key": "c小调",
+          "voices": [
+            "baritone"
+          ],
+          "scores": [
+            {
+              "public_id": "14e952e8-7a4c-5b82-b63a-539d43f44d08",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b03",
+      "parent_key": "nuove-1614",
+      "sequence": 3,
+      "title_original": "Se in questo scolorito languido volto",
+      "title_zh": "若在这苍白憔悴的脸上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Se in questo scolorito",
+        "若在苍白憔悴的脸上"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2017",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b634ba6-1cbe-5f89-be91-baf7050e0852",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b04",
+      "parent_key": "nuove-1614",
+      "sequence": 4,
+      "title_original": "S’io vivo, anima mia",
+      "title_zh": "倘若我还活着，我的爱人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4fc997df-dda6-5f4b-8276-608dc92bc3e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b05",
+      "parent_key": "nuove-1614",
+      "sequence": 5,
+      "title_original": "Se ridete gioiose",
+      "title_zh": "若你们欢欣地笑起来",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "56fc39c6-552c-5380-9c0e-f1f951526c93",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b06",
+      "parent_key": "nuove-1614",
+      "sequence": 6,
+      "title_original": "Ohimè, begli occhi",
+      "title_zh": "唉，美丽的眼睛",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bdf0eda4-a3b8-56bb-93c4-ae277bc4e77d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b07",
+      "parent_key": "nuove-1614",
+      "sequence": 7,
+      "title_original": "Dite, o del foco mio",
+      "title_zh": "请说吧，啊，我的爱火……",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "请说吧，我的爱火"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "900ed50d-aa60-529e-a311-dc2f55b2b0db",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b08",
+      "parent_key": "nuove-1614",
+      "sequence": 8,
+      "title_original": "O dolce fonte del mio pianto",
+      "title_zh": "啊，我泪水的甘甜源泉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e83ad11f-a27d-5869-acba-075e520e6b68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b09",
+      "parent_key": "nuove-1614",
+      "sequence": 9,
+      "title_original": "Ch’io non t’ami, cor mio",
+      "title_zh": "我怎么会不爱你，我的心上人？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我怎么会不爱你"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf877f5b-d6fa-55cd-8972-11cb7fa535a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b10",
+      "parent_key": "nuove-1614",
+      "sequence": 10,
+      "title_original": "Hor che lungi da voi",
+      "title_zh": "如今我远离了你",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Or che lungi da voi"
+      ],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07f0efe6-c53d-51c7-b342-9ec62aed5c96",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b11",
+      "parent_key": "nuove-1614",
+      "sequence": 11,
+      "title_original": "Pien d’amoroso affetto",
+      "title_zh": "满怀爱意",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "66e9c306-ab24-55da-a33c-625b96f27f96",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b12",
+      "parent_key": "nuove-1614",
+      "sequence": 12,
+      "title_original": "Amor l’ali m’impenna",
+      "title_zh": "爱神为我添上羽翼",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38d0f6aa-4723-5f97-8313-6fca2eeefb6a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b13",
+      "parent_key": "nuove-1614",
+      "sequence": 13,
+      "title_original": "Se voi lagrime a pieno",
+      "title_zh": "若你们尽情流泪",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f983e889-cd16-5315-998f-1dd74b65f7e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b14",
+      "parent_key": "nuove-1614",
+      "sequence": 14,
+      "title_original": "Vaga su spin’ascosa",
+      "title_zh": "藏在荆棘间的美人儿",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf0da633-1cb0-5350-b353-4775e58723f7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b15",
+      "parent_key": "nuove-1614",
+      "sequence": 15,
+      "title_original": "La bella man vi stringo",
+      "title_zh": "我握着你美丽的手",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "24934980-a6b8-531c-bb76-1b204fade6cc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b16",
+      "parent_key": "nuove-1614",
+      "sequence": 16,
+      "title_original": "Tutto ’l dì piango",
+      "title_zh": "我整日哭泣",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "solo-madrigal",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a32d5f73-9312-5fad-a4a5-23edf9ab16f2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b17",
+      "parent_key": "nuove-1614",
+      "sequence": 17,
+      "title_original": "Torna, deh torna",
+      "title_zh": "回来吧，快回来吧",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b67a825-6dc4-5eba-bb29-ebdeb37891ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b18",
+      "parent_key": "nuove-1614",
+      "sequence": 18,
+      "title_original": "Io, che l’età solea viver nel fango",
+      "title_zh": "我曾在泥淖中度日",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2f89bf3f-3e30-52cc-b707-76ca4f03fab4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b19",
+      "parent_key": "nuove-1614",
+      "sequence": 19,
+      "title_original": "Deh, chi d’alloro",
+      "title_zh": "啊，谁用月桂为我编织花冠？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "啊，谁用月桂为我编织花冠"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b032013b-3165-5996-b6f0-a730a1642470",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b20",
+      "parent_key": "nuove-1614",
+      "sequence": 20,
+      "title_original": "Mentre che fra doglie e pene",
+      "title_zh": "在悲痛与苦难之间",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10502f7f-fd8b-5c3c-a410-d792c9ed0c02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b21",
+      "parent_key": "nuove-1614",
+      "sequence": 21,
+      "title_original": "Non ha ’l ciel cotanti lumi",
+      "title_zh": "天上也没有这样多的星光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9eb8553a-a724-563f-b839-c319f785353e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b22",
+      "parent_key": "nuove-1614",
+      "sequence": 22,
+      "title_original": "Amor, ch’attendi?",
+      "title_zh": "爱神，你还在等什么？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱神,你还在等什么"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "01cf4670-a4ea-52b6-ac38-ff79f8443aa4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b23",
+      "parent_key": "nuove-1614",
+      "sequence": 23,
+      "title_original": "O piante, o selve ombrose",
+      "title_zh": "啊，树木，啊，荫翳的树林",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "啊,树木,啊,荫翳的树林"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c48baf66-f349-5d8b-993b-992e6ecfd9a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b24",
+      "parent_key": "nuove-1614",
+      "sequence": 24,
+      "title_original": "Tu ch’hai le penne, Amore",
+      "title_zh": "爱神啊，你有翅膀",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "639f9c07-9768-5590-8b93-128f9edc682f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b25",
+      "parent_key": "nuove-1614",
+      "sequence": 25,
+      "title_original": "Al fonte, al prato",
+      "title_zh": "到泉边去，到草地去",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6173a42e-3576-5642-85a5-0fbe11749950",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Anton Höger 女高音与鲁特琴指法谱",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "500ded78-e562-58eb-a94c-befa309f9442",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b26",
+      "parent_key": "nuove-1614",
+      "sequence": 26,
+      "title_original": "Aur’amorosa",
+      "title_zh": "多情的微风",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0757be5-9977-5f1f-ad45-c471e69a51b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b27",
+      "parent_key": "nuove-1614",
+      "sequence": 27,
+      "title_original": "O che felice giorno",
+      "title_zh": "啊，多么幸福的一天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "啊,多么幸福的一天"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2beb520-4de0-5631-a673-dce95ff7acd8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b28",
+      "parent_key": "nuove-1614",
+      "sequence": 28,
+      "title_original": "Dalla porta d’oriente",
+      "title_zh": "从东方之门",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf9f5a7b-7146-58b3-ab5a-b21edf51c97b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc-b29",
+      "parent_key": "nuove-1614",
+      "sequence": 29,
+      "title_original": "Con le luci d’un bel ciglio",
+      "title_zh": "凭着一双美目的光芒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "collection_title": "Nuove musiche e nuova maniera di scriverle",
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "DVG 2019",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a33fd10c-a7ff-52df-90d7-edabab40b393",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": []
+}

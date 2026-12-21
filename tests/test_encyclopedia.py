@@ -44,7 +44,9 @@ class EncyclopediaTests(unittest.TestCase):
         work = dict(id="song", title_original="Sample", title_zh=None, translation_status="pending",
                     status="manuscript", category_ids=["baroque"], score_ids=[SCORE])
         section = dict(id="genre", label="分类", works=[work])
-        book = dict(id="album", title_zh="测试", title_original="Test", note="资料", sections=[section])
+        work["repertoire_id"] = "rep-0042"
+        book = dict(id="album", title_zh="测试", title_original="Test", note="资料", sections=[section],
+                    repertoire_id="rep-0041")
         profile = dict(key="test-person", facts=[], timeline=[], people=[], collections=[book])
         item = bundle(A, "profile", type="composer", status="draft", composer=profile, body="{{catalogue}}")
         self.store.import_entry(item)
@@ -56,7 +58,8 @@ class EncyclopediaTests(unittest.TestCase):
             self.store.import_entry(bundle(B, "duplicate", type="composer", composer=profile))
         item["entry"]["revision"] = 1
         for field, value in (("id", "genre"), ("status", "unknown"), ("category_ids", ["missing"]),
-                             ("related_ids", ["missing"]), ("premiere_year", "1601")):
+                             ("related_ids", ["missing"]), ("premiere_year", "1601"),
+                             ("repertoire_id", "rep-0042&other=1")):
             bad = copy.deepcopy(item)
             bad["entry"]["composer"]["collections"][0]["sections"][0]["works"][0][field] = value
             with self.subTest(field=field), self.assertRaises(EncyclopediaError):
