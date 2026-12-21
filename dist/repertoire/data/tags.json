@@ -97,6 +97,16 @@
     {"id": "tag-wine", "category": "theme", "name_zh": "饮酒", "name_en": "Wine and drinking", "parent_id": null, "aliases": ["酒", "酒宴", "劝酒"], "definition": "以饮酒、酒或酒宴为重要内容。"},
     {"id": "tag-war", "category": "theme", "name_zh": "战争", "name_en": "War", "parent_id": null, "aliases": ["战场", "出征", "士兵"], "definition": "以战争、战场或出征的士兵为重要内容。"},
     {"id": "tag-basso-continuo", "category": "musical-features", "name_zh": "通奏低音", "name_en": "Basso continuo", "parent_id": null, "aliases": ["持续低音伴奏", "Continuo"], "definition": "声乐作品中由低音线与依托低音实现的和声构成伴奏。按作品的写作方式标注，具体演奏编制见各版本。"},
-    {"id": "tag-love-god", "category": "character", "name_zh": "爱神", "name_en": "God of Love", "parent_id": null, "aliases": ["丘比特", "Cupid", "Amore", "personificato"], "definition": "诗中作为可呼告或能行动的人物出现的爱神，如执弓或有翼的阿莫尔。泛指爱情时不使用。"}
+    {"id": "tag-love-god", "category": "character", "name_zh": "爱神", "name_en": "God of Love", "parent_id": null, "aliases": ["丘比特", "Cupid", "Amore", "personificato"], "definition": "诗中作为可呼告或能行动的人物出现的爱神，如执弓或有翼的阿莫尔。泛指爱情时不使用。"},
+    {"id": "tag-sighs", "category": "imagery-symbolism", "name_zh": "叹息", "name_en": "Sighs", "parent_id": null, "aliases": ["叹息声", "sospiri"], "definition": "叹息承担传情、求告或流露痛苦的作用，或直接成为歌者倾诉的对象。"},
+    {"id": "tag-eyes-gaze", "category": "imagery-symbolism", "name_zh": "眼眸", "name_en": "Eyes and Gaze", "parent_id": null, "aliases": ["眼睛", "凝眸", "目光", "occhi"], "definition": "双眼、目光或以光芒比拟的眼神在爱慕、别离或拒绝中起关键作用。"},
+    {"id": "tag-love-fire", "category": "imagery-symbolism", "name_zh": "爱火", "name_en": "Fire of Love", "parent_id": null, "aliases": ["情焰", "爱情之火", "foco amoroso"], "definition": "诗人借火焰、燃烧或灰烬表现爱情的热烈或折磨。"},
+    {"id": "tag-martial-metaphor", "category": "literary-features", "name_zh": "征战隐喻", "name_en": "Martial Metaphor", "parent_id": null, "aliases": ["爱情如战争", "交战比喻", "militia amoris"], "definition": "用武装、交锋、投降、俘获或胜利等一组征战意象描写情感关系。单独出现一支箭不作此标记。"},
+    {"id": "tag-apostrophe", "category": "literary-features", "name_zh": "呼告", "name_en": "Apostrophe", "parent_id": null, "aliases": ["呼语", "直接呼告", "apostrofe"], "definition": "歌者转向缺席者、自然物或抽象事物，发出呼唤、请求或诘问。"},
+    {"id": "tag-poetic-contrast", "category": "literary-features", "name_zh": "对照", "name_en": "Poetic Contrast", "parent_id": null, "aliases": ["对比", "诗意对照", "antithesis"], "definition": "让相反的处境、感受或形象并置，形成诗句或诗节的主要表现手法。"},
+    {"id": "tag-fidelity", "category": "theme", "name_zh": "真心与忠贞", "name_en": "Sincerity and Fidelity in Love", "parent_id": null, "aliases": ["忠贞", "忠诚之爱", "真心", "costanza"], "definition": "围绕如何证明真心、守住爱情承诺或责问对方背信展开。"},
+    {"id": "tag-strophic-writing", "category": "musical-features", "name_zh": "分节写作", "name_en": "Strophic Setting", "parent_id": null, "aliases": ["分节歌", "分节形式", "strophic form"], "definition": "多节歌词共用或变化复用一套音乐框架。仅有分段、诗节或反复句不足以认定。"},
+    {"id": "tag-sonnet", "category": "literary-features", "name_zh": "十四行诗", "name_en": "Sonnet", "parent_id": null, "aliases": ["十四行体", "商籁体", "sonetto"], "definition": "歌词采用十四行诗的分行与诗节组织，按原诗判断，演唱中的词句反复不另计行数。"},
+    {"id": "tag-dawn", "category": "nature", "name_zh": "黎明", "name_en": "Dawn", "parent_id": null, "aliases": ["晨曦", "曙光", "破晓", "aurora"], "definition": "破晓、晨光或人格化的晨曦构成诗中的主要景象，或用来比拟人物的光彩。"}
   ]
 }

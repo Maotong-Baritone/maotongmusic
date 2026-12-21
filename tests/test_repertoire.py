@@ -172,6 +172,30 @@ assert.deepEqual(ids(S, 'voice=baritone&voice_source=designated'), []);
 assert.deepEqual(ids(S, 'voice=baritone'), ['rep-0004']);
 """)
 
+    def test_caccini_tag_evidence_and_scope(self):
+        self.node(r"""
+const books = ['rep-0227', 'rep-0250'].map(id => R.works.get(id));
+assert.deepEqual(books.map(b => b.children.length), [23, 29]);
+const children = books.flatMap(b => b.children);
+for (const book of books) {
+    assert(book.sources.some(s => s.citation.includes('Hitchcock') && s.url.startsWith('https://')));
+    for (const song of book.children) {
+        const primary = song.sources.find(s => s.citation.includes('歌词与谱面'));
+        assert.match(primary.citation, /PDF 第 [0-9–]+ 页/);
+        const score = new URL(primary.url).searchParams.get('score');
+        assert(song.scoreLinks.some(s => s.public_id === score && s.role !== 'excerpt'), song.id);
+        assert(song.tagLinks.some(t => t.weight === 'core' && t.context?.trim()), song.id);
+        assert(song.sources.some(s => s.citation.includes('Hitchcock')), song.id);
+    }
+}
+const tagged = id => children.filter(w => w.expandedTags.has(id)).map(w => w.id);
+assert.deepEqual(tagged('tag-sonnet'), ['rep-0266','rep-0268']);
+assert.deepEqual(tagged('tag-strophic-writing'), [...books[0].children.slice(13), ...books[1].children.slice(19)].map(w => w.id));
+assert(tagged('tag-martial-metaphor').includes('rep-0232'));
+assert(!tagged('tag-war').includes('rep-0232'));
+assert.deepEqual(ids(R, 'tags=tag-sonnet,tag-faith'), ['rep-0268']);
+""")
+
     def test_dichterliebe_batch(self):
         self.node(r"""
 const batch = [...R.works.values()].filter(w => w.batch_id === 'batch-001-dichterliebe');
