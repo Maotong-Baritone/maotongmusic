@@ -1,0 +1,616 @@
+{
+  "batch_id": "batch-017-schumann-op98a",
+  "created": "2026-12-20",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 98a\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Johann Wolfgang von Goethe / 歌德"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op98a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge aus „Wilhelm Meister“",
+      "title_zh": "《威廉·迈斯特》歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "威廉·迈斯特歌曲集",
+        "威廉·迈斯特的学习时代",
+        "威廉迈斯特的歌曲"
+      ],
+      "catalog_number": "Op. 98a",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "complete"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op98ano1",
+      "parent_key": "op98a",
+      "sequence": 1,
+      "title_original": "Mignon (Kennst du das Land?)",
+      "title_zh": "迷娘（你可知道那地方？）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "你可知道柠檬花开的地方",
+        "你可知道那地方",
+        "迷娘之歌"
+      ],
+      "catalog_number": "Op. 98a No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "65b1ecaa-48ad-5263-9be2-398b96b23a12",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "6bf59a1f-ac03-5455-b0e9-016c470a5ee7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano2",
+      "parent_key": "op98a",
+      "sequence": 2,
+      "title_original": "Ballade des Harfners",
+      "title_zh": "竖琴师的叙事曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "竖琴师叙事歌",
+        "竖琴师的歌谣"
+      ],
+      "catalog_number": "Op. 98a No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d7542a10-d9ef-55c3-857c-4c8a9dae0abb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2f4eb6f3-cd54-5d2c-9cc4-b12c708d850e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano3",
+      "parent_key": "op98a",
+      "sequence": 3,
+      "title_original": "Nur wer die Sehnsucht kennt",
+      "title_zh": "只有识得渴望的人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "只有懂得思念的人",
+        "只有知道渴望的人"
+      ],
+      "catalog_number": "Op. 98a No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ec9704d0-8b71-59f7-8023-ca2905c1ac3d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "397c64c3-10ca-5978-9bb5-0c95bcba0297",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano4",
+      "parent_key": "op98a",
+      "sequence": 4,
+      "title_original": "Wer nie sein Brot mit Tränen aß",
+      "title_zh": "谁不曾含泪吃过面包",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "谁未曾含泪吃面包"
+      ],
+      "catalog_number": "Op. 98a No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "18f961e4-c20c-5ce6-a20b-27f508f56ef0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ce698b35-f306-53de-8927-d2bb852c9881",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano5",
+      "parent_key": "op98a",
+      "sequence": 5,
+      "title_original": "Heiß mich nicht reden, heiß mich schweigen",
+      "title_zh": "叫我不说",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "别叫我开口，让我沉默",
+        "叫我沉默"
+      ],
+      "catalog_number": "Op. 98a No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "eac02fa8-e5c7-53c7-bdfa-f66d8dfccad9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ff8eedfe-1be6-5c6d-9e81-225edddaa275",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano6",
+      "parent_key": "op98a",
+      "sequence": 6,
+      "title_original": "Wer sich der Einsamkeit ergibt",
+      "title_zh": "谁甘愿独处",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "谁向孤独屈服",
+        "谁甘于孤独"
+      ],
+      "catalog_number": "Op. 98a No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7582d9dc-8b8a-59d8-b2a5-8c061ce1fc42",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "66d6d017-adbe-56f9-be2b-efabb61a3948",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano7",
+      "parent_key": "op98a",
+      "sequence": 7,
+      "title_original": "Singet nicht in Trauertönen",
+      "title_zh": "别用哀伤的调子歌唱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "别唱悲伤的歌",
+        "菲莉娜之歌"
+      ],
+      "catalog_number": "Op. 98a No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c201240d-c434-51ff-945e-e5a3b011bf8f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "0441ebfe-9be5-51e7-80d1-a3cf443722a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano8",
+      "parent_key": "op98a",
+      "sequence": 8,
+      "title_original": "An die Türen will ich schleichen",
+      "title_zh": "我将悄悄走到门前",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我将潜行到门边",
+        "我要悄悄走到门前"
+      ],
+      "catalog_number": "Op. 98a No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "32d97415-9f54-580e-ba74-f51d2f593273",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b8c856ae-6282-5841-a32d-1ddda9db58d0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op98ano9",
+      "parent_key": "op98a",
+      "sequence": 9,
+      "title_original": "So lasst mich scheinen, bis ich werde",
+      "title_zh": "就让我如此呈现",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "且让我穿着这身白衣",
+        "让我看起来好像"
+      ],
+      "catalog_number": "Op. 98a No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "37809dab-41f9-542e-aaf6-f3ba3c9d981a",
+          "role": "contained"
+        },
+        {
+          "public_id": "8a432ace-aeba-5cd7-bc32-ce45d4109200",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "74fd2f09-4e95-5e94-9e01-587359e23a8c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9980761f-b2f0-5449-abbe-2ec1ac8caf87",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

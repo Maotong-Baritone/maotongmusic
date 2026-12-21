@@ -282,7 +282,8 @@ assert.equal(R.categories.length, 10);
 assert.ok([...R.works.values()].every(w => w.tagLinks.length));
 assert.deepEqual(ids(S, 'q=flowers').sort(), ['rep-0002','rep-0006']);
 assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
-assert.deepEqual(ids(R, 'q=歌德'), ['rep-0002']);
+// Goethe: Das Veilchen, plus Schumann's Wilhelm Meister set and its nine songs.
+assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i))]);
 assert.deepEqual(ids(R, 'q=Op.+14+No.+1'), []);
 assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
 assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
