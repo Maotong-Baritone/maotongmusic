@@ -1,0 +1,768 @@
+{
+  "batch_id": "batch-051-schubert-kosegarten",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (219|221|227|228|229|230|231|233|235|237|240|241|313|314|315|316|317|318|319|457)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendsunterderlinded235",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abends unter der Linde",
+      "title_zh": "椴树下的黄昏",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "椴树下的夜晚",
+        "菩提树下的黄昏"
+      ],
+      "catalog_number": "D. 235",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9c8a075c-860d-50f7-8461-360e0b61f2a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abendsunterderlinded237",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abends unter der Linde",
+      "title_zh": "椴树下的黄昏",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "椴树下的夜晚",
+        "菩提树下的黄昏"
+      ],
+      "catalog_number": "D. 237",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a3042a5b-c77a-5ba6-8463-11276e13d232",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "allesumliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Alles um Liebe",
+      "title_zh": "一切为了爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "为了爱的一切"
+      ],
+      "catalog_number": "D. 241",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "05f855aa-2ede-5c8a-8298-1c7b8099465c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andieuntergehendesonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die untergehende Sonne",
+      "title_zh": "夕阳颂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "致夕阳",
+        "致落日"
+      ],
+      "catalog_number": "D. 457",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b6436eac-699f-5489-a12b-b2f164938e64",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anrosai",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Rosa I",
+      "title_zh": "致罗莎 I",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致罗萨 I"
+      ],
+      "catalog_number": "D. 315",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9d4ea860-ccef-56f8-8d37-4db50d0904b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anrosaii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Rosa II",
+      "title_zh": "致罗莎 II",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致罗萨 II"
+      ],
+      "catalog_number": "D. 316",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c6cd388c-6435-5e2e-80f6-3e457c3f6aef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasfinden",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Finden",
+      "title_zh": "寻得",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "发现",
+        "相遇"
+      ],
+      "catalog_number": "D. 219",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b0689a1-44b8-56c7-ab85-8de599547e1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dassehnen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Sehnen",
+      "title_zh": "思念",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向往",
+        "渴望"
+      ],
+      "catalog_number": "D. 231",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec589b7d-df44-5e0e-a92e-4b00ffce7070",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derabend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Abend",
+      "title_zh": "黄昏",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "傍晚"
+      ],
+      "catalog_number": "D. 221",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11eb9fb9-573e-5307-b973-daa9c6d5187c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieerscheinung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Erscheinung",
+      "title_zh": "幻影",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "回忆",
+        "幻象"
+      ],
+      "catalog_number": "D. 229",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3c8f1bdc-d696-5b07-9be1-1c12ffd098d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesterne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sterne",
+      "title_zh": "星星",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "群星"
+      ],
+      "catalog_number": "D. 313",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "87c907b4-9df1-5bee-a0e3-b095903d4cef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dietauschung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Täuschung",
+      "title_zh": "幻觉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "幻象",
+        "错觉"
+      ],
+      "catalog_number": "D. 230",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07d4a941-a2be-526d-8852-bf057389749b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geist der Liebe",
+      "title_zh": "爱的精灵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之精灵",
+        "爱的精神"
+      ],
+      "catalog_number": "D. 233",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "18e0ea35-fcdd-5356-855b-f2bf8fe01ba1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "huldigung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Huldigung",
+      "title_zh": "致敬",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献辞",
+        "礼赞"
+      ],
+      "catalog_number": "D. 240",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "80d390c6-37a3-5b42-af07-ab80b3e64a17",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "idensnachtgesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Idens Nachtgesang",
+      "title_zh": "伊达的夜歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊达夜歌"
+      ],
+      "catalog_number": "D. 227",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07531d29-553f-5c98-9976-91da43e1e47e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "idensschwanenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Idens Schwanenlied",
+      "title_zh": "伊达的天鹅之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊达的绝唱"
+      ],
+      "catalog_number": "D. 317",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "df69559b-6902-5695-a36f-228c20023b91",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "luisensantwort",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Luisens Antwort",
+      "title_zh": "路易莎的回答",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "路易丝的回答"
+      ],
+      "catalog_number": "D. 319",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f53bde4-f68e-599b-8697-54f96e628173",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nachtgesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nachtgesang",
+      "title_zh": "夜之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜歌"
+      ],
+      "catalog_number": "D. 314",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bcce4d4a-69f1-57f1-b338-7210c9ae6fed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schwangesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schwangesang",
+      "title_zh": "天鹅之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "绝唱"
+      ],
+      "catalog_number": "D. 318",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1108add3-4f48-5663-8e36-83a39d45b4ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vonida",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Von Ida",
+      "title_zh": "伊达",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "关于伊达"
+      ],
+      "catalog_number": "D. 228",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Gotthard Kosegarten",
+          "name_zh": "路德维希·戈特哈德·科泽加滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "115a661a-6ef7-50c6-82cd-f2d8bf78eb9b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

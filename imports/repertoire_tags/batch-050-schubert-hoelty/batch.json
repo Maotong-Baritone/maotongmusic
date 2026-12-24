@@ -1,0 +1,795 @@
+{
+  "batch_id": "batch-050-schubert-hoelty",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (44|193|194|197|208|213|214|398|401|429|431|434|436|468|198|207|399|400|430|196)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "andenmondd193",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Mond",
+      "title_zh": "寄语明月",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "对月",
+        "致月亮"
+      ],
+      "catalog_number": "D. 193",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e97d9f4d-819a-5728-a2ec-88037cd50953",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenmondd468",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Mond",
+      "title_zh": "致月亮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "寄语明月",
+        "对月"
+      ],
+      "catalog_number": "D. 468",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "afdf7c16-c8dd-55e2-9eff-bfaba49fc8cd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andieapfelbaumewoichjulienerblic",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Apfelbäume, wo ich Julien erblickte",
+      "title_zh": "致我曾遇见朱莉娅的苹果树",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致苹果树"
+      ],
+      "catalog_number": "D. 197",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a7ad5eb4-2431-597c-9036-c5d3052808ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andienachtigall",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Nachtigall",
+      "title_zh": "夜莺颂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "夜莺",
+        "致夜莺"
+      ],
+      "catalog_number": "D. 196",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48b59c35-1830-506f-bf98-09127a38b7c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufdentodeinernachtigall",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf den Tod einer Nachtigall",
+      "title_zh": "悼夜莺之死",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "咏夜莺之死",
+        "夜莺之死"
+      ],
+      "catalog_number": "D. 399",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0bca4443-c9b8-5136-ba00-7160ef3310d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "blumenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Blumenlied",
+      "title_zh": "花之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "花歌"
+      ],
+      "catalog_number": "D. 431",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "605a8b4d-8c11-5b33-a2be-f394fece7649",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derliebende",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Liebende",
+      "title_zh": "恋人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱恋者"
+      ],
+      "catalog_number": "D. 207",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c0f7d342-3e9f-53b1-87b6-76096165a325",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dertraum",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Traum",
+      "title_zh": "梦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "梦境"
+      ],
+      "catalog_number": "D. 213",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2ebc644b-f8d7-5f08-88d4-fd58ec0df7ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diefruheliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die frühe Liebe",
+      "title_zh": "年少的爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "初恋",
+        "早年的爱"
+      ],
+      "catalog_number": "D. 430",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1239fcac-1756-5834-b916-435b924a0c8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieknabenzeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Knabenzeit",
+      "title_zh": "童年时光",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少年时代",
+        "童年"
+      ],
+      "catalog_number": "D. 400",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f4073c23-7075-57c7-bf4a-3b48f5d015a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dielaube",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Laube",
+      "title_zh": "绿荫亭",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "花架下的小亭"
+      ],
+      "catalog_number": "D. 214",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bac61be3-eeab-5c27-8911-a36e2087b2f6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diemainacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Mainacht",
+      "title_zh": "五月之夜",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五月的夜晚"
+      ],
+      "catalog_number": "D. 194",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48e89192-89b7-529a-a99c-524f9bbd8a49",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dienonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Nonne",
+      "title_zh": "修女",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 208",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a6ef1e75-015a-5394-af5d-bb910dc497c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "erntelied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erntelied",
+      "title_zh": "丰收之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "收获之歌"
+      ],
+      "catalog_number": "D. 434",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9babf47-daed-5f91-98c9-f90cedc0aa69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fruhlingslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Frühlingslied",
+      "title_zh": "春之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春歌"
+      ],
+      "catalog_number": "D. 398",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "064c5900-29a2-507e-8bf5-ab8b3da93de2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "klageandenmond",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Klage an den Mond",
+      "title_zh": "向月诉哀",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向月倾诉",
+        "对月哀歌"
+      ],
+      "catalog_number": "D. 436",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d8b3599-c390-5049-b13f-8e76a93fbc06",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "minnelied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Minnelied",
+      "title_zh": "恋歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "情歌",
+        "爱之歌"
+      ],
+      "catalog_number": "D. 429",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30e84bfa-fda3-5eee-a19b-b40e2a5359b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seufzer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Seufzer",
+      "title_zh": "叹息",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "一声叹息"
+      ],
+      "catalog_number": "D. 198",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "419cd378-1dab-507d-85f6-9eb69845352b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "totengraberlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Totengräberlied",
+      "title_zh": "掘墓人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "掘墓者之歌"
+      ],
+      "catalog_number": "D. 44",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb1405f3-ae6b-50b1-b943-72077b93639d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "winterlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Winterlied",
+      "title_zh": "冬之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "冬歌"
+      ],
+      "catalog_number": "D. 401",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "71ce0d9f-d7dc-575b-8210-889ba0ec50ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

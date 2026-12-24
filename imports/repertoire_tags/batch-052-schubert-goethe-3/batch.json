@@ -1,0 +1,711 @@
+{
+  "batch_id": "batch-052-schubert-goethe-3",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (119|123|126|234|256|295|296|310|325|359|484|549|559|560|673|721|726|727|728)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "andenmond",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Mond",
+      "title_zh": "致月亮",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 296",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c8cb70aa-77ae-5edf-9d30-f5d1642f7131",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergoldschmiedsgesell",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Goldschmiedsgesell",
+      "title_zh": "年轻的金匠",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 560",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ee3c4a31-73bd-5b9b-b298-6e4e80275d28",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derschatzgraber",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Schatzgräber",
+      "title_zh": "寻宝人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "掘宝人"
+      ],
+      "catalog_number": "D. 256",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a1516351-6571-5224-89d4-f4f59405947c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieliebendeschreibt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Liebende schreibt",
+      "title_zh": "恋中女子写信",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 673",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a9e50ab-190c-5a73-9a93-a95a0dfc34b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gesangdergeisteruberdenwassern",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gesang der Geister über den Wassern",
+      "title_zh": "水上精灵之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "水上幽灵之歌"
+      ],
+      "catalog_number": "D. 484",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ef829288-f3e2-561c-8119-f4c368176ed1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "harfenspielerwersichdereinsamkei",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Harfenspieler (Wer sich der Einsamkeit ergibt)",
+      "title_zh": "竖琴师（谁甘愿独处）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "甘于孤独的人",
+        "竖琴手"
+      ],
+      "catalog_number": "D. 325",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "baf5589b-70d0-522e-8c4d-f93afd1b6ed2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hoffnung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hoffnung",
+      "title_zh": "希望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 295",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f0752d2d-2a83-5879-901f-997f10c818cb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "johannasebus",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Johanna Sebus",
+      "title_zh": "约翰娜·塞布斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 728",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cad1f4cf-5f9d-5ce7-b76b-1c1e15481ab0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mahometsgesangd549",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mahomets Gesang",
+      "title_zh": "穆罕默德之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "默罕默德之歌"
+      ],
+      "catalog_number": "D. 549",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2d68997c-4fbb-5818-a513-a141294a3ca6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mahometsgesangd721",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mahomets Gesang",
+      "title_zh": "穆罕默德之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "默罕默德之歌"
+      ],
+      "catalog_number": "D. 721",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f33e7fa6-98f0-5bac-b27b-9d6f5d9e16a0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mignoniheissmichnichtreden",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mignon I (Heiß mich nicht reden)",
+      "title_zh": "迷娘 I（叫我不说）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "别让我说"
+      ],
+      "catalog_number": "D. 726",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d3d80296-cabc-5fb2-b839-44cd4530b0eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mignoniisolasstmichscheinen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mignon II (So laßt mich scheinen)",
+      "title_zh": "迷娘 II（就让我如此呈现）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "就让我如此呈现"
+      ],
+      "catalog_number": "D. 727",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3bdc671-6238-5a43-8b01-8755e10b6113",
+              "role": "standalone"
+            },
+            {
+              "public_id": "f49d885d-c5a6-5013-84ce-b96b5df9744f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nachtgesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nachtgesang",
+      "title_zh": "夜歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 119",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c77f55f-6207-5ffc-a140-29525258560b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schweizerlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schweizerlied",
+      "title_zh": "瑞士之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 559",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "942df343-e9ab-5901-9c44-8d6e4e5a2d6a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 123",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1413543-a8ce-5dbd-8d13-6c991f379527",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsuchtnurwerdiesehnsuchtkenntd310",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht (Nur wer die Sehnsucht kennt)",
+      "title_zh": "只有识得渴望的人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "只有懂得渴望的人",
+        "渴望"
+      ],
+      "catalog_number": "D. 310",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "105feae3-7b16-54d4-9513-b6f538336d90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsuchtnurwerdiesehnsuchtkenntd359",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht (Nur wer die Sehnsucht kennt)",
+      "title_zh": "只有识得渴望的人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "只有懂得渴望的人",
+        "渴望"
+      ],
+      "catalog_number": "D. 359",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "417eebd1-6061-5e36-94b6-93b165d29a83",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "szeneausfaust",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Szene aus „Faust“",
+      "title_zh": "《浮士德》中的一幕",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 126",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8af3acce-54c6-5768-8a80-2a0fa660fa14",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tischlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tischlied",
+      "title_zh": "席间歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "宴席之歌"
+      ],
+      "catalog_number": "D. 234",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "19a9dd06-db42-5631-b149-9c6d598a70c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,968 @@
+{
+  "batch_id": "batch-054-schubert-salis-claudius",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (350|351|392|393|394|403|404|405|406|502|562|563|362|496|497|499|500|501|504|530|532|533|371|523|498)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendlied",
+      "title_zh": "晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "晚祷之歌",
+        "暮歌"
+      ],
+      "catalog_number": "D. 499",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "307e3a1a-5b89-5e6e-8534-bd6a71f2ea6d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abschiedvonderharfe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abschied von der Harfe",
+      "title_zh": "与竖琴告别",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "告别竖琴",
+        "辞别竖琴"
+      ],
+      "catalog_number": "D. 406",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6d4d8e15-49fa-53a2-9eeb-f53ec31f8876",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amgrabeanselmos",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Grabe Anselmos",
+      "title_zh": "在安塞尔莫墓前",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安塞尔莫墓前"
+      ],
+      "catalog_number": "D. 504",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "22f81f69-4153-548c-a877-9fb30e463bbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andieharmonie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Harmonie",
+      "title_zh": "致和声",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "和声颂",
+        "献给和声"
+      ],
+      "catalog_number": "D. 394",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "35d09b1e-7104-5ffc-a488-d5e7d2ba10ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andienachtigall",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Nachtigall",
+      "title_zh": "致夜莺",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "夜莺",
+        "夜莺颂"
+      ],
+      "catalog_number": "D. 497",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2fb7457-e2f6-5801-b1c6-4ef57f88a9ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aneinequelle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An eine Quelle",
+      "title_zh": "泉水颂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "致泉水",
+        "致清泉"
+      ],
+      "catalog_number": "D. 530",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14863777-cd8c-514e-8c85-eaf487334f1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beidemgrabemeinesvaters",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Bei dem Grabe meines Vaters",
+      "title_zh": "在父亲墓前",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "父亲墓前"
+      ],
+      "catalog_number": "D. 496",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36ec7ca6-8267-59cb-a5bd-bcddb7b1bb5d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasliedvomreifen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Lied vom Reifen",
+      "title_zh": "霜之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "白霜之歌"
+      ],
+      "catalog_number": "D. 532",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cc913b38-d59a-5e21-832d-20834a97c399",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derentfernten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Entfernten",
+      "title_zh": "致远方的她",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "给远方的她",
+        "致远方的爱人"
+      ],
+      "catalog_number": "D. 350",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "69b11c35-03a4-527a-b4b0-af08a7410ffb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derherbstabend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Herbstabend",
+      "title_zh": "秋日黄昏",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "秋日晚景",
+        "秋暮"
+      ],
+      "catalog_number": "D. 405",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e58d1269-0e2a-5e48-bab4-8cea6ebec1bf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieeinsiedeleid393",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Einsiedelei",
+      "title_zh": "隐居处",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "隐士的居所",
+        "隐居之所"
+      ],
+      "catalog_number": "D. 393",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e452c305-edee-5890-8567-5f087b26a8f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieeinsiedeleid563",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Einsiedelei",
+      "title_zh": "隐居处",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "隐士的居所",
+        "隐居之所"
+      ],
+      "catalog_number": "D. 563",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1a65c918-1b54-5154-a523-13896efc97f9",
+              "role": "standalone"
+            },
+            {
+              "public_id": "3a62f7d2-622c-54a1-9e45-35bb2d891198",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieherbstnacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Herbstnacht",
+      "title_zh": "秋夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "感伤",
+        "秋夜感怀"
+      ],
+      "catalog_number": "D. 404",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c625b7a2-d22f-5752-9eee-16d865e09d51",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fischerliedd351",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fischerlied",
+      "title_zh": "渔夫之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "渔人之歌",
+        "渔歌"
+      ],
+      "catalog_number": "D. 351",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "af69e174-3b00-5814-be99-97a2cfc3d09a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fischerliedd562",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fischerlied",
+      "title_zh": "渔夫之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "渔人之歌",
+        "渔歌"
+      ],
+      "catalog_number": "D. 562",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f6deb981-db5f-5031-9a35-6522cda21db4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "herbstlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Herbstlied",
+      "title_zh": "秋之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "秋日之歌",
+        "秋歌"
+      ],
+      "catalog_number": "D. 502",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8fa99d69-dedd-502c-875d-37925d12b2fa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "insstilleland",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ins stille Land",
+      "title_zh": "走向静谧之地",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "走向寂静之地",
+        "静谧之境"
+      ],
+      "catalog_number": "D. 403",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "96c9053e-183d-5ec2-bcb0-45a4d279186e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "klage",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Klage",
+      "title_zh": "哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "哀诉",
+        "悲叹"
+      ],
+      "catalog_number": "D. 371",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b5304134-3f6a-59dc-9f9b-980b5e0980ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pflugerlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pflügerlied",
+      "title_zh": "耕夫之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "犁田歌",
+        "耕者之歌"
+      ],
+      "catalog_number": "D. 392",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce01ebb8-f866-50e9-985b-4d36a8776222",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phidile",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Phidile",
+      "title_zh": "菲狄勒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "菲迪勒"
+      ],
+      "catalog_number": "D. 500",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9c47e2d0-15f6-5742-a5d2-0f4cc7d03851",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "taglichzusingen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Täglich zu singen",
+      "title_zh": "每日唱的歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "每日吟唱"
+      ],
+      "catalog_number": "D. 533",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1c0b4476-e5ca-5dd9-acb8-217f91456ddb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trost",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trost",
+      "title_zh": "慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安慰",
+        "慰藉之歌"
+      ],
+      "catalog_number": "D. 523",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed921259-a53b-5ac6-ac10-ef248bc19cbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wiegenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wiegenlied",
+      "title_zh": "摇篮曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 498",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详，旧题克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "379410ea-910f-52b6-952a-53e72fd2082e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zufriedenheitd362",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zufriedenheit",
+      "title_zh": "知足",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "满足",
+        "知足之歌"
+      ],
+      "catalog_number": "D. 362",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "149853e7-f136-52fd-8825-5d0a666e13a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zufriedenheitd501",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zufriedenheit",
+      "title_zh": "知足",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "满足",
+        "知足之歌"
+      ],
+      "catalog_number": "D. 501",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bb29e66a-bcf7-5bba-bd0a-823fb10d60e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

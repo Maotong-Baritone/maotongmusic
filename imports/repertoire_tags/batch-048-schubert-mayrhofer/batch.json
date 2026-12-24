@@ -1,0 +1,1403 @@
+{
+  "batch_id": "batch-048-schubert-mayrhofer",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (124|297|298|360|473|476|477|490|491|492|495|516|524|525|526|527|539|540|541|542|548|553|554|561|573|585|586|620|654|669|670|671|682|699|700|707|805)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendliedderfurstin",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendlied der Fürstin",
+      "title_zh": "女亲王的晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "公主的晚歌",
+        "女亲王的夜歌"
+      ],
+      "catalog_number": "D. 495",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "69f0ef9b-a2c9-553d-8cb6-23f9b109d670",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "altelieberostetnie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Alte Liebe rostet nie",
+      "title_zh": "旧情不褪",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "旧爱不锈",
+        "旧爱永不生锈"
+      ],
+      "catalog_number": "D. 477",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b46224fc-1e18-57ba-aff8-95785e6f01b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amsee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am See",
+      "title_zh": "在湖畔",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在湖边",
+        "湖畔"
+      ],
+      "catalog_number": "D. 124",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d8ad9d6-1220-552d-9569-b0e15ecd46da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amstrome",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Strome",
+      "title_zh": "在江边",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "大河边",
+        "河畔"
+      ],
+      "catalog_number": "D. 539",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48778fde-5ecd-5542-924e-a717ef900fc5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andiefreunde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Freunde",
+      "title_zh": "致朋友们",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致友人"
+      ],
+      "catalog_number": "D. 654",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abd5753c-8fb2-5b22-aaab-74a12e833971",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "antigoneundoedip",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Antigone und Oedip",
+      "title_zh": "安提戈涅与俄狄浦斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安提戈涅与俄狄甫斯"
+      ],
+      "catalog_number": "D. 542",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30a6227a-88e1-541d-aa01-bec7def71dc2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "atys",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Atys",
+      "title_zh": "阿提斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿堤斯",
+        "阿蒂斯"
+      ],
+      "catalog_number": "D. 585",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7c84023-4f0c-5b50-a913-ea1e87d33242",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufderdonau",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf der Donau",
+      "title_zh": "在多瑙河上",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "多瑙河上"
+      ],
+      "catalog_number": "D. 553",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11047cce-f8c0-5a84-96ae-5199a08155fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "augenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Augenlied",
+      "title_zh": "明眸之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "眼睛之歌"
+      ],
+      "catalog_number": "D. 297",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "70ec3a46-c9e1-56fd-b9b2-5901445ed284",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beimwinde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Beim Winde",
+      "title_zh": "乘风",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在风中",
+        "风中"
+      ],
+      "catalog_number": "D. 669",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21d325e4-9470-50d4-9639-d6d27e4bc1a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deralpenjager",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Alpenjäger",
+      "title_zh": "阿尔卑斯山的猎人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "高山猎人"
+      ],
+      "catalog_number": "D. 524",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "03dfaf81-1deb-57a3-ba91-6a7fc1bbf779",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derentsuhnteorest",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der entsühnte Orest",
+      "title_zh": "赎罪后的俄瑞斯忒斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "获赦的俄瑞斯忒斯"
+      ],
+      "catalog_number": "D. 699",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ea870a33-95fb-5e39-92d4-3aca7da4cca3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derhirt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Hirt",
+      "title_zh": "牧人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "牧羊人",
+        "牧者"
+      ],
+      "catalog_number": "D. 490",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff05fe2e-f228-5e69-9b9c-b35036424b3d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dersieg",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Sieg",
+      "title_zh": "胜利",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "凯旋"
+      ],
+      "catalog_number": "D. 805",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1a6fd22a-8a2a-525d-b043-5c8b709508c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derzurnendendiana",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der zürnenden Diana",
+      "title_zh": "致愤怒的狄安娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "寄语愤怒的戴安娜",
+        "致愤怒的戴安娜"
+      ],
+      "catalog_number": "D. 707",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "35507301-2137-57b9-9466-27ffc547b0c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesternennachte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sternennächte",
+      "title_zh": "繁星之夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "星夜"
+      ],
+      "catalog_number": "D. 670",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97a2ffd9-a1d8-56f0-932a-0635798be879",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "einsamkeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Einsamkeit",
+      "title_zh": "孤寂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "孤独",
+        "独处"
+      ],
+      "catalog_number": "D. 620",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b8d48772-94bf-5d78-98d2-6ee3efaa51e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "erlafsee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erlafsee",
+      "title_zh": "埃尔拉夫湖",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "埃尔拉夫湖之歌",
+        "埃尔拉夫湖畔"
+      ],
+      "catalog_number": "D. 586",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c6f4b70c-94bb-5e40-ae17-8148259ad236",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fahrtzumhades",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fahrt zum Hades",
+      "title_zh": "冥府之旅",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "前往冥府",
+        "地狱之旅"
+      ],
+      "catalog_number": "D. 526",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "77174a33-e065-5457-8e82-62d3d10d555a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "freiwilligesversinken",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Freiwilliges Versinken",
+      "title_zh": "甘愿沉没",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "自愿沉落"
+      ],
+      "catalog_number": "D. 700",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e717baa9-79f9-5fda-8b2d-d01cd65b8303",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geheimnisanfranzschubert",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geheimnis (An Franz Schubert)",
+      "title_zh": "秘密（致弗朗茨·舒伯特）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 491",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f383502-52a9-51bb-9d39-865c54bdcc1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "iphigenia",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Iphigenia",
+      "title_zh": "伊菲革涅亚",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊菲格涅亚"
+      ],
+      "catalog_number": "D. 573",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2894c5f5-9ec4-55ef-906f-92cebabc326f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liane",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liane",
+      "title_zh": "莉安娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "莉安妮"
+      ],
+      "catalog_number": "D. 298",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0a16c9f2-9091-5498-a638-b74dc2211577",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedeinesschiffersandiedioskuren",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied eines Schiffers an die Dioskuren",
+      "title_zh": "船夫致双子神之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致狄俄斯库里",
+        "船夫致双子星之歌"
+      ],
+      "catalog_number": "D. 360",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3b9a241-2e5f-5f73-83ea-a47b08a41541",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedesend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liedesend",
+      "title_zh": "歌声的终结",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "一曲终了"
+      ],
+      "catalog_number": "D. 473",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3b070976-2e4f-53cc-943f-ae4b10e02a0c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "memnon",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Memnon",
+      "title_zh": "门农",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "孟农",
+        "曼农"
+      ],
+      "catalog_number": "D. 541",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f8f13acc-6543-59ab-ae1b-48b44b13abfd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nacheinemgewitter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nach einem Gewitter",
+      "title_zh": "雷雨过后",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "暴风雨后",
+        "雷雨之后"
+      ],
+      "catalog_number": "D. 561",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9fe8b5bd-00ec-545d-99d7-e7eff189cdf6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "orestauftauris",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Orest auf Tauris",
+      "title_zh": "俄瑞斯忒斯在陶里斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "俄瑞斯忒斯",
+        "陶里斯的俄瑞斯忒斯"
+      ],
+      "catalog_number": "D. 548",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5960cbe-48b6-57b6-86f3-5718efe93bda",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "philoktet",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Philoktet",
+      "title_zh": "菲洛克忒忒斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "菲罗克忒忒斯"
+      ],
+      "catalog_number": "D. 540",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a8fac7ac-2eb3-552b-840a-8c55e65c5f46",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ruckweg",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rückweg",
+      "title_zh": "归途",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "回程",
+        "归路"
+      ],
+      "catalog_number": "D. 476",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a61dea46-cbcc-5dda-a061-b3c87b26a7ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schlaflied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schlaflied",
+      "title_zh": "摇篮曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "催眠曲",
+        "安睡之歌"
+      ],
+      "catalog_number": "D. 527",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5c189e6a-1cc9-5940-8635-eb2ce9982239",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "思慕"
+      ],
+      "catalog_number": "D. 516",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3671f688-491a-5dcb-b5eb-98806b6d9860",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trost",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trost",
+      "title_zh": "慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安慰"
+      ],
+      "catalog_number": "D. 671",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e5825cf-9011-55f4-b2b6-3b4ad3c777dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uberallenzauberliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Über allen Zauber Liebe",
+      "title_zh": "爱胜过一切魔力",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱超越一切魔法"
+      ],
+      "catalog_number": "D. 682",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "658352d4-1310-5b45-83f2-0f53caccab9b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uraniensflucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Uraniens Flucht",
+      "title_zh": "乌拉尼娅的出逃",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乌拉尼娅出走"
+      ],
+      "catalog_number": "D. 554",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d80ce63-a00e-553b-803c-35c7e58eca1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wieulfrufischt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wie Ulfru fischt",
+      "title_zh": "乌尔弗鲁垂钓",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乌尔弗鲁钓鱼"
+      ],
+      "catalog_number": "D. 525",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "556de215-15a6-5900-9d1b-3d3430e7c3c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zumpunsche",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zum Punsche",
+      "title_zh": "举杯饮潘趣酒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "潘趣酒祝酒歌"
+      ],
+      "catalog_number": "D. 492",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d337fafd-584e-5c4e-8c3c-10182c467c74",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

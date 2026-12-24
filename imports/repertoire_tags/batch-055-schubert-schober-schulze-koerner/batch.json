@@ -1,0 +1,1118 @@
+{
+  "batch_id": "batch-055-schubert-schober-schulze-koerner",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (143|361|546|551|758|761|786|789|792|909|910|834|860|861|862|876|883|884|163|165|166|171|174|179|180|206|304|309|611)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "ambachimfruhlinge",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Bach im Frühlinge",
+      "title_zh": "春日溪畔",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春天在溪边",
+        "春日的溪边"
+      ],
+      "catalog_number": "D. 361",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c02febba-c71a-562d-9e34-598a47ed6a29",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amphiaraos",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amphiaraos",
+      "title_zh": "安菲阿拉俄斯",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "安菲阿兹奥斯",
+        "安菲阿剌俄斯"
+      ],
+      "catalog_number": "D. 166",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c87b7ed-e74a-50e2-8760-038420d1c977",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anmeinherz",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An mein Herz",
+      "title_zh": "致我的心",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "对我的心说",
+        "致我心"
+      ],
+      "catalog_number": "D. 860",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45efe0cb-c392-568b-b232-4e30fc32b86d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufderriesenkoppe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf der Riesenkoppe",
+      "title_zh": "在斯涅日卡山顶",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "斯涅日卡山上",
+        "斯涅日卡山巅"
+      ],
+      "catalog_number": "D. 611",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7a64fc1d-3086-5868-9901-3f6da06f6a73",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasgestortegluck",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das gestörte Glück",
+      "title_zh": "被打断的幸福",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "受扰的幸福",
+        "被打扰的幸福"
+      ],
+      "catalog_number": "D. 309",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c6b5b2f3-98b8-5da0-9c72-1024ea4ebb55",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "daswarich",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das war ich",
+      "title_zh": "那就是我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "这是我",
+        "那是我"
+      ],
+      "catalog_number": "D. 174",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "623602fc-905e-53cf-bd45-56375eb94a69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derlieblichestern",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der liebliche Stern",
+      "title_zh": "可爱的小星",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "可爱的星星",
+        "可爱的星辰"
+      ],
+      "catalog_number": "D. 861",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "56692f28-4057-55b4-84ca-8b7711bf3755",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gebetwahrendderschlacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gebet während der Schlacht",
+      "title_zh": "战斗中的祈祷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "战场上的祈祷",
+        "战时祈祷"
+      ],
+      "catalog_number": "D. 171",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c081fda3-8e30-58bf-8ac1-47fe87d9bb05",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "genugsamkeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Genügsamkeit",
+      "title_zh": "知足",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "心满意足"
+      ],
+      "catalog_number": "D. 143",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "50cfbd05-0cea-5ae9-9e58-e2c5866e3d59",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imjanner1817",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Jänner 1817",
+      "title_zh": "1817 年一月",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "深切的悲痛",
+        "深深的悲伤"
+      ],
+      "catalog_number": "D. 876",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "be6505e7-e29f-5099-a631-8746b7b41b0c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imwalde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Walde",
+      "title_zh": "在林中",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "林中",
+        "树林里"
+      ],
+      "catalog_number": "D. 834",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "68cbf877-72ef-5b5e-a570-f64884e82314",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jagersliebeslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jägers Liebeslied",
+      "title_zh": "猎人的情歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "猎人之恋",
+        "猎人的爱情之歌"
+      ],
+      "catalog_number": "D. 909",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1bda5898-7234-5e7d-89de-36940fb3d5f2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lebensmut",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lebensmut",
+      "title_zh": "生活的勇气",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "生命的勇气",
+        "生活勇气"
+      ],
+      "catalog_number": "D. 883",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "91e0608b-10bf-5881-a41c-845b851d3567",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liebesrausch",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liebesrausch",
+      "title_zh": "沉醉于爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "恋爱陶醉",
+        "爱的陶醉"
+      ],
+      "catalog_number": "D. 179",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dce8e666-07bf-5de9-9802-45cf47c95199",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liebestandelei",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liebeständelei",
+      "title_zh": "爱语嬉戏",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情嬉戏",
+        "调情"
+      ],
+      "catalog_number": "D. 206",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b6723294-90b2-5f4e-b188-69586ff8da7c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "paxvobiscum",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pax vobiscum",
+      "title_zh": "愿你们平安",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "愿平安与你们同在",
+        "愿平安与你们同在之歌"
+      ],
+      "catalog_number": "D. 551",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e91f791-28b8-5cda-870c-5db920e5e515",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pilgerweise",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pilgerweise",
+      "title_zh": "朝圣之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "旅人之歌",
+        "朝圣曲"
+      ],
+      "catalog_number": "D. 789",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3d3ffaea-7d7b-57e9-afe4-860268f5add4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sangersmorgenliedd163",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sängers Morgenlied",
+      "title_zh": "歌者的晨歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "歌手的晨歌",
+        "歌者晨曲"
+      ],
+      "catalog_number": "D. 163",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cbd5f666-03bd-5287-bd05-6253f335171c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sangersmorgenliedd165",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sängers Morgenlied",
+      "title_zh": "歌者的晨歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "歌手的晨歌",
+        "歌者晨曲"
+      ],
+      "catalog_number": "D. 165",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "295e9da4-6cd3-5a42-8a88-6c4299c821c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schatzgrabersbegehr",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schatzgräbers Begehr",
+      "title_zh": "寻宝者的愿望",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "寻宝人的愿望",
+        "寻宝者的渴望"
+      ],
+      "catalog_number": "D. 761",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a9a7d993-0c7f-5097-bcd1-a767345631f5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schiffersscheidelied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schiffers Scheidelied",
+      "title_zh": "船夫的告别歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "船夫告别曲",
+        "船夫的离别歌"
+      ],
+      "catalog_number": "D. 910",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a2673b59-80ef-5472-b176-c4e8709fe08b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsuchtderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht der Liebe",
+      "title_zh": "爱的渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之向往",
+        "爱情的渴望"
+      ],
+      "catalog_number": "D. 180",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f7f0c5a-7e67-5fe9-a855-c5d3359dea38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "todesmusik",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Todesmusik",
+      "title_zh": "死亡之乐",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "死亡之歌",
+        "死亡的音乐"
+      ],
+      "catalog_number": "D. 758",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "57c10332-f332-5e3e-9219-8dd728310b02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trostimliede",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trost im Liede",
+      "title_zh": "歌中的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "歌中的安慰",
+        "歌声的慰藉"
+      ],
+      "catalog_number": "D. 546",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 大调",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06f075be-772c-5069-afc7-34736619a225",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uberwildemann",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Über Wildemann",
+      "title_zh": "越过维尔德曼",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在维尔德曼上方"
+      ],
+      "catalog_number": "D. 884",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "039fd249-bdd4-5dfc-9014-68f772f7be85",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ummitternacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Um Mitternacht",
+      "title_zh": "午夜时分",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "午夜",
+        "在午夜"
+      ],
+      "catalog_number": "D. 862",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5ebcaed3-b6dc-5ebf-aee7-6d41b3195468",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vergissmeinnicht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vergißmeinnicht",
+      "title_zh": "勿忘我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "别忘了我",
+        "勿忘草"
+      ],
+      "catalog_number": "D. 792",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2c6e2cb-6de7-52cc-a761-3ef9b911b16f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "viola",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Viola",
+      "title_zh": "紫罗兰",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "紫罗兰之歌",
+        "紫罗兰叙事歌"
+      ],
+      "catalog_number": "D. 786",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d62f1452-1783-562c-bfae-4e4950881826",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wiegenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wiegenlied",
+      "title_zh": "摇篮曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "催眠曲"
+      ],
+      "catalog_number": "D. 304",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Körner",
+          "name_zh": "特奥多尔·克尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "58cc2e1b-bbca-5f48-b901-170b56c4761c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

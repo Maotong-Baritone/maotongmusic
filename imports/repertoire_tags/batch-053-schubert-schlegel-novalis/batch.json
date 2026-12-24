@@ -1,0 +1,967 @@
+{
+  "batch_id": "batch-053-schubert-schlegel-novalis",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (631|633|634|649|652|684|690|691|692|693|694|745|854|708|659|660|661|662|687|395|409|410|712|855|856)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendliedfurdieentfernte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendlied für die Entfernte",
+      "title_zh": "献给远方恋人的晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "寄给远方恋人的晚歌",
+        "致远方的她"
+      ],
+      "catalog_number": "D. 856",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "56756473-6049-548f-a4f9-680686e016d2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abendrote",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendröte",
+      "title_zh": "晚霞",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "晚照",
+        "暮霞"
+      ],
+      "catalog_number": "D. 690",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9ffaa7a5-e145-5bf9-bad7-0316ac3dc291",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "blanka",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Blanka",
+      "title_zh": "布兰卡",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "布兰卡（少女）",
+        "布兰嘉"
+      ],
+      "catalog_number": "D. 631",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "882d275b-95b0-5f8c-b6af-c323a838aafd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasmadchen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Mädchen",
+      "title_zh": "少女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "女孩",
+        "姑娘"
+      ],
+      "catalog_number": "D. 652",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a8b48e73-ca89-55e0-b83f-779eda64ee88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derfluss",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Fluss",
+      "title_zh": "河流",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "江流",
+        "河水"
+      ],
+      "catalog_number": "D. 693",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "213aeb10-be15-5b22-8d82-5072ea839015",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derknabe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Knabe",
+      "title_zh": "男孩",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "少年",
+        "男孩之歌"
+      ],
+      "catalog_number": "D. 692",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "df3e75c1-fc6a-55b2-a14c-339da7cb86d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derschiffer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Schiffer",
+      "title_zh": "船夫",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "舟人",
+        "船人"
+      ],
+      "catalog_number": "D. 694",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b5da6f7-da81-5267-994b-eda8e9e0458f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derschmetterling",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Schmetterling",
+      "title_zh": "蝴蝶",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "一只蝴蝶",
+        "蝶"
+      ],
+      "catalog_number": "D. 633",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4d56fcc-c088-5fa0-9c9a-5d9313ff91d2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwanderer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Wanderer",
+      "title_zh": "流浪者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "漂泊者",
+        "漫游者"
+      ],
+      "catalog_number": "D. 649",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e5aad93-dd1e-5dc7-9a3f-aad2a340d6c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieberge",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Berge",
+      "title_zh": "群山",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "山峦",
+        "群峰"
+      ],
+      "catalog_number": "D. 634",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3b830be-f2e8-5e6c-8888-19343f22bc04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diegefangenensanger",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die gefangenen Sänger",
+      "title_zh": "被囚的歌者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "被俘虏的歌手们",
+        "被囚禁的歌者"
+      ],
+      "catalog_number": "D. 712",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "17492969-4075-5cff-a43a-5ef44f040198",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dierose",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Rose",
+      "title_zh": "玫瑰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 745",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "df2283f8-f7ea-5f21-a098-bd0062de7cde",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesterne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sterne",
+      "title_zh": "星",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "星星",
+        "群星"
+      ],
+      "catalog_number": "D. 684",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f187f55-d215-5e4f-8343-d33cc2660f6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieverfehltestunde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die verfehlte Stunde",
+      "title_zh": "错过的相会",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "错过的时刻",
+        "错过的约会"
+      ],
+      "catalog_number": "D. 409",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48c95c8f-e585-590a-a49b-1847a8eda30c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dievogel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Vögel",
+      "title_zh": "鸟",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "群鸟",
+        "鸟儿"
+      ],
+      "catalog_number": "D. 691",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd4d9861-f40f-5857-8714-45a1d38e6037",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fullederliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fülle der Liebe",
+      "title_zh": "满溢的爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "充盈的爱",
+        "爱的丰盈"
+      ],
+      "catalog_number": "D. 854",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fa80809a-064d-5b43-bcc8-a69100ae7de3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistlichesliedichsagesjedemdass",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geistliches Lied (Ich sag es jedem, daß er lebt)",
+      "title_zh": "宗教歌曲（我要告诉每个人，他还活着）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "他复活了",
+        "我要告诉每个人，他还活着"
+      ],
+      "catalog_number": "D. 662",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Novalis",
+          "name_zh": "诺瓦利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "17f0599a-005c-52d3-b698-a0087b5af3cf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistlichesliedwennalleuntreuwer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geistliches Lied (Wenn alle untreu werden)",
+      "title_zh": "宗教歌曲（即使人人都背弃）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "即使人人都背弃",
+        "即使众人都不再忠诚"
+      ],
+      "catalog_number": "D. 661",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Novalis",
+          "name_zh": "诺瓦利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2072bfc8-8cdc-5c90-a426-5885cbd23971",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistlichesliedwennichihnnurhabe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geistliches Lied (Wenn ich ihn nur habe)",
+      "title_zh": "宗教歌曲（只要有他相伴）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "只要我有他",
+        "只要有他相伴"
+      ],
+      "catalog_number": "D. 660",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Novalis",
+          "name_zh": "诺瓦利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "285288cd-0b20-5f8e-9f3a-8231d41a3954",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hymnewenigewissendasgeheimnisder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hymne (Wenige wissen das Geheimnis der Liebe)",
+      "title_zh": "赞歌（少有人知晓爱的奥秘）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少有人知晓爱的奥秘",
+        "颂歌"
+      ],
+      "catalog_number": "D. 659",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Novalis",
+          "name_zh": "诺瓦利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "956ac6c4-a26d-5ab1-bc81-921c0bff286e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imwalde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Walde",
+      "title_zh": "树林中",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在林中",
+        "林中",
+        "森林之夜"
+      ],
+      "catalog_number": "D. 708",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e90034e7-8f2e-5c62-8b0e-62d376f075d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lebensmelodien",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lebensmelodien",
+      "title_zh": "生命的旋律",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "生命旋律",
+        "生活的旋律"
+      ],
+      "catalog_number": "D. 395",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d49c656d-90ff-573c-bed6-89654851d1e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nachthymne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nachthymne",
+      "title_zh": "夜颂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜之颂歌",
+        "夜的赞歌"
+      ],
+      "catalog_number": "D. 687",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Novalis",
+          "name_zh": "诺瓦利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "86ecaa8b-90f8-5faf-859b-690d49b683ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sprachederliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sprache der Liebe",
+      "title_zh": "爱的语言",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之语",
+        "爱情的语言"
+      ],
+      "catalog_number": "D. 410",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "629aa9a9-2879-5dca-940d-c079abaeca80",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wiedersehn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wiedersehn",
+      "title_zh": "重逢",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "再会",
+        "再相见"
+      ],
+      "catalog_number": "D. 855",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fe99057a-330f-5b30-813f-354fe7ca696b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "batch_id": "batch-049-schubert-matthisson",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (15|50|95|97|98|99|100|101|102|107|108|109|114|115|116|186|187|188|275|413|414|415|418|507|508)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "adelaide",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Adelaide",
+      "title_zh": "阿德莱德",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿黛莱德",
+        "阿黛莱德之歌"
+      ],
+      "catalog_number": "D. 95",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36821471-9b7a-5871-81f2-967695ac3dc7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenken",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Andenken",
+      "title_zh": "思念",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "怀念",
+        "想念"
+      ],
+      "catalog_number": "D. 99",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "238a11f7-ab59-5653-a215-878af7571baf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anlauraalssieklopstocksaufersteh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Laura (als sie Klopstocks Auferstehungslied sang)",
+      "title_zh": "致劳拉（当她唱起克洛普施托克的《复活之歌》时）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给劳拉",
+        "致劳拉"
+      ],
+      "catalog_number": "D. 115",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "193abc6a-ca52-5c4a-bc81-83d1f38275bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derabend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Abend",
+      "title_zh": "傍晚",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜幕",
+        "黄昏"
+      ],
+      "catalog_number": "D. 108",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f67b0281-3589-5be9-947e-7dbaf1960eeb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergeistertanzd116",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Geistertanz",
+      "title_zh": "幽灵之舞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "鬼魂之舞"
+      ],
+      "catalog_number": "D. 116",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26181db4-a2bb-572c-81db-f034324351f0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergeistertanzd15",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Geistertanz",
+      "title_zh": "幽灵之舞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "幽灵之舞",
+        "鬼魂之舞"
+      ],
+      "catalog_number": "D. 15",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fe0f1e70-a6c3-5deb-b4d5-19b9c1ceaec2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergeistertanzd15a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Geistertanz",
+      "title_zh": "幽灵之舞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "鬼魂之舞"
+      ],
+      "catalog_number": "D. 15A",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "63698103-5e40-520a-9dfc-82c9d00fd465",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diebetende",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Betende",
+      "title_zh": "祈祷的女子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "祈祷的劳拉",
+        "祈祷者"
+      ],
+      "catalog_number": "D. 102",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d2e0cfb6-8244-5b0d-963d-6c10b5e686bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieschatten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Schatten",
+      "title_zh": "亡友的幽影",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亡友的魂影",
+        "幽影"
+      ],
+      "catalog_number": "D. 50",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eeeb451b-b05e-5d1c-b9e7-521d0e869830",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesterbende",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sterbende",
+      "title_zh": "弥留的女子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "临终的女子",
+        "垂死的女子"
+      ],
+      "catalog_number": "D. 186",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f67666a2-f1cf-524b-ab1c-411a0c378dfe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "entzuckung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Entzückung",
+      "title_zh": "欣喜若狂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "狂喜",
+        "陶醉"
+      ],
+      "catalog_number": "D. 413",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13fef65e-3951-5c81-bfb3-3220ab8081f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "erinnerung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erinnerung",
+      "title_zh": "追忆",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "祭奠亡者",
+        "追思"
+      ],
+      "catalog_number": "D. 101",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b0f3b25-642c-5fb4-acc6-4f72c775df54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "erinnerungen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erinnerungen",
+      "title_zh": "往事回忆",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "回忆",
+        "往事"
+      ],
+      "catalog_number": "D. 98",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c47ad100-4636-57c6-adf1-caa5ec4935e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geist der Liebe",
+      "title_zh": "爱之灵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情之灵",
+        "爱的精灵"
+      ],
+      "catalog_number": "D. 414",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e1cd5d0-234f-5217-ba5b-2c5f8983a326",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geisternahe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geisternähe",
+      "title_zh": "幽魂在侧",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亡魂相伴",
+        "幽灵在侧"
+      ],
+      "catalog_number": "D. 100",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abb06223-6a16-5572-bd8e-2212eb942d02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "klagediesonnesteigt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Klage (Die Sonne steigt)",
+      "title_zh": "哀歌（太阳升起）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "哀歌",
+        "哀诉"
+      ],
+      "catalog_number": "D. 415",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e8f8b07-bb67-5ec6-92d0-6da99b0540df",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lebenslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lebenslied",
+      "title_zh": "生命之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "人生之歌"
+      ],
+      "catalog_number": "D. 508",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61185e49-2a3b-5660-b2cf-96890fc52235",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedausderferne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied aus der Ferne",
+      "title_zh": "远方的歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "来自远方的歌",
+        "远方之歌"
+      ],
+      "catalog_number": "D. 107",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "500f2d87-9f4b-559c-a419-dd2714c370e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied der Liebe",
+      "title_zh": "爱情之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "情歌",
+        "爱之歌"
+      ],
+      "catalog_number": "D. 109",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4a449a57-acd0-5ae7-8188-90a3f6c2ade8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "naturgenuss",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Naturgenuß",
+      "title_zh": "享受自然",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "大自然的乐趣",
+        "自然之乐"
+      ],
+      "catalog_number": "D. 188",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "732e53f1-49d5-5d93-be27-20e97dde2616",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romanzeeinfrauleinklagt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanze (Ein Fräulein klagt)",
+      "title_zh": "叙事歌（少女哀叹）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少女的哀歌",
+        "浪漫曲"
+      ],
+      "catalog_number": "D. 114",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d05a4001-48f8-5d45-a4ba-01dc783e616b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skolie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Skolie",
+      "title_zh": "宴饮歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "宴席歌",
+        "饮酒歌"
+      ],
+      "catalog_number": "D. 507",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a9ceb5a1-8b32-5409-8882-4c643ebf7b89",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stimmederliebed187",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stimme der Liebe",
+      "title_zh": "爱的声音",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之声"
+      ],
+      "catalog_number": "D. 187",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e6ad4537-fb5e-5517-b761-1998de24f2ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stimmederliebed418",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stimme der Liebe",
+      "title_zh": "爱的声音",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之声"
+      ],
+      "catalog_number": "D. 418",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ddbf6d95-ce3f-50bb-bb43-060a6102ca3e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "totenkranzfureinkind",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Totenkranz für ein Kind",
+      "title_zh": "献给夭折孩子的花环",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "悼念孩子的花环",
+        "献给孩子的悼念花环"
+      ],
+      "catalog_number": "D. 275",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0fa7debf-3b06-5a87-9518-40aebc8a8feb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trostanelisa",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trost an Elisa",
+      "title_zh": "慰藉伊莉莎",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安慰艾丽莎",
+        "给伊莉莎的安慰"
+      ],
+      "catalog_number": "D. 97",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9f6c2f13-9f0f-54fb-87b7-14923a6888c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

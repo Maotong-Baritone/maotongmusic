@@ -1,0 +1,1051 @@
+{
+  "batch_id": "batch-057-schubert-jacobi-uz-baumberg-fouque",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (462|463|464|465|466|474|358|446|447|448|449|248|263|264|265|270|93|373|517|151|639|698|832|869)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d93",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Don Gayseros",
+      "title_zh": "唐·盖塞罗斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "唐盖塞罗斯",
+        "盖塞罗斯"
+      ],
+      "catalog_number": "D. 93",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "02c74224-a7a0-5c36-af5e-a5899b91d1a8",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "abendstandchenanlina",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendständchen (An Lina)",
+      "title_zh": "晚间小夜曲（致莉娜）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "晚间小夜曲",
+        "致莉娜的小夜曲"
+      ],
+      "catalog_number": "D. 265",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cdf93429-fb2a-535e-8c4a-4eb273935289",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anchloen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Chloen",
+      "title_zh": "致克洛埃",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给克洛埃",
+        "致克洛伊"
+      ],
+      "catalog_number": "D. 462",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5860d713-5f36-51e4-9822-fc8ac06b1fb6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenschlaf",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Schlaf",
+      "title_zh": "致睡眠",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给睡眠",
+        "致睡意"
+      ],
+      "catalog_number": "D. 447",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Uz",
+          "name_zh": "约翰·彼得·乌茨",
+          "role": "谱面署名，归属存疑"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecdc9574-1479-5252-b466-7715dd9b6665",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andiesonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Sonne",
+      "title_zh": "致太阳",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 270",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fcd8f1df-a466-5d06-9ec1-548a0cca0c0c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufeinenkirchhof",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf einen Kirchhof",
+      "title_zh": "在墓园",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在教堂墓园",
+        "教堂墓园"
+      ],
+      "catalog_number": "D. 151",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f31699e4-7618-5dde-bb85-9cf2c790d04e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "coraandiesonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cora an die Sonne",
+      "title_zh": "科拉致太阳",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "科拉向太阳",
+        "科拉致太阳之歌"
+      ],
+      "catalog_number": "D. 263",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b07503d2-6592-5d26-b90e-a6f0c8738c9b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergutehirt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der gute Hirt",
+      "title_zh": "善牧",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "善良的牧羊人",
+        "好牧人"
+      ],
+      "catalog_number": "D. 449",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Uz",
+          "name_zh": "约翰·彼得·乌茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb6794ae-e913-5a4d-8c56-b2696618a592",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dermorgenkuss",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Morgenkuss",
+      "title_zh": "晨吻",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "清晨之吻",
+        "舞会后的晨吻"
+      ],
+      "catalog_number": "D. 264",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e7b42c9c-76c5-506c-977a-46cbbc61883b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derschaferundderreiter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Schäfer und der Reiter",
+      "title_zh": "牧羊人与骑手",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "牧羊人和骑士",
+        "骑手和牧羊人"
+      ],
+      "catalog_number": "D. 517",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e4c5ae90-6a25-5721-94f0-e6eab2ed4d15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "desfrauleinsliebeslauschen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Fräuleins Liebeslauschen",
+      "title_zh": "少女偷听情歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "偷听情歌",
+        "少女偷听恋歌"
+      ],
+      "catalog_number": "D. 698",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5a16de39-1b8f-5de3-b1c7-4110ac9db932",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dessangershabe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Sängers Habe",
+      "title_zh": "歌者的财富",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "歌手的财产",
+        "歌者的所有"
+      ],
+      "catalog_number": "D. 832",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d64e886d-73b3-5948-a44b-1ee5caa1db46",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieliebesgotter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Liebesgötter",
+      "title_zh": "爱神们",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "众爱神",
+        "爱神"
+      ],
+      "catalog_number": "D. 446",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Uz",
+          "name_zh": "约翰·彼得·乌茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d0e4908-f0bc-57f8-8afc-f814b66364f4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dienacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Nacht",
+      "title_zh": "夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜晚",
+        "夜色"
+      ],
+      "catalog_number": "D. 358",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Uz",
+          "name_zh": "约翰·彼得·乌茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5364dcd2-b784-5891-bd3e-183ceace9c58",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieperle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Perle",
+      "title_zh": "珍珠",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "一颗珍珠"
+      ],
+      "catalog_number": "D. 466",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "676f0f24-6971-5dec-a1c4-1eafd0643fb7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gottimfruhlinge",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gott im Frühlinge",
+      "title_zh": "春日里的上主",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春天里的上帝",
+        "春日里的上帝"
+      ],
+      "catalog_number": "D. 448",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Uz",
+          "name_zh": "约翰·彼得·乌茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1e02ac9b-2ac7-549a-bbe1-1206fffed982",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hochzeitlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hochzeit-Lied",
+      "title_zh": "婚礼之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "婚礼歌",
+        "新婚之歌"
+      ],
+      "catalog_number": "D. 463",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f07b7b46-f64b-59e9-b194-487d10a65753",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indermitternacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In der Mitternacht",
+      "title_zh": "在午夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "午夜",
+        "午夜之中"
+      ],
+      "catalog_number": "D. 464",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c2757db4-f524-503c-8668-62b32f21bdbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lieddesorpheusalserindiehollegin",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied des Orpheus, als er in die Hölle ging",
+      "title_zh": "俄耳甫斯下冥府之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "俄耳甫斯下地狱之歌",
+        "俄耳甫斯之歌",
+        "奥菲欧下冥府之歌"
+      ],
+      "catalog_number": "D. 474",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dbf387c3-424c-5e50-a168-692ee9b7c560",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedmuttergehtdurchihrekammern",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied (Mutter geht durch ihre Kammern)",
+      "title_zh": "歌（母亲走过一间间房）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "母亲走过她的房间",
+        "温蒂妮之歌"
+      ],
+      "catalog_number": "D. 373",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5aa7c4ed-aab6-5272-9507-d73fbcef6a49",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lobdestokayers",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lob des Tokayers",
+      "title_zh": "托卡伊酒赞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "托卡伊葡萄酒颂",
+        "托卡伊酒颂"
+      ],
+      "catalog_number": "D. 248",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aa9eae94-e91e-57c4-be11-c0caa3b86288",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "totengraberweise",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Totengräber-Weise",
+      "title_zh": "掘墓人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "掘墓人曲",
+        "掘墓人的歌"
+      ],
+      "catalog_number": "D. 869",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f9af91c6-6e20-5c17-a1a2-943ffda822fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trauerderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trauer der Liebe",
+      "title_zh": "爱情的悲伤",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情的哀伤",
+        "爱的哀愁"
+      ],
+      "catalog_number": "D. 465",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ef605ff6-acea-50b0-a9c9-7313aa70b776",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "widerschein",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Widerschein",
+      "title_zh": "倒影",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "映影",
+        "水中倒影"
+      ],
+      "catalog_number": "D. 639",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "79fb3a39-c651-53f8-b8b2-fa9e4350167c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d93no1",
+      "parent_key": "d93",
+      "sequence": 1,
+      "title_original": "Don Gayseros (Don Gayseros, wunderlicher, schöner Ritter)",
+      "title_zh": "唐·盖塞罗斯（奇异俊美的骑士）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "唐盖塞罗斯第一首",
+        "奇异俊美的骑士"
+      ],
+      "catalog_number": "D. 93 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "02c74224-a7a0-5c36-af5e-a5899b91d1a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52f95d99-a7ec-52ed-80a1-05cf228b43ee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d93no2",
+      "parent_key": "d93",
+      "sequence": 2,
+      "title_original": "Don Gayseros (Nächtens klang die süße Laute)",
+      "title_zh": "唐·盖塞罗斯（夜里响起悦耳的鲁特琴）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "唐盖塞罗斯第二首",
+        "夜里的鲁特琴声"
+      ],
+      "catalog_number": "D. 93 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "02c74224-a7a0-5c36-af5e-a5899b91d1a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "950c0833-0ec3-5b35-9b47-f4aecd831e03",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d93no3",
+      "parent_key": "d93",
+      "sequence": 3,
+      "title_original": "Don Gayseros (An dem jungen Morgenhimmel)",
+      "title_zh": "唐·盖塞罗斯（在清晨的天空中）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "唐盖塞罗斯第三首",
+        "清晨的天空"
+      ],
+      "catalog_number": "D. 93 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich de la Motte Fouqué",
+          "name_zh": "弗里德里希·德·拉·莫特·富凯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "02c74224-a7a0-5c36-af5e-a5899b91d1a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7bad3623-56ca-5ac6-9a55-bdf68ecb2c41",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

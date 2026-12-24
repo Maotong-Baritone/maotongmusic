@@ -1,0 +1,1136 @@
+{
+  "batch_id": "batch-056-schubert-klopstock-stolberg-ossian",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (285|286|287|288|289|290|322|442|443|444|445|144|266|276|372|411|412|416|788|150|278|281|282|293|375|376|534|217)(?![0-9])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendlied",
+      "title_zh": "晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "傍晚之歌",
+        "晚曲"
+      ],
+      "catalog_number": "D. 276",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e192157-961c-5f07-8fcc-26e398b877f6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andienatur",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Natur",
+      "title_zh": "致大自然",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给大自然",
+        "致自然"
+      ],
+      "catalog_number": "D. 372",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "259aef8d-234f-50a0-b972-334acc9cfa5f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ansie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Sie",
+      "title_zh": "致她",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给她",
+        "给她"
+      ],
+      "catalog_number": "D. 288",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "be5a6cca-d687-5fb6-9c81-3a6ef8a8a5da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cronnan",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cronnan",
+      "title_zh": "克罗南",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "克隆南"
+      ],
+      "catalog_number": "D. 282",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2beb1654-f698-58cf-8031-39853719afd1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "daphneambach",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Daphne am Bach",
+      "title_zh": "溪边的达芙妮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "小溪边的达芙妮",
+        "溪畔的达芙妮"
+      ],
+      "catalog_number": "D. 411",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "be1d9bf9-8c31-5410-b3ce-57aa0afac4a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasgrossehalleluja",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das große Halleluja",
+      "title_zh": "大哈利路亚颂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "哈利路亚颂",
+        "大哈利路亚"
+      ],
+      "catalog_number": "D. 442",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3897cabb-8270-5ccf-bc73-96f5fc12aa91",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasmadchenvoninistore",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Mädchen von Inistore",
+      "title_zh": "伊尼斯托尔的少女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊尼斯托尔少女",
+        "伊尼斯托雷的少女"
+      ],
+      "catalog_number": "D. 281",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "052e7606-5f04-5088-95d4-fc707d5a58ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dertodoskars",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Tod Oskars",
+      "title_zh": "奥斯卡之死",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "奥斯卡之死的哀歌"
+      ],
+      "catalog_number": "D. 375",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9f097ed-b0bf-55d7-a753-6a27461f884c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diefruhengraber",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die frühen Gräber",
+      "title_zh": "早逝者的坟墓",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "早逝者之墓",
+        "早逝者的墓地"
+      ],
+      "catalog_number": "D. 290",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "73a48870-17af-589e-8b7f-f9ae6058d18d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diegestirne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Gestirne",
+      "title_zh": "群星",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "众星",
+        "星辰"
+      ],
+      "catalog_number": "D. 444",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7372a0b-ee0a-58c1-a439-0a9f46ee3df4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diemuttererde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Mutter Erde",
+      "title_zh": "大地母亲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "大地之母",
+        "母亲大地"
+      ],
+      "catalog_number": "D. 788",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e0f8c597-ae96-507f-81b6-615fd168987f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dienacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Nacht",
+      "title_zh": "夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜晚",
+        "莪相之夜"
+      ],
+      "catalog_number": "D. 534",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "474e0fc8-bbde-5e12-bc05-09d5436eead1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesommernacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sommernacht",
+      "title_zh": "夏夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夏日的夜晚"
+      ],
+      "catalog_number": "D. 289",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0f378b9-a6f8-51cc-9fa4-d0e16369138f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "edone",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Edone",
+      "title_zh": "埃多妮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "埃多内",
+        "艾多妮"
+      ],
+      "catalog_number": "D. 445",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2a17a2e1-e0ed-5512-a793-7e3b9711ee25",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "furchtdergeliebten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Furcht der Geliebten",
+      "title_zh": "恋人的忧惧",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "恋人的担忧",
+        "爱人的恐惧"
+      ],
+      "catalog_number": "D. 285",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d069812a-ef48-5e61-95f7-8ec15be7e9fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hermannundthusnelda",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hermann und Thusnelda",
+      "title_zh": "赫尔曼与图斯内尔达",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "赫尔曼与图斯内尔达之歌",
+        "赫尔曼和图斯内尔达"
+      ],
+      "catalog_number": "D. 322",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88debfae-19f8-5c67-84b6-3a6a4eeb1b27",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kolmasklage",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Kolmas Klage",
+      "title_zh": "科尔玛的哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "科尔玛之歌",
+        "科尔玛的悲叹"
+      ],
+      "catalog_number": "D. 217",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fd139952-5234-55dc-b5e1-8378a65c5dae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedinderabwesenheit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied in der Abwesenheit",
+      "title_zh": "别后之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "别离之歌",
+        "离别时的歌"
+      ],
+      "catalog_number": "D. 416",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a9235c91-ff86-504f-8dde-9b2a4c56679d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lodasgespenst",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lodas Gespenst",
+      "title_zh": "洛达的幽灵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "洛达之魂",
+        "洛达的鬼魂"
+      ],
+      "catalog_number": "D. 150",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e75ff6e8-027b-57f1-a781-6a41e65b8e33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lorma",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lorma",
+      "title_zh": "洛尔玛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "洛玛"
+      ],
+      "catalog_number": "D. 376",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "65a16cef-2c6b-5dff-80aa-64d463df6cfc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "morgenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Morgenlied",
+      "title_zh": "晨歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "晨曲",
+        "清晨之歌"
+      ],
+      "catalog_number": "D. 266",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8dad8203-ad68-537e-aafa-ab679af8a4fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ossiansliednachdemfallenathos",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ossians Lied nach dem Falle Nathos",
+      "title_zh": "纳托斯阵亡后的莪相之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "纳托斯之死后的莪相之歌",
+        "纳托斯阵亡后的歌"
+      ],
+      "catalog_number": "D. 278",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d53ea23-3eb8-5632-ae51-57a56d8231a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romanzeindervaterhallenruhte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanze (In der Väter Hallen ruhte)",
+      "title_zh": "叙事歌（在先祖的厅堂里）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在先祖的厅堂里",
+        "骑士鲁道夫"
+      ],
+      "catalog_number": "D. 144",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5a09838d-f4d8-539d-8f31-f0db59d42704",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schlachtgesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schlachtgesang",
+      "title_zh": "战歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "战斗之歌"
+      ],
+      "catalog_number": "D. 443",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "daceb110-ea0b-52ae-bec1-c4cd2eae9078",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "selmaundselmar",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Selma und Selmar",
+      "title_zh": "塞尔玛与塞尔马尔",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "塞尔玛和塞尔马尔"
+      ],
+      "catalog_number": "D. 286",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2776ff24-5f02-562e-8a55-bb92a187755f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shilrikundvinvela",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Shilrik und Vinvela",
+      "title_zh": "希尔里克与温维拉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "希尔里克和温维拉",
+        "席尔里克与温维拉"
+      ],
+      "catalog_number": "D. 293",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "James Macpherson",
+          "name_zh": "詹姆斯·麦克弗森",
+          "role": "英文原作，托名莪相"
+        },
+        {
+          "name": "Edmund von Harold",
+          "name_zh": "埃德蒙·冯·哈罗德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b49be6d2-416f-54ed-a872-0aeb87fd2b50",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stimmederliebemeineselinde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stimme der Liebe (Meine Selinde!)",
+      "title_zh": "爱的声音（我的塞琳德！）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我的塞琳德",
+        "爱之声",
+        "爱的声音"
+      ],
+      "catalog_number": "D. 412",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1e72584-1833-5273-845d-0225e850b0fc",
+              "role": "standalone"
+            },
+            {
+              "public_id": "9fe8a763-239e-5df6-badc-bf4b0bee1601",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vaterlandslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vaterlandslied",
+      "title_zh": "祖国之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱国歌",
+        "祖国歌"
+      ],
+      "catalog_number": "D. 287",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b7c76c3-b1ba-5a3a-b6be-526f99b9be68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
