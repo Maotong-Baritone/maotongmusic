@@ -1,0 +1,1131 @@
+{
+  "batch_id": "batch-036-brahms-op84-85-86",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (84|85|86)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 84 No. 1=Hans Schmidt / 汉斯·施密特",
+      "Op. 84 No. 2=Hans Schmidt / 汉斯·施密特",
+      "Op. 84 No. 3=Hans Schmidt / 汉斯·施密特",
+      "Op. 84 No. 4=佚名（下莱茵民歌）",
+      "Op. 84 No. 5=佚名（德国民歌）",
+      "Op. 85 No. 1=Heinrich Heine / 海因里希·海涅",
+      "Op. 85 No. 2=Heinrich Heine / 海因里希·海涅",
+      "Op. 85 No. 3=Siegfried Kapper / 西格弗里德·卡珀（德文译词） + 佚名（塞尔维亚民歌原词）",
+      "Op. 85 No. 4=Siegfried Kapper / 西格弗里德·卡珀（德文译词） + 佚名（摩拉维亚民歌原词）",
+      "Op. 85 No. 5=Emanuel Geibel / 伊曼努埃尔·盖贝尔",
+      "Op. 85 No. 6=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 86 No. 1=Gottfried Keller / 戈特弗里德·凯勒",
+      "Op. 86 No. 2=Hermann Allmers / 赫尔曼·阿尔默斯",
+      "Op. 86 No. 3=Max Kalbeck / 马克斯·卡尔贝克",
+      "Op. 86 No. 4=Theodor Storm / 特奥多尔·施托姆",
+      "Op. 86 No. 5=Felix Schumann / 费利克斯·舒曼",
+      "Op. 86 No. 6=Max von Schenkendorf / 马克斯·冯·申肯多夫"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op85",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder",
+      "title_zh": "六首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 85",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op86",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op84",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanzen und Lieder",
+      "title_zh": "五首浪漫曲与歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 84",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op84no1",
+      "parent_key": "op84",
+      "sequence": 1,
+      "title_original": "Sommerabend",
+      "title_zh": "夏夜",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "夏日傍晚"
+      ],
+      "catalog_number": "Op. 84 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hans Schmidt",
+          "name_zh": "汉斯·施密特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "df88ee66-389d-4324-9bb0-f982d0cf0ad1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "74a2669b-cea5-4eb1-a0ca-34c4d8d802f7",
+              "role": "standalone"
+            },
+            {
+              "public_id": "890ee936-e89e-49d2-9ed9-950b0ece1b19",
+              "role": "standalone"
+            },
+            {
+              "public_id": "80746120-970b-4c54-8cac-f36b1a1c1d5a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op84no2",
+      "parent_key": "op84",
+      "sequence": 2,
+      "title_original": "Der Kranz",
+      "title_zh": "花环",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 84 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hans Schmidt",
+          "name_zh": "汉斯·施密特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "29b2ef02-c127-42dd-99b1-2e8beec60fe4",
+              "role": "standalone"
+            },
+            {
+              "public_id": "075238f7-f84d-4099-931e-3577dfdd2597",
+              "role": "standalone"
+            },
+            {
+              "public_id": "57752452-843e-4f8e-9a09-11f1c20ed227",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op84no3",
+      "parent_key": "op84",
+      "sequence": 3,
+      "title_original": "In den Beeren",
+      "title_zh": "采莓",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 84 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hans Schmidt",
+          "name_zh": "汉斯·施密特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0fd33ee7-c474-41b4-9903-85106142583b",
+              "role": "standalone"
+            },
+            {
+              "public_id": "5325f09f-8ce0-4486-ac83-37a38427a31b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op84no4",
+      "parent_key": "op84",
+      "sequence": 4,
+      "title_original": "Vergebliches Ständchen",
+      "title_zh": "徒劳小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 84 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "下莱茵民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "99ffe24a-7c91-428d-9360-7a9959c82653",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec43b2e8-73e7-496a-a0ff-954e6b1183ec",
+              "role": "standalone"
+            },
+            {
+              "public_id": "5ee3e3e0-5be9-4e86-b9a7-db0a886909c5",
+              "role": "standalone"
+            },
+            {
+              "public_id": "4ba86425-c89b-4bd4-9cca-3c65ea92bcb5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op84no5",
+      "parent_key": "op84",
+      "sequence": 5,
+      "title_original": "Spannung",
+      "title_zh": "猜疑",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 84 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff2c863-028e-4fa8-ad1f-508ebf560fd3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "90759a9a-24b0-4a27-b5bc-3273d6f89742",
+              "role": "standalone"
+            },
+            {
+              "public_id": "214297e9-819c-46ac-9fdb-cc9e5b6f5a48",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no1",
+      "parent_key": "op85",
+      "sequence": 1,
+      "title_original": "Sommerabend",
+      "title_zh": "夏夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夏日傍晚"
+      ],
+      "catalog_number": "Op. 85 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c204d1b8-019f-428f-bde8-4d8756112825",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e81e14b5-0d0a-4d5f-8319-92798da70537",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no2",
+      "parent_key": "op85",
+      "sequence": 2,
+      "title_original": "Mondenschein",
+      "title_zh": "月光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 85 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "50669403-6a9c-41d0-9702-6cbdee09bf20",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bee9323d-7264-433f-b368-3fd5e10eac88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no3",
+      "parent_key": "op85",
+      "sequence": 3,
+      "title_original": "Mädchenlied",
+      "title_zh": "少女之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 85 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Siegfried Kapper",
+          "name_zh": "西格弗里德·卡珀",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "塞尔维亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "28ca8f8c-bac6-48ce-9ed4-226edde4b181",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b95b7ea7-85ab-4115-891a-30e253d19f16",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1c900df9-9f98-42d8-8536-4020d1c13041",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no4",
+      "parent_key": "op85",
+      "sequence": 4,
+      "title_original": "Ade!",
+      "title_zh": "别了！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "再见"
+      ],
+      "catalog_number": "Op. 85 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Siegfried Kapper",
+          "name_zh": "西格弗里德·卡珀",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "摩拉维亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e05ac037-d6b3-48e5-ae3c-74e18fc0a17c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "36e80446-fddf-431b-8083-12f50870c8ff",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e49e1ee4-762e-48e7-90b5-c49c3a9e0ec4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no5",
+      "parent_key": "op85",
+      "sequence": 5,
+      "title_original": "Frühlingslied",
+      "title_zh": "春之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 85 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bf1ae6eb-09ff-4bac-941e-ee10338585b2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1a03a6ce-18ef-4846-b548-ccd4847c6e4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op85no6",
+      "parent_key": "op85",
+      "sequence": 6,
+      "title_original": "In Waldeinsamkeit",
+      "title_zh": "孤寂的森林中",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 85 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7dc3bc71-ce3a-4606-b739-8d207b839431",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5b2e148f-bb40-4c8c-aaf9-7c36add1076b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6e0a9958-7363-4cdc-9e86-172eb0a06d1c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7ee23a5e-4fc2-460f-baa2-e1c0a6ab4305",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no1",
+      "parent_key": "op86",
+      "sequence": 1,
+      "title_original": "Therese",
+      "title_zh": "特蕾泽",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9e19aab8-f25a-480a-98be-ab047f27c877",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "37e8b0e7-2102-44f6-8987-e25635b14d59",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3caa2937-3f9f-47d4-967d-518f0cd376a0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no2",
+      "parent_key": "op86",
+      "sequence": 2,
+      "title_original": "Feldeinsamkeit",
+      "title_zh": "野寂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "田野独处"
+      ],
+      "catalog_number": "Op. 86 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann Allmers",
+          "name_zh": "赫尔曼·阿尔默斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9388feee-2fda-4d4d-8c94-3a1044544fe9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "691ec46d-7062-4ba3-8da9-f7b23b121acb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f352728e-083b-414e-ad49-2a4b5f6bab6a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no3",
+      "parent_key": "op86",
+      "sequence": 3,
+      "title_original": "Nachtwandler",
+      "title_zh": "梦游者",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max Kalbeck",
+          "name_zh": "马克斯·卡尔贝克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ac15dd0a-951a-407d-bb0f-4df1c2707c8f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ca03b5b0-15ae-4ff1-b8c4-1b4514a6d2e4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4730836e-800e-4967-bcf5-71f63979e380",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f80ae6ed-80da-4f4b-bee9-a8d030aaf9ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no4",
+      "parent_key": "op86",
+      "sequence": 4,
+      "title_original": "Über die Heide",
+      "title_zh": "走过荒原",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Theodor Storm",
+          "name_zh": "特奥多尔·施托姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1a9f60ed-4e8d-42a7-b882-3d6dcf0bf7a4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5b713d3d-6e2f-441d-9126-991c81b93674",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce33fdc8-1326-4325-9f9f-78ea87a2f6f5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no5",
+      "parent_key": "op86",
+      "sequence": 5,
+      "title_original": "Versunken",
+      "title_zh": "沉醉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Schumann",
+          "name_zh": "费利克斯·舒曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "82692ff9-011d-42fb-88b0-090b4539963b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "43416f64-53f6-4311-9eaa-5a181a34d804",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op86no6",
+      "parent_key": "op86",
+      "sequence": 6,
+      "title_original": "Todessehnen",
+      "title_zh": "渴望死亡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 86 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max von Schenkendorf",
+          "name_zh": "马克斯·冯·申肯多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88ad4e70-ea39-420d-b30c-05c8c8868964",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4a011007-a912-450a-8c63-ca4ba7bfb085",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f3a6899d-3ff0-41c3-9524-d5205d735023",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

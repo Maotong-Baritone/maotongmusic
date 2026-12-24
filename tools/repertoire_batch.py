@@ -234,7 +234,7 @@ def text_author(rows: list[dict]) -> dict | None:
         if m:
             return {'name': m.group(1).strip(), 'name_zh': m.group(2).strip()}
     for r in rows:
-        m = re.match(r'\s*([\u4e00-\u9fff·]+?)词', r['description'])
+        m = re.match(r'\s*(?!歌词)([\u4e00-\u9fff·]+?)词', r['description'])  # 「歌词首句为…」 names nobody
         if m:
             return {'name_zh': m.group(1)}
     return None
@@ -319,9 +319,16 @@ def export(args) -> Path:
             return by_number, True
         return (by_title.get(title_key(plain_title(split_title(p['work'])[0]))) if p['work'] else None), False
 
+    # Two settings may share a title (Wandrers Nachtlied is D. 224 and D. 768): their own numbers keep them apart.
+    settings: dict[str, set] = {}
+    for p in parsed:
+        if not is_collection(p) and p['catalog']:
+            settings.setdefault(slug(p['original']), set()).add(slug(p['catalog']))
     children: dict[str, dict] = {}
     for p in [p for p in parsed if not is_collection(p)]:
         key = slug(p['catalog']) if p['catalog'] and 'No.' in p['catalog'] else slug(p['original'])
+        if p['catalog'] and 'No.' not in p['catalog'] and len(settings[key]) > 1:
+            key += slug(p['catalog'])
         work = children.setdefault(key, {'key': key, 'rows': [], 'catalog': p['catalog'], 'genre': GENRES.get(p['category'], 'art-song')})
         work['rows'].append(p)
         parent, by_number = parent_for(p)
@@ -355,27 +362,38 @@ def export(args) -> Path:
             c['sequence'], song['single'] = song['sequence'], c['key']
         track_lists[w['key']] = sorted(songs.values(), key=lambda song: song['sequence'])
 
-    def per_set(values, flag, parse) -> dict:
-        """「值」 covers the whole batch; 「套曲名=值」 covers one set and its songs."""
+    def per_set(values, flag, parse, songs=False) -> dict:
+        """「值」 covers the whole batch; 「套曲名=值」 one set and its songs; 「Op. 43 No. 1=值」 one song, where allowed."""
         out = {}
         for value in values or []:
             scope, eq, item = value.rpartition('=')
             target = '*'
             if eq:
-                found = by_title.get(title_key(scope))
+                number = norm_catalog(scope.strip()) if songs and ' No.' in scope else None
+                found = by_title.get(title_key(scope)) or next(
+                    (c for c in children.values() if number and c['catalog'] == number), None)
                 if not found:
-                    raise BatchError(f'{flag} 写的套曲「{scope.strip()}」不在本批')
+                    raise BatchError(f"{flag} 写的{'单曲' if number else '套曲'}「{scope.strip()}」不在本批")
                 target = found['key']
             if target in out:
                 raise BatchError(f'{flag} 对「{scope.strip() or "整批"}」写了两次')
             out[target] = parse(item)
         return out
 
-    def parse_poet(person):
-        name, sep, name_zh = person.partition('/')
-        if not sep or not name.strip() or not name_zh.strip():
-            raise BatchError('--poet 请写成「原名 / 中文名」或「套曲名=原名 / 中文名」，如 "Wilhelm Müller / 威廉·米勒"')
-        return {'name': name.strip(), 'name_zh': name_zh.strip()}
+    def parse_poet(text):
+        """「原名 / 中文名」, with an optional role in （） and further people after 「 + 」; 「佚名（民歌）」 for a traditional text."""
+        people = []
+        for person in text.split(' + '):
+            person, role = re.fullmatch(r'\s*(.*?)\s*(?:（([^（）]+)）)?\s*', person, re.S).groups()
+            name, sep, name_zh = person.partition('/')
+            if person == '佚名':
+                entry = {'name_zh': '佚名', 'anonymous': True}
+            elif sep and name.strip() and name_zh.strip():
+                entry = {'name': name.strip(), 'name_zh': name_zh.strip()}
+            else:
+                raise BatchError('--poet 请写成「原名 / 中文名」或「套曲名=原名 / 中文名」，如 "Wilhelm Müller / 威廉·米勒"')
+            people.append({**entry, 'role': role} if role else entry)
+        return people
 
     def parse_period(period):
         if period.strip() not in PERIODS:
@@ -387,13 +405,14 @@ def export(args) -> Path:
             raise BatchError(f'--genre「{genre.strip()}」只能是 ' + ' 或 '.join(sorted(SET_GENRES)))
         return genre.strip()
 
-    poets = per_set(args.poet, '--poet', parse_poet)
+    poets = per_set(args.poet, '--poet', parse_poet, songs=True)
     periods = per_set(args.period, '--period', parse_period)
     genres = per_set(getattr(args, 'genre', None), '--genre', parse_genre)
 
-    def check_poet(key, author, poet):
-        same = (author['name'] == poet['name']) if author and author.get('name') else (
-            author is None or author.get('name_zh', '') in poet['name_zh'])
+    def check_poet(key, author, people):
+        """The catalogue may name fewer people than the reviewer, never someone else."""
+        same = author is None or any(author['name'] == p.get('name') if author.get('name') else
+                                     author.get('name_zh', '') in p['name_zh'] for p in people)
         if not same:
             raise BatchError(f"{key} 的著录写的诗人是 {author.get('name') or author.get('name_zh')}，"
                              f"与 --poet 不一致；请分批导出或去掉 --poet")
@@ -410,11 +429,10 @@ def export(args) -> Path:
             said = [text_author([r]) for r in song_rows]
             author = said[0] if said[0] and all(a == said[0] for a in said) else None
         set_key = work['key'] if work['key'] in parents else work.get('parent_key')
-        poet = poets.get(set_key) or poets.get('*')
+        poet = poets.get(work['key']) or poets.get(set_key) or poets.get('*')
         if poet:
-            # A poet given on the command line is the reviewer's statement for the batch or for that set.
+            # A poet given on the command line is the reviewer's statement for that song, that set or the batch.
             check_poet(work['key'], author, poet)
-            author = poet
         elif work.get('parent_key') is None:
             if author:
                 set_authors[work['key']] = author
@@ -437,7 +455,7 @@ def export(args) -> Path:
             'title_original': best['original'], 'title_zh': best['zh'], 'title_zh_status': best['zh_status'],
             'aliases': sorted({a for r in rows_ for a in r['aliases']}), 'catalog_number': work['catalog'],
             'genre': genre, 'period': periods.get(set_key) or periods.get('*'), 'languages': languages,
-            'text_authors': [author] if author else [], 'scores': [], 'versions': [],
+            'text_authors': [dict(p) for p in poet] if poet else [author] if author else [], 'scores': [], 'versions': [],
         }
         if not entry['parent_key'] and best['work'] and work['key'] not in parents:
             entry['collection_title'] = best['work']  # its set is not in this batch; keep the catalogue's name for it
@@ -878,7 +896,8 @@ def main(argv=None) -> int:
     p.add_argument('--period', action='append', default=None,
                    help='著录的时期 id，如 romantic；只管一部套曲写 "套曲名=20th-late"，可写多次；不确定就不填')
     p.add_argument('--poet', action='append', default=None,
-                   help='由审核人写明诗人：整批写 "Wilhelm Müller / 威廉·米勒"；只管一部套曲写 "套曲名=原名 / 中文名"，可写多次')
+                   help='由审核人写明诗人：整批写 "Wilhelm Müller / 威廉·米勒"；只管一部套曲写 "套曲名=原名 / 中文名"，'
+                        '只管一首写 "Op. 43 No. 1=原名 / 中文名"，可写多次；末尾可加（分工），几个人用「 + 」隔开，民歌写 佚名（德国民歌）')
     p.add_argument('--genre', action='append', default=None,
                    help='由审核人写明套曲体裁：song-cycle 或 song-collection；只管一部写 "套曲名=song-cycle"，可写多次。'
                         '只用于乐谱库没有声乐套曲类整套谱、体裁无从判断的套曲')

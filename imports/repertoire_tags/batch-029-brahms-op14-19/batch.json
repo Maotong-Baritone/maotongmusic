@@ -1,0 +1,768 @@
+{
+  "batch_id": "batch-029-brahms-op14-19",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (14|19)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 14 No. 1=佚名（德国民歌）",
+      "Op. 14 No. 2=佚名（德国民歌）",
+      "Op. 14 No. 3=Johann Gottfried Herder / 约翰·戈特弗里德·赫尔德（德文译词） + 佚名（苏格兰民歌原词）",
+      "Op. 14 No. 4=Johann Gottfried Herder / 约翰·戈特弗里德·赫尔德（据法文诗译写）",
+      "Op. 14 No. 5=佚名（德国民歌）",
+      "Op. 14 No. 6=佚名（德国民歌）",
+      "Op. 14 No. 7=佚名（德国民歌）",
+      "Op. 14 No. 8=佚名（德国民歌）",
+      "Op. 19 No. 1=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂",
+      "Op. 19 No. 2=Ludwig Uhland / 路德维希·乌兰德",
+      "Op. 19 No. 3=Ludwig Uhland / 路德维希·乌兰德",
+      "Op. 19 No. 4=Ludwig Uhland / 路德维希·乌兰德",
+      "Op. 19 No. 5=Eduard Mörike / 爱德华·默里克"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op14",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Acht Lieder und Romanzen",
+      "title_zh": "八首艺术歌曲和浪漫曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "八首歌曲与浪漫曲"
+      ],
+      "catalog_number": "Op. 14",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "complete"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op19",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Gedichte",
+      "title_zh": "五首诗歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五首诗曲"
+      ],
+      "catalog_number": "Op. 19",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op14no1",
+      "parent_key": "op14",
+      "sequence": 1,
+      "title_original": "Vor dem Fenster",
+      "title_zh": "窗前",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f1625a83-8408-4e4b-a443-dff40f7d15e5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no2",
+      "parent_key": "op14",
+      "sequence": 2,
+      "title_original": "Vom verwundeten Knaben",
+      "title_zh": "受伤的少年",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6523de0a-2c22-48d2-b875-73b4f4f18296",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no3",
+      "parent_key": "op14",
+      "sequence": 3,
+      "title_original": "Murrays Ermordung",
+      "title_zh": "默里遇害",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "苏格兰民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cd051c20-bf8a-4f01-b1a6-d29bcb0cba54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no4",
+      "parent_key": "op14",
+      "sequence": 4,
+      "title_original": "Ein Sonnett",
+      "title_zh": "一首十四行诗",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "据法文诗译写"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "186ca065-85fc-4686-8f2c-b150cb3262f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no5",
+      "parent_key": "op14",
+      "sequence": 5,
+      "title_original": "Trennung",
+      "title_zh": "离别",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0dfc7646-1bbd-4e1d-85a6-c708199f7278",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no6",
+      "parent_key": "op14",
+      "sequence": 6,
+      "title_original": "Gang zur Liebsten",
+      "title_zh": "去见心上人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "93e25340-b030-4733-93eb-52cf3d44a132",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no7",
+      "parent_key": "op14",
+      "sequence": 7,
+      "title_original": "Ständchen",
+      "title_zh": "小夜曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f3fdca32-8439-4a71-b4dd-eec0a805fc09",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op14no8",
+      "parent_key": "op14",
+      "sequence": 8,
+      "title_original": "Sehnsucht",
+      "title_zh": "思念",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 14 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
+          "role": "contained"
+        },
+        {
+          "public_id": "e9e2845e-c51d-4b23-80c8-ec495296255b",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bf9a97d6-cdd3-42e0-a769-c75c91b46e0a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op19no1",
+      "parent_key": "op19",
+      "sequence": 1,
+      "title_original": "Der Kuß",
+      "title_zh": "吻",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 19 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0c8b8c69-1b45-4fd8-9b12-a541c1bcb6b5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f09cdbc5-c428-4f5a-a9b5-015a42c8ef23",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op19no2",
+      "parent_key": "op19",
+      "sequence": 2,
+      "title_original": "Scheiden und Meiden",
+      "title_zh": "离别与相避",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 19 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "29b97965-e3ca-4fb3-9b4e-51bd0ddc2a8b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3c2cf50a-724a-43fc-95a1-0ee94a19e1ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op19no3",
+      "parent_key": "op19",
+      "sequence": 3,
+      "title_original": "In der Ferne",
+      "title_zh": "在远方",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 19 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3d7ffe2e-c67e-456a-8474-db90a5cb583d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "35cc6e92-df1c-4db1-870e-7c3bf7eb4563",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op19no4",
+      "parent_key": "op19",
+      "sequence": 4,
+      "title_original": "Der Schmied",
+      "title_zh": "打铁匠",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "铁匠"
+      ],
+      "catalog_number": "Op. 19 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "47216acb-2c3a-4c44-bf00-73a7c61a88b5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6f29cf55-5b58-4b28-a4dc-d48c7aa09b1e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e7352465-4392-4a81-9411-ae662e3fd84a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op19no5",
+      "parent_key": "op19",
+      "sequence": 5,
+      "title_original": "An eine Äolsharfe",
+      "title_zh": "颂风神的竖琴",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 19 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dbd97f7-4aff-4db1-a616-ef81161e9748",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "aa38dcbf-db28-4aba-a699-5a147c57f04d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7a5738ef-5ca4-46c7-9d64-40c46b9ce004",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4b6f483a-cf0f-4116-9f15-0bef5c0f35d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

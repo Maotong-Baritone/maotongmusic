@@ -1,0 +1,1015 @@
+{
+  "batch_id": "batch-032-brahms-op58-59",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (58|59)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 58 No. 1=August Kopisch / 奥古斯特·科皮施（德文译词） + 佚名（意大利民歌原词）",
+      "Op. 58 No. 2=August Kopisch / 奥古斯特·科皮施",
+      "Op. 58 No. 3=August Kopisch / 奥古斯特·科皮施（德文译词） + 佚名（卡拉布里亚民歌原词）",
+      "Op. 58 No. 4=Melchior Grohe / 梅尔希奥·格罗厄",
+      "Op. 58 No. 5=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 58 No. 6=Friedrich Hebbel / 弗里德里希·黑贝尔",
+      "Op. 58 No. 7=Friedrich Hebbel / 弗里德里希·黑贝尔",
+      "Op. 58 No. 8=Adolf Friedrich von Schack / 阿道夫·弗里德里希·冯·沙克",
+      "Op. 59 No. 1=Johann Wolfgang von Goethe / 歌德",
+      "Op. 59 No. 2=Karl Simrock / 卡尔·西姆罗克",
+      "Op. 59 No. 3=Klaus Groth / 克劳斯·格罗特",
+      "Op. 59 No. 4=Klaus Groth / 克劳斯·格罗特",
+      "Op. 59 No. 5=Eduard Mörike / 爱德华·默里克",
+      "Op. 59 No. 6=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默（德文译词） + 佚名（俄文原诗）",
+      "Op. 59 No. 7=Klaus Groth / 克劳斯·格罗特",
+      "Op. 59 No. 8=Klaus Groth / 克劳斯·格罗特"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op58",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge",
+      "title_zh": "八首艺术歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 58",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op59",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Acht Lieder und Gesänge",
+      "title_zh": "八首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "八首艺术歌曲与歌曲"
+      ],
+      "catalog_number": "Op. 59",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op58no1",
+      "parent_key": "op58",
+      "sequence": 1,
+      "title_original": "Blinde Kuh",
+      "title_zh": "蒙眼捉人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "盲牛"
+      ],
+      "catalog_number": "Op. 58 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Kopisch",
+          "name_zh": "奥古斯特·科皮施",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "意大利民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "963ab236-3e49-4b88-9a57-9100fd83fb7d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a93b3526-93ee-42b0-9fcf-3715eb3ae7f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no2",
+      "parent_key": "op58",
+      "sequence": 2,
+      "title_original": "Während des Regens",
+      "title_zh": "下雨时",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "雨季"
+      ],
+      "catalog_number": "Op. 58 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Kopisch",
+          "name_zh": "奥古斯特·科皮施"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "825e1bb1-5648-4766-80a5-3feaf6328931",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0ca7e15e-8c37-4f30-8020-4fa89208c86e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no3",
+      "parent_key": "op58",
+      "sequence": 3,
+      "title_original": "Die Spröde",
+      "title_zh": "冷漠的女人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Kopisch",
+          "name_zh": "奥古斯特·科皮施",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "卡拉布里亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "828eec9f-6986-43df-9f48-a07e958efc77",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3f6fcd66-d3b8-4950-889a-1309edf54c9a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no4",
+      "parent_key": "op58",
+      "sequence": 4,
+      "title_original": "O komme, holde Sommernacht",
+      "title_zh": "噢，来吧，可爱的夏夜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Melchior Grohe",
+          "name_zh": "梅尔希奥·格罗厄"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a9bb2218-56cd-4e56-93c5-6defdd239a96",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b810594d-8120-4e3b-9d9a-de160665dc8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no5",
+      "parent_key": "op58",
+      "sequence": 5,
+      "title_original": "Schwermut",
+      "title_zh": "忧伤",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "835592df-0e53-48ac-b751-3160808fd13f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ca991753-7105-4ef6-a9a4-0c38a23477e1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no6",
+      "parent_key": "op58",
+      "sequence": 6,
+      "title_original": "In der Gasse",
+      "title_zh": "在小巷里",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在小路上"
+      ],
+      "catalog_number": "Op. 58 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "989a14f7-1c48-4c1d-8e6f-ad7f32bb6563",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "16050d92-3969-4347-bcd8-eab146c92caa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no7",
+      "parent_key": "op58",
+      "sequence": 7,
+      "title_original": "Vorüber",
+      "title_zh": "时光流逝",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4876bee4-1523-42a8-bc93-6feec995765e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "72124988-fc55-4981-90e1-281d36359fd1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op58no8",
+      "parent_key": "op58",
+      "sequence": 8,
+      "title_original": "Serenade",
+      "title_zh": "小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "01d5a550-830e-40f1-b4e5-87c478f6fb29",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b257b9a6-a933-4985-979e-49ee9245fc1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no1",
+      "parent_key": "op59",
+      "sequence": 1,
+      "title_original": "Dämmrung senkte sich von oben",
+      "title_zh": "暮色降下",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c610de55-ddc5-4af9-af15-b434dd72ae5d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0680cc19-7509-4853-8d4b-91c3f486c5f9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16d4cc41-473e-480d-a771-51cb2cc403bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no2",
+      "parent_key": "op59",
+      "sequence": 2,
+      "title_original": "Auf dem See",
+      "title_zh": "湖上",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Simrock",
+          "name_zh": "卡尔·西姆罗克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "19db9710-fd58-4598-a8c9-7aacf4c80217",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4112f340-462f-411e-92b9-8f77e6e85d95",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no3",
+      "parent_key": "op59",
+      "sequence": 3,
+      "title_original": "Regenlied",
+      "title_zh": "雨之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ada60a65-c4cb-4e5f-ac5b-dc545270e5ed",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ed071b7f-11f6-43df-96b4-aab2b486b299",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no4",
+      "parent_key": "op59",
+      "sequence": 4,
+      "title_original": "Nachklang",
+      "title_zh": "回声",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c9ce66ab-567b-4025-874d-ffa99c9909d7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bfd0d7dd-3234-4d86-afd6-99c78eb7764a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no5",
+      "parent_key": "op59",
+      "sequence": 5,
+      "title_original": "Agnes",
+      "title_zh": "阿格妮丝",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8c0df88c-42f3-46a3-a236-70193c13a8d8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c5c65ba0-24e3-4712-af2d-c6b7f2cbd69c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no6",
+      "parent_key": "op59",
+      "sequence": 6,
+      "title_original": "Eine gute, gute Nacht",
+      "title_zh": "晚安，晚安",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "俄文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "43be20aa-61a9-4f89-977d-e1a8b4f939ee",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d281c2bd-555f-4901-b787-4d1ca496b02b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no7",
+      "parent_key": "op59",
+      "sequence": 7,
+      "title_original": "Mein wundes Herz verlangt",
+      "title_zh": "我受伤的心渴望安宁",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4f108222-926a-4ab2-b4d1-1da5c92957c1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "56818507-dd80-4c7f-ae47-be42da103794",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op59no8",
+      "parent_key": "op59",
+      "sequence": 8,
+      "title_original": "Dein blaues Auge",
+      "title_zh": "你湛蓝的眼睛",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "妳湛藍的眼睛"
+      ],
+      "catalog_number": "Op. 59 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "322ce0ce-e6f6-48f2-8c11-36db5aeab2ef",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "18702484-f0c6-432a-8800-e5cc6bcae2d8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "高声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "de2d3396-dd93-4b5c-b58c-39c9d535d934",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b0114065-873f-42b1-9e9f-b94795ea588b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

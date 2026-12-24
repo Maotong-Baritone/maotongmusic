@@ -1,0 +1,528 @@
+{
+  "batch_id": "batch-041-brahms-op6-91-woo",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (6|91)\\b|(?<!Mondnacht, )WoO (21|23|31|32|33)\\b",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gesänge",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "六首歌"
+      ],
+      "catalog_number": "Op. 6",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "complete"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op91",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwei Gesänge",
+      "title_zh": "两首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 91",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "044aa030-1709-48bb-9dee-4bdd162ebbd4",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "woo31",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Volks-Kinderlieder",
+      "title_zh": "儿童民歌集",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "儿童民歌",
+        "十四首儿童民歌"
+      ],
+      "catalog_number": "WoO 31",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d521acbe-06fa-45d7-bc5d-3481bdb6a582",
+          "role": "complete"
+        },
+        {
+          "public_id": "856c87a5-712f-42af-9abb-e6fc721ea818",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "woo33",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Neunundvierzig deutsche Volkslieder",
+      "title_zh": "四十九首德国民歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "49 首德国民歌",
+        "49首德国民歌"
+      ],
+      "catalog_number": "WoO 33",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cb8e88fe-37d7-4902-9362-5838dcf46bff",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "woo32",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Achtundzwanzig deutsche Volkslieder",
+      "title_zh": "二十八首德国民歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "28首德国民歌"
+      ],
+      "catalog_number": "WoO 32",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "006d48ed-d109-4305-9fb6-fcbbd91372f2",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "mondnacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mondnacht",
+      "title_zh": "月夜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "WoO 21",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "dc6bd55f-9075-4a0e-9296-1b09c84e0162",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ded757b8-2c47-46b3-a2a9-b98a8de12fb9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Regenlied",
+      "title_zh": "雨之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "树林间的雨滴"
+      ],
+      "catalog_number": "WoO 23",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e686dc1f-8b02-43ce-99e6-edf78bde2359",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "315f901e-39ac-4bf5-8650-b024a471fd0d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op6no1",
+      "parent_key": "op6",
+      "sequence": 1,
+      "title_original": "Spanisches Lied",
+      "title_zh": "西班牙歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "西班牙文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op6no2",
+      "parent_key": "op6",
+      "sequence": 2,
+      "title_original": "Der Frühling",
+      "title_zh": "春天",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Baptist Rousseau",
+          "name_zh": "约翰·巴普蒂斯特·卢梭"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op6no3",
+      "parent_key": "op6",
+      "sequence": 3,
+      "title_original": "Nachwirkung",
+      "title_zh": "余韵",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Alfred Meissner",
+          "name_zh": "阿尔弗雷德·迈斯纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op6no4",
+      "parent_key": "op6",
+      "sequence": 4,
+      "title_original": "Juchhe!",
+      "title_zh": "哟嗬！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op6no5",
+      "parent_key": "op6",
+      "sequence": 5,
+      "title_original": "Wie die Wolke nach der Sonne",
+      "title_zh": "像云追随太阳",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op6no6",
+      "parent_key": "op6",
+      "sequence": 6,
+      "title_original": "Nachtigallen schwingen",
+      "title_zh": "夜莺振翅",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f07956a9-7c46-4579-958c-8134ab6aedee",
+          "role": "contained"
+        },
+        {
+          "public_id": "92d8c18a-5589-4ae9-95ef-d7016bb57aec",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op91no1",
+      "parent_key": "op91",
+      "sequence": 1,
+      "title_original": "Gestillte Sehnsucht",
+      "title_zh": "平息的渴望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 91 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "044aa030-1709-48bb-9dee-4bdd162ebbd4",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op91no2",
+      "parent_key": "op91",
+      "sequence": 2,
+      "title_original": "Geistliches Wiegenlied",
+      "title_zh": "圣歌摇篮曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 91 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "德文译词"
+        },
+        {
+          "name": "Lope de Vega",
+          "name_zh": "洛佩·德·维加",
+          "role": "西班牙文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "044aa030-1709-48bb-9dee-4bdd162ebbd4",
+          "role": "contained"
+        }
+      ],
+      "versions": []
+    }
+  ]
+}

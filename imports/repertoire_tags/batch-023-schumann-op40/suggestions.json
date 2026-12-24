@@ -1,0 +1,106 @@
+{
+  "batch": {
+    "core": [],
+    "secondary": [
+      "德国艺术歌曲"
+    ]
+  },
+  "works": {
+    "op40": {
+      "core": [],
+      "secondary": [
+        "叙事诗"
+      ],
+      "reason": "前四首取自夏米索德译的安徒生诗，末首取自现代希腊民歌，多为叙事小诗。"
+    },
+    "op40no1": {
+      "core": [
+        "眼眸",
+        "花卉"
+      ],
+      "secondary": [
+        "冬天",
+        "爱情"
+      ],
+      "reason": "少年看窗上的霜花，花后露出一双含笑的蓝眼睛，像三月的紫罗兰。"
+    },
+    "op40no2": {
+      "core": [
+        "亲情",
+        "孩童"
+      ],
+      "secondary": [
+        "鸟",
+        "反讽",
+        "死亡"
+      ],
+      "reason": "母亲把熟睡的孩子看作天使，窗外乌鸦却说：你的天使终归我们。"
+    },
+    "op40no3": {
+      "core": [
+        "死亡",
+        "战争"
+      ],
+      "secondary": [
+        "叙事诗",
+        "绝望"
+      ],
+      "reason": "士兵被编进行刑队，九人开枪，唯有他射中了自己最爱的朋友。"
+    },
+    "op40no4": {
+      "core": [
+        "失恋",
+        "婚礼"
+      ],
+      "secondary": [
+        "音乐与歌唱",
+        "叙事诗",
+        "绝望"
+      ],
+      "reason": "昔日恋人的婚宴上，乐师拉着小提琴，濒临疯狂。"
+    },
+    "op40no5": {
+      "core": [
+        "爱情"
+      ],
+      "secondary": [
+        "民歌歌词",
+        "夜晚",
+        "拟人",
+        "海洋"
+      ],
+      "reason": "夜吻只有星星看见，消息却经海、桨、船夫一路传成街头的歌。"
+    }
+  },
+  "new_tags": [
+    {
+      "id": "tag-narrative-poem",
+      "name_zh": "叙事诗",
+      "name_en": "Narrative poem",
+      "category": "literary-features",
+      "aliases": [
+        "叙事歌",
+        "叙事曲诗体",
+        "Ballad"
+      ],
+      "definition": "诗歌讲述一个有人物和情节的故事，如叙事谣曲。只有抒情场景而没有情节的不标。",
+      "group_id": null,
+      "reading_id": null,
+      "recommend": true
+    },
+    {
+      "id": "tag-folk-text",
+      "name_zh": "民歌歌词",
+      "name_en": "Folk text",
+      "category": "literary-features",
+      "aliases": [
+        "民歌词",
+        "民谣歌词"
+      ],
+      "definition": "歌词出自民歌或民歌集，或由诗人译自民歌，如《少年的魔号》。曲调由作曲家新写；旋律取自民间曲调的另标「民歌改编」。",
+      "group_id": null,
+      "reading_id": null,
+      "recommend": true
+    }
+  ]
+}

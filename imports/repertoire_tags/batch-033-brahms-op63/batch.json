@@ -1,0 +1,603 @@
+{
+  "batch_id": "batch-033-brahms-op63",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. 63\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 63 No. 1=Max von Schenkendorf / 马克斯·冯·申肯多夫",
+      "Op. 63 No. 2=Max von Schenkendorf / 马克斯·冯·申肯多夫",
+      "Op. 63 No. 3=Max von Schenkendorf / 马克斯·冯·申肯多夫",
+      "Op. 63 No. 4=Max von Schenkendorf / 马克斯·冯·申肯多夫",
+      "Op. 63 No. 5=Felix Schumann / 费利克斯·舒曼",
+      "Op. 63 No. 6=Felix Schumann / 费利克斯·舒曼",
+      "Op. 63 No. 7=Klaus Groth / 克劳斯·格罗特",
+      "Op. 63 No. 8=Klaus Groth / 克劳斯·格罗特",
+      "Op. 63 No. 9=Klaus Groth / 克劳斯·格罗特"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op63",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Neun Lieder und Gesänge",
+      "title_zh": "九首艺术歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "九首艺术歌曲与歌曲"
+      ],
+      "catalog_number": "Op. 63",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op63no1",
+      "parent_key": "op63",
+      "sequence": 1,
+      "title_original": "Frühlingstrost",
+      "title_zh": "春天的安慰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 63 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max von Schenkendorf",
+          "name_zh": "马克斯·冯·申肯多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "27d65c44-f37b-46b3-b0b1-068817f62d94",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "714ad8d7-d3ac-4494-8764-0ae691cd0219",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no2",
+      "parent_key": "op63",
+      "sequence": 2,
+      "title_original": "Erinnerung",
+      "title_zh": "回忆",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 63 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max von Schenkendorf",
+          "name_zh": "马克斯·冯·申肯多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dd7ceeab-42cc-482e-b21e-862afad41108",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ea7f4f42-aa14-443f-a90f-70fb360c1bee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no3",
+      "parent_key": "op63",
+      "sequence": 3,
+      "title_original": "An ein Bild",
+      "title_zh": "致一幅画像",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 63 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max von Schenkendorf",
+          "name_zh": "马克斯·冯·申肯多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "41ad160a-1d24-4ccb-91da-c3ce9efd9544",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4e7e6d12-6b3e-4448-b33b-841ee79d1890",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no4",
+      "parent_key": "op63",
+      "sequence": 4,
+      "title_original": "An die Tauben",
+      "title_zh": "致鸽群",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 63 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max von Schenkendorf",
+          "name_zh": "马克斯·冯·申肯多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dc2395b4-78a3-46d5-b04a-708ca8371b5c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f7427784-da32-4b28-a654-241f5d7639a0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no5",
+      "parent_key": "op63",
+      "sequence": 5,
+      "title_original": "Junge Lieder I (Meine Liebe ist grün)",
+      "title_zh": "我的爱情像紫丁香丛一样葱绿",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "青春之歌 I"
+      ],
+      "catalog_number": "Op. 63 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Schumann",
+          "name_zh": "费利克斯·舒曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0afd4c6d-5872-4b1a-8a1d-98bdf82c85d3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5a4705e2-1551-408b-95f8-cdfb043ee372",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "63838dc4-90c5-4f99-b3f4-ce4b761dc4d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no6",
+      "parent_key": "op63",
+      "sequence": 6,
+      "title_original": "Junge Lieder II (Wenn um den Holunder)",
+      "title_zh": "晚风轻拂接骨木时",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "青春之歌 II"
+      ],
+      "catalog_number": "Op. 63 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Schumann",
+          "name_zh": "费利克斯·舒曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8432a53f-cb03-476e-b07c-ff23eeb425ac",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "15187e38-4ae1-45c6-8f04-3fca193ebfb8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "efba80a0-f22f-4225-9dee-414f2f261f4c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no7",
+      "parent_key": "op63",
+      "sequence": 7,
+      "title_original": "Heimweh I",
+      "title_zh": "乡愁 I",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 63 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7016c16c-5fbe-42c4-b9bd-0eb873b1c3df",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4b83cfb5-1683-480a-a8c5-e42cf9b9ae2b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no8",
+      "parent_key": "op63",
+      "sequence": 8,
+      "title_original": "Heimweh II (O wüsst’ ich doch den Weg zurück)",
+      "title_zh": "乡愁 II",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "但愿我知道归返之路",
+        "喔但愿我知道归返之路"
+      ],
+      "catalog_number": "Op. 63 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d8ed09ce-b697-4201-86a6-b1f68dec1bca",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a24e385b-da15-4bc3-9025-df524eec905d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d82a265a-7526-4c71-8d62-88c9c48604c4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0ab1c130-3d12-40bc-b935-a44027ffe2b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op63no9",
+      "parent_key": "op63",
+      "sequence": 9,
+      "title_original": "Heimweh III (Ich sah als Knabe Blumen blühn)",
+      "title_zh": "乡愁 III",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我儿时看过花开"
+      ],
+      "catalog_number": "Op. 63 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fb5b67f3-2667-4288-86fc-040e173a92fa",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "fafe82c7-b521-4fbd-bdc5-954954ba4927",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6693e4a5-e52b-4433-ac4f-714d577c695e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

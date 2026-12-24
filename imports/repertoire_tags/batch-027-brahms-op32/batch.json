@@ -1,0 +1,548 @@
+{
+  "batch_id": "batch-027-brahms-op32",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. 32\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 32 No. 1=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 32 No. 2=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 32 No. 3=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 32 No. 4=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 32 No. 5=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 32 No. 6=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 32 No. 7=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 32 No. 8=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 32 No. 9=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op32",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Neun Lieder und Gesänge",
+      "title_zh": "九首艺术歌曲集",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 32",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op32no1",
+      "parent_key": "op32",
+      "sequence": 1,
+      "title_original": "Wie rafft ich mich auf in der Nacht",
+      "title_zh": "中夜奋起",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2846ba6b-ddc3-4773-a5a6-77f2245a4e49",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "674c3e99-87c8-482a-8ed3-e0bbc791c419",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no2",
+      "parent_key": "op32",
+      "sequence": 2,
+      "title_original": "Nicht mehr zu dir zu gehen",
+      "title_zh": "不再去见你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b8260c7c-fd38-484a-8a51-dac627efedc2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6096acbd-b050-46a6-81a5-78e951f849b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no3",
+      "parent_key": "op32",
+      "sequence": 3,
+      "title_original": "Ich schleich umher betrübt",
+      "title_zh": "我忧伤地徘徊",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ded51b79-e822-4e7b-a25a-886e48a762e3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3a6696be-6561-43eb-821a-7c0421ddf60b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no4",
+      "parent_key": "op32",
+      "sequence": 4,
+      "title_original": "Der Strom, der neben mir verrauschte",
+      "title_zh": "从我身旁奔流而过的河",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2f886692-4054-46c1-a5f6-2011b1a9b35c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "90c3877c-4599-41d8-9819-67b7cce63e26",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no5",
+      "parent_key": "op32",
+      "sequence": 5,
+      "title_original": "Wehe, so willst du mich wieder",
+      "title_zh": "唉，你又要挽留我吗",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "00dd348c-46db-472a-a324-15b2286a7759",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2eaf82d7-06c6-4072-99e1-d2d8b113645b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no6",
+      "parent_key": "op32",
+      "sequence": 6,
+      "title_original": "Du sprichst, daß ich mich täuschte",
+      "title_zh": "你说是我弄错了",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "6d196fcb-1b4f-4f29-aa54-01a5a9125c53",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "650d96de-99ff-4d7e-9c7a-337f9f8c1a66",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no7",
+      "parent_key": "op32",
+      "sequence": 7,
+      "title_original": "Bitteres zu sagen denkst du",
+      "title_zh": "你想说些刺耳的话",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c79391ff-6826-4f79-aac2-4632ccb63cde",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "21c9e783-890a-4531-8d26-93b8122a9323",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no8",
+      "parent_key": "op32",
+      "sequence": 8,
+      "title_original": "So stehn wir, ich und meine Weide",
+      "title_zh": "我和我的柳树，就这样站着",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "32a0fbac-f5d0-4982-8cf8-acc0e5fc9471",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "557f6371-60f4-456c-8dc9-9cc731819171",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op32no9",
+      "parent_key": "op32",
+      "sequence": 9,
+      "title_original": "Wie bist du, meine Königin",
+      "title_zh": "我的女王",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 32 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a85972ba-47af-4152-a20f-2955cb0e53a6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d9ff9653-fbd7-4268-a8f3-78efe181b039",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a170693b-eb94-4d53-82f8-1788c275b073",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

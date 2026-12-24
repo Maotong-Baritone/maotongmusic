@@ -1,0 +1,915 @@
+{
+  "batch_id": "batch-043-schubert-goethe-2",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (321|478|481|543|544|558|564|674|715|716|717|719|720|764|765|766|767|768|877)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d877",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gesänge aus „Wilhelm Meister“",
+      "title_zh": "《威廉·迈斯特》歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 877",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "d478",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gesänge des Harfners aus Wilhelm Meister",
+      "title_zh": "《威廉·迈斯特》中的竖琴师之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 478",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "amflusse",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Flusse",
+      "title_zh": "在河边",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "河畔"
+      ],
+      "catalog_number": "D. 766",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21b8cabc-973d-5ca5-89df-cdaf57bc178e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andieentfernte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Entfernte",
+      "title_zh": "致远方的爱人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 765",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec8e130b-65ce-5a6f-8bd7-0e5177ac4a4f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufdemsee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf dem See",
+      "title_zh": "湖上",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 543",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61734bf8-50e6-5969-a20e-236bf75b9da8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dermusensohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Musensohn",
+      "title_zh": "缪斯之子",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "缪思之子"
+      ],
+      "catalog_number": "D. 764",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecfa3450-d268-5320-b61a-0de96e86a89b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ganymed",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ganymed",
+      "title_zh": "甘尼美",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "甘尼米德",
+        "盖妮梅德"
+      ],
+      "catalog_number": "D. 544",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0361e546-2cec-58ad-a21a-aea6ac5f1d68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geheimes",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geheimes",
+      "title_zh": "秘密",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 719",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a8fe76b-7321-5ac0-b5a4-8391cc4c074e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grenzendermenschheit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Grenzen der Menschheit",
+      "title_zh": "人类的限度",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "人类的界限"
+      ],
+      "catalog_number": "D. 716",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b3c6aa73-2c41-5b91-a766-30caa3474302",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gretchensbitte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gretchens Bitte",
+      "title_zh": "格丽卿的祈求",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 564",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6a213dbc-727d-5526-bfac-61c8bf8ba3e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liebhaberinallengestalten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liebhaber in allen Gestalten",
+      "title_zh": "千变万化的恋人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 558",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4bcaa4de-6b7d-5ca1-abe1-dc001307b08f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mignonkennstdudasland",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mignon (Kennst du das Land?)",
+      "title_zh": "迷娘（你可知道那地方？）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "迷娘之歌"
+      ],
+      "catalog_number": "D. 321",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6eba589b-d1d5-5a63-9558-4584d99cfd90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prometheus",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Prometheus",
+      "title_zh": "普罗米修斯",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 674",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "580ede14-afa4-511b-ba7d-5dd3481520ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsuchtnurwerdiesehnsuchtkennt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht (Nur wer die Sehnsucht kennt)",
+      "title_zh": "只有识得渴望的人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "只有懂得渴望的人",
+        "渴望"
+      ],
+      "catalog_number": "D. 481",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dc09c61c-3a67-5a82-8c24-6b3475fa552b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "suleikai",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Suleika I",
+      "title_zh": "苏莱卡I",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "苏莱卡之歌I"
+      ],
+      "catalog_number": "D. 720",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Marianne von Willemer",
+          "name_zh": "玛丽安娜·冯·维勒默",
+          "role": "原诗"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德",
+          "role": "改订"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "657ca75a-f757-5b00-ad17-e32894d01228",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "suleikaii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Suleika II",
+      "title_zh": "苏莱卡II",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "苏莱卡之歌II"
+      ],
+      "catalog_number": "D. 717",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Marianne von Willemer",
+          "name_zh": "玛丽安娜·冯·维勒默",
+          "role": "原诗"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德",
+          "role": "改订"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "98b2aa4a-6c8d-5355-85ed-8f5181db34f2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "versunken",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Versunken",
+      "title_zh": "沉醉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 715",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97e8979e-c0fd-54a2-94a0-0435328d03dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wandrersnachtlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wandrers Nachtlied",
+      "title_zh": "流浪者之夜歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 768",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2fade0ef-f4aa-5d97-8a57-6b679710271d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "willkommenundabschied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Willkommen und Abschied",
+      "title_zh": "相逢与别离",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "欢迎与告别"
+      ],
+      "catalog_number": "D. 767",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ad07292a-3de3-5e41-a145-396cdf638b5a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d478no1",
+      "parent_key": "d478",
+      "sequence": 1,
+      "title_original": "Wer sich der Einsamkeit ergibt",
+      "title_zh": "谁甘愿独处",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "甘于孤独的人",
+        "竖琴手之歌"
+      ],
+      "catalog_number": "D. 478 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a48b0bd-e647-5642-a839-8d9563c7130b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d478no2",
+      "parent_key": "d478",
+      "sequence": 2,
+      "title_original": "Wer nie sein Brot mit Tränen aß",
+      "title_zh": "谁不曾含泪吃过面包",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "竖琴手之歌"
+      ],
+      "catalog_number": "D. 478 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f06aa6af-10f2-51e5-96ed-55911366bed7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d478no3",
+      "parent_key": "d478",
+      "sequence": 3,
+      "title_original": "An die Türen will ich schleichen",
+      "title_zh": "我将悄悄走到门前",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "竖琴手之歌"
+      ],
+      "catalog_number": "D. 478 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c6f6b89e-2dac-5db2-bb83-fb6dd270b5b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d877no2",
+      "parent_key": "d877",
+      "sequence": 2,
+      "title_original": "Lied der Mignon (Heiß mich nicht reden)",
+      "title_zh": "迷娘之歌（叫我不说）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "别让我说"
+      ],
+      "catalog_number": "D. 877 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "34890575-c7f0-5c27-b90b-7fa7d34494f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d877no3",
+      "parent_key": "d877",
+      "sequence": 3,
+      "title_original": "Lied der Mignon (So laßt mich scheinen)",
+      "title_zh": "迷娘之歌（就让我如此呈现）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "就让我如此呈现"
+      ],
+      "catalog_number": "D. 877 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "db9e8e1b-d4a8-5b09-82a3-07ee11560311",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d877no4",
+      "parent_key": "d877",
+      "sequence": 4,
+      "title_original": "Lied der Mignon (Nur wer die Sehnsucht kennt)",
+      "title_zh": "迷娘之歌（只有识得渴望的人）",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "只有懂得渴望的人"
+      ],
+      "catalog_number": "D. 877 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0769f347-ffd8-58d2-bf57-96c88edfc472",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

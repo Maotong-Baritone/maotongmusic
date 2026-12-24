@@ -1,0 +1,849 @@
+{
+  "batch_id": "batch-034-brahms-op69-70",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (69|70)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 69 No. 1=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 69 No. 2=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 69 No. 3=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 69 No. 4=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 69 No. 5=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 69 No. 6=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫（据西班牙文诗译写）",
+      "Op. 69 No. 7=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 69 No. 8=Gottfried Keller / 戈特弗里德·凯勒",
+      "Op. 69 No. 9=Siegfried Kapper / 西格弗里德·卡珀（德文译词） + 佚名（塞尔维亚民歌原词）",
+      "Op. 70 No. 1=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 70 No. 2=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 70 No. 3=Johann Wolfgang von Goethe / 歌德",
+      "Op. 70 No. 4=Gottfried Keller / 戈特弗里德·凯勒"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op70",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Gesänge",
+      "title_zh": "四首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 70",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+          "role": "complete"
+        },
+        {
+          "public_id": "e0993479-cb69-4fd3-8492-f72258706db2",
+          "role": "complete"
+        },
+        {
+          "public_id": "f21e01f7-ae15-4a63-b604-ef81fb93080a",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op69",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Neun Gesänge",
+      "title_zh": "九首歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "九首歌曲"
+      ],
+      "catalog_number": "Op. 69",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op69no1",
+      "parent_key": "op69",
+      "sequence": 1,
+      "title_original": "Klage I",
+      "title_zh": "哀歌 I",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "852b26da-2ec8-42b2-bd8d-8f4434a07987",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "128f1d22-3ea6-4515-a56b-cd5217b3ffbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no2",
+      "parent_key": "op69",
+      "sequence": 2,
+      "title_original": "Klage II",
+      "title_zh": "哀歌 II",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e9d0232b-514e-4bd7-bfdb-b91cc09d3e98",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "833444d3-a676-4ee2-b326-eb4a7073e91b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no3",
+      "parent_key": "op69",
+      "sequence": 3,
+      "title_original": "Abschied",
+      "title_zh": "告别",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3df2df56-1e2f-4248-a34c-8e82ee460558",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2cf48cf8-58da-485a-8198-c6b5be8e0b67",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no4",
+      "parent_key": "op69",
+      "sequence": 4,
+      "title_original": "Des Liebsten Schwur",
+      "title_zh": "爱人的誓言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b20d672d-eb7b-409f-b397-b157e0e7a602",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f73c006e-fca3-4984-b9df-41350cf0026c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b178045-063c-4208-b980-bba08da490f6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no5",
+      "parent_key": "op69",
+      "sequence": 5,
+      "title_original": "Tambourliedchen",
+      "title_zh": "鼓手之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4d190d90-f666-4c4e-8c0c-c4ed2f469857",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "14908b9f-ed0c-4242-a6d6-61449218fe4f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d2fe2a52-af3d-428c-a778-667d2d1a2136",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no6",
+      "parent_key": "op69",
+      "sequence": 6,
+      "title_original": "Vom Strande",
+      "title_zh": "在海岸边",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫",
+          "role": "据西班牙文诗译写"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "be493072-f8f6-43ef-a011-7c5c2a9c3e1f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1cbc79f1-5c20-40af-b957-f59324683d9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no7",
+      "parent_key": "op69",
+      "sequence": 7,
+      "title_original": "Über die See",
+      "title_zh": "越过大海",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "eeac011c-110e-450d-992b-c637d00ecb8f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b2a18248-a48d-487e-b7c5-c1fc2fcd5fda",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no8",
+      "parent_key": "op69",
+      "sequence": 8,
+      "title_original": "Salome",
+      "title_zh": "莎乐美",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "59daf0c4-0034-4a64-98a1-e6fb7bb739e1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "15870efc-3f5e-418b-a86a-6398895f78ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op69no9",
+      "parent_key": "op69",
+      "sequence": 9,
+      "title_original": "Mädchenfluch",
+      "title_zh": "少女的诅咒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 69 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Siegfried Kapper",
+          "name_zh": "西格弗里德·卡珀",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "塞尔维亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a199ce31-7ad8-4bd4-8d2c-c26d0d808415",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1685079a-5c74-4046-aa34-a3e39b890b35",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fa8e5008-6618-4423-a96c-a899f2324641",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op70no1",
+      "parent_key": "op70",
+      "sequence": 1,
+      "title_original": "Im Garten am Seegestade",
+      "title_zh": "在湖畔的花园里",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 70 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+          "role": "contained"
+        },
+        {
+          "public_id": "e0993479-cb69-4fd3-8492-f72258706db2",
+          "role": "contained"
+        },
+        {
+          "public_id": "f21e01f7-ae15-4a63-b604-ef81fb93080a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8b98de6d-c81f-4f30-8dc5-1dd2ef7c2d82",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op70no2",
+      "parent_key": "op70",
+      "sequence": 2,
+      "title_original": "Lerchengesang",
+      "title_zh": "云雀之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 70 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+          "role": "contained"
+        },
+        {
+          "public_id": "e0993479-cb69-4fd3-8492-f72258706db2",
+          "role": "contained"
+        },
+        {
+          "public_id": "f21e01f7-ae15-4a63-b604-ef81fb93080a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "778f982b-4310-4312-9605-c41e8f598017",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op70no3",
+      "parent_key": "op70",
+      "sequence": 3,
+      "title_original": "Serenate",
+      "title_zh": "小夜曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 70 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+          "role": "contained"
+        },
+        {
+          "public_id": "e0993479-cb69-4fd3-8492-f72258706db2",
+          "role": "contained"
+        },
+        {
+          "public_id": "f21e01f7-ae15-4a63-b604-ef81fb93080a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b65469ea-c6d2-44a8-9bd6-3c7b28121f57",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c22359aa-e4c1-43be-af24-15b5666b105e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op70no4",
+      "parent_key": "op70",
+      "sequence": 4,
+      "title_original": "Abendregen",
+      "title_zh": "暮雨",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 70 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
+          "role": "contained"
+        },
+        {
+          "public_id": "e0993479-cb69-4fd3-8492-f72258706db2",
+          "role": "contained"
+        },
+        {
+          "public_id": "f21e01f7-ae15-4a63-b604-ef81fb93080a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "66844873-99d1-4f86-890d-c0838278d3a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

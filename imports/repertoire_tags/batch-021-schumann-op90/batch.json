@@ -1,0 +1,494 @@
+{
+  "batch_id": "batch-021-schumann-op90",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 90\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 90 No. 1=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 2=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 3=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 4=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 5=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 6=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 90 No. 7=Lebrecht Blücher Dreves / 莱布雷希特·布吕歇尔·德雷韦斯（德文译词） + 佚名（拉丁文原诗）"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op90",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gedichte von Nikolaus Lenau und Requiem",
+      "title_zh": "六首莱瑙诗歌与安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "六首尼可拉斯雷諾詩歌與安魂曲",
+        "六首尼可拉斯雷诺诗歌与安魂曲",
+        "六首诗与安魂曲",
+        "六首诗歌与安魂曲"
+      ],
+      "catalog_number": "Op. 90",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "complete"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op90no1",
+      "parent_key": "op90",
+      "sequence": 1,
+      "title_original": "Lied eines Schmiedes",
+      "title_zh": "匠人之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "铁匠之歌"
+      ],
+      "catalog_number": "Op. 90 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ec82f88e-41a0-5c85-8814-2f5da29e4971",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "063861cf-7e29-5869-a90f-7d30ac3d585b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no2",
+      "parent_key": "op90",
+      "sequence": 2,
+      "title_original": "Meine Rose",
+      "title_zh": "我的玫瑰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 90 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ad606155-99ec-551b-98f0-ecc2ceb78258",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "78977f06-29cf-54b1-af2d-86198de7190a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no3",
+      "parent_key": "op90",
+      "sequence": 3,
+      "title_original": "Kommen und Scheiden",
+      "title_zh": "聚散离合",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "相聚与离别",
+        "相逢与离别"
+      ],
+      "catalog_number": "Op. 90 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ba059deb-f9c1-5972-85da-3cd723dfe2d2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b48ae29e-9810-5cb8-8b58-d848c3d42070",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no4",
+      "parent_key": "op90",
+      "sequence": 4,
+      "title_original": "Die Sennin",
+      "title_zh": "牧羊女",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "牧牛女",
+        "高山牧女"
+      ],
+      "catalog_number": "Op. 90 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1a21d0e6-098c-570a-ae6f-9b5029636ea8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "94ca9f7c-89a4-5741-8f95-8c14b4f1c486",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no5",
+      "parent_key": "op90",
+      "sequence": 5,
+      "title_original": "Einsamkeit",
+      "title_zh": "孤寂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "孤独"
+      ],
+      "catalog_number": "Op. 90 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a5a4c6d2-fd38-5c67-81f4-57596784e976",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "cb39bc09-9c6c-579d-98b0-d9dd4c7742a9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no6",
+      "parent_key": "op90",
+      "sequence": 6,
+      "title_original": "Der schwere Abend",
+      "title_zh": "沉重的夜晚",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "沉郁的夜晚",
+        "沉重的黄昏"
+      ],
+      "catalog_number": "Op. 90 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ea2c378b-c123-53f5-b36e-3ba49deee8c8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "de5dc2d4-39f7-5f6b-b671-b0f1ffbc8081",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op90no7",
+      "parent_key": "op90",
+      "sequence": 7,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "莱瑙安魂曲"
+      ],
+      "catalog_number": "Op. 90 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Lebrecht Blücher Dreves",
+          "name_zh": "莱布雷希特·布吕歇尔·德雷韦斯",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "拉丁文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f8ff1c3e-ed81-5631-b985-967b11f3f5e5",
+          "role": "contained"
+        },
+        {
+          "public_id": "d044ca42-7e3a-56ca-b15e-5d32dfc8ed36",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "96fa6c47-67f3-5272-a79d-804557215238",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "a07fb917-b29c-545b-9ee5-d9b4c509ef7b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

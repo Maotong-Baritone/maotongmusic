@@ -1,0 +1,1207 @@
+{
+  "batch_id": "batch-026-schumann-op30-83-95-107-119",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. (30|83|95|107|119)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Drei Gedichte von Emanuel Geibel=Emanuel Geibel / 伊曼努埃尔·盖贝尔",
+      "3 Gedichte=Gustav Pfarrius / 古斯塔夫·普法里乌斯",
+      "Op. 83 No. 2=Friedrich Rückert / 弗里德里希·吕克特",
+      "Op. 83 No. 3=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 95 No. 1=Karl Julius Körner / 卡尔·尤利乌斯·克尔纳（德文译词） + Lord Byron / 拜伦（英文原诗）",
+      "Op. 95 No. 2=Karl Julius Körner / 卡尔·尤利乌斯·克尔纳（德文译词） + Lord Byron / 拜伦（英文原诗）",
+      "Op. 95 No. 3=Karl Julius Körner / 卡尔·尤利乌斯·克尔纳（德文译词） + Lord Byron / 拜伦（英文原诗）",
+      "Op. 107 No. 1=Titus Ullrich / 蒂图斯·乌尔里希",
+      "Op. 107 No. 2=Titus Ullrich / 蒂图斯·乌尔里希",
+      "Op. 107 No. 3=Eduard Mörike / 爱德华·默里克",
+      "Op. 107 No. 4=Paul Heyse / 保罗·海泽",
+      "Op. 107 No. 5=Wolfgang Müller von Königswinter / 沃尔夫冈·米勒·冯·柯尼希斯温特",
+      "Op. 107 No. 6=Gottfried Kinkel / 戈特弗里德·金克尔"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op107",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gesänge",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "六首艺术歌曲"
+      ],
+      "catalog_number": "Op. 107",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op95",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gesänge",
+      "title_zh": "三首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "拜伦的希伯来歌曲三首"
+      ],
+      "catalog_number": "Op. 95",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "928e2591-5e56-508d-b872-8f5a60f30fe4",
+          "role": "complete"
+        },
+        {
+          "public_id": "bf34f36f-939c-5fac-aa22-bc99d8141ab0",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op83",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gesänge",
+      "title_zh": "三首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三首歌"
+      ],
+      "catalog_number": "Op. 83",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0a806ac3-d393-585d-9424-8245ae0725aa",
+          "role": "complete"
+        },
+        {
+          "public_id": "6d12ff34-2073-5d3a-8fda-06563bc3e1f6",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op30",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Gedichte von Emanuel Geibel",
+      "title_zh": "盖贝尔的三首诗",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三首诗歌",
+        "格贝尔的三首诗",
+        "盖贝尔诗歌三首"
+      ],
+      "catalog_number": "Op. 30",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0e9841ea-a29f-56dc-8b4a-198439b87c33",
+          "role": "complete"
+        },
+        {
+          "public_id": "27ada5d6-2c0c-54c9-8fbb-4d7a6f92956f",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op119",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gedichte",
+      "title_zh": "三首诗歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三首诗",
+        "森林之歌三首"
+      ],
+      "catalog_number": "Op. 119",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Pfarrius",
+          "name_zh": "古斯塔夫·普法里乌斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad64ae5-2ef8-5986-b3ce-487dadae1137",
+          "role": "complete"
+        },
+        {
+          "public_id": "5ded5a3b-948c-5966-b7d3-0383c158be38",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op107no1",
+      "parent_key": "op107",
+      "sequence": 1,
+      "title_original": "Herzeleid",
+      "title_zh": "心痛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "心伤",
+        "心碎"
+      ],
+      "catalog_number": "Op. 107 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Titus Ullrich",
+          "name_zh": "蒂图斯·乌尔里希"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9c10a82a-9f4a-5805-ab89-ca4b99e737c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no2",
+      "parent_key": "op107",
+      "sequence": 2,
+      "title_original": "Die Fensterscheibe",
+      "title_zh": "窗玻璃",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "玻璃窗",
+        "窗上的玻璃"
+      ],
+      "catalog_number": "Op. 107 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Titus Ullrich",
+          "name_zh": "蒂图斯·乌尔里希"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "4ff2630f-6e09-59fc-a599-39d9710e4a57",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no3",
+      "parent_key": "op107",
+      "sequence": 3,
+      "title_original": "Der Gärtner",
+      "title_zh": "园丁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "花匠"
+      ],
+      "catalog_number": "Op. 107 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "dd3ffc88-c500-5d8e-99d4-854ef3bad88a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no4",
+      "parent_key": "op107",
+      "sequence": 4,
+      "title_original": "Die Spinnerin",
+      "title_zh": "纺纱女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "纺纱姑娘",
+        "纺线姑娘"
+      ],
+      "catalog_number": "Op. 107 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "568caab0-5397-5b3b-8ee4-4b69df3817f7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no5",
+      "parent_key": "op107",
+      "sequence": 5,
+      "title_original": "Im Wald",
+      "title_zh": "在森林里",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在林中",
+        "独行林中"
+      ],
+      "catalog_number": "Op. 107 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wolfgang Müller von Königswinter",
+          "name_zh": "沃尔夫冈·米勒·冯·柯尼希斯温特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "176d666a-cc1e-5a2b-87f9-ae9af38208d6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no6",
+      "parent_key": "op107",
+      "sequence": 6,
+      "title_original": "Abendlied",
+      "title_zh": "晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "暮歌",
+        "黄昏之歌"
+      ],
+      "catalog_number": "Op. 107 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried Kinkel",
+          "name_zh": "戈特弗里德·金克尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ee50e59-d8ab-5022-8718-cc5e98c1890a",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "62293fd8-42d6-5eef-aa43-aecad7b8a2e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op119no1",
+      "parent_key": "op119",
+      "sequence": 1,
+      "title_original": "Die Hütte",
+      "title_zh": "小屋",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "林中小屋"
+      ],
+      "catalog_number": "Op. 119 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Pfarrius",
+          "name_zh": "古斯塔夫·普法里乌斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad64ae5-2ef8-5986-b3ce-487dadae1137",
+          "role": "contained"
+        },
+        {
+          "public_id": "5ded5a3b-948c-5966-b7d3-0383c158be38",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9e07fa2f-8542-589d-9a01-1fa4a08904c4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "804ad7cf-b06a-5448-9ad3-0fc31c904e21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op119no2",
+      "parent_key": "op119",
+      "sequence": 2,
+      "title_original": "Warnung",
+      "title_zh": "警告",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "告诫"
+      ],
+      "catalog_number": "Op. 119 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Pfarrius",
+          "name_zh": "古斯塔夫·普法里乌斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad64ae5-2ef8-5986-b3ce-487dadae1137",
+          "role": "contained"
+        },
+        {
+          "public_id": "5ded5a3b-948c-5966-b7d3-0383c158be38",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "508b5bae-b6d8-507d-b875-c84714287d16",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9820d3f2-9320-503e-878b-1281302a95bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op119no3",
+      "parent_key": "op119",
+      "sequence": 3,
+      "title_original": "Der Bräutigam und die Birke",
+      "title_zh": "新郎与桦树",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "新郎和桦树"
+      ],
+      "catalog_number": "Op. 119 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Pfarrius",
+          "name_zh": "古斯塔夫·普法里乌斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad64ae5-2ef8-5986-b3ce-487dadae1137",
+          "role": "contained"
+        },
+        {
+          "public_id": "5ded5a3b-948c-5966-b7d3-0383c158be38",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0e6771be-d578-577c-a356-8a1afa42c2c4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9458b985-3fdc-52cb-8f80-5f10fd49a98e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op30no1",
+      "parent_key": "op30",
+      "sequence": 1,
+      "title_original": "Der Knabe mit dem Wunderhorn",
+      "title_zh": "吹魔法号角的少年",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "和魔术号角的男孩",
+        "手持魔法号角的少年"
+      ],
+      "catalog_number": "Op. 30 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0e9841ea-a29f-56dc-8b4a-198439b87c33",
+          "role": "contained"
+        },
+        {
+          "public_id": "27ada5d6-2c0c-54c9-8fbb-4d7a6f92956f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a3a17b8e-544b-52c3-9831-746e161e9cce",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "d70643c0-587f-5764-a66e-2ff5bf578471",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op30no2",
+      "parent_key": "op30",
+      "sequence": 2,
+      "title_original": "Der Page",
+      "title_zh": "侍从",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "侍童",
+        "少年侍从"
+      ],
+      "catalog_number": "Op. 30 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0e9841ea-a29f-56dc-8b4a-198439b87c33",
+          "role": "contained"
+        },
+        {
+          "public_id": "27ada5d6-2c0c-54c9-8fbb-4d7a6f92956f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2fb55008-d91b-5db7-81b5-a8ce783f3257",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "0794c958-3ff9-5187-b66a-cd4d109a333a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op30no3",
+      "parent_key": "op30",
+      "sequence": 3,
+      "title_original": "Der Hidalgo",
+      "title_zh": "西班牙贵族",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊达尔戈",
+        "贵族"
+      ],
+      "catalog_number": "Op. 30 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0e9841ea-a29f-56dc-8b4a-198439b87c33",
+          "role": "contained"
+        },
+        {
+          "public_id": "27ada5d6-2c0c-54c9-8fbb-4d7a6f92956f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1cbcc6f2-4753-5a2c-901a-8c6a717b19ad",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "16467671-98a4-5964-b24b-5e444dd3b905",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op83no1",
+      "parent_key": "op83",
+      "sequence": 1,
+      "title_original": "Resignation",
+      "title_zh": "安于命运",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "听天由命",
+        "认命"
+      ],
+      "catalog_number": "Op. 83 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0a806ac3-d393-585d-9424-8245ae0725aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "6d12ff34-2073-5d3a-8fda-06563bc3e1f6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "85b0f36d-c887-5a62-800b-3c8b5dfad681",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "8731def9-cd2c-5f3b-a7b0-d84eabe01716",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op83no2",
+      "parent_key": "op83",
+      "sequence": 2,
+      "title_original": "Die Blume der Ergebung",
+      "title_zh": "顺从之花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "归顺之花"
+      ],
+      "catalog_number": "Op. 83 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0a806ac3-d393-585d-9424-8245ae0725aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "6d12ff34-2073-5d3a-8fda-06563bc3e1f6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c63feaec-890b-5584-9ba5-6fa95ab64bbb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "382ab712-fae9-5269-9fc2-1fc937d8e3ff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op83no3",
+      "parent_key": "op83",
+      "sequence": 3,
+      "title_original": "Der Einsiedler",
+      "title_zh": "隐士",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "隐居者"
+      ],
+      "catalog_number": "Op. 83 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0a806ac3-d393-585d-9424-8245ae0725aa",
+          "role": "contained"
+        },
+        {
+          "public_id": "6d12ff34-2073-5d3a-8fda-06563bc3e1f6",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d2e5b3cf-fe3e-5c18-bb2f-e07825bf597d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "45a7dc8b-5f8f-5fca-bec0-0c52488c42a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no1",
+      "parent_key": "op95",
+      "sequence": 1,
+      "title_original": "Die Tochter Jephtas",
+      "title_zh": "耶弗他的女儿",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "耶夫他的女儿",
+        "耶弗塔的女儿"
+      ],
+      "catalog_number": "Op. 95 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Julius Körner",
+          "name_zh": "卡尔·尤利乌斯·克尔纳",
+          "role": "德文译词"
+        },
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "928e2591-5e56-508d-b872-8f5a60f30fe4",
+          "role": "contained"
+        },
+        {
+          "public_id": "bf34f36f-939c-5fac-aa22-bc99d8141ab0",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "06d20afe-4ff1-5551-8abd-cd56374c64ee",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "4eddcd1f-5a8e-500c-af87-59300c3c977e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no2",
+      "parent_key": "op95",
+      "sequence": 2,
+      "title_original": "An den Mond",
+      "title_zh": "致月亮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致月"
+      ],
+      "catalog_number": "Op. 95 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Julius Körner",
+          "name_zh": "卡尔·尤利乌斯·克尔纳",
+          "role": "德文译词"
+        },
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "928e2591-5e56-508d-b872-8f5a60f30fe4",
+          "role": "contained"
+        },
+        {
+          "public_id": "bf34f36f-939c-5fac-aa22-bc99d8141ab0",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b6a01f42-8860-5524-af2c-0af76ad06a27",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "8b194524-619c-56e5-82de-e9fd12171f93",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no3",
+      "parent_key": "op95",
+      "sequence": 3,
+      "title_original": "Dem Helden",
+      "title_zh": "致英雄",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给英雄"
+      ],
+      "catalog_number": "Op. 95 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Julius Körner",
+          "name_zh": "卡尔·尤利乌斯·克尔纳",
+          "role": "德文译词"
+        },
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "928e2591-5e56-508d-b872-8f5a60f30fe4",
+          "role": "contained"
+        },
+        {
+          "public_id": "bf34f36f-939c-5fac-aa22-bc99d8141ab0",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bee455d0-bafc-5d7c-aee3-caf2fe7c7b1f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "49deb9ee-64d1-564b-8cce-dac3f4de7d63",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

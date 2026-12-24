@@ -1,0 +1,1443 @@
+{
+  "batch_id": "batch-024-schumann-lieder-und-gesaenge",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. (27|51|77|96)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 27 No. 1=Friedrich Hebbel / 弗里德里希·黑贝尔",
+      "Op. 27 No. 2=Wilhelm Gerhard / 威廉·格哈德（德文译词） + Robert Burns / 罗伯特·彭斯（苏格兰文原诗）",
+      "Op. 27 No. 3=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索",
+      "Op. 27 No. 4=Friedrich Rückert / 弗里德里希·吕克特",
+      "Op. 27 No. 5=G. W. Zimmermann / G. W. 齐默尔曼",
+      "Op. 51 No. 1=Emanuel Geibel / 伊曼努埃尔·盖贝尔",
+      "Op. 51 No. 2=Friedrich Rückert / 弗里德里希·吕克特",
+      "Op. 51 No. 3=Carl Christern / 卡尔·克里斯特恩",
+      "Op. 51 No. 4=Karl Immermann / 卡尔·伊默曼",
+      "Op. 51 No. 5=Johann Wolfgang von Goethe / 歌德",
+      "Op. 77 No. 1=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 77 No. 2=August Heinrich Hoffmann von Fallersleben / 霍夫曼·冯·法勒斯莱本",
+      "Op. 77 No. 3=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 77 No. 4=Oskar Ludwig Bernhard Wolff / 奥斯卡·路德维希·伯恩哈德·沃尔夫",
+      "Op. 77 No. 5=Carl Julius Grüel / 卡尔·尤利乌斯·格吕尔（署名 Christian L’Égru）",
+      "Op. 96 No. 1=Johann Wolfgang von Goethe / 歌德",
+      "Op. 96 No. 3=August von Platen / 奥古斯特·冯·普拉滕",
+      "Op. 96 No. 4=Wilfried von der Neun / 维尔弗里德·冯·德·诺因",
+      "Op. 96 No. 5=Wilfried von der Neun / 维尔弗里德·冯·德·诺因"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op96",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge IV",
+      "title_zh": "歌曲集第四册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "舒曼歌曲集第四册",
+        "艺术歌曲集第四册"
+      ],
+      "catalog_number": "Op. 96",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "complete"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op77",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge III",
+      "title_zh": "歌曲集第三册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "舒曼歌曲集第三册",
+        "艺术歌曲与歌咏集第三册",
+        "艺术歌曲集第三册",
+        "藝術歌曲與歌詠集第三冊"
+      ],
+      "catalog_number": "Op. 77",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "complete"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op51",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge II",
+      "title_zh": "歌曲集第二册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "舒曼歌曲集第二册",
+        "艺术歌曲与歌咏集第二册",
+        "艺术歌曲集第二册",
+        "藝術歌曲與歌詠集第二冊"
+      ],
+      "catalog_number": "Op. 51",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "complete"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op27",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder und Gesänge I",
+      "title_zh": "歌曲集第一册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "舒曼歌曲集第一册",
+        "艺术歌曲集第一册"
+      ],
+      "catalog_number": "Op. 27",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "complete"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op27no1",
+      "parent_key": "op27",
+      "sequence": 1,
+      "title_original": "Sag an, o lieber Vogel mein",
+      "title_zh": "告诉我，亲爱的小鸟",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "告诉我吧，亲爱的小鸟",
+        "小鸟，告诉我"
+      ],
+      "catalog_number": "Op. 27 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "contained"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1f7367f4-a6f7-56f6-bdef-6872ecc1ef68",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b68e98d9-9744-58d6-bd88-0cb02b654e70",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op27no2",
+      "parent_key": "op27",
+      "sequence": 2,
+      "title_original": "Dem roten Röslein gleicht mein Lieb",
+      "title_zh": "我的爱人像一朵红红的玫瑰",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "一朵红红的玫瑰",
+        "我的爱人像红玫瑰",
+        "红红的玫瑰"
+      ],
+      "catalog_number": "Op. 27 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Gerhard",
+          "name_zh": "威廉·格哈德",
+          "role": "德文译词"
+        },
+        {
+          "name": "Robert Burns",
+          "name_zh": "罗伯特·彭斯",
+          "role": "苏格兰文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "contained"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "fb0e9cb6-a47f-54a7-8632-257732b5b50a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9c5a0fd6-feee-531f-8b0d-cb7352f097ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op27no3",
+      "parent_key": "op27",
+      "sequence": 3,
+      "title_original": "Was soll ich sagen?",
+      "title_zh": "我该说什么？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我能说什么",
+        "我该怎么说"
+      ],
+      "catalog_number": "Op. 27 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "contained"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "89592b2c-fca2-5b5b-82fa-79a6a0d5a918",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b459ea8e-3c70-5565-800e-7efb3e6ed862",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op27no4",
+      "parent_key": "op27",
+      "sequence": 4,
+      "title_original": "Jasminenstrauch",
+      "title_zh": "茉莉花丛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "茉莉灌木",
+        "茉莉花"
+      ],
+      "catalog_number": "Op. 27 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "contained"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e9d41fbe-0290-5585-856a-212ff03b711c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "65b1d58b-21f5-5a80-807c-f414bd78f53d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op27no5",
+      "parent_key": "op27",
+      "sequence": 5,
+      "title_original": "Nur ein lächelnder Blick",
+      "title_zh": "只消含笑一望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "只要微笑的一瞥",
+        "含笑的一瞥"
+      ],
+      "catalog_number": "Op. 27 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "G. W. Zimmermann",
+          "name_zh": "G. W. 齐默尔曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b070675d-4a33-5c54-b39f-28ca885ed033",
+          "role": "contained"
+        },
+        {
+          "public_id": "d31288ad-4034-552f-8065-9036b9435521",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1be66f0f-e1f1-561a-aa9b-c37ea185336f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "c7c66665-9c06-5e78-8c1a-f9b8720752dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op51no1",
+      "parent_key": "op51",
+      "sequence": 1,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向往",
+        "憧憬"
+      ],
+      "catalog_number": "Op. 51 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "contained"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b12dce9f-65f2-53c7-8582-7e4bfe38dfb1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ea96df40-737a-5f3c-8cf5-35b32d0f1739",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op51no2",
+      "parent_key": "op51",
+      "sequence": 2,
+      "title_original": "Volksliedchen",
+      "title_zh": "小民歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "民歌小调",
+        "民谣小曲"
+      ],
+      "catalog_number": "Op. 51 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "contained"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "fe1414a0-a515-5878-9e07-65fd9ffd19e5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2f5c0d50-9a27-5961-a386-a9d7a44768c2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "87d009d2-57b9-54dc-b77e-7908c60c0a78",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op51no3",
+      "parent_key": "op51",
+      "sequence": 3,
+      "title_original": "Ich wandre nicht",
+      "title_zh": "我不去远游",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我不去旅行",
+        "我不远游"
+      ],
+      "catalog_number": "Op. 51 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Christern",
+          "name_zh": "卡尔·克里斯特恩"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "contained"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b1f71240-e7e9-5bad-9772-b2eea7343aaa",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "50922909-45b5-554b-8248-f291a8ea8160",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4b2b9ce7-6dec-5ee7-9149-cc3f1586fb17",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op51no4",
+      "parent_key": "op51",
+      "sequence": 4,
+      "title_original": "Auf dem Rhein",
+      "title_zh": "在莱茵河上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "莱茵河上"
+      ],
+      "catalog_number": "Op. 51 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Immermann",
+          "name_zh": "卡尔·伊默曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "contained"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dd00beab-3e31-5c01-b02e-c5ea3ed26661",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "10657b6d-6ce6-57b7-8ea1-b7190a22753c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op51no5",
+      "parent_key": "op51",
+      "sequence": 5,
+      "title_original": "Liebeslied",
+      "title_zh": "情歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情之歌"
+      ],
+      "catalog_number": "Op. 51 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "237232cd-2515-583a-b79d-eadeb1939785",
+          "role": "contained"
+        },
+        {
+          "public_id": "57f9c9c5-4a8b-5e0c-9db4-7f7b54c23662",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "041f9654-45a3-5e65-bb36-785297eb7dd7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "bf914217-cdc0-5bf0-993a-3131a5bb882a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op77no1",
+      "parent_key": "op77",
+      "sequence": 1,
+      "title_original": "Der frohe Wandersmann",
+      "title_zh": "快乐的旅人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "快乐的漫游者",
+        "愉快的旅人"
+      ],
+      "catalog_number": "Op. 77 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "contained"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0e1e612e-68c0-51fd-90b1-79a1ab256332",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ca2a9481-0482-5479-9c50-91c3b7681eb0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op77no2",
+      "parent_key": "op77",
+      "sequence": 2,
+      "title_original": "Mein Garten",
+      "title_zh": "我的花园",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我的庭园"
+      ],
+      "catalog_number": "Op. 77 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "contained"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e71de27f-7da9-5b9c-bea1-82dc92e35e6a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "508880f1-c8f5-5eb0-ada8-6b346704a46f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op77no3",
+      "parent_key": "op77",
+      "sequence": 3,
+      "title_original": "Geisternähe",
+      "title_zh": "心魂相近",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "心灵相近",
+        "虽远犹近"
+      ],
+      "catalog_number": "Op. 77 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "contained"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e84f6814-e53a-5b87-9dc4-6089da574e25",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "e207538d-4bff-5c11-b010-215b4276f1af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op77no4",
+      "parent_key": "op77",
+      "sequence": 4,
+      "title_original": "Stiller Vorwurf",
+      "title_zh": "无声的责备",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "无言的埋怨",
+        "默默的责备"
+      ],
+      "catalog_number": "Op. 77 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Oskar Ludwig Bernhard Wolff",
+          "name_zh": "奥斯卡·路德维希·伯恩哈德·沃尔夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "contained"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1ebf08e1-b6bf-53b8-992a-392c4ad82538",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "bb3e69f2-3e84-5175-b10f-cd330e96bf17",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op77no5",
+      "parent_key": "op77",
+      "sequence": 5,
+      "title_original": "Aufträge",
+      "title_zh": "托你捎个信",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "嘱托",
+        "托付",
+        "捎个信"
+      ],
+      "catalog_number": "Op. 77 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Julius Grüel",
+          "name_zh": "卡尔·尤利乌斯·格吕尔",
+          "role": "署名 Christian L’Égru"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3dd9fb54-b835-50ae-af39-06611b178c97",
+          "role": "contained"
+        },
+        {
+          "public_id": "7ad72215-b672-592a-99c3-4b4acca507eb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "29c8c3e0-bea4-55bb-ad20-fd10ec147784",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "d793efdf-9ada-52ce-b10a-1fefc27824a4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b423d2ac-982a-5dbb-bfb2-1e553a65b849",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no1",
+      "parent_key": "op96",
+      "sequence": 1,
+      "title_original": "Nachtlied",
+      "title_zh": "夜歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "游子夜歌",
+        "漫游者的夜歌"
+      ],
+      "catalog_number": "Op. 96 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "contained"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "54809dd5-875f-589b-85f1-cfc7ac710e54",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "04b1bb8c-634f-5da8-9879-34c41ba3236f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no2",
+      "parent_key": "op96",
+      "sequence": 2,
+      "title_original": "Schneeglöckchen",
+      "title_zh": "雪滴花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "雪花莲",
+        "雪铃花"
+      ],
+      "catalog_number": "Op. 96 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "contained"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3e694ccb-1081-5845-b4fd-a88e5ebf588c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "f526ad24-b4c4-58f9-90b8-44ed6b843d73",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no3",
+      "parent_key": "op96",
+      "sequence": 3,
+      "title_original": "Ihre Stimme",
+      "title_zh": "她的声音",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "她的嗓音"
+      ],
+      "catalog_number": "Op. 96 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "contained"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "f324f73f-8214-5ce3-8e03-9b32469878eb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "431fd749-c0e7-54f4-80e8-a08b8bf7eb9c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no4",
+      "parent_key": "op96",
+      "sequence": 4,
+      "title_original": "Gesungen!",
+      "title_zh": "唱起来！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "放声歌唱",
+        "歌唱吧"
+      ],
+      "catalog_number": "Op. 96 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "contained"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "fde09a05-9d8d-5f70-b611-7d479cedc106",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "aecbf672-917a-5d99-86b3-4d2120cf341c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no5",
+      "parent_key": "op96",
+      "sequence": 5,
+      "title_original": "Himmel und Erde",
+      "title_zh": "天空与大地",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "天地",
+        "苍穹与大地"
+      ],
+      "catalog_number": "Op. 96 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c3f0d54d-094a-5872-bad5-e9102fcd1c03",
+          "role": "contained"
+        },
+        {
+          "public_id": "c6e8e9c9-7658-558a-a647-805bc55b49e3",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "74dfd4ef-5c2d-5925-b7c6-d0e70a831226",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "fd63279d-bd5d-57e5-aaa3-16ce1356d1a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

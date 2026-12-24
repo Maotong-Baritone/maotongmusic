@@ -1,0 +1,938 @@
+{
+  "batch_id": "batch-025-schumann-romanzen-und-balladen",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. (45|49|53|64)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 45 No. 1=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 45 No. 2=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 45 No. 3=Heinrich Heine / 海因里希·海涅",
+      "Op. 49 No. 1=Heinrich Heine / 海因里希·海涅",
+      "Op. 49 No. 2=Heinrich Heine / 海因里希·海涅",
+      "Op. 49 No. 3=Abraham Emanuel Fröhlich / 阿布拉罕·埃马努埃尔·弗勒利希",
+      "Op. 53 No. 1=Johann Gabriel Seidl / 约翰·加布里埃尔·赛德尔",
+      "Op. 53 No. 2=Wilhelmine Lorenz / 威廉明娜·洛伦茨",
+      "Op. 53 No. 3=Heinrich Heine / 海因里希·海涅",
+      "Op. 64 No. 1=Eduard Mörike / 爱德华·默里克",
+      "Op. 64 No. 2=Eduard Mörike / 爱德华·默里克",
+      "Op. 64 No. 3=Heinrich Heine / 海因里希·海涅"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op64",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanzen und Balladen IV",
+      "title_zh": "浪漫曲与叙事曲第四册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "浪漫曲与叙事曲IV",
+        "浪漫曲和叙事曲第四册"
+      ],
+      "catalog_number": "Op. 64",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "b1569ffa-7eff-5f26-8491-be6a7c3d8cc4",
+          "role": "complete"
+        },
+        {
+          "public_id": "b31ed132-55f5-512f-b3a2-1ead4f55c271",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op53",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanzen und Balladen III",
+      "title_zh": "浪漫曲与叙事曲第三册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "浪漫曲与叙事曲III",
+        "浪漫曲和叙事曲第三册"
+      ],
+      "catalog_number": "Op. 53",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c56a326d-6fad-52a8-910e-0734d77505ab",
+          "role": "complete"
+        },
+        {
+          "public_id": "0ff6f965-f77c-5b29-8ca1-01521464bfab",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op49",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanzen und Balladen II",
+      "title_zh": "浪漫曲与叙事曲第二册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "浪漫曲与叙事曲II",
+        "浪漫曲和叙事曲第二册"
+      ],
+      "catalog_number": "Op. 49",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "87305215-0e4d-5fff-b045-f78091822b4e",
+          "role": "complete"
+        },
+        {
+          "public_id": "a38f9e43-9257-5e45-9d7e-6902a26fa268",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op45",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanzen und Balladen I",
+      "title_zh": "浪漫曲与叙事曲第一册",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "浪漫曲与叙事曲I",
+        "浪漫曲和叙事曲第一册"
+      ],
+      "catalog_number": "Op. 45",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "68454c07-e176-542d-9e13-a37b820580ff",
+          "role": "complete"
+        },
+        {
+          "public_id": "5d2b300a-077d-5b02-9929-7a520fcb655e",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op45no1",
+      "parent_key": "op45",
+      "sequence": 1,
+      "title_original": "Der Schatzgräber",
+      "title_zh": "掘宝人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "寻宝人"
+      ],
+      "catalog_number": "Op. 45 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "68454c07-e176-542d-9e13-a37b820580ff",
+          "role": "contained"
+        },
+        {
+          "public_id": "5d2b300a-077d-5b02-9929-7a520fcb655e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "25ff0ec8-58b7-5e98-80aa-a6fd5db7855c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "7e6c2ad5-73bf-511d-a6c4-aac0716cceca",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op45no2",
+      "parent_key": "op45",
+      "sequence": 2,
+      "title_original": "Frühlingsfahrt",
+      "title_zh": "春日之旅",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "两个伙伴",
+        "春之旅",
+        "春天的旅行"
+      ],
+      "catalog_number": "Op. 45 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "68454c07-e176-542d-9e13-a37b820580ff",
+          "role": "contained"
+        },
+        {
+          "public_id": "5d2b300a-077d-5b02-9929-7a520fcb655e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e9116fb4-6e14-5535-81f4-f47ab56b220f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "948f3c36-ee91-54d4-bc1c-7c31b05cd3e3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d534c1bb-52c7-509f-8dd3-25e7d9b21166",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op45no3",
+      "parent_key": "op45",
+      "sequence": 3,
+      "title_original": "Abends am Strand",
+      "title_zh": "海滨黄昏",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "傍晚在海边",
+        "海边的黄昏"
+      ],
+      "catalog_number": "Op. 45 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "68454c07-e176-542d-9e13-a37b820580ff",
+          "role": "contained"
+        },
+        {
+          "public_id": "5d2b300a-077d-5b02-9929-7a520fcb655e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b0947cfd-ccb8-5eb1-858a-044b2f05f176",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "23683a9e-2403-527e-bf16-9b4021db6229",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no1",
+      "parent_key": "op49",
+      "sequence": 1,
+      "title_original": "Die beiden Grenadiere",
+      "title_zh": "两个掷弹兵",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "两个榴弹兵",
+        "两个禁卫兵"
+      ],
+      "catalog_number": "Op. 49 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "87305215-0e4d-5fff-b045-f78091822b4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "a38f9e43-9257-5e45-9d7e-6902a26fa268",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "60a2fb45-2abd-58b9-b0c2-97cddd8177e2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c3867d83-f361-555d-bfbd-a3fff34d739a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "升 g 小调 · 独唱与钢琴",
+          "key": "升 g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "336f70d0-b697-5b05-a8ba-6331ff68618c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no2",
+      "parent_key": "op49",
+      "sequence": 2,
+      "title_original": "Die feindlichen Brüder",
+      "title_zh": "战斗的兄弟",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "反目的兄弟",
+        "敌对的兄弟"
+      ],
+      "catalog_number": "Op. 49 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "87305215-0e4d-5fff-b045-f78091822b4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "a38f9e43-9257-5e45-9d7e-6902a26fa268",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5e5c6203-6ddf-58e1-9e82-e5a48419b3d7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2cc8b4fc-f7b1-55d3-8db9-4cbebbb66d62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no3",
+      "parent_key": "op49",
+      "sequence": 3,
+      "title_original": "Die Nonne",
+      "title_zh": "修女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "女修道士"
+      ],
+      "catalog_number": "Op. 49 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Abraham Emanuel Fröhlich",
+          "name_zh": "阿布拉罕·埃马努埃尔·弗勒利希"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "87305215-0e4d-5fff-b045-f78091822b4e",
+          "role": "contained"
+        },
+        {
+          "public_id": "a38f9e43-9257-5e45-9d7e-6902a26fa268",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8e5582a2-d92a-5d89-a70f-56eeb2248eb5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "253d952b-7964-588b-9d8c-b26a50c4b50e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op53no1",
+      "parent_key": "op53",
+      "sequence": 1,
+      "title_original": "Blondels Lied",
+      "title_zh": "布隆德尔之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "布隆代尔之歌"
+      ],
+      "catalog_number": "Op. 53 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c56a326d-6fad-52a8-910e-0734d77505ab",
+          "role": "contained"
+        },
+        {
+          "public_id": "0ff6f965-f77c-5b29-8ca1-01521464bfab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "089725d6-b1ff-581c-8265-e355ee31e3fd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "5493757e-e324-59c7-b2bd-b6d4fb75e2c6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "409bb4bf-eab5-5bfc-b5df-6791f244a69e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op53no2",
+      "parent_key": "op53",
+      "sequence": 2,
+      "title_original": "Loreley",
+      "title_zh": "洛蕾莱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "罗蕾来",
+        "罗蕾莱"
+      ],
+      "catalog_number": "Op. 53 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelmine Lorenz",
+          "name_zh": "威廉明娜·洛伦茨"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c56a326d-6fad-52a8-910e-0734d77505ab",
+          "role": "contained"
+        },
+        {
+          "public_id": "0ff6f965-f77c-5b29-8ca1-01521464bfab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "33c5d905-2e5b-5a26-86e0-a29d31dc1177",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "9d22e62b-adff-5849-91e8-9e7708bb394a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op53no3",
+      "parent_key": "op53",
+      "sequence": 3,
+      "title_original": "Der arme Peter",
+      "title_zh": "可怜的彼得",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "可憐的彼得"
+      ],
+      "catalog_number": "Op. 53 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c56a326d-6fad-52a8-910e-0734d77505ab",
+          "role": "contained"
+        },
+        {
+          "public_id": "0ff6f965-f77c-5b29-8ca1-01521464bfab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "32e8bd0a-75a7-5e55-9429-d3245e973dd8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b496a070-e40f-5387-9c70-f48102bd41ef",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5b7a87cb-39c5-5848-92eb-879481dcdc3c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op64no1",
+      "parent_key": "op64",
+      "sequence": 1,
+      "title_original": "Die Soldatenbraut",
+      "title_zh": "士兵的新娘",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "军人的新娘"
+      ],
+      "catalog_number": "Op. 64 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b1569ffa-7eff-5f26-8491-be6a7c3d8cc4",
+          "role": "contained"
+        },
+        {
+          "public_id": "b31ed132-55f5-512f-b3a2-1ead4f55c271",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "da616891-d723-5aac-8ece-f93acaead39f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b8a537c8-dfb1-5dbb-925e-e4869525cb06",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2e1c1096-ac29-51eb-8218-25e12df79e58",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op64no2",
+      "parent_key": "op64",
+      "sequence": 2,
+      "title_original": "Das verlassene Mägdelein",
+      "title_zh": "被遗弃的少女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "被抛弃的少女",
+        "被遗弃的姑娘"
+      ],
+      "catalog_number": "Op. 64 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b1569ffa-7eff-5f26-8491-be6a7c3d8cc4",
+          "role": "contained"
+        },
+        {
+          "public_id": "b31ed132-55f5-512f-b3a2-1ead4f55c271",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "72572dea-6b83-5937-9fd2-cade89eaebe9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "a3f319f5-8840-58e8-9dbf-03b4a34ce28b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op64no3",
+      "parent_key": "op64",
+      "sequence": 3,
+      "title_original": "Tragödie",
+      "title_zh": "悲剧",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 64 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b1569ffa-7eff-5f26-8491-be6a7c3d8cc4",
+          "role": "contained"
+        },
+        {
+          "public_id": "b31ed132-55f5-512f-b3a2-1ead4f55c271",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bdbad5cb-f963-5161-a1f9-e287d1b5a154",
+              "role": "standalone"
+            },
+            {
+              "public_id": "4a41893b-2be6-50d8-a9ce-7b66019c6233",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

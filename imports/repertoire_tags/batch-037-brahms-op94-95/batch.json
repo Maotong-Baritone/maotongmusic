@@ -1,0 +1,777 @@
+{
+  "batch_id": "batch-037-brahms-op94-95",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (94|95)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 94 No. 1=Friedrich Rückert / 弗里德里希·吕克特",
+      "Op. 94 No. 2=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 94 No. 3=Emanuel Geibel / 伊曼努埃尔·盖贝尔",
+      "Op. 94 No. 4=Hans Schmidt / 汉斯·施密特",
+      "Op. 94 No. 5=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 95 No. 1=Siegfried Kapper / 西格弗里德·卡珀（德文译词） + 佚名（塞尔维亚民歌原词）",
+      "Op. 95 No. 2=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 95 No. 3=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 95 No. 4=Friedrich Halm / 弗里德里希·哈尔姆",
+      "Op. 95 No. 5=Siegfried Kapper / 西格弗里德·卡珀（德文译词） + 佚名（塞尔维亚民歌原词）",
+      "Op. 95 No. 6=Paul Heyse / 保罗·海泽",
+      "Op. 95 No. 7=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op94",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 94",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op95",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sieben Lieder",
+      "title_zh": "七首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 95",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op94no1",
+      "parent_key": "op94",
+      "sequence": 1,
+      "title_original": "Mit vierzig Jahren",
+      "title_zh": "年过四十",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 94 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5ce892c7-9730-4d65-b247-babcc42ce982",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7c385d29-9e04-4a6c-9d4a-e129fd3a23b7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op94no2",
+      "parent_key": "op94",
+      "sequence": 2,
+      "title_original": "Steig auf, geliebter Schatten",
+      "title_zh": "升起吧，亲爱的幽影",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 94 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a712d65f-15d7-4625-abdc-8a07c8390393",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f5de8372-11c1-47d2-a1a5-c1c50f5a42d3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op94no3",
+      "parent_key": "op94",
+      "sequence": 3,
+      "title_original": "Mein Herz ist schwer",
+      "title_zh": "我心沉重",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 94 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c31b2f95-5228-4e06-be72-5763cc7658ea",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bf93826b-0415-4b5e-aaa7-ff2c6051a180",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op94no4",
+      "parent_key": "op94",
+      "sequence": 4,
+      "title_original": "Sapphische Ode",
+      "title_zh": "萨芙颂歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 94 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hans Schmidt",
+          "name_zh": "汉斯·施密特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "95d6b331-0f9a-4a48-b5f3-8ecae0a9e97c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9f859e07-21bf-437d-8558-c3f43dfa7880",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "574750f8-08e3-4ae6-9a99-3fe18fcd0a4b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fe8ba3fc-dfc3-449c-8ac0-ee913d5c2387",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op94no5",
+      "parent_key": "op94",
+      "sequence": 5,
+      "title_original": "Kein Haus, keine Heimat",
+      "title_zh": "无家，无故乡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 94 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9ba51e40-f742-49b2-95a2-e2900a40eddb",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3b25836f-182a-4586-8325-c715c9ce728d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0d0467e0-6da9-4e07-a5b9-8b38a0e5b141",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no1",
+      "parent_key": "op95",
+      "sequence": 1,
+      "title_original": "Das Mädchen",
+      "title_zh": "少女",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Siegfried Kapper",
+          "name_zh": "西格弗里德·卡珀",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "塞尔维亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "814e2c62-d3f5-41de-b874-e170e64e0359",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1b684173-6f33-41c8-b54d-66fa7c7103c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no2",
+      "parent_key": "op95",
+      "sequence": 2,
+      "title_original": "Bei dir sind meine Gedanken",
+      "title_zh": "我心念着你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eb7df94e-b676-4963-be74-d3f7f3e38133",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2006f596-a263-4bd7-895b-75ff711c23af",
+              "role": "standalone"
+            },
+            {
+              "public_id": "ae3de20a-d903-4a13-9864-fff5a8c00e8b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no3",
+      "parent_key": "op95",
+      "sequence": 3,
+      "title_original": "Beim Abschied",
+      "title_zh": "临别时",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0e3f7c6a-3d5a-425a-ab60-188e0b1c8ce3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abf9fe62-9be8-424a-8c0a-306925b16284",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no4",
+      "parent_key": "op95",
+      "sequence": 4,
+      "title_original": "Der Jäger",
+      "title_zh": "猎人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Halm",
+          "name_zh": "弗里德里希·哈尔姆"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5c1b31bc-e37e-44ad-8828-6215a65b90df",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "60268182-b686-476b-99d7-12d905358d51",
+              "role": "standalone"
+            },
+            {
+              "public_id": "9b59d672-ebbc-4081-92a7-64e1f644aafe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no5",
+      "parent_key": "op95",
+      "sequence": 5,
+      "title_original": "Vorschneller Schwur",
+      "title_zh": "轻率的誓言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Siegfried Kapper",
+          "name_zh": "西格弗里德·卡珀",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "塞尔维亚民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "84fb2948-6623-4a81-88d3-e47d45f59df3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "be131399-5d4c-44a5-96ea-528eb18426b3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no6",
+      "parent_key": "op95",
+      "sequence": 6,
+      "title_original": "Mädchenlied",
+      "title_zh": "少女之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "608d7ba3-3294-44e7-9723-5b54bf2f288b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb674d31-d17f-4898-8236-093f893e1772",
+              "role": "standalone"
+            },
+            {
+              "public_id": "8504a713-1b17-484b-9714-7329da467269",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op95no7",
+      "parent_key": "op95",
+      "sequence": 7,
+      "title_original": "Schön war, das ich dir weihte",
+      "title_zh": "献给你的首饰多美",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 95 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7c81753a-5c4a-4677-a007-6581c0e57808",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5e459da8-c895-4878-adad-d9b29c9ee3d2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b7064a4e-6887-4031-8614-72b90ccd6991",
+              "role": "standalone"
+            },
+            {
+              "public_id": "9094d6e3-53e9-4f73-a0ee-b4dba574a4ee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

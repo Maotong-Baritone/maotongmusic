@@ -1,0 +1,703 @@
+{
+  "batch_id": "batch-035-brahms-op71-72",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (71|72)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 71 No. 1=Heinrich Heine / 海因里希·海涅",
+      "Op. 71 No. 2=Karl Simrock / 卡尔·西姆罗克",
+      "Op. 71 No. 3=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 71 No. 4=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 71 No. 5=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂",
+      "Op. 72 No. 1=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 72 No. 2=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 72 No. 3=Clemens Brentano / 克莱门斯·布伦塔诺",
+      "Op. 72 No. 4=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 72 No. 5=Johann Wolfgang von Goethe / 歌德"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op71",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Gesänge",
+      "title_zh": "五首歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五首歌曲"
+      ],
+      "catalog_number": "Op. 71",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op72",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Gesänge",
+      "title_zh": "五首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "歌曲五首"
+      ],
+      "catalog_number": "Op. 72",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op71no1",
+      "parent_key": "op71",
+      "sequence": 1,
+      "title_original": "Es liebt sich so lieblich im Lenze!",
+      "title_zh": "春日的爱多甜美！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 71 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cb8572e7-c509-49ee-aec0-1846e39b7973",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "162a9bb3-d638-47be-90a3-c936ee2db60b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "921ce368-7c2b-4ec3-9d7a-d5a05c6baf89",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op71no2",
+      "parent_key": "op71",
+      "sequence": 2,
+      "title_original": "An den Mond",
+      "title_zh": "致月亮",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 71 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Simrock",
+          "name_zh": "卡尔·西姆罗克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "455d680e-27a7-46d8-b643-a92712772e99",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3dd6272f-b32a-4cff-8beb-847eb50cd07c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "54dc53e3-cf7a-4622-a9f4-2421bdfe7544",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op71no3",
+      "parent_key": "op71",
+      "sequence": 3,
+      "title_original": "Geheimnis",
+      "title_zh": "秘密",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 71 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4cb54b25-9042-4982-96de-ad6b022aec66",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "57a2e4d6-072c-4b18-9892-447d5d5ff516",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f402041f-5732-4112-91ce-1dd2b756e807",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97733bfd-9bbd-472d-b736-d495af05d0eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op71no4",
+      "parent_key": "op71",
+      "sequence": 4,
+      "title_original": "Willst du, daß ich geh'?",
+      "title_zh": "你想让我离开吗？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 71 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2ec4cd7a-65e1-48a9-ad7c-833f50b6f217",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "07c811dd-959a-4a1f-b7cc-c9dda6a5954f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op71no5",
+      "parent_key": "op71",
+      "sequence": 5,
+      "title_original": "Minnelied",
+      "title_zh": "爱之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "恋歌"
+      ],
+      "catalog_number": "Op. 71 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d8026243-a5ef-434c-a8e6-f6d6d4fd345d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "df87bf8a-b316-4ef8-ab96-59753176980d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8bc93451-e9d8-41b5-91ab-aa8457c221ed",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d0f2108c-976b-486f-939c-21c23556ad18",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op72no1",
+      "parent_key": "op72",
+      "sequence": 1,
+      "title_original": "Alte Liebe",
+      "title_zh": "旧爱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 72 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b306f3ac-48d2-44b9-896a-08b974cf28b3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "978db8dd-c481-456c-bb17-b7ff93b66f3a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e0e2704-e264-4774-8a45-858a9ec3cea9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op72no2",
+      "parent_key": "op72",
+      "sequence": 2,
+      "title_original": "Sommerfäden",
+      "title_zh": "夏日游丝",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "沉闷的夏日"
+      ],
+      "catalog_number": "Op. 72 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e17604fa-8ed0-4d49-995e-eb63017266af",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2473dc28-a365-4645-9694-a6a573c7363c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op72no3",
+      "parent_key": "op72",
+      "sequence": 3,
+      "title_original": "O kühler Wald",
+      "title_zh": "啊，清凉的树林",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "噢，平静的森林"
+      ],
+      "catalog_number": "Op. 72 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Clemens Brentano",
+          "name_zh": "克莱门斯·布伦塔诺"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "73a5efb5-5065-430a-89d9-84e7208057d9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1cf2be7a-01c3-4515-9f6d-aa4c500734b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op72no4",
+      "parent_key": "op72",
+      "sequence": 4,
+      "title_original": "Verzagen",
+      "title_zh": "沮丧",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 72 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c7406edf-bb75-4482-904e-3978b44baf62",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6691988f-034c-4008-bbe6-b5cc93662b1a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op72no5",
+      "parent_key": "op72",
+      "sequence": 5,
+      "title_original": "Unüberwindlich",
+      "title_zh": "不可战胜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 72 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "db11cf53-9dd9-4284-8a02-492c0f289182",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "85aba14a-fd83-4fba-a0b2-2190c8301004",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f6501ede-69d6-45c1-b591-0778d53c59fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

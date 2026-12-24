@@ -109,6 +109,20 @@
     {"id": "tag-sonnet", "category": "literary-features", "name_zh": "十四行诗", "name_en": "Sonnet", "parent_id": null, "aliases": ["十四行体", "商籁体", "sonetto"], "definition": "歌词采用十四行诗的分行与诗节组织，按原诗判断，演唱中的词句反复不另计行数。"},
     {"id": "tag-dawn", "category": "nature", "name_zh": "黎明", "name_en": "Dawn", "parent_id": null, "aliases": ["晨曦", "曙光", "破晓", "aurora"], "definition": "破晓、晨光或人格化的晨曦构成诗中的主要景象，或用来比拟人物的光彩。"},
     {"id": "tag-role-song", "category": "literary-features", "name_zh": "角色歌", "name_en": "Role song", "parent_id": null, "aliases": ["Rollenlied", "角色唱段"], "definition": "歌词出自小说或戏剧，由其中某个角色演唱或以其口吻写成，如歌德小说中的迷娘与竖琴师。"},
-    {"id": "tag-family", "category": "theme", "name_zh": "亲情", "name_en": "Family bonds", "parent_id": null, "aliases": ["母亲", "父母", "家人"], "definition": "以父母、子女或兄弟姐妹之间的感情为重要内容。与「爱情」不同，这里指家人之间。"}
+    {"id": "tag-family", "category": "theme", "name_zh": "亲情", "name_en": "Family bonds", "parent_id": null, "aliases": ["母亲", "父母", "家人"], "definition": "以父母、子女或兄弟姐妹之间的感情为重要内容。与「爱情」不同，这里指家人之间。"},
+    {"id": "tag-sorrow", "category": "emotion", "name_zh": "忧伤", "name_en": "Sorrow", "parent_id": null, "aliases": ["悲伤", "哀愁", "愁绪"], "definition": "以哀愁、悲伤或郁郁不乐为主要情绪。与「失恋」「绝望」不同，不要求出于爱情落空，也不到放弃希望的程度。"},
+    {"id": "tag-worker", "category": "character", "name_zh": "劳动者", "name_en": "Working people", "parent_id": null, "aliases": ["工匠", "匠人"], "definition": "以铁匠、园丁、纺纱女、牧人等从事劳作的人为叙述者或主要人物。"},
+    {"id": "tag-consolation", "category": "emotion", "name_zh": "慰藉", "name_en": "Consolation", "parent_id": null, "aliases": ["安慰", "抚慰"], "definition": "从自然、信仰、回忆或他人那里得到安慰，或呼求这样的安慰。"},
+    {"id": "tag-autumn", "category": "nature", "name_zh": "秋天", "name_en": "Autumn", "parent_id": null, "aliases": ["秋季", "秋日"], "definition": "歌词描绘秋季的落叶、秋色或收获，常借以写衰落与将尽。"},
+    {"id": "tag-narrative-poem", "category": "literary-features", "name_zh": "叙事诗", "name_en": "Narrative poem", "parent_id": null, "aliases": ["叙事歌", "叙事曲诗体", "Ballad"], "definition": "诗歌讲述一个有人物和情节的故事，如叙事谣曲。只有抒情场景而没有情节的不标。"},
+    {"id": "tag-folk-text", "category": "literary-features", "name_zh": "民歌歌词", "name_en": "Folk text", "parent_id": null, "aliases": ["民歌词", "民谣歌词"], "definition": "歌词出自民歌或民歌集，或由诗人译自民歌，如《少年的魔号》。曲调由作曲家新写；旋律取自民间曲调的另标「民歌改编」。"},
+    {"id": "tag-passing-time", "category": "theme", "name_zh": "时光流逝", "name_en": "Passing of time", "parent_id": null, "aliases": ["岁月流逝", "韶光易逝"], "definition": "感叹岁月流逝、人生短暂或往昔不再。专写年轻时代的另标「青春」。"},
+    {"id": "tag-messenger", "category": "theme", "name_zh": "传信", "name_en": "Message to the beloved", "parent_id": null, "aliases": ["捎信", "托信"], "definition": "托鸟、风、流水、月亮或花把心意、问候带给远方的人或故乡。"},
+    {"id": "tag-moonlight", "category": "nature", "name_zh": "月光", "name_en": "Moonlight", "parent_id": null, "aliases": ["月亮", "月夜"], "definition": "以月亮或月光为重要意象或呼告对象。"},
+    {"id": "tag-serenade", "category": "theme", "name_zh": "小夜曲", "name_en": "Serenade", "parent_id": null, "aliases": ["窗下情歌", "夜歌求爱"], "definition": "夜里到恋人窗前或门前歌唱、求爱或求见。按歌词情景判断，不只看标题。"},
+    {"id": "tag-rain", "category": "nature", "name_zh": "雨", "name_en": "Rain", "parent_id": null, "aliases": ["雨声", "雨水"], "definition": "以雨、雨声或雨滴为重要意象。以狂风暴雨为主的另标「风」。"},
+    {"id": "tag-summer", "category": "nature", "name_zh": "夏天", "name_en": "Summer", "parent_id": null, "aliases": ["夏季", "夏夜"], "definition": "歌词描绘夏季的景象或夏夜。"},
+    {"id": "tag-lake", "category": "nature", "name_zh": "湖泊", "name_en": "Lake", "parent_id": null, "aliases": ["湖", "湖水", "湖上"], "definition": "以湖水、湖上泛舟或湖畔为重要场景或意象。"},
+    {"id": "tag-childhood", "category": "theme", "name_zh": "童年", "name_en": "Childhood", "parent_id": null, "aliases": ["儿时", "童年回忆"], "definition": "回忆童年，或渴望回到儿时。以孩童本人为叙述者或人物的另标「孩童」。"}
   ]
 }

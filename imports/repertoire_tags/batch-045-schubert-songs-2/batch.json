@@ -1,0 +1,746 @@
+{
+  "batch_id": "batch-045-schubert-songs-2",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (774|775|776|777|778|799|800|806|807|808|827|828|837|838|839|843|846|852|853)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendstern",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendstern",
+      "title_zh": "晚星颂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "昏星",
+        "晚星"
+      ],
+      "catalog_number": "D. 806",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e29f55c-df4d-58f3-92fa-bc89d808deb6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufdemwasserzusingen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf dem Wasser zu singen",
+      "title_zh": "水上吟",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 774",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Leopold zu Stolberg-Stolberg",
+          "name_zh": "弗里德里希·利奥波德·楚·施托尔贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf9a7222-5ad3-5224-8b0b-a9d61d884aae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufderbruck",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf der Bruck",
+      "title_zh": "在布鲁克山上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在布鲁克",
+        "在桥上"
+      ],
+      "catalog_number": "D. 853",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3fabe18e-d3bd-5369-bfd2-b963debb125b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "auflosung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auflösung",
+      "title_zh": "消亡",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "消融",
+        "消解"
+      ],
+      "catalog_number": "D. 807",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6f3c0458-29b1-5f61-8664-43f0557c10f4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "avemariaellensgesangiii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria (Ellens Gesang III)",
+      "title_zh": "圣母颂",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 839",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adam Storck",
+          "name_zh": "亚当·施托尔克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5a731b1b-764e-5c8a-bdbd-9885dab1877e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasssiehiergewesen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Daß sie hier gewesen!",
+      "title_zh": "她曾在此逗留",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "她曾来过这里"
+      ],
+      "catalog_number": "D. 775",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2d0d8d8-65d7-54a6-b9bd-6dfa535771af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dereinsame",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Einsame",
+      "title_zh": "孤独",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 800",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Lappe",
+          "name_zh": "卡尔·拉佩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abf7162d-c488-5d01-acc7-3ed8661c9432",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieallmacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Allmacht",
+      "title_zh": "全能的神",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 852",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Ladislaus Pyrker",
+          "name_zh": "约翰·拉迪斯劳斯·皮尔克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a3eb66b-d627-5b3b-b2d7-8e2af4a499ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diejungenonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die junge Nonne",
+      "title_zh": "年轻的修女",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 828",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Jakob Nikolaus Craigher de Jachelutta",
+          "name_zh": "雅各布·尼古劳斯·克赖格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a53ad6f6-f1ed-5c91-a94b-97a4354c82a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dubistdieruh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Du bist die Ruh",
+      "title_zh": "你是安宁",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "宁静是你"
+      ],
+      "catalog_number": "D. 776",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "69e801e5-7034-5f3e-9a23-2597ae963204",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ellensgesangi",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ellens Gesang I",
+      "title_zh": "爱伦之歌 I",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "休息吧，武士",
+        "埃伦的歌",
+        "艾伦之歌"
+      ],
+      "catalog_number": "D. 837",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adam Storck",
+          "name_zh": "亚当·施托尔克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3108be2e-d1ae-5f51-b750-28e205339384",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Sieben Gesänge aus Walter Scotts „Fräulein vom See“ / 《湖上夫人》七首歌曲, Op. 52"
+    },
+    {
+      "key": "ellensgesangii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ellens Gesang II",
+      "title_zh": "爱伦之歌 II",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "埃伦的歌",
+        "艾伦之歌"
+      ],
+      "catalog_number": "D. 838",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adam Storck",
+          "name_zh": "亚当·施托尔克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14fcfb94-8b70-521f-a7e4-4c1f2d04a288",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Sieben Gesänge aus Walter Scotts „Fräulein vom See“ / 《湖上夫人》七首歌曲, Op. 52"
+    },
+    {
+      "key": "gondelfahrer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gondelfahrer",
+      "title_zh": "贡多拉船夫",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "威尼斯船夫",
+        "船夫"
+      ],
+      "catalog_number": "D. 808",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf7a872a-cd28-5ff9-8fef-340d7b03a428",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "greisengesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Greisengesang",
+      "title_zh": "老者之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "老人之歌",
+        "老年人之歌"
+      ],
+      "catalog_number": "D. 778",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "735ebaca-35b9-5f2f-92f4-e49b9da255ac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imabendrot",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Abendrot",
+      "title_zh": "在晚霞中",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 799",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Lappe",
+          "name_zh": "卡尔·拉佩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b5377e9e-cbdb-51d8-90d7-b4318832f9e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lachenundweinen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lachen und Weinen",
+      "title_zh": "欢笑与哭泣",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 777",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "54caae12-1b2c-5a66-a0d6-60c7f6427373",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lieddesgefangenenjagers",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied des gefangenen Jägers",
+      "title_zh": "被囚猎人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "被俘猎人之歌"
+      ],
+      "catalog_number": "D. 843",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adam Storck",
+          "name_zh": "亚当·施托尔克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "574cd5fc-2ef6-5c49-b257-e75eae6c37ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Sieben Gesänge aus Walter Scotts „Fräulein vom See“ / 《湖上夫人》七首歌曲, Op. 52"
+    },
+    {
+      "key": "nachtundtraume",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nacht und Träume",
+      "title_zh": "夜与梦",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 827",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthäus von Collin",
+          "name_zh": "马特乌斯·冯·科林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36715cb3-6c20-5508-b373-c0d2c421a3d0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "normansgesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Normans Gesang",
+      "title_zh": "诺曼之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 846",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adam Storck",
+          "name_zh": "亚当·施托尔克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eab6a33b-e31e-5d3b-a9ae-1944e3bb7985",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Sieben Gesänge aus Walter Scotts „Fräulein vom See“ / 《湖上夫人》七首歌曲, Op. 52"
+    }
+  ]
+}

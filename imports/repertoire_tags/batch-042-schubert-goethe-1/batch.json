@@ -1,0 +1,925 @@
+{
+  "batch_id": "batch-042-schubert-goethe-1",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (118|120|121|138|142|149|160|161|162|216|224|225|226|247|254|255|257|258|259|260|261|328|367|368|369)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Johann Wolfgang von Goethe / 歌德"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "amflusse",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Flusse",
+      "title_zh": "在河边",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "河畔"
+      ],
+      "catalog_number": "D. 160",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fdd81465-fe2a-5de8-a0ae-fd05a3df409d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenmond",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Mond",
+      "title_zh": "致月亮",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "致月"
+      ],
+      "catalog_number": "D. 259",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eeea3401-692f-54cc-bfae-23188ea97ad3",
+              "role": "standalone"
+            },
+            {
+              "public_id": "3dc57f55-3fb8-51c6-8da4-1adeafd9affb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anmignon",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Mignon",
+      "title_zh": "致迷娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 161",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c296890c-fb1c-5dd0-a084-4e40cc24b928",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anschwagerkronos",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Schwager Kronos",
+      "title_zh": "致车夫克罗诺斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 369",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ab3dbb6f-b39a-5f83-a2b5-022bfbd5046f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bundeslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Bundeslied",
+      "title_zh": "友谊之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 258",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "28e53406-95d7-5dfa-a74d-16a1281b9bfd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derfischer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Fischer",
+      "title_zh": "渔夫",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "渔人"
+      ],
+      "catalog_number": "D. 225",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5ded0eb7-ceaf-54bc-8f3f-3a562d072ca4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dergottunddiebajadere",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Gott und die Bajadere",
+      "title_zh": "神与舞女",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 254",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61ed794b-fbf8-5a75-b29b-31525fd96509",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derkoniginthule",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der König in Thule",
+      "title_zh": "图勒国王",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "图勒的国王"
+      ],
+      "catalog_number": "D. 367",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e652f8de-9711-5dda-b341-07f1f44ed7ef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derrattenfanger",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Rattenfänger",
+      "title_zh": "捕鼠人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 255",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cefa7ee8-5357-5878-9a59-e7b054bb8b22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dersanger",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Sänger",
+      "title_zh": "歌者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "歌手"
+      ],
+      "catalog_number": "D. 149",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ffa9e8d0-a1ad-56fe-94b4-4a8c993d66b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diespinnerin",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Spinnerin",
+      "title_zh": "纺纱女",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 247",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "024c20d4-2f44-534a-8681-fb7bd9b21f73",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "erlkonig",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erlkönig",
+      "title_zh": "魔王",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 328",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3d5f522-991e-5421-a0ed-3522eaa76038",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ersterverlust",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Erster Verlust",
+      "title_zh": "初次失落",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 226",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d03fb40e-e721-52ce-be58-8f8b28ba4b41",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "geistesgruss",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geistes-Gruß",
+      "title_zh": "亡灵的问候",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 142",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "319f0edf-0fab-5c1d-a95c-0fb033e60e65",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gretchenamspinnrade",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gretchen am Spinnrade",
+      "title_zh": "纺车旁的格丽卿",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "纺车旁的格蕾琴",
+        "纺车旁的格雷琴"
+      ],
+      "catalog_number": "D. 118",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fd3da659-7819-5c63-9a27-be738c21a9c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "heidenroslein",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Heidenröslein",
+      "title_zh": "野玫瑰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 257",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d7463d16-a7e8-589c-829f-44f6474c4ff4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jagersabendlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jägers Abendlied",
+      "title_zh": "猎人的晚歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 368",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f1aba28-126d-510b-ba42-cb9cba3937b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "meeresstille",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Meeres Stille",
+      "title_zh": "寂静的海洋",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "平静的海",
+        "海之静"
+      ],
+      "catalog_number": "D. 216",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "80b74e34-5343-5ed7-bcc8-bd5036f97ede",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nahedesgeliebten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nähe des Geliebten",
+      "title_zh": "爱人在近旁",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "爱人旁边"
+      ],
+      "catalog_number": "D. 162",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "962b64b2-7585-59e5-90f9-b34261c2dc44",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rastloseliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rastlose Liebe",
+      "title_zh": "永无止尽的爱",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 138",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e7ff58ce-7ce5-5a7f-9e6a-1c063a9339e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schafersklagelied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schäfers Klagelied",
+      "title_zh": "牧羊人的悲歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "牧羊人的哀歌"
+      ],
+      "catalog_number": "D. 121",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "20ed08eb-33cc-5e8b-8188-0578f07ac448",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trostintranen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trost in Tränen",
+      "title_zh": "泪中的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 120",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8135ee3-f653-5925-b364-203d927ef11d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wandrersnachtlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wandrers Nachtlied",
+      "title_zh": "流浪者之夜歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "漫游者夜歌"
+      ],
+      "catalog_number": "D. 224",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26488415-2530-5069-a895-2ba238348d8d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "werkauftliebesgotter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wer kauft Liebesgötter?",
+      "title_zh": "谁来买爱神？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 261",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d74a14be-f52b-527b-b3c6-813b07eab96b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wonnederwehmut",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wonne der Wehmut",
+      "title_zh": "忧伤中的欢愉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "忧伤的乐趣"
+      ],
+      "catalog_number": "D. 260",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "476dd656-fa60-57cb-8bdc-f1bf68ab1c33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

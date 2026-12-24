@@ -1,0 +1,429 @@
+{
+  "batch_id": "batch-022-schumann-op89",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 89\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Wilfried von der Neun / 维尔弗里德·冯·德·诺因"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op89",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gesänge von Wilfried von der Neun",
+      "title_zh": "诺因诗歌六首",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "六首诺因诗歌",
+        "诺因的六首歌曲"
+      ],
+      "catalog_number": "Op. 89",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "complete"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op89no1",
+      "parent_key": "op89",
+      "sequence": 1,
+      "title_original": "Es stürmet am Abendhimmel",
+      "title_zh": "黄昏的风暴",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "傍晚的风暴",
+        "暮空的风暴"
+      ],
+      "catalog_number": "Op. 89 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "48e8ff39-cbdc-5f45-b97d-ea91639167ed",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "26c48f6b-297d-595e-9031-f62cbb3668c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op89no2",
+      "parent_key": "op89",
+      "sequence": 2,
+      "title_original": "Heimliches Verschwinden",
+      "title_zh": "悄然离去",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "悄悄消失",
+        "悄然消逝"
+      ],
+      "catalog_number": "Op. 89 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a77cec41-ccfc-57d6-80a6-b6afdf75d126",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "a78d597b-4123-5c7d-8494-4bc254ee4eab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op89no3",
+      "parent_key": "op89",
+      "sequence": 3,
+      "title_original": "Herbstlied",
+      "title_zh": "秋歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "秋之歌",
+        "秋日之歌"
+      ],
+      "catalog_number": "Op. 89 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "6536bb59-3319-52b6-a3ea-5af74d6d76c3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2eda86f7-b510-57e4-8869-dfb84c451f72",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op89no4",
+      "parent_key": "op89",
+      "sequence": 4,
+      "title_original": "Abschied vom Walde",
+      "title_zh": "告别森林",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "与森林告别",
+        "告别树林"
+      ],
+      "catalog_number": "Op. 89 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "abcafbc9-c367-526a-b6ab-7495fd4fb46e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "ad941a5e-38e0-5ab1-8f17-d1dd33336337",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op89no5",
+      "parent_key": "op89",
+      "sequence": 5,
+      "title_original": "Ins Freie",
+      "title_zh": "奔向旷野",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "走向户外",
+        "走向自由"
+      ],
+      "catalog_number": "Op. 89 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c9f4bec0-df87-50ff-ad2c-d16b4387bf5b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "874e1ed6-702f-5e02-9e66-d8ef9e36184e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op89no6",
+      "parent_key": "op89",
+      "sequence": 6,
+      "title_original": "Röselein, Röselein!",
+      "title_zh": "小玫瑰啊，小玫瑰！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "小玫瑰",
+        "玫瑰啊玫瑰"
+      ],
+      "catalog_number": "Op. 89 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfried von der Neun",
+          "name_zh": "维尔弗里德·冯·德·诺因"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4add4b6d-60b8-5504-9a8c-d12bd3ef5112",
+          "role": "contained"
+        },
+        {
+          "public_id": "2ccdf909-e657-5517-a25d-13c965ddd47f",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cdd9ab19-8f8c-52a2-b0d0-1ce19c22fe18",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "234bfd49-b125-53dc-85f0-7b3b031b5cce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

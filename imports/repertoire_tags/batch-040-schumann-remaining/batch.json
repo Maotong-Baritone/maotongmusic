@@ -1,0 +1,1439 @@
+{
+  "batch_id": "batch-040-schumann-remaining",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. (31|57|87|117|125|127|135|142)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 31 No. 1=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索",
+      "Op. 31 No. 2=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文改写） + Pierre-Jean de Béranger / 皮埃尔-让·德·贝朗热（法文原诗）",
+      "Op. 31 No. 3=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文改写） + Pierre-Jean de Béranger / 皮埃尔-让·德·贝朗热（法文原诗）",
+      "Op. 117 No. 1=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 117 No. 2=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 117 No. 3=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 117 No. 4=Nikolaus Lenau / 尼古拉斯·莱瑙",
+      "Op. 125 No. 1=Aurelio Buddeus / 奥雷利奥·布德乌斯",
+      "Op. 125 No. 2=Karl Candidus / 卡尔·坎迪杜斯",
+      "Op. 125 No. 3=Eduard Mörike / 爱德华·默里克",
+      "Op. 125 No. 4=Ferdinand Braun / 费迪南德·布劳恩",
+      "Op. 125 No. 5=Paul Heyse / 保罗·海泽",
+      "Op. 127 No. 1=Justinus Kerner / 尤斯提努斯·凯尔纳",
+      "Op. 127 No. 2=Heinrich Heine / 海因里希·海涅",
+      "Op. 127 No. 3=Heinrich Heine / 海因里希·海涅",
+      "Op. 127 No. 4=Moritz von Strachwitz / 莫里茨·冯·施特拉赫维茨",
+      "Op. 127 No. 5=August Wilhelm Schlegel / 奥古斯特·威廉·施莱格尔（德文译词） + William Shakespeare / 威廉·莎士比亚（英文原诗，《第十二夜》）",
+      "Op. 142 No. 1=Justinus Kerner / 尤斯提努斯·凯尔纳",
+      "Op. 142 No. 2=Heinrich Heine / 海因里希·海涅",
+      "Op. 142 No. 3=Lily Bernhard / 莉莉·伯恩哈德",
+      "Op. 142 No. 4=Heinrich Heine / 海因里希·海涅"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op135",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gedichte der Königin Maria Stuart",
+      "title_zh": "玛丽·斯图亚特女王之诗",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 135",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gisbert von Vincke",
+          "name_zh": "吉斯贝特·冯·芬克",
+          "role": "德文译词"
+        },
+        {
+          "name": "Mary, Queen of Scots",
+          "name_zh": "玛丽·斯图亚特",
+          "role": "原诗，部分归属存疑"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21fbe17a-0b9a-59c2-8073-1c73b501cf6e",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op125",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "5 heitere Gesänge",
+      "title_zh": "五首欢快的歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "complete"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op127",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "5 Lieder und Gesänge",
+      "title_zh": "五首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "complete"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op117",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "4 Husarenlieder",
+      "title_zh": "四首轻骑兵之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 117",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op142",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "4 Gesänge",
+      "title_zh": "四首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 142",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
+          "role": "complete"
+        },
+        {
+          "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op31",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gesänge",
+      "title_zh": "三首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 31",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "belsazar",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Belsazar",
+      "title_zh": "伯沙撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 57",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "343321cd-acbd-59ce-b78f-2f53dd67f2a2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 A 大调",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2185f431-587d-5212-b160-e170268a57d6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derhandschuh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Handschuh",
+      "title_zh": "手套",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 87",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "33c4de1c-b65f-5d6f-a75b-d6800d1b10cd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op117no1",
+      "parent_key": "op117",
+      "sequence": 1,
+      "title_original": "Der Husar, trara!",
+      "title_zh": "轻骑兵，特啦啦！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 117 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1b37c9c0-d0b1-5bf8-a1b7-5806b4d44653",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op117no2",
+      "parent_key": "op117",
+      "sequence": 2,
+      "title_original": "Der leidige Frieden",
+      "title_zh": "讨厌的和平",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 117 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6719d77c-aa25-5d55-9338-7b32a9153cb6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op117no3",
+      "parent_key": "op117",
+      "sequence": 3,
+      "title_original": "Den grünen Zeigern",
+      "title_zh": "追随绿色的酒家招牌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 117 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "87b1562e-05fa-5b55-8691-b7fd31bb7867",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op117no4",
+      "parent_key": "op117",
+      "sequence": 4,
+      "title_original": "Da liegt der Feinde gestreckte Schar",
+      "title_zh": "敌人成排倒在那里",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 117 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d85c36a4-d45b-593f-9bfb-32074ec3e7ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op125no1",
+      "parent_key": "op125",
+      "sequence": 1,
+      "title_original": "Die Meerfee",
+      "title_zh": "海上仙女",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aurelio Buddeus",
+          "name_zh": "奥雷利奥·布德乌斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "contained"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a14e496c-eb82-5085-aad0-8c3618b14140",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "318ca737-7bcb-5310-9243-ac48d77362d5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op125no2",
+      "parent_key": "op125",
+      "sequence": 2,
+      "title_original": "Husarenabzug",
+      "title_zh": "轻骑兵出征",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "contained"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ec46ba49-daf0-57fd-b81b-ff32359cda10",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "b0955be3-0179-53e5-9165-8d24719f7b4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op125no3",
+      "parent_key": "op125",
+      "sequence": 3,
+      "title_original": "Jung Volkers Lied",
+      "title_zh": "少年福尔克之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "contained"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ead0c159-8063-5be6-a073-bef625480055",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "3f01ca0a-1f21-5b30-a8a1-841a461949cc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op125no4",
+      "parent_key": "op125",
+      "sequence": 4,
+      "title_original": "Frühlingslied",
+      "title_zh": "春之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ferdinand Braun",
+          "name_zh": "费迪南德·布劳恩"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "contained"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "efcde8a3-b5b7-59eb-ad39-b56b1caf333a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2f86b40b-86a4-5127-9481-549acae34854",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op125no5",
+      "parent_key": "op125",
+      "sequence": 5,
+      "title_original": "Frühlingslust",
+      "title_zh": "春天的欢乐",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 125 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
+          "role": "contained"
+        },
+        {
+          "public_id": "df540af5-17ad-5608-91da-920082e973a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "288a9f88-3615-58c6-9fdc-fa3370048112",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "12e3535a-0ac1-58ea-bae3-92e9229abe32",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op127no1",
+      "parent_key": "op127",
+      "sequence": 1,
+      "title_original": "Sängers Trost",
+      "title_zh": "歌者的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "contained"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4b1cef75-666e-5b47-81aa-641294928b0e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "3d775eb5-4b01-5b20-ad31-81ed95edb1c9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op127no2",
+      "parent_key": "op127",
+      "sequence": 2,
+      "title_original": "Dein Angesicht",
+      "title_zh": "你的脸庞",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "contained"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "35ec4d5f-aa4e-5cbf-bb3c-8bef2b622393",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "21e7e4e6-15c4-58b8-9f14-a28c81b640ff",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3e13882c-e3b4-5528-be47-5ed433bbe123",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op127no3",
+      "parent_key": "op127",
+      "sequence": 3,
+      "title_original": "Es leuchtet meine Liebe",
+      "title_zh": "我的爱情闪着光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "contained"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cb593e81-1014-59a6-aa4d-d98f3e501bad",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "2248bffa-a6d3-521e-ad37-ef885d9e909d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op127no4",
+      "parent_key": "op127",
+      "sequence": 4,
+      "title_original": "Mein altes Roß",
+      "title_zh": "我的老马",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Moritz von Strachwitz",
+          "name_zh": "莫里茨·冯·施特拉赫维茨"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "contained"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "de5e8a0d-0bcc-589d-b916-474e7929541a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "a331c69a-ffbe-54f0-961f-a67327515540",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op127no5",
+      "parent_key": "op127",
+      "sequence": 5,
+      "title_original": "Schlußlied des Narren aus: \"Was ihr wollt\"",
+      "title_zh": "小丑的终场歌（选自《第十二夜》）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 127 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔",
+          "role": "德文译词"
+        },
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英文原诗，《第十二夜》"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
+          "role": "contained"
+        },
+        {
+          "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7e2e22d2-190a-58b5-a99d-0a10934af2ff",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "5ef3eb07-cd9e-566a-8bff-8bf0089cd2b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op142no1",
+      "parent_key": "op142",
+      "sequence": 1,
+      "title_original": "Trost im Gesang",
+      "title_zh": "歌唱中的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 142 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
+          "role": "contained"
+        },
+        {
+          "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "13dcdebc-5769-5eb2-aec3-82076c254c47",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "e72f7430-2071-5f66-95f7-1c261e274d38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op142no2",
+      "parent_key": "op142",
+      "sequence": 2,
+      "title_original": "Lehn' deine Wang",
+      "title_zh": "把你的脸贴着我的脸",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 142 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
+          "role": "contained"
+        },
+        {
+          "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d5fff36f-a7f2-53cc-b5d7-ca0f7108bae4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "11907083-8591-5550-83f9-be1f17eda036",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op142no3",
+      "parent_key": "op142",
+      "sequence": 3,
+      "title_original": "Mädchen-Schwermut",
+      "title_zh": "少女的忧愁",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 142 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Lily Bernhard",
+          "name_zh": "莉莉·伯恩哈德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
+          "role": "contained"
+        },
+        {
+          "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8c354646-9a7a-5f31-a7be-690ab55a75a1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "560b818d-7b20-5205-8617-ece8b9dd9301",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op142no4",
+      "parent_key": "op142",
+      "sequence": 4,
+      "title_original": "Mein Wagen rollet langsam",
+      "title_zh": "我的马车缓缓前行",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 142 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
+          "role": "contained"
+        },
+        {
+          "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "999d2460-affb-5b24-af98-240935f5285b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "4edca075-84cf-5a33-895a-dd0da3ff373c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op31no1",
+      "parent_key": "op31",
+      "sequence": 1,
+      "title_original": "Die Löwenbraut",
+      "title_zh": "狮子的新娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 31 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1d3460a3-054b-5d4d-bc25-2067ae6a914a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op31no2",
+      "parent_key": "op31",
+      "sequence": 2,
+      "title_original": "Die Kartenlegerin",
+      "title_zh": "用纸牌算命的姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 31 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文改写"
+        },
+        {
+          "name": "Pierre-Jean de Béranger",
+          "name_zh": "皮埃尔-让·德·贝朗热",
+          "role": "法文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "199e751b-5d04-55bc-873a-8c61dd32af39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op31no3",
+      "parent_key": "op31",
+      "sequence": 3,
+      "title_original": "Die rote Hanne",
+      "title_zh": "红发汉娜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 31 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文改写"
+        },
+        {
+          "name": "Pierre-Jean de Béranger",
+          "name_zh": "皮埃尔-让·德·贝朗热",
+          "role": "法文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e3af6a69-ccb0-59e3-ab79-19bc737d49ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

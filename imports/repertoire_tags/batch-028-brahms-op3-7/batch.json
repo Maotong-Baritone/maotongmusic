@@ -1,0 +1,810 @@
+{
+  "batch_id": "batch-028-brahms-op3-7",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (3|7)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 3 No. 1=Robert Reinick / 罗伯特·莱尼克",
+      "Op. 3 No. 2=August Heinrich Hoffmann von Fallersleben / 霍夫曼·冯·法勒斯莱本",
+      "Op. 3 No. 3=August Heinrich Hoffmann von Fallersleben / 霍夫曼·冯·法勒斯莱本",
+      "Op. 3 No. 4=Friedrich von Bodenstedt / 弗里德里希·冯·博登施泰特",
+      "Op. 3 No. 5=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 3 No. 6=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 7 No. 1=Eduard Ferrand / 爱德华·费朗",
+      "Op. 7 No. 2=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 7 No. 3=Joseph von Eichendorff / 约瑟夫·冯·艾兴多夫",
+      "Op. 7 No. 4=佚名（德国民歌）",
+      "Op. 7 No. 5=佚名（德国民歌）",
+      "Op. 7 No. 6=Ludwig Uhland / 路德维希·乌兰德"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gesänge",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "六首歌"
+      ],
+      "catalog_number": "Op. 3",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "complete"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Gesänge",
+      "title_zh": "六首歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "六首歌曲"
+      ],
+      "catalog_number": "Op. 7",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op3no1",
+      "parent_key": "op3",
+      "sequence": 1,
+      "title_original": "Liebestreu",
+      "title_zh": "忠诚的爱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "忠贞的爱"
+      ],
+      "catalog_number": "Op. 3 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cacc1a60-70a2-43e1-bb88-2124426613f2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c998f8d6-345a-4915-8831-b00a66c3ac1d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0ecd9591-d7ef-4cbb-b18d-d12d169eb557",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op3no2",
+      "parent_key": "op3",
+      "sequence": 2,
+      "title_original": "Liebe und Frühling I",
+      "title_zh": "爱与春天 I",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d77a4b81-b0bd-4a24-90db-68321a443c48",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "231a88d3-0575-402c-a2b0-67b78c81540d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op3no3",
+      "parent_key": "op3",
+      "sequence": 3,
+      "title_original": "Liebe und Frühling II",
+      "title_zh": "爱与春天 II",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d68468d9-e2ec-45fe-ad54-1105ffd6297b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3519e76a-e6ea-44da-943a-0b64225b8b6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op3no4",
+      "parent_key": "op3",
+      "sequence": 4,
+      "title_original": "Lied aus dem Gedicht „Ivan“",
+      "title_zh": "《伊凡》中的歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Bodenstedt",
+          "name_zh": "弗里德里希·冯·博登施泰特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "65efdcfb-e904-4e16-afeb-91e5ac9c5db9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "91a36adb-4afd-4478-a45f-f400ede750a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op3no5",
+      "parent_key": "op3",
+      "sequence": 5,
+      "title_original": "In der Fremde",
+      "title_zh": "在异乡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "908c51e9-ba7b-466d-a6b8-caa2f8262bc1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bab45edb-dfdc-4b6e-9ceb-fbf558d375fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op3no6",
+      "parent_key": "op3",
+      "sequence": 6,
+      "title_original": "Lied (Lindes Rauschen in den Wipfeln)",
+      "title_zh": "树梢轻响",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
+          "role": "contained"
+        },
+        {
+          "public_id": "92a48f62-30d4-4608-bfd2-e664243c01ce",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cf6f12c4-d230-42cf-964e-ffa3407b4279",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a9e7d8f7-be41-4d33-8b1d-859968cd01af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no1",
+      "parent_key": "op7",
+      "sequence": 1,
+      "title_original": "Treue Liebe",
+      "title_zh": "忠贞的爱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Ferrand",
+          "name_zh": "爱德华·费朗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a662f27f-ebaf-4ba5-890c-2dbd9932e708",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e5a85791-2af9-4875-adf8-76467ac19148",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7da43655-188c-469d-9f63-2f7753873300",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no2",
+      "parent_key": "op7",
+      "sequence": 2,
+      "title_original": "Parole",
+      "title_zh": "暗号",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9dcacfe7-64d1-4882-9e8f-ad51b7b0f01b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1e18410e-2ae1-4d4e-961f-028cbaaf279c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no3",
+      "parent_key": "op7",
+      "sequence": 3,
+      "title_original": "Anklänge",
+      "title_zh": "回响",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0f562a15-8617-4361-bed5-a0ca85c0c1f9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "829eaf92-1a22-4ba1-92a0-4615838f0899",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no4",
+      "parent_key": "op7",
+      "sequence": 4,
+      "title_original": "Volkslied",
+      "title_zh": "民歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0fb11ab2-d3f2-4f9c-8dd2-7bde511c28fc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "60a67f9b-e8af-48ee-ba1f-020ce23ec4d6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no5",
+      "parent_key": "op7",
+      "sequence": 5,
+      "title_original": "Die Trauernde",
+      "title_zh": "忧伤的姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "31ea08c0-8a43-495b-b137-ef8d7ae2f795",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "97fac7da-ee24-4e39-97c3-697be4996d22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op7no6",
+      "parent_key": "op7",
+      "sequence": 6,
+      "title_original": "Heimkehr",
+      "title_zh": "归来",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "归乡"
+      ],
+      "catalog_number": "Op. 7 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3adac108-b33c-40a0-a714-2407ba645367",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9bd66865-0140-4913-8403-6e062158e020",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b7ccdb30-40a9-4f22-a4cc-87175c685809",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cc7a9e7e-871b-4093-bbab-a16d76fe6a2c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

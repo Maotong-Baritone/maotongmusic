@@ -1970,7 +1970,7 @@
     {
         "id": 1797656642626,
         "public_id": "1b7e8e2b-b6c1-45eb-ae0e-654fd0277b8e",
-        "title": "3 Shakespeare Songs, Op.6 (Low Voice)",
+        "title": "3 Shakespeare Songs / 三首莎士比亚歌曲, Op. 6（低声版）",
         "composer": "Roger Quilter",
         "work": "",
         "language": "英语",
@@ -1987,7 +1987,22 @@
         "storage_key": "scores/1b/1b7e8e2b-b6c1-45eb-ae0e-654fd0277b8e.pdf",
         "storage_sha256": "27f0b0eaa985870847bf6f061097ed7f9c7ac82ec8f415b51242abf8969ebd2c",
         "storage_size": 2002526,
-        "storage_synced_at": "2026-12-19T05:04:04+00:00"
+        "storage_synced_at": "2026-12-19T05:04:04+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "3 Shakespeare Songs, Op.6 (Low Voice)",
+            "source_work": "",
+            "original_title": "3 Shakespeare Songs",
+            "title_zh": "三首莎士比亚歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 6",
+            "version_label": "低声版",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站另一份同名谱的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287269,
@@ -2084,7 +2099,7 @@
     {
         "id": 1794685287265,
         "public_id": "915f7c42-6746-46a4-a28b-3ee42a7168f8",
-        "title": "Vier Quartette, Op. 92（Breitkopf & Härtel 全集版，整套）",
+        "title": "Vier Quartette / 四首声乐四重唱, Op. 92（Breitkopf & Härtel 全集版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2102,12 +2117,27 @@
         "storage_key": "scores/91/915f7c42-6746-46a4-a28b-3ee42a7168f8.pdf",
         "storage_sha256": "eb416985e97743265a634f4f4b6b4ff391d01bac8e78fad01c302f7265d1b404",
         "storage_size": 2755834,
-        "storage_synced_at": "2026-12-10T21:34:56+00:00"
+        "storage_synced_at": "2026-12-10T21:34:56+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Vier Quartette, Op. 92（Breitkopf & Härtel 全集版，整套）",
+            "source_work": "",
+            "original_title": "Vier Quartette",
+            "title_zh": "四首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 92",
+            "version_label": "Breitkopf & Härtel 全集版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287264,
         "public_id": "ea411834-75fd-4e98-941f-c5ec3ec35b26",
-        "title": "Zigeunerlieder, Op. 103（Breitkopf & Härtel 全集版，11首声乐四重唱）",
+        "title": "Zigeunerlieder / 吉普赛之歌, Op. 103（Breitkopf & Härtel 全集版，11首声乐四重唱）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2125,7 +2155,22 @@
         "storage_key": "scores/ea/ea411834-75fd-4e98-941f-c5ec3ec35b26.pdf",
         "storage_sha256": "d9655732ba9dab0038a7bbdaa3d73c8216066ffdc454a26fd40de246c9f01c97",
         "storage_size": 3471705,
-        "storage_synced_at": "2026-12-10T21:34:57+00:00"
+        "storage_synced_at": "2026-12-10T21:34:57+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Zigeunerlieder, Op. 103（Breitkopf & Härtel 全集版，11首声乐四重唱）",
+            "source_work": "",
+            "original_title": "Zigeunerlieder",
+            "title_zh": "吉普赛之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 103",
+            "version_label": "Breitkopf & Härtel 全集版，11首声乐四重唱",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文册名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287263,
@@ -2337,7 +2382,7 @@
     {
         "id": 1794685287254,
         "public_id": "992997b9-7c22-4b6c-bd80-eb8607bf17f5",
-        "title": "Vier Gesänge, Op. 70（Peters 高声部原调版，整套）",
+        "title": "Vier Gesänge / 四首歌曲, Op. 70（Peters 高声部原调版，整套）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2355,12 +2400,27 @@
         "storage_key": "scores/99/992997b9-7c22-4b6c-bd80-eb8607bf17f5.pdf",
         "storage_sha256": "197592e9652b5384f8bde102d0d77c9c8325733f3acf268e7b82626ac8b3f3ed",
         "storage_size": 1012137,
-        "storage_synced_at": "2026-12-10T08:02:51+00:00"
+        "storage_synced_at": "2026-12-10T08:02:51+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Vier Gesänge, Op. 70（Peters 高声部原调版，整套）",
+            "source_work": "",
+            "original_title": "Vier Gesänge",
+            "title_zh": "四首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 70",
+            "version_label": "Peters 高声部原调版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287253,
         "public_id": "5e6fb99f-f821-453d-9737-4d3920a29df8",
-        "title": "Lieder, Op. 3 Nos. 2–6（Peters 高声部选集）",
+        "title": "Lieder / 歌曲五首, Op. 3（第2–6首·Peters 高声部选集）",
         "work": "Sechs Gesänge, Op. 3",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2378,12 +2438,27 @@
         "storage_key": "scores/5e/5e6fb99f-f821-453d-9737-4d3920a29df8.pdf",
         "storage_sha256": "6173cd9ce4c44845d835ba0796a3e51ada60a278e5bab04d5e9f6e971cfe417c",
         "storage_size": 1705052,
-        "storage_synced_at": "2026-12-10T08:02:51+00:00"
+        "storage_synced_at": "2026-12-10T08:02:51+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lieder, Op. 3 Nos. 2–6（Peters 高声部选集）",
+            "source_work": "Sechs Gesänge, Op. 3",
+            "original_title": "Lieder",
+            "title_zh": "歌曲五首",
+            "aliases_zh": [],
+            "catalog_number": "Op. 3",
+            "version_label": "第2–6首·Peters 高声部选集",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文册名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287252,
         "public_id": "10db81cc-c140-4d78-9603-df4caa243b3c",
-        "title": "Lieder und Romanzen, Op. 14（Breitkopf & Härtel 全集版，整套）",
+        "title": "Lieder und Romanzen / 八首艺术歌曲和浪漫曲, Op. 14（Breitkopf & Härtel 全集版，整套）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2401,7 +2476,22 @@
         "storage_key": "scores/10/10db81cc-c140-4d78-9603-df4caa243b3c.pdf",
         "storage_sha256": "580791e688ab388edca1c8e06a360c1b1032bb6d148985e9affe5824bc610e4b",
         "storage_size": 1651372,
-        "storage_synced_at": "2026-12-10T08:02:51+00:00"
+        "storage_synced_at": "2026-12-10T08:02:51+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lieder und Romanzen, Op. 14（Breitkopf & Härtel 全集版，整套）",
+            "source_work": "",
+            "original_title": "Lieder und Romanzen",
+            "title_zh": "八首艺术歌曲和浪漫曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 14",
+            "version_label": "Breitkopf & Härtel 全集版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287251,
@@ -2429,7 +2519,7 @@
     {
         "id": 1794685287250,
         "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
-        "title": "Fünf Lieder, Op. 49（Simrock 附英译词整套）",
+        "title": "Fünf Lieder / 五首艺术歌曲, Op. 49（Simrock 附英译词整套）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2447,12 +2537,27 @@
         "storage_key": "scores/ed/ed5f40db-cba0-4da2-9e23-71b5409b9370.pdf",
         "storage_sha256": "3a56246be8478c052812ddaef9e6d03af1b74509d87cbb1a118df8c158163e7d",
         "storage_size": 1253188,
-        "storage_synced_at": "2026-12-10T08:02:52+00:00"
+        "storage_synced_at": "2026-12-10T08:02:52+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Fünf Lieder, Op. 49（Simrock 附英译词整套）",
+            "source_work": "",
+            "original_title": "Fünf Lieder",
+            "title_zh": "五首艺术歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 49",
+            "version_label": "Simrock 附英译词整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287249,
         "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
-        "title": "Vier Lieder, Op. 96（Schirmer 附英译词整套）",
+        "title": "Vier Lieder / 四首艺术歌曲, Op. 96（Schirmer 附英译词整套）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2470,7 +2575,22 @@
         "storage_key": "scores/a5/a51322cf-b009-4684-9dea-ee70b506a89b.pdf",
         "storage_sha256": "f692f5695e0cdb86b17b56229c0faf08366a8e7ddc9950b777f28c93c7830b92",
         "storage_size": 9084359,
-        "storage_synced_at": "2026-12-10T08:02:53+00:00"
+        "storage_synced_at": "2026-12-10T08:02:53+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Vier Lieder, Op. 96（Schirmer 附英译词整套）",
+            "source_work": "",
+            "original_title": "Vier Lieder",
+            "title_zh": "四首艺术歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 96",
+            "version_label": "Schirmer 附英译词整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287248,
@@ -2498,7 +2618,7 @@
     {
         "id": 1794685287247,
         "public_id": "274e20d7-1a8e-4ed4-ae43-f315a85d8125",
-        "title": "Liebeslieder-Walzer, Op. 52 Nos. 1–9（Simrock 英德唱词版上册）",
+        "title": "Liebeslieder-Walzer / 爱之歌圆舞曲, Op. 52（第1–9首·Simrock 英德唱词版上册）",
         "work": "Liebeslieder-Walzer, Op. 52",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2516,12 +2636,27 @@
         "storage_key": "scores/27/274e20d7-1a8e-4ed4-ae43-f315a85d8125.pdf",
         "storage_sha256": "9bc58a456ad742cd87d5ac27e1d993505e31b68edb4380dd3326db6fe8613d77",
         "storage_size": 4391024,
-        "storage_synced_at": "2026-12-10T08:02:54+00:00"
+        "storage_synced_at": "2026-12-10T08:02:54+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Liebeslieder-Walzer, Op. 52 Nos. 1–9（Simrock 英德唱词版上册）",
+            "source_work": "Liebeslieder-Walzer, Op. 52",
+            "original_title": "Liebeslieder-Walzer",
+            "title_zh": "爱之歌圆舞曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 52",
+            "version_label": "第1–9首·Simrock 英德唱词版上册",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287246,
         "public_id": "52fb2d44-6aa3-4697-be82-986a305fba6f",
-        "title": "Liebeslieder-Walzer, Op. 52 Nos. 10–18（Simrock 英德唱词版下册）",
+        "title": "Liebeslieder-Walzer / 爱之歌圆舞曲, Op. 52（第10–18首·Simrock 英德唱词版下册）",
         "work": "Liebeslieder-Walzer, Op. 52",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2539,12 +2674,27 @@
         "storage_key": "scores/52/52fb2d44-6aa3-4697-be82-986a305fba6f.pdf",
         "storage_sha256": "4709371a3a29a03b18f461788007ecde301ddd4b2423a9ad085422539c5d57c8",
         "storage_size": 4269280,
-        "storage_synced_at": "2026-12-10T08:02:55+00:00"
+        "storage_synced_at": "2026-12-10T08:02:55+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Liebeslieder-Walzer, Op. 52 Nos. 10–18（Simrock 英德唱词版下册）",
+            "source_work": "Liebeslieder-Walzer, Op. 52",
+            "original_title": "Liebeslieder-Walzer",
+            "title_zh": "爱之歌圆舞曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 52",
+            "version_label": "第10–18首·Simrock 英德唱词版下册",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287245,
         "public_id": "26d54326-0b4b-478b-90df-63ea98be9f11",
-        "title": "Vier Duette, Op. 28（Spina 初版，整套）",
+        "title": "Vier Duette / 四首二重唱, Op. 28（Spina 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2562,12 +2712,27 @@
         "storage_key": "scores/26/26d54326-0b4b-478b-90df-63ea98be9f11.pdf",
         "storage_sha256": "4554c48457677435cab9be301d86f817fcf369c66e8951b6f444521708785dfe",
         "storage_size": 4908400,
-        "storage_synced_at": "2026-11-19T19:29:52+00:00"
+        "storage_synced_at": "2026-11-19T19:29:52+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Vier Duette, Op. 28（Spina 初版，整套）",
+            "source_work": "",
+            "original_title": "Vier Duette",
+            "title_zh": "四首二重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 28",
+            "version_label": "Spina 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287244,
         "public_id": "aae0abf3-c992-486c-bc51-506694ab48bb",
-        "title": "Vier Duette, Op. 61（Simrock 初版，整套）",
+        "title": "Vier Duette / 四首二重唱, Op. 61（Simrock 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2585,12 +2750,27 @@
         "storage_key": "scores/aa/aae0abf3-c992-486c-bc51-506694ab48bb.pdf",
         "storage_sha256": "53c1db733feb3c21abc0bfdefb2aa9aaf1afa9f65415747d346a53811e41a4bc",
         "storage_size": 5382555,
-        "storage_synced_at": "2026-11-19T19:29:53+00:00"
+        "storage_synced_at": "2026-11-19T19:29:53+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Vier Duette, Op. 61（Simrock 初版，整套）",
+            "source_work": "",
+            "original_title": "Vier Duette",
+            "title_zh": "四首二重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 61",
+            "version_label": "Simrock 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287243,
         "public_id": "af20a877-16b5-4b7f-9361-f14be6d8df03",
-        "title": "Fünf Duette, Op. 66（Simrock 初版，整套）",
+        "title": "Fünf Duette / 五首二重唱, Op. 66（Simrock 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2608,12 +2788,27 @@
         "storage_key": "scores/af/af20a877-16b5-4b7f-9361-f14be6d8df03.pdf",
         "storage_sha256": "c541158c2f6ae0ce91fe9a222944ca15b4896325ad8decfda32e7f8004442282",
         "storage_size": 4498461,
-        "storage_synced_at": "2026-11-19T19:29:54+00:00"
+        "storage_synced_at": "2026-11-19T19:29:54+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Fünf Duette, Op. 66（Simrock 初版，整套）",
+            "source_work": "",
+            "original_title": "Fünf Duette",
+            "title_zh": "五首二重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 66",
+            "version_label": "Simrock 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287242,
         "public_id": "b148bdd3-39b2-4142-98be-e24d1b2456e6",
-        "title": "Balladen und Romanzen, Op. 75（Simrock 初版，整套）",
+        "title": "Balladen und Romanzen / 叙事曲与浪漫曲, Op. 75（Simrock 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2631,12 +2826,27 @@
         "storage_key": "scores/b1/b148bdd3-39b2-4142-98be-e24d1b2456e6.pdf",
         "storage_sha256": "33ff3090f3fbf5099536f8de5eee83d7be808311fb212eb24f76e4dc889644c9",
         "storage_size": 8582895,
-        "storage_synced_at": "2026-11-19T19:29:55+00:00"
+        "storage_synced_at": "2026-11-19T19:29:55+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Balladen und Romanzen, Op. 75（Simrock 初版，整套）",
+            "source_work": "",
+            "original_title": "Balladen und Romanzen",
+            "title_zh": "叙事曲与浪漫曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 75",
+            "version_label": "Simrock 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287241,
         "public_id": "743bd2f7-0de6-4df2-967e-6f206f9444db",
-        "title": "Drei Quartette, Op. 31（Breitkopf & Härtel 初版，整套）",
+        "title": "Drei Quartette / 三首声乐四重唱, Op. 31（Breitkopf & Härtel 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2654,12 +2864,27 @@
         "storage_key": "scores/74/743bd2f7-0de6-4df2-967e-6f206f9444db.pdf",
         "storage_sha256": "d523d132142a3890662acc8e5b99fb58772eb02f0dffdd40d660a3dc0bce0a08",
         "storage_size": 7515075,
-        "storage_synced_at": "2026-11-19T19:29:56+00:00"
+        "storage_synced_at": "2026-11-19T19:29:56+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Drei Quartette, Op. 31（Breitkopf & Härtel 初版，整套）",
+            "source_work": "",
+            "original_title": "Drei Quartette",
+            "title_zh": "三首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 31",
+            "version_label": "Breitkopf & Härtel 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287240,
         "public_id": "a712a921-52c7-4b2b-8240-15d4dfe87e6e",
-        "title": "Drei Quartette, Op. 64（Peters 初版，整套）",
+        "title": "Drei Quartette / 三首声乐四重唱, Op. 64（Peters 初版，整套）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2677,12 +2902,27 @@
         "storage_key": "scores/a7/a712a921-52c7-4b2b-8240-15d4dfe87e6e.pdf",
         "storage_sha256": "11acb824ebdcb35a7aa809b71fa4435d0311239c420c1ca98608bc05151a77a8",
         "storage_size": 6955768,
-        "storage_synced_at": "2026-11-19T19:29:57+00:00"
+        "storage_synced_at": "2026-11-19T19:29:57+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Drei Quartette, Op. 64（Peters 初版，整套）",
+            "source_work": "",
+            "original_title": "Drei Quartette",
+            "title_zh": "三首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 64",
+            "version_label": "Peters 初版，整套",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287239,
         "public_id": "4dfc6b7c-2a83-4d1d-b072-a616c619614a",
-        "title": "Mondnacht, WoO 21（Luckhardt 初版）",
+        "title": "Mondnacht / 月夜, WoO 21（Luckhardt 初版）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -2700,7 +2940,22 @@
         "storage_key": "scores/4d/4dfc6b7c-2a83-4d1d-b072-a616c619614a.pdf",
         "storage_sha256": "79a040c6105a33c90fc24932bf88b8d96bcd9e223d5b2ba430970fb8d19edde4",
         "storage_size": 858632,
-        "storage_synced_at": "2026-11-19T19:29:59+00:00"
+        "storage_synced_at": "2026-11-19T19:29:59+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mondnacht, WoO 21（Luckhardt 初版）",
+            "source_work": "",
+            "original_title": "Mondnacht",
+            "title_zh": "月夜",
+            "aliases_zh": [],
+            "catalog_number": "WoO 21",
+            "version_label": "Luckhardt 初版",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1794685287238,
@@ -2797,7 +3052,7 @@
     {
         "id": 1794685287234,
         "public_id": "2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7",
-        "title": "Lieder und Gesänge, Op. 58（Breitkopf & Härtel 全集版，整套）",
+        "title": "Lieder und Gesänge / 八首艺术歌曲, Op. 58（Breitkopf & Härtel 全集版，整套）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -2815,7 +3070,22 @@
         "storage_key": "scores/2b/2b95cbc2-0ee8-432f-8ccb-6fe6fb378ad7.pdf",
         "storage_sha256": "25595360aacda72ad25bfb248b8afacb2aaa313f77c66dc78639d988aa694ecb",
         "storage_size": 3413759,
-        "storage_synced_at": "2026-11-19T19:20:26+00:00"
+        "storage_synced_at": "2026-11-19T19:20:26+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lieder und Gesänge, Op. 58（Breitkopf & Härtel 全集版，整套）",
+            "source_work": "",
+            "original_title": "Lieder und Gesänge",
+            "title_zh": "八首艺术歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 58",
+            "version_label": "Breitkopf & Härtel 全集版，整套",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文册名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "1af1057c-c86b-59c4-89fc-3536d813b268",
@@ -12539,9 +12809,9 @@
     },
     {
         "public_id": "5ef3eb07-cd9e-566a-8bff-8bf0089cd2b6",
-        "title": "Schlußlied des Narren aus: \"Was ihr wollt\", Op. 127 No. 5（中声部版）",
+        "title": "Schlußlied des Narren aus: \"Was ihr wollt\" / 小丑的终场歌（选自《第十二夜》）, Op. 127 No. 5（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -12560,13 +12830,28 @@
         "storage_key": "scores/5e/5ef3eb07-cd9e-566a-8bff-8bf0089cd2b6.pdf",
         "storage_sha256": "49d512a697c6a539fb0f6638cc542c42e13884a249500400216d3245f3fc6334",
         "storage_size": 252250,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Schlußlied des Narren aus: \"Was ihr wollt\", Op. 127 No. 5（中声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Schlußlied des Narren aus: \"Was ihr wollt\"",
+            "title_zh": "小丑的终场歌（选自《第十二夜》）",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 5",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "7e2e22d2-190a-58b5-a99d-0a10934af2ff",
-        "title": "Schlußlied des Narren aus: \"Was ihr wollt\", Op. 127 No. 5（高声部版）",
+        "title": "Schlußlied des Narren aus: \"Was ihr wollt\" / 小丑的终场歌（选自《第十二夜》）, Op. 127 No. 5（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -12585,7 +12870,22 @@
         "storage_key": "scores/7e/7e2e22d2-190a-58b5-a99d-0a10934af2ff.pdf",
         "storage_sha256": "6babb82f7a625c29c694c9dda8894d540c6056cfc47428d9d09900c8011313bf",
         "storage_size": 256510,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Schlußlied des Narren aus: \"Was ihr wollt\", Op. 127 No. 5（高声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Schlußlied des Narren aus: \"Was ihr wollt\"",
+            "title_zh": "小丑的终场歌（选自《第十二夜》）",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 5",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "f526ad24-b4c4-58f9-90b8-44ed6b843d73",
@@ -14783,9 +15083,9 @@
     },
     {
         "public_id": "3d775eb5-4b01-5b20-ad31-81ed95edb1c9",
-        "title": "Sängers Trost, Op. 127 No. 1（中声部版）",
+        "title": "Sängers Trost / 歌者的慰藉, Op. 127 No. 1（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -14804,13 +15104,28 @@
         "storage_key": "scores/3d/3d775eb5-4b01-5b20-ad31-81ed95edb1c9.pdf",
         "storage_sha256": "d72b6a4b1153c79bb0f544df13508d3d661b899100421697e8f3442088dda218",
         "storage_size": 277097,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Sängers Trost, Op. 127 No. 1（中声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Sängers Trost",
+            "title_zh": "歌者的慰藉",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 1",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "4b1cef75-666e-5b47-81aa-641294928b0e",
-        "title": "Sängers Trost, Op. 127 No. 1（高声部版）",
+        "title": "Sängers Trost / 歌者的慰藉, Op. 127 No. 1（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -14829,7 +15144,22 @@
         "storage_key": "scores/4b/4b1cef75-666e-5b47-81aa-641294928b0e.pdf",
         "storage_sha256": "c137f4837785f9e9a49baba5afb30b293b82ad6928a916239a58be55c2d3a181",
         "storage_size": 284691,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Sängers Trost, Op. 127 No. 1（高声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Sängers Trost",
+            "title_zh": "歌者的慰藉",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 1",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "48102d42-d3c4-586a-ac28-b42f9b23b568",
@@ -15341,9 +15671,9 @@
     },
     {
         "public_id": "e72f7430-2071-5f66-95f7-1c261e274d38",
-        "title": "Trost im Gesang, Op. 142 No. 1（中声部版）",
+        "title": "Trost im Gesang / 歌唱中的慰藉, Op. 142 No. 1（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -15362,13 +15692,28 @@
         "storage_key": "scores/e7/e72f7430-2071-5f66-95f7-1c261e274d38.pdf",
         "storage_sha256": "2e7387e8ff87fa0696259bc0349be1fd40816605dcef33f6d72b0f33084b0ad4",
         "storage_size": 426169,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Trost im Gesang, Op. 142 No. 1（中声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Trost im Gesang",
+            "title_zh": "歌唱中的慰藉",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 1",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "13dcdebc-5769-5eb2-aec3-82076c254c47",
-        "title": "Trost im Gesang, Op. 142 No. 1（高声部版）",
+        "title": "Trost im Gesang / 歌唱中的慰藉, Op. 142 No. 1（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -15387,7 +15732,22 @@
         "storage_key": "scores/13/13dcdebc-5769-5eb2-aec3-82076c254c47.pdf",
         "storage_sha256": "fa0d53e047ef9c09c2cbe9ba6d6a23f40e68854e9cddfc577efad2a11376f6d5",
         "storage_size": 324927,
-        "storage_synced_at": "2026-11-14T15:47:24+00:00"
+        "storage_synced_at": "2026-11-14T15:47:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Trost im Gesang, Op. 142 No. 1（高声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Trost im Gesang",
+            "title_zh": "歌唱中的慰藉",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 1",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "20413b19-ca99-5faf-8219-acd8f1742e5f",
@@ -19136,9 +19496,9 @@
     },
     {
         "public_id": "cab933a2-1fb6-54c4-8c5f-b2b04af00b1b",
-        "title": "Im Herbste, RSW:Anh:M2, 8 No. 8（高声部版）",
+        "title": "Im Herbste / 在秋天, RSW:Anh:M2 No. 8（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "11 Songs, RSW:Anh:M2, 8",
+        "work": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -19157,7 +19517,22 @@
         "storage_key": "scores/ca/cab933a2-1fb6-54c4-8c5f-b2b04af00b1b.pdf",
         "storage_sha256": "1b66b2472ef58555e4277c0515b33beb6dba3d40df326bda537e9a35edd66b2d",
         "storage_size": 132069,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Im Herbste, RSW:Anh:M2, 8 No. 8（高声部版）",
+            "source_work": "11 Songs, RSW:Anh:M2, 8",
+            "original_title": "Im Herbste",
+            "title_zh": "在秋天",
+            "aliases_zh": [],
+            "catalog_number": "RSW:Anh:M2 No. 8",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "20d80a10-cea1-5b47-a3b4-8147c55e0cd4",
@@ -20885,9 +21260,9 @@
     },
     {
         "public_id": "3f01ca0a-1f21-5b30-a8a1-841a461949cc",
-        "title": "Jung Volkers Lied, Op. 125 No. 3（中声部版）",
+        "title": "Jung Volkers Lied / 少年福尔克之歌, Op. 125 No. 3（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -20906,13 +21281,28 @@
         "storage_key": "scores/3f/3f01ca0a-1f21-5b30-a8a1-841a461949cc.pdf",
         "storage_sha256": "0300041b9cfbdf577d3fd2c3b00a4091ea5e0876e239e5c175a778de2a42b4d9",
         "storage_size": 314533,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Jung Volkers Lied, Op. 125 No. 3（中声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Jung Volkers Lied",
+            "title_zh": "少年福尔克之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 3",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "ead0c159-8063-5be6-a073-bef625480055",
-        "title": "Jung Volkers Lied, Op. 125 No. 3（高声部版）",
+        "title": "Jung Volkers Lied / 少年福尔克之歌, Op. 125 No. 3（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -20931,7 +21321,22 @@
         "storage_key": "scores/ea/ead0c159-8063-5be6-a073-bef625480055.pdf",
         "storage_sha256": "3e645f031b807dfb63fa7878164e76fa3883c0ef562c94ef5cace065aaf649ea",
         "storage_size": 326247,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Jung Volkers Lied, Op. 125 No. 3（高声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Jung Volkers Lied",
+            "title_zh": "少年福尔克之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 3",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "b48ae29e-9810-5cb8-8b58-d848c3d42070",
@@ -21043,9 +21448,9 @@
     },
     {
         "public_id": "11907083-8591-5550-83f9-be1f17eda036",
-        "title": "Lehn' deine Wang, Op. 142 No. 2（中声部版）",
+        "title": "Lehn' deine Wang / 把你的脸贴着我的脸, Op. 142 No. 2（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -21064,13 +21469,28 @@
         "storage_key": "scores/11/11907083-8591-5550-83f9-be1f17eda036.pdf",
         "storage_sha256": "b93a9594d6f7454915f312d70d333d19f29ed58d8d5381e66be38cd4a91a71a4",
         "storage_size": 311271,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lehn' deine Wang, Op. 142 No. 2（中声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Lehn' deine Wang",
+            "title_zh": "把你的脸贴着我的脸",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 2",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "d5fff36f-a7f2-53cc-b5d7-ca0f7108bae4",
-        "title": "Lehn' deine Wang, Op. 142 No. 2（高声部版）",
+        "title": "Lehn' deine Wang / 把你的脸贴着我的脸, Op. 142 No. 2（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -21089,7 +21509,22 @@
         "storage_key": "scores/d5/d5fff36f-a7f2-53cc-b5d7-ca0f7108bae4.pdf",
         "storage_sha256": "837d5326052009b5dd06acef870bdae2f69258f1647f31b12c27538926569c7e",
         "storage_size": 233683,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lehn' deine Wang, Op. 142 No. 2（高声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Lehn' deine Wang",
+            "title_zh": "把你的脸贴着我的脸",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 2",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "074effde-428a-5503-b00c-1755cc9dce15",
@@ -23403,9 +23838,9 @@
     },
     {
         "public_id": "4edca075-84cf-5a33-895a-dd0da3ff373c",
-        "title": "Mein Wagen rollet langsam, Op. 142 No. 4（中声部版）",
+        "title": "Mein Wagen rollet langsam / 我的马车缓缓前行, Op. 142 No. 4（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -23424,13 +23859,28 @@
         "storage_key": "scores/4e/4edca075-84cf-5a33-895a-dd0da3ff373c.pdf",
         "storage_sha256": "2c594ef9e1d71fa1e1433007d9e38095c39da2485170150fdad5ff08bd9cf9d3",
         "storage_size": 585328,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mein Wagen rollet langsam, Op. 142 No. 4（中声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Mein Wagen rollet langsam",
+            "title_zh": "我的马车缓缓前行",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 4",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "999d2460-affb-5b24-af98-240935f5285b",
-        "title": "Mein Wagen rollet langsam, Op. 142 No. 4（高声部版）",
+        "title": "Mein Wagen rollet langsam / 我的马车缓缓前行, Op. 142 No. 4（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -23449,13 +23899,28 @@
         "storage_key": "scores/99/999d2460-affb-5b24-af98-240935f5285b.pdf",
         "storage_sha256": "2c1a18e9463e0315e5e41c6dd0ddd211567005e5f8a48ef4504582503ae5594b",
         "storage_size": 451455,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mein Wagen rollet langsam, Op. 142 No. 4（高声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Mein Wagen rollet langsam",
+            "title_zh": "我的马车缓缓前行",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 4",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "a331c69a-ffbe-54f0-961f-a67327515540",
-        "title": "Mein altes Roß, Op. 127 No. 4（中声部版）",
+        "title": "Mein altes Roß / 我的老马, Op. 127 No. 4（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -23474,13 +23939,28 @@
         "storage_key": "scores/a3/a331c69a-ffbe-54f0-961f-a67327515540.pdf",
         "storage_sha256": "f261b96fbc9b9dae73f14e87ff6d68c23e37623f88515a3c4f607b3e49da7ff3",
         "storage_size": 519042,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mein altes Roß, Op. 127 No. 4（中声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Mein altes Roß",
+            "title_zh": "我的老马",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 4",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "de5e8a0d-0bcc-589d-b916-474e7929541a",
-        "title": "Mein altes Roß, Op. 127 No. 4（高声部版）",
+        "title": "Mein altes Roß / 我的老马, Op. 127 No. 4（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -23499,7 +23979,22 @@
         "storage_key": "scores/de/de5e8a0d-0bcc-589d-b916-474e7929541a.pdf",
         "storage_sha256": "105e805127da186790f83ab8bf4fedd56877cec6785f2f8adc9b5bb05aa0c016",
         "storage_size": 524198,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mein altes Roß, Op. 127 No. 4（高声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Mein altes Roß",
+            "title_zh": "我的老马",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 4",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "78977f06-29cf-54b1-af2d-86198de7190a",
@@ -24509,9 +25004,9 @@
     },
     {
         "public_id": "560b818d-7b20-5205-8617-ece8b9dd9301",
-        "title": "Mädchen-Schwermut, Op. 142 No. 3（中声部版）",
+        "title": "Mädchen-Schwermut / 少女的忧愁, Op. 142 No. 3（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -24530,13 +25025,28 @@
         "storage_key": "scores/56/560b818d-7b20-5205-8617-ece8b9dd9301.pdf",
         "storage_sha256": "d308d3093b98754df9c15d7aaa4f083400e5a090a2d3c20fd1df7872c18facd2",
         "storage_size": 313957,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mädchen-Schwermut, Op. 142 No. 3（中声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Mädchen-Schwermut",
+            "title_zh": "少女的忧愁",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 3",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "8c354646-9a7a-5f31-a7be-690ab55a75a1",
-        "title": "Mädchen-Schwermut, Op. 142 No. 3（高声部版）",
+        "title": "Mädchen-Schwermut / 少女的忧愁, Op. 142 No. 3（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Gesänge, Op. 142",
+        "work": "4 Gesänge / 四首歌曲, Op. 142",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -24555,7 +25065,22 @@
         "storage_key": "scores/8c/8c354646-9a7a-5f31-a7be-690ab55a75a1.pdf",
         "storage_sha256": "010f1ceabfe81a544aec8154bb5e2e7559dc8a8c7fd29d8a499deb9bd4a9f7be",
         "storage_size": 245050,
-        "storage_synced_at": "2026-11-14T15:46:10+00:00"
+        "storage_synced_at": "2026-11-14T15:46:10+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mädchen-Schwermut, Op. 142 No. 3（高声部版）",
+            "source_work": "4 Gesänge, Op. 142",
+            "original_title": "Mädchen-Schwermut",
+            "title_zh": "少女的忧愁",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142 No. 3",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "30586508-3bfb-590d-ad5d-0e550b41965c",
@@ -25972,9 +26497,9 @@
     },
     {
         "public_id": "6719d77c-aa25-5d55-9338-7b32a9153cb6",
-        "title": "Der leidige Frieden, Op. 117 No. 2（低声部版）",
+        "title": "Der leidige Frieden / 讨厌的和平, Op. 117 No. 2（低声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Husarenlieder, Op. 117",
+        "work": "4 Husarenlieder / 四首轻骑兵之歌, Op. 117",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "低声部、钢琴",
@@ -25993,7 +26518,22 @@
         "storage_key": "scores/67/6719d77c-aa25-5d55-9338-7b32a9153cb6.pdf",
         "storage_sha256": "921856b06fd389e2716c7e13715610bd800747df6703cbe0537c61bb1db62884",
         "storage_size": 472555,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Der leidige Frieden, Op. 117 No. 2（低声部版）",
+            "source_work": "4 Husarenlieder, Op. 117",
+            "original_title": "Der leidige Frieden",
+            "title_zh": "讨厌的和平",
+            "aliases_zh": [],
+            "catalog_number": "Op. 117 No. 2",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "de5dc2d4-39f7-5f6b-b671-b0f1ffbc8081",
@@ -26642,9 +27182,9 @@
     },
     {
         "public_id": "199e751b-5d04-55bc-873a-8c61dd32af39",
-        "title": "Die Kartenlegerin, Op. 31 No. 2（高声部版）",
+        "title": "Die Kartenlegerin / 用纸牌算命的姑娘, Op. 31 No. 2（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "3 Gesänge, Op. 31",
+        "work": "3 Gesänge / 三首歌曲, Op. 31",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -26663,13 +27203,28 @@
         "storage_key": "scores/19/199e751b-5d04-55bc-873a-8c61dd32af39.pdf",
         "storage_sha256": "61af723267541f8abbf36c5dbbfda577a6a42282b9a2c6ed5bed5c24120d3d92",
         "storage_size": 807169,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Die Kartenlegerin, Op. 31 No. 2（高声部版）",
+            "source_work": "3 Gesänge, Op. 31",
+            "original_title": "Die Kartenlegerin",
+            "title_zh": "用纸牌算命的姑娘",
+            "aliases_zh": [],
+            "catalog_number": "Op. 31 No. 2",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "1d3460a3-054b-5d4d-bc25-2067ae6a914a",
-        "title": "Die Löwenbraut, Op. 31 No. 1（高声部版）",
+        "title": "Die Löwenbraut / 狮子的新娘, Op. 31 No. 1（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "3 Gesänge, Op. 31",
+        "work": "3 Gesänge / 三首歌曲, Op. 31",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -26688,13 +27243,28 @@
         "storage_key": "scores/1d/1d3460a3-054b-5d4d-bc25-2067ae6a914a.pdf",
         "storage_sha256": "d8bafc641fa699c14056376f099eef7d630c5f527247ca6a4cc439253d33b4e6",
         "storage_size": 968914,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Die Löwenbraut, Op. 31 No. 1（高声部版）",
+            "source_work": "3 Gesänge, Op. 31",
+            "original_title": "Die Löwenbraut",
+            "title_zh": "狮子的新娘",
+            "aliases_zh": [],
+            "catalog_number": "Op. 31 No. 1",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "318ca737-7bcb-5310-9243-ac48d77362d5",
-        "title": "Die Meerfee, Op. 125 No. 1（中声部版）",
+        "title": "Die Meerfee / 海上仙女, Op. 125 No. 1（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -26713,13 +27283,28 @@
         "storage_key": "scores/31/318ca737-7bcb-5310-9243-ac48d77362d5.pdf",
         "storage_sha256": "a23f56e342761ee3d6145786a4d3cef9652f4219815969d5c415132f29fa7209",
         "storage_size": 320058,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Die Meerfee, Op. 125 No. 1（中声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Die Meerfee",
+            "title_zh": "海上仙女",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 1",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "a14e496c-eb82-5085-aad0-8c3618b14140",
-        "title": "Die Meerfee, Op. 125 No. 1（高声部版）",
+        "title": "Die Meerfee / 海上仙女, Op. 125 No. 1（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -26738,7 +27323,22 @@
         "storage_key": "scores/a1/a14e496c-eb82-5085-aad0-8c3618b14140.pdf",
         "storage_sha256": "1650dfcbdfd8631bc4fa869814efd456d6305e82edd9f332c3ad568ce1e8d80f",
         "storage_size": 330180,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Die Meerfee, Op. 125 No. 1（高声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Die Meerfee",
+            "title_zh": "海上仙女",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 1",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "253d952b-7964-588b-9d8c-b26a50c4b50e",
@@ -28084,9 +28684,9 @@
     },
     {
         "public_id": "e3af6a69-ccb0-59e3-ab79-19bc737d49ed",
-        "title": "Die rote Hanne, Op. 31 No. 3（高声部版）",
+        "title": "Die rote Hanne / 红发汉娜, Op. 31 No. 3（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "3 Gesänge, Op. 31",
+        "work": "3 Gesänge / 三首歌曲, Op. 31",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -28105,7 +28705,22 @@
         "storage_key": "scores/e3/e3af6a69-ccb0-59e3-ab79-19bc737d49ed.pdf",
         "storage_sha256": "4dc60758b2f5f993c5e334d5da9710c32dec2f497b9bf9e41d79bf8ac0381bda",
         "storage_size": 765215,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Die rote Hanne, Op. 31 No. 3（高声部版）",
+            "source_work": "3 Gesänge, Op. 31",
+            "original_title": "Die rote Hanne",
+            "title_zh": "红发汉娜",
+            "aliases_zh": [],
+            "catalog_number": "Op. 31 No. 3",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "27177bfc-8d3f-5f21-b824-4fc580a0c75f",
@@ -29217,9 +29832,9 @@
     },
     {
         "public_id": "2248bffa-a6d3-521e-ad37-ef885d9e909d",
-        "title": "Es leuchtet meine Liebe, Op. 127 No. 3（中声部版）",
+        "title": "Es leuchtet meine Liebe / 我的爱情闪着光, Op. 127 No. 3（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -29238,13 +29853,28 @@
         "storage_key": "scores/22/2248bffa-a6d3-521e-ad37-ef885d9e909d.pdf",
         "storage_sha256": "d0b4b15b7cc17bec2a62b7e03dd420321f4f325d6baf216d39dc4bb2dfe8d9f0",
         "storage_size": 470848,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Es leuchtet meine Liebe, Op. 127 No. 3（中声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Es leuchtet meine Liebe",
+            "title_zh": "我的爱情闪着光",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 3",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "cb593e81-1014-59a6-aa4d-d98f3e501bad",
-        "title": "Es leuchtet meine Liebe, Op. 127 No. 3（高声部版）",
+        "title": "Es leuchtet meine Liebe / 我的爱情闪着光, Op. 127 No. 3（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -29263,7 +29893,22 @@
         "storage_key": "scores/cb/cb593e81-1014-59a6-aa4d-d98f3e501bad.pdf",
         "storage_sha256": "ff215d0d5000759a5833c7c5d7f73feb93a0c7e0f52bc82f415c30c65feae457",
         "storage_size": 490385,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Es leuchtet meine Liebe, Op. 127 No. 3（高声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Es leuchtet meine Liebe",
+            "title_zh": "我的爱情闪着光",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 3",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "26c48f6b-297d-595e-9031-f62cbb3668c7",
@@ -29976,9 +30621,9 @@
     },
     {
         "public_id": "2f86b40b-86a4-5127-9481-549acae34854",
-        "title": "Frühlingslied, Op. 125 No. 4（中声部版）",
+        "title": "Frühlingslied / 春之歌, Op. 125 No. 4（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -29997,13 +30642,28 @@
         "storage_key": "scores/2f/2f86b40b-86a4-5127-9481-549acae34854.pdf",
         "storage_sha256": "16aac152132aa0cc30374a42457df7bf3e27bc243a6f14e9ce22d24c4e0e28b7",
         "storage_size": 248226,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Frühlingslied, Op. 125 No. 4（中声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Frühlingslied",
+            "title_zh": "春之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 4",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "efcde8a3-b5b7-59eb-ad39-b56b1caf333a",
-        "title": "Frühlingslied, Op. 125 No. 4（高声部版）",
+        "title": "Frühlingslied / 春之歌, Op. 125 No. 4（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -30022,13 +30682,28 @@
         "storage_key": "scores/ef/efcde8a3-b5b7-59eb-ad39-b56b1caf333a.pdf",
         "storage_sha256": "236a678d66d2891988fd53a11fceb4753b05171c87eeca67d8e371da9b81ee30",
         "storage_size": 263179,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Frühlingslied, Op. 125 No. 4（高声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Frühlingslied",
+            "title_zh": "春之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 4",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "12e3535a-0ac1-58ea-bae3-92e9229abe32",
-        "title": "Frühlingslust, Op. 125 No. 5（中声部版）",
+        "title": "Frühlingslust / 春天的欢乐, Op. 125 No. 5（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -30047,13 +30722,28 @@
         "storage_key": "scores/12/12e3535a-0ac1-58ea-bae3-92e9229abe32.pdf",
         "storage_sha256": "501e6ad88a259d40eab4c7cb94a4949999a97052a6efb744038e90b68e8a2d30",
         "storage_size": 300148,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Frühlingslust, Op. 125 No. 5（中声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Frühlingslust",
+            "title_zh": "春天的欢乐",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 5",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "288a9f88-3615-58c6-9fdc-fa3370048112",
-        "title": "Frühlingslust, Op. 125 No. 5（高声部版）",
+        "title": "Frühlingslust / 春天的欢乐, Op. 125 No. 5（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -30072,7 +30762,22 @@
         "storage_key": "scores/28/288a9f88-3615-58c6-9fdc-fa3370048112.pdf",
         "storage_sha256": "fc5bcc50cd28a9cabb4755a08b655d55781e526e14beaa2da7c9fe0b44a54b83",
         "storage_size": 311671,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Frühlingslust, Op. 125 No. 5（高声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Frühlingslust",
+            "title_zh": "春天的欢乐",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 5",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "1131203f-8133-5643-94ff-06682e0ee006",
@@ -30253,7 +30958,7 @@
     },
     {
         "public_id": "21fbe17a-0b9a-59c2-8073-1c73b501cf6e",
-        "title": "Gedichte der Königin Maria Stuart, Op. 135（中声部版）",
+        "title": "Gedichte der Königin Maria Stuart / 玛丽·斯图亚特女王之诗, Op. 135（中声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -30274,7 +30979,22 @@
         "storage_key": "scores/21/21fbe17a-0b9a-59c2-8073-1c73b501cf6e.pdf",
         "storage_sha256": "5d8ff0d2beff0e768f7ea82c6981eb68661f38c5fe9c0ef9888f3a7cb4511f84",
         "storage_size": 1010950,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Gedichte der Königin Maria Stuart, Op. 135（中声部版）",
+            "source_work": "",
+            "original_title": "Gedichte der Königin Maria Stuart",
+            "title_zh": "玛丽·斯图亚特女王之诗",
+            "aliases_zh": [],
+            "catalog_number": "Op. 135",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "e207538d-4bff-5c11-b010-215b4276f1af",
@@ -31478,9 +32198,9 @@
     },
     {
         "public_id": "a42b28c6-aa2a-5502-943d-449d14ea4a84",
-        "title": "Hirtenknabe, RSW:Anh:M2, 9 No. 9（高声部版）",
+        "title": "Hirtenknabe / 牧童, RSW:Anh:M2 No. 9（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "11 Songs, RSW:Anh:M2, 9",
+        "work": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -31499,7 +32219,22 @@
         "storage_key": "scores/a4/a42b28c6-aa2a-5502-943d-449d14ea4a84.pdf",
         "storage_sha256": "2e7f2e0d5218d8a3fb4dc9a95f5bb9127407bf54ab2ecc4c28e1fc5b89cb2b82",
         "storage_size": 122131,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Hirtenknabe, RSW:Anh:M2, 9 No. 9（高声部版）",
+            "source_work": "11 Songs, RSW:Anh:M2, 9",
+            "original_title": "Hirtenknabe",
+            "title_zh": "牧童",
+            "aliases_zh": [],
+            "catalog_number": "RSW:Anh:M2 No. 9",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "68f9e2a5-a028-55d3-a2d0-3d9b4d3f6e5d",
@@ -31842,9 +32577,9 @@
     },
     {
         "public_id": "b0955be3-0179-53e5-9165-8d24719f7b4e",
-        "title": "Husarenabzug, Op. 125 No. 2（中声部版）",
+        "title": "Husarenabzug / 轻骑兵出征, Op. 125 No. 2（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -31863,13 +32598,28 @@
         "storage_key": "scores/b0/b0955be3-0179-53e5-9165-8d24719f7b4e.pdf",
         "storage_sha256": "6290fb1394848d424e7c132caf0282b727b640cd9292a3c4d3156f97ca09eed2",
         "storage_size": 807914,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Husarenabzug, Op. 125 No. 2（中声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Husarenabzug",
+            "title_zh": "轻骑兵出征",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 2",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "ec46ba49-daf0-57fd-b81b-ff32359cda10",
-        "title": "Husarenabzug, Op. 125 No. 2（高声部版）",
+        "title": "Husarenabzug / 轻骑兵出征, Op. 125 No. 2（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 heitere Gesänge, Op. 125",
+        "work": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -31888,7 +32638,22 @@
         "storage_key": "scores/ec/ec46ba49-daf0-57fd-b81b-ff32359cda10.pdf",
         "storage_sha256": "45514915b581531b57a1ec5de1aef4907f0dc5a68b973d8084d79c5573aa5ac8",
         "storage_size": 837191,
-        "storage_synced_at": "2026-11-14T15:45:09+00:00"
+        "storage_synced_at": "2026-11-14T15:45:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Husarenabzug, Op. 125 No. 2（高声部版）",
+            "source_work": "5 heitere Gesänge, Op. 125",
+            "original_title": "Husarenabzug",
+            "title_zh": "轻骑兵出征",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125 No. 2",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "875e4672-38b9-55a7-b896-b46887cbfd06",
@@ -33144,7 +33909,7 @@
     },
     {
         "public_id": "60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf",
-        "title": "3 Gesänge, Op. 31（高声部版）",
+        "title": "3 Gesänge / 三首歌曲, Op. 31（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33165,7 +33930,22 @@
         "storage_key": "scores/60/60c2d8c3-5aa2-5cd7-a314-2dd188a7f0bf.pdf",
         "storage_sha256": "5b414c1a92f1dd01ce076172737d48e8b471707e95dcb0784696980ee10307cb",
         "storage_size": 2402343,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "3 Gesänge, Op. 31（高声部版）",
+            "source_work": "",
+            "original_title": "3 Gesänge",
+            "title_zh": "三首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 31",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "0a806ac3-d393-585d-9424-8245ae0725aa",
@@ -33271,7 +34051,7 @@
     },
     {
         "public_id": "910be4f4-9729-5a27-b74a-470c7054800d",
-        "title": "4 Gesänge, Op. 142（中声部版）",
+        "title": "4 Gesänge / 四首歌曲, Op. 142（中声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33292,11 +34072,26 @@
         "storage_key": "scores/91/910be4f4-9729-5a27-b74a-470c7054800d.pdf",
         "storage_sha256": "e69fc52e9a947c0325ec7da2b82e9866c2a14faa55e045fae6a70365e3cd4748",
         "storage_size": 1613442,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Gesänge, Op. 142（中声部版）",
+            "source_work": "",
+            "original_title": "4 Gesänge",
+            "title_zh": "四首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "d80c62a9-fe9b-5b01-80de-9dafa084d21e",
-        "title": "4 Gesänge, Op. 142（高声部版）",
+        "title": "4 Gesänge / 四首歌曲, Op. 142（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33317,11 +34112,26 @@
         "storage_key": "scores/d8/d80c62a9-fe9b-5b01-80de-9dafa084d21e.pdf",
         "storage_sha256": "a85b268d505ecf6f38c9636ba405e46d70113ac1f8f57a16bdb56a1b611d5dd8",
         "storage_size": 1254319,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Gesänge, Op. 142（高声部版）",
+            "source_work": "",
+            "original_title": "4 Gesänge",
+            "title_zh": "四首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 142",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "24b2be92-be0a-5e3c-950f-7f67c4e98021",
-        "title": "4 Husarenlieder, Op. 117（低声部版）",
+        "title": "4 Husarenlieder / 四首轻骑兵之歌, Op. 117（低声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33342,7 +34152,22 @@
         "storage_key": "scores/24/24b2be92-be0a-5e3c-950f-7f67c4e98021.pdf",
         "storage_sha256": "6f6a2722ca1d3923ef6c65da7e4c38d5789547f2e18ecb02c080adc7254e1843",
         "storage_size": 1348801,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Husarenlieder, Op. 117（低声部版）",
+            "source_work": "",
+            "original_title": "4 Husarenlieder",
+            "title_zh": "四首轻骑兵之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 117",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
@@ -33482,7 +34307,7 @@
     },
     {
         "public_id": "41b988f9-244e-525e-93ca-83aab5c98a4e",
-        "title": "5 Lieder und Gesänge, Op. 127（中声部版）",
+        "title": "5 Lieder und Gesänge / 五首歌曲, Op. 127（中声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33503,11 +34328,26 @@
         "storage_key": "scores/41/41b988f9-244e-525e-93ca-83aab5c98a4e.pdf",
         "storage_sha256": "58791564b294c5b18453f0ee29f5959116af4f07bfbfdca4f77b189f8ba085a3",
         "storage_size": 1862870,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "5 Lieder und Gesänge, Op. 127（中声部版）",
+            "source_work": "",
+            "original_title": "5 Lieder und Gesänge",
+            "title_zh": "五首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "2b7c320a-8923-5e29-885c-a83ec9593b66",
-        "title": "5 Lieder und Gesänge, Op. 127（高声部版）",
+        "title": "5 Lieder und Gesänge / 五首歌曲, Op. 127（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33528,11 +34368,26 @@
         "storage_key": "scores/2b/2b7c320a-8923-5e29-885c-a83ec9593b66.pdf",
         "storage_sha256": "9bd43a552d6fb0f2c19a0317e88fec5d9c7b6f2d273b1106a2479722272f7b7b",
         "storage_size": 1813753,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "5 Lieder und Gesänge, Op. 127（高声部版）",
+            "source_work": "",
+            "original_title": "5 Lieder und Gesänge",
+            "title_zh": "五首歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "df540af5-17ad-5608-91da-920082e973a8",
-        "title": "5 heitere Gesänge, Op. 125（中声部版）",
+        "title": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125（中声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33553,11 +34408,26 @@
         "storage_key": "scores/df/df540af5-17ad-5608-91da-920082e973a8.pdf",
         "storage_sha256": "73163cd97dcf0421ef961482fc168de62557d9df1a8c26d0e7554605d0d86b87",
         "storage_size": 1989795,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "5 heitere Gesänge, Op. 125（中声部版）",
+            "source_work": "",
+            "original_title": "5 heitere Gesänge",
+            "title_zh": "五首欢快的歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "f76dde5f-b2c0-5ec3-9112-0b21d4d062ea",
-        "title": "5 heitere Gesänge, Op. 125（高声部版）",
+        "title": "5 heitere Gesänge / 五首欢快的歌曲, Op. 125（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "声乐套曲",
@@ -33578,7 +34448,22 @@
         "storage_key": "scores/f7/f76dde5f-b2c0-5ec3-9112-0b21d4d062ea.pdf",
         "storage_sha256": "914906eebd78a5560b549818fd5f3a317a55287ac242a68ce8301502d3291953",
         "storage_size": 2067384,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "5 heitere Gesänge, Op. 125（高声部版）",
+            "source_work": "",
+            "original_title": "5 heitere Gesänge",
+            "title_zh": "五首欢快的歌曲",
+            "aliases_zh": [],
+            "catalog_number": "Op. 125",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "c235930c-8c0f-5acb-8316-d96d04f64da7",
@@ -34918,9 +35803,9 @@
     },
     {
         "public_id": "1323297f-c04d-5f5b-8929-23c72f892d12",
-        "title": "An Anna (II), RSW:Anh:M2, 7 No. 7（高声部版）",
+        "title": "An Anna (II) / 致安娜（其二）, RSW:Anh:M2 No. 7（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "11 Songs, RSW:Anh:M2, 7",
+        "work": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -34939,7 +35824,22 @@
         "storage_key": "scores/13/1323297f-c04d-5f5b-8929-23c72f892d12.pdf",
         "storage_sha256": "ff12d15925941e18eb82fa0abb603eeb0d3f544a5238631326b0a85680a7d9b1",
         "storage_size": 303514,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "An Anna (II), RSW:Anh:M2, 7 No. 7（高声部版）",
+            "source_work": "11 Songs, RSW:Anh:M2, 7",
+            "original_title": "An Anna (II)",
+            "title_zh": "致安娜（其二）",
+            "aliases_zh": [],
+            "catalog_number": "RSW:Anh:M2 No. 7",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "8b194524-619c-56e5-82de-e9fd12171f93",
@@ -36988,7 +37888,7 @@
     },
     {
         "public_id": "343321cd-acbd-59ce-b78f-2f53dd67f2a2",
-        "title": "Belsazar, Op. 57（高声部版）",
+        "title": "Belsazar / 伯沙撒, Op. 57（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "艺术歌曲",
@@ -37009,11 +37909,26 @@
         "storage_key": "scores/34/343321cd-acbd-59ce-b78f-2f53dd67f2a2.pdf",
         "storage_sha256": "0cda2b3ca4b9da8d938aecf9699557001ae8bb41ca7dd74f1a8aacaa171a66a2",
         "storage_size": 834136,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Belsazar, Op. 57（高声部版）",
+            "source_work": "",
+            "original_title": "Belsazar",
+            "title_zh": "伯沙撒",
+            "aliases_zh": [],
+            "catalog_number": "Op. 57",
+            "version_label": "高声部版",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站另一份同名谱的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "33c4de1c-b65f-5d6f-a75b-d6800d1b10cd",
-        "title": "Der Handschuh, Op. 87（高声部版）",
+        "title": "Der Handschuh / 手套, Op. 87（高声部版）",
         "composer": "Robert Schumann/舒曼",
         "work": "",
         "category": "艺术歌曲",
@@ -37034,7 +37949,22 @@
         "storage_key": "scores/33/33c4de1c-b65f-5d6f-a75b-d6800d1b10cd.pdf",
         "storage_sha256": "0db8f3d208c9d14f4b7c0f402cdf3817ca9367b4570e93be550807c54faa4c44",
         "storage_size": 998081,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Der Handschuh, Op. 87（高声部版）",
+            "source_work": "",
+            "original_title": "Der Handschuh",
+            "title_zh": "手套",
+            "aliases_zh": [],
+            "catalog_number": "Op. 87",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "2f4eb6f3-cd54-5d2c-9cc4-b12c708d850e",
@@ -37476,9 +38406,9 @@
     },
     {
         "public_id": "d85c36a4-d45b-593f-9bfb-32074ec3e7ec",
-        "title": "Da liegt der Feinde gestreckte Schar, Op. 117 No. 4（低声部版）",
+        "title": "Da liegt der Feinde gestreckte Schar / 敌人成排倒在那里, Op. 117 No. 4（低声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Husarenlieder, Op. 117",
+        "work": "4 Husarenlieder / 四首轻骑兵之歌, Op. 117",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "低声部、钢琴",
@@ -37497,7 +38427,22 @@
         "storage_key": "scores/d8/d85c36a4-d45b-593f-9bfb-32074ec3e7ec.pdf",
         "storage_sha256": "8345bb109fbb27874a20bd1bc41f7ae2850902b38d73ae50d9300257e74fd553",
         "storage_size": 306944,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Da liegt der Feinde gestreckte Schar, Op. 117 No. 4（低声部版）",
+            "source_work": "4 Husarenlieder, Op. 117",
+            "original_title": "Da liegt der Feinde gestreckte Schar",
+            "title_zh": "敌人成排倒在那里",
+            "aliases_zh": [],
+            "catalog_number": "Op. 117 No. 4",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "d5bdc34a-716b-52ca-9756-f0295616b4c3",
@@ -37809,9 +38754,9 @@
     },
     {
         "public_id": "21e7e4e6-15c4-58b8-9f14-a28c81b640ff",
-        "title": "Dein Angesicht, Op. 127 No. 2（中声部版）",
+        "title": "Dein Angesicht / 你的脸庞, Op. 127 No. 2（中声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "中声部、钢琴",
@@ -37830,13 +38775,28 @@
         "storage_key": "scores/21/21e7e4e6-15c4-58b8-9f14-a28c81b640ff.pdf",
         "storage_sha256": "fd03e548c775dcadb055ae845f6c227caa578d6d846adcc90b85f9e03c411d92",
         "storage_size": 344191,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Dein Angesicht, Op. 127 No. 2（中声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Dein Angesicht",
+            "title_zh": "你的脸庞",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 2",
+            "version_label": "中声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "3e13882c-e3b4-5528-be47-5ed433bbe123",
-        "title": "Dein Angesicht, Op. 127 No. 2（低声部版）",
+        "title": "Dein Angesicht / 你的脸庞, Op. 127 No. 2（低声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "低声部、钢琴",
@@ -37855,13 +38815,28 @@
         "storage_key": "scores/3e/3e13882c-e3b4-5528-be47-5ed433bbe123.pdf",
         "storage_sha256": "4efb6615e44c69da29638eeda3b56155cc5f0fd472c9cae81aefc795fedbfd87",
         "storage_size": 255453,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Dein Angesicht, Op. 127 No. 2（低声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Dein Angesicht",
+            "title_zh": "你的脸庞",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 2",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "35ec4d5f-aa4e-5cbf-bb3c-8bef2b622393",
-        "title": "Dein Angesicht, Op. 127 No. 2（高声部版）",
+        "title": "Dein Angesicht / 你的脸庞, Op. 127 No. 2（高声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "5 Lieder und Gesänge, Op. 127",
+        "work": "5 Lieder und Gesänge / 五首歌曲, Op. 127",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "高声部、钢琴",
@@ -37880,7 +38855,22 @@
         "storage_key": "scores/35/35ec4d5f-aa4e-5cbf-bb3c-8bef2b622393.pdf",
         "storage_sha256": "8fd48151d8921dc074e7d8aef0c99f32f6adb5a67bac5bfd6121790c21c90487",
         "storage_size": 258549,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Dein Angesicht, Op. 127 No. 2（高声部版）",
+            "source_work": "5 Lieder und Gesänge, Op. 127",
+            "original_title": "Dein Angesicht",
+            "title_zh": "你的脸庞",
+            "aliases_zh": [],
+            "catalog_number": "Op. 127 No. 2",
+            "version_label": "高声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "49deb9ee-64d1-564b-8cce-dac3f4de7d63",
@@ -38116,9 +39106,9 @@
     },
     {
         "public_id": "87b1562e-05fa-5b55-8691-b7fd31bb7867",
-        "title": "Den grünen Zeigern, Op. 117 No. 3（低声部版）",
+        "title": "Den grünen Zeigern / 追随绿色的酒家招牌, Op. 117 No. 3（低声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Husarenlieder, Op. 117",
+        "work": "4 Husarenlieder / 四首轻骑兵之歌, Op. 117",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "低声部、钢琴",
@@ -38137,7 +39127,22 @@
         "storage_key": "scores/87/87b1562e-05fa-5b55-8691-b7fd31bb7867.pdf",
         "storage_sha256": "ac2be0d171da592e38dc0f13278757cf9d6b083e9f45e0d52398a5958fa59d30",
         "storage_size": 272462,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Den grünen Zeigern, Op. 117 No. 3（低声部版）",
+            "source_work": "4 Husarenlieder, Op. 117",
+            "original_title": "Den grünen Zeigern",
+            "title_zh": "追随绿色的酒家招牌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 117 No. 3",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "9458b985-3fdc-52cb-8f80-5f10fd49a98e",
@@ -38491,9 +39496,9 @@
     },
     {
         "public_id": "1b37c9c0-d0b1-5bf8-a1b7-5806b4d44653",
-        "title": "Der Husar, trara!, Op. 117 No. 1（低声部版）",
+        "title": "Der Husar, trara! / 轻骑兵，特啦啦！, Op. 117 No. 1（低声部版）",
         "composer": "Robert Schumann/舒曼",
-        "work": "4 Husarenlieder, Op. 117",
+        "work": "4 Husarenlieder / 四首轻骑兵之歌, Op. 117",
         "category": "艺术歌曲",
         "sub_category": "",
         "voice_types": "低声部、钢琴",
@@ -38512,7 +39517,22 @@
         "storage_key": "scores/1b/1b37c9c0-d0b1-5bf8-a1b7-5806b4d44653.pdf",
         "storage_sha256": "dc020a967e64b83d4e58c39831a2e0f8993b9609fcd0e3c74ba1d4f84b6ce676",
         "storage_size": 297684,
-        "storage_synced_at": "2026-11-14T15:44:07+00:00"
+        "storage_synced_at": "2026-11-14T15:44:07+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Der Husar, trara!, Op. 117 No. 1（低声部版）",
+            "source_work": "4 Husarenlieder, Op. 117",
+            "original_title": "Der Husar, trara!",
+            "title_zh": "轻骑兵，特啦啦！",
+            "aliases_zh": [],
+            "catalog_number": "Op. 117 No. 1",
+            "version_label": "低声部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "public_id": "d70643c0-587f-5764-a66e-2ff5bf578471",
@@ -65293,7 +66313,7 @@
     {
         "id": 1790049743236,
         "public_id": "05df57b7-55dc-4edd-a912-efce92c53c75",
-        "title": "4 Quartets, Op. 92：女高音分谱",
+        "title": "4 Quartets / 四首声乐四重唱, Op. 92（女高音分谱）",
         "work": "4 Quartets, Op. 92",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -65311,12 +66331,27 @@
         "storage_key": "scores/05/05df57b7-55dc-4edd-a912-efce92c53c75.pdf",
         "storage_sha256": "494dff73148b0b4c42498e641350e96d8e35155b567b995ccde29c6615aa59e3",
         "storage_size": 374600,
-        "storage_synced_at": "2026-11-02T23:35:53+00:00"
+        "storage_synced_at": "2026-11-02T23:35:53+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Quartets, Op. 92：女高音分谱",
+            "source_work": "4 Quartets, Op. 92",
+            "original_title": "4 Quartets",
+            "title_zh": "四首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 92",
+            "version_label": "女高音分谱",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049743235,
         "public_id": "86d95bb9-c64a-4148-bbce-d581304cc495",
-        "title": "4 Quartets, Op. 92：女低音分谱",
+        "title": "4 Quartets / 四首声乐四重唱, Op. 92（女低音分谱）",
         "work": "4 Quartets, Op. 92",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -65334,12 +66369,27 @@
         "storage_key": "scores/86/86d95bb9-c64a-4148-bbce-d581304cc495.pdf",
         "storage_sha256": "1a0e8456fbc906b0306807e351020c7c3c24156f2f8f22684236533cd6a23e13",
         "storage_size": 377447,
-        "storage_synced_at": "2026-11-02T23:35:54+00:00"
+        "storage_synced_at": "2026-11-02T23:35:54+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Quartets, Op. 92：女低音分谱",
+            "source_work": "4 Quartets, Op. 92",
+            "original_title": "4 Quartets",
+            "title_zh": "四首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 92",
+            "version_label": "女低音分谱",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049743234,
         "public_id": "51f476bf-2758-42bb-9876-b94a73302852",
-        "title": "4 Quartets, Op. 92：男高音分谱",
+        "title": "4 Quartets / 四首声乐四重唱, Op. 92（男高音分谱）",
         "work": "4 Quartets, Op. 92",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -65357,12 +66407,27 @@
         "storage_key": "scores/51/51f476bf-2758-42bb-9876-b94a73302852.pdf",
         "storage_sha256": "d1049512d53f6b2e1ecaa421721abc63d7ecd5d166aac3b081548e15742c7eff",
         "storage_size": 389792,
-        "storage_synced_at": "2026-11-02T23:35:54+00:00"
+        "storage_synced_at": "2026-11-02T23:35:54+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Quartets, Op. 92：男高音分谱",
+            "source_work": "4 Quartets, Op. 92",
+            "original_title": "4 Quartets",
+            "title_zh": "四首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 92",
+            "version_label": "男高音分谱",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049743233,
         "public_id": "8b09513e-28df-4418-bacc-33bc9db5fe90",
-        "title": "4 Quartets, Op. 92：男低音分谱",
+        "title": "4 Quartets / 四首声乐四重唱, Op. 92（男低音分谱）",
         "work": "4 Quartets, Op. 92",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -65380,7 +66445,22 @@
         "storage_key": "scores/8b/8b09513e-28df-4418-bacc-33bc9db5fe90.pdf",
         "storage_sha256": "d700db32a2f563d146e461ab2b93701c43f14052a9b71a602b0512dacae18bd7",
         "storage_size": 354928,
-        "storage_synced_at": "2026-11-02T23:35:55+00:00"
+        "storage_synced_at": "2026-11-02T23:35:55+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "4 Quartets, Op. 92：男低音分谱",
+            "source_work": "4 Quartets, Op. 92",
+            "original_title": "4 Quartets",
+            "title_zh": "四首声乐四重唱",
+            "aliases_zh": [],
+            "catalog_number": "Op. 92",
+            "version_label": "男低音分谱",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用本站同一作品其他版本的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049743232,
@@ -68293,7 +69373,7 @@
     {
         "id": 1790049742778,
         "public_id": "51516836-b055-5f9a-b8a7-ed53a7b071f8",
-        "title": "Zion’s walls",
+        "title": "Zion’s walls / 锡安的城墙",
         "work": "Old American Songs",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68310,7 +69390,22 @@
         "storage_key": "scores/51/51516836-b055-5f9a-b8a7-ed53a7b071f8.pdf",
         "storage_sha256": "020c8ca5e56e90e231a1eba6b8fd55448fd3371052a57f77b5f8febe615696fa",
         "storage_size": 3175113,
-        "storage_synced_at": "2026-10-30T19:41:30+00:00"
+        "storage_synced_at": "2026-10-30T19:41:30+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Zion’s walls",
+            "source_work": "Old American Songs",
+            "original_title": "Zion’s walls",
+            "title_zh": "锡安的城墙",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "科普兰《古老的美国歌曲》第二集，据复兴派赞美诗曲调改编。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742777,
@@ -68359,7 +69454,7 @@
     {
         "id": 1790049742775,
         "public_id": "ea8a6953-60e3-5e9f-97bb-76b13f65e212",
-        "title": "I will go with my father a-ploughing",
+        "title": "I will go with my father a-ploughing / 我要跟父亲去犁田",
         "work": "Three Pastoral Songs, Op.22",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68376,7 +69471,22 @@
         "storage_key": "scores/ea/ea8a6953-60e3-5e9f-97bb-76b13f65e212.pdf",
         "storage_sha256": "01471ec813c9f6a15675595e35676426747898bad102a01f2473d7092ebf0b32",
         "storage_size": 572743,
-        "storage_synced_at": "2026-10-30T19:41:30+00:00"
+        "storage_synced_at": "2026-10-30T19:41:30+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "I will go with my father a-ploughing",
+            "source_work": "Three Pastoral Songs, Op.22",
+            "original_title": "I will go with my father a-ploughing",
+            "title_zh": "我要跟父亲去犁田",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "《三首田园歌曲》之一。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742774,
@@ -68403,7 +69513,7 @@
     {
         "id": 1790049742773,
         "public_id": "968df9b4-bb1c-5959-99ea-e87009bf5807",
-        "title": "The things our fathers loved（谱版1）",
+        "title": "The things our fathers loved / 父辈所爱的事物（谱版1）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68420,12 +69530,27 @@
         "storage_key": "scores/96/968df9b4-bb1c-5959-99ea-e87009bf5807.pdf",
         "storage_sha256": "bbe2e7a5729a5c55db42e5bc7540859524a3fadc4b245b657ec7f51ccb218faa",
         "storage_size": 281756,
-        "storage_synced_at": "2026-10-30T19:41:30+00:00"
+        "storage_synced_at": "2026-10-30T19:41:30+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "The things our fathers loved（谱版1）",
+            "source_work": "",
+            "original_title": "The things our fathers loved",
+            "title_zh": "父辈所爱的事物",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "谱版1",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742772,
         "public_id": "6e80c6f3-5a3d-5274-a0d9-1d86798a906d",
-        "title": "The things our fathers loved（谱版2）",
+        "title": "The things our fathers loved / 父辈所爱的事物（谱版2）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68442,7 +69567,22 @@
         "storage_key": "scores/6e/6e80c6f3-5a3d-5274-a0d9-1d86798a906d.pdf",
         "storage_sha256": "457471ffadcb9ed70137efe0890ba10d533001805b1a2885654780afd3765a99",
         "storage_size": 110571,
-        "storage_synced_at": "2026-10-30T19:41:30+00:00"
+        "storage_synced_at": "2026-10-30T19:41:30+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "The things our fathers loved（谱版2）",
+            "source_work": "",
+            "original_title": "The things our fathers loved",
+            "title_zh": "父辈所爱的事物",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "谱版2",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742771,
@@ -68513,7 +69653,7 @@
     {
         "id": 1790049742768,
         "public_id": "21250e9c-1d7b-5830-a029-4f69d88018e6",
-        "title": "It was a lover and his lass（声乐二部版）",
+        "title": "It was a lover and his lass / 情人和他的姑娘（声乐二部版）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "二重唱",
@@ -68530,7 +69670,22 @@
         "storage_key": "scores/21/21250e9c-1d7b-5830-a029-4f69d88018e6.pdf",
         "storage_sha256": "657a19dedda0ee99fb54e566052e130e3182ff27b61959e511ea1b8923dfb977",
         "storage_size": 240353,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "It was a lover and his lass（声乐二部版）",
+            "source_work": "",
+            "original_title": "It was a lover and his lass",
+            "title_zh": "情人和他的姑娘",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "声乐二部版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "莎士比亚《皆大欢喜》中的歌。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742767,
@@ -68623,7 +69778,7 @@
     {
         "id": 1790049742763,
         "public_id": "e20c4f04-19b5-58d7-b14e-915640b5efcc",
-        "title": "Dear March, come in!",
+        "title": "Dear March, come in! / 亲爱的三月，请进！",
         "work": "Twelve Poems of Emily Dickinson",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68640,12 +69795,27 @@
         "storage_key": "scores/e2/e20c4f04-19b5-58d7-b14e-915640b5efcc.pdf",
         "storage_sha256": "31646332f0bf77c712469a510ef4f0fa5e188222c4df597e50cefa9769ea8ead",
         "storage_size": 785385,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Dear March, come in!",
+            "source_work": "Twelve Poems of Emily Dickinson",
+            "original_title": "Dear March, come in!",
+            "title_zh": "亲爱的三月，请进！",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "狄金森诗，诗人把三月当作来访的客人招呼。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742762,
         "public_id": "b2ed46c9-5b6c-5fd1-a20b-1110b33bb0d9",
-        "title": "Long time ago",
+        "title": "Long time ago / 很久以前",
         "work": "Old American Songs",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68662,12 +69832,27 @@
         "storage_key": "scores/b2/b2ed46c9-5b6c-5fd1-a20b-1110b33bb0d9.pdf",
         "storage_sha256": "8d2afdf87ca6fde8e71279458eaca226ecb3fbcb630a6de34bbf67277e643e3d",
         "storage_size": 144041,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Long time ago",
+            "source_work": "Old American Songs",
+            "original_title": "Long time ago",
+            "title_zh": "很久以前",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "科普兰《古老的美国歌曲》第一集。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742761,
         "public_id": "85d6b220-8bf0-5b59-9650-cd4384c8d91b",
-        "title": "Going to Heaven!",
+        "title": "Going to Heaven! / 上天堂去！",
         "work": "Twelve Poems of Emily Dickinson",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68684,12 +69869,27 @@
         "storage_key": "scores/85/85d6b220-8bf0-5b59-9650-cd4384c8d91b.pdf",
         "storage_sha256": "d72ca0bb5187dc9198694295ec502f95b0ae8f1ad46562b76cf3c8f9f9d5c015",
         "storage_size": 797360,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Going to Heaven!",
+            "source_work": "Twelve Poems of Emily Dickinson",
+            "original_title": "Going to Heaven!",
+            "title_zh": "上天堂去！",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "狄金森诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742760,
         "public_id": "bf54f13b-daba-54fb-b475-5eff3945b797",
-        "title": "Simple gifts",
+        "title": "Simple gifts / 简单的恩赐",
         "work": "Old American Songs",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68706,12 +69906,29 @@
         "storage_key": "scores/bf/bf54f13b-daba-54fb-b475-5eff3945b797.pdf",
         "storage_sha256": "d6c098f72ed272a71bbcf77dfb6593dd60384b9e41fc25c70f231d60b0d35505",
         "storage_size": 36395,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Simple gifts",
+            "source_work": "Old American Songs",
+            "original_title": "Simple gifts",
+            "title_zh": "简单的恩赐",
+            "aliases_zh": [
+                "简单的礼物"
+            ],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "震教徒歌曲，“gifts”指上天的恩赐。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742759,
         "public_id": "bb447dea-30b0-522d-962e-2ead6918e54f",
-        "title": "Why do they shut me out of Heaven?",
+        "title": "Why do they shut me out of Heaven? / 他们为何把我关在天堂门外？",
         "work": "Twelve Poems of Emily Dickinson",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68728,7 +69945,22 @@
         "storage_key": "scores/bb/bb447dea-30b0-522d-962e-2ead6918e54f.pdf",
         "storage_sha256": "136e19b4f871a1f2a3021fd1f4d61ef500c02122155b3a24606f06f4fe484984",
         "storage_size": 298094,
-        "storage_synced_at": "2026-10-30T19:41:22+00:00"
+        "storage_synced_at": "2026-10-30T19:41:22+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Why do they shut me out of Heaven?",
+            "source_work": "Twelve Poems of Emily Dickinson",
+            "original_title": "Why do they shut me out of Heaven?",
+            "title_zh": "他们为何把我关在天堂门外？",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "狄金森诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742758,
@@ -68777,7 +70009,7 @@
     {
         "id": 1790049742756,
         "public_id": "88b209db-2cff-51cf-81cd-cb81af1d6cb5",
-        "title": "I hate music!（五首儿童歌曲套曲）",
+        "title": "I hate music! / 我讨厌音乐！（五首儿童歌曲套曲）",
         "work": "",
         "category": "声乐套曲",
         "sub_category": "",
@@ -68794,12 +70026,27 @@
         "storage_key": "scores/88/88b209db-2cff-51cf-81cd-cb81af1d6cb5.pdf",
         "storage_sha256": "a044669c32d7840ddc5b357d941806746fd28af94b0081e4ce3b24eda40868f8",
         "storage_size": 4556463,
-        "storage_synced_at": "2026-10-30T19:41:12+00:00"
+        "storage_synced_at": "2026-10-30T19:41:12+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "I hate music!（五首儿童歌曲套曲）",
+            "source_work": "",
+            "original_title": "I hate music!",
+            "title_zh": "我讨厌音乐！",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "五首儿童歌曲套曲",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742755,
         "public_id": "710b06c3-ce24-533e-9d22-cec5ddb31fa7",
-        "title": "The monk and his cat, Op.29 No.8",
+        "title": "The monk and his cat / 修士和他的猫, Op. 29 No. 8",
         "work": "Hermit Songs",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68816,12 +70063,27 @@
         "storage_key": "scores/71/710b06c3-ce24-533e-9d22-cec5ddb31fa7.pdf",
         "storage_sha256": "8e4a4eeafeffb8d21c5c8ffbfe014b4113e44efc44d07cc80bd5f739be03c735",
         "storage_size": 1988947,
-        "storage_synced_at": "2026-10-30T19:41:12+00:00"
+        "storage_synced_at": "2026-10-30T19:41:12+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "The monk and his cat, Op.29 No.8",
+            "source_work": "Hermit Songs",
+            "original_title": "The monk and his cat",
+            "title_zh": "修士和他的猫",
+            "aliases_zh": [],
+            "catalog_number": "Op. 29 No. 8",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "巴伯《隐士之歌》，据中世纪爱尔兰修士诗的英译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742754,
         "public_id": "5f45425f-870f-57d2-96d8-2dd728fc1784",
-        "title": "Sure on this shining night, Op.13 No.3",
+        "title": "Sure on this shining night / 在这闪耀的夜晚, Op. 13 No. 3",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68838,12 +70100,27 @@
         "storage_key": "scores/5f/5f45425f-870f-57d2-96d8-2dd728fc1784.pdf",
         "storage_sha256": "23fd9950da2a297a73e4c7ab160cea941f4ffd7475cc69324fc9f1235238c55c",
         "storage_size": 695892,
-        "storage_synced_at": "2026-10-30T19:41:12+00:00"
+        "storage_synced_at": "2026-10-30T19:41:12+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Sure on this shining night, Op.13 No.3",
+            "source_work": "",
+            "original_title": "Sure on this shining night",
+            "title_zh": "在这闪耀的夜晚",
+            "aliases_zh": [],
+            "catalog_number": "Op. 13 No. 3",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "阿吉（James Agee）诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742753,
         "public_id": "f3d60850-7221-5c84-879f-e395eb942ef4",
-        "title": "Sure on this shining night, Op.13 No.3（低声版）",
+        "title": "Sure on this shining night / 在这闪耀的夜晚, Op. 13 No. 3（低声版）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -68860,7 +70137,22 @@
         "storage_key": "scores/f3/f3d60850-7221-5c84-879f-e395eb942ef4.pdf",
         "storage_sha256": "ad7568bf88db0ba8c8f96b399f003e0e7a01f6771ee56c2ac1413ea04a1f0765",
         "storage_size": 390797,
-        "storage_synced_at": "2026-10-30T19:41:12+00:00"
+        "storage_synced_at": "2026-10-30T19:41:12+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Sure on this shining night, Op.13 No.3（低声版）",
+            "source_work": "",
+            "original_title": "Sure on this shining night",
+            "title_zh": "在这闪耀的夜晚",
+            "aliases_zh": [],
+            "catalog_number": "Op. 13 No. 3",
+            "version_label": "低声版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "阿吉（James Agee）诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742752,
@@ -68975,7 +70267,7 @@
     {
         "id": 1790049742747,
         "public_id": "71490448-39af-558f-9fea-d6a09269bdc9",
-        "title": "Amor",
+        "title": "Amor / 爱神",
         "work": "Cabaret Songs",
         "category": "艺术歌曲",
         "sub_category": "卡巴莱歌曲",
@@ -68992,12 +70284,29 @@
         "storage_key": "scores/71/71490448-39af-558f-9fea-d6a09269bdc9.pdf",
         "storage_sha256": "e41cf7b849c2f947b085322584eca28c648cd0f8abb06fbf82879a6453b77e38",
         "storage_size": 6465417,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Amor",
+            "source_work": "Cabaret Songs",
+            "original_title": "Amor",
+            "title_zh": "爱神",
+            "aliases_zh": [
+                "爱情"
+            ],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "《卡巴莱歌曲》之一。“Amor”也可作“爱情”，此处按众人口中的称呼译作“爱神”。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742746,
         "public_id": "aaa68306-9167-5776-9d95-2a57422d2dc5",
-        "title": "Beautiful dreamer",
+        "title": "Beautiful dreamer / 美丽的梦中人",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69014,7 +70323,30 @@
         "storage_key": "scores/aa/aaa68306-9167-5776-9d95-2a57422d2dc5.pdf",
         "storage_sha256": "8b491f9eed0f3736af744b5af8b3b719da99d5ba2de700a1248c813d9c81f263",
         "storage_size": 308422,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Beautiful dreamer",
+            "source_work": "",
+            "original_title": "Beautiful dreamer",
+            "title_zh": "美丽的梦中人",
+            "aliases_zh": [
+                "美丽梦中人"
+            ],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "reference",
+            "translation_sources": [
+                {
+                    "label": "搜狗百科“美丽梦中人”；Apple Music 中文版曲目",
+                    "url": "https://baike.sogou.com/v72204736.htm",
+                    "scope": "2026-12-24 检索所见中文通行题名。"
+                }
+            ],
+            "notes": "中文通行题名；搜狗百科词条作“美丽梦中人”，Apple Music 中文版作“美丽的梦中人”。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742745,
@@ -69041,7 +70373,7 @@
     {
         "id": 1790049742744,
         "public_id": "485ed313-323b-53be-a01a-b2ac2d7b7a5a",
-        "title": "Echo",
+        "title": "Echo / 回声",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69058,7 +70390,22 @@
         "storage_key": "scores/48/485ed313-323b-53be-a01a-b2ac2d7b7a5a.pdf",
         "storage_sha256": "2d8383a5f21757ecaaca8f30ccf681eebdc158a90eabf3e771000dd3f152758f",
         "storage_size": 2804834,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Echo",
+            "source_work": "",
+            "original_title": "Echo",
+            "title_zh": "回声",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "克里斯蒂娜·罗塞蒂诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742743,
@@ -69085,7 +70432,7 @@
     {
         "id": 1790049742742,
         "public_id": "7083eb93-9a7c-552f-a2dc-7de9adf2b8ec",
-        "title": "An April day",
+        "title": "An April day / 四月的一天",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69102,12 +70449,27 @@
         "storage_key": "scores/70/7083eb93-9a7c-552f-a2dc-7de9adf2b8ec.pdf",
         "storage_sha256": "9a5aab73f78d469bdb76bea2ef9075159d6e4b2e31f0ed09ca6ea35c2c6a8f97",
         "storage_size": 291563,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "An April day",
+            "source_work": "",
+            "original_title": "An April day",
+            "title_zh": "四月的一天",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742741,
         "public_id": "cd692d61-6391-5ae6-b216-3e1a5d78476f",
-        "title": "The glory of the day was in her face",
+        "title": "The glory of the day was in her face / 白昼的荣光映在她脸上",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69124,12 +70486,27 @@
         "storage_key": "scores/cd/cd692d61-6391-5ae6-b216-3e1a5d78476f.pdf",
         "storage_sha256": "95fb2605092f596cd15a7cdc0a001a90418d82569857e9f748557679473addec",
         "storage_size": 410367,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "The glory of the day was in her face",
+            "source_work": "",
+            "original_title": "The glory of the day was in her face",
+            "title_zh": "白昼的荣光映在她脸上",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "约翰逊（James Weldon Johnson）诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742740,
         "public_id": "b6729dd5-b352-54dc-b677-d1e19c8bae3a",
-        "title": "Look down, fair moon",
+        "title": "Look down, fair moon / 俯视吧，美丽的月亮",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69146,12 +70523,27 @@
         "storage_key": "scores/b6/b6729dd5-b352-54dc-b677-d1e19c8bae3a.pdf",
         "storage_sha256": "e504776a7ab49843aa835da8bf240c443c14cff6038f6a7d8ea68b9b19914da9",
         "storage_size": 128864,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Look down, fair moon",
+            "source_work": "",
+            "original_title": "Look down, fair moon",
+            "title_zh": "俯视吧，美丽的月亮",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "惠特曼诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742739,
         "public_id": "ab639cff-a5b0-5534-a5d5-534f35700d39",
-        "title": "That shadow, my likeness",
+        "title": "That shadow, my likeness / 那个影子，我的肖像",
         "work": "Whitman Cantata",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69168,7 +70560,22 @@
         "storage_key": "scores/ab/ab639cff-a5b0-5534-a5d5-534f35700d39.pdf",
         "storage_sha256": "78c2ddce0b44c5564300b2fc455c5f8b6125900821e10a1ba09d8e2287a1d1cc",
         "storage_size": 970228,
-        "storage_synced_at": "2026-10-30T19:39:33+00:00"
+        "storage_synced_at": "2026-10-30T19:39:33+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "That shadow, my likeness",
+            "source_work": "Whitman Cantata",
+            "original_title": "That shadow, my likeness",
+            "title_zh": "那个影子，我的肖像",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "惠特曼诗。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742738,
@@ -69371,7 +70778,7 @@
     {
         "id": 1790049742729,
         "public_id": "d7581fbd-2837-5ac2-8247-56ca22dad21f",
-        "title": "I send my heart up to thee",
+        "title": "I send my heart up to thee / 我将心儿献给你",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69388,7 +70795,22 @@
         "storage_key": "scores/d7/d7581fbd-2837-5ac2-8247-56ca22dad21f.pdf",
         "storage_sha256": "00985766974228843c0715f531f06d85dd885d7d9549c8779f5d8da613d37a47",
         "storage_size": 984401,
-        "storage_synced_at": "2026-10-30T19:39:24+00:00"
+        "storage_synced_at": "2026-10-30T19:39:24+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "I send my heart up to thee",
+            "source_work": "",
+            "original_title": "I send my heart up to thee",
+            "title_zh": "我将心儿献给你",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "罗伯特·勃朗宁诗句。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742728,
@@ -69743,7 +71165,7 @@
     {
         "id": 1790049742714,
         "public_id": "abf471b5-6778-5b46-ae3a-4a07bacbad95",
-        "title": "Mandoline, Op.58 No.1（高声版）",
+        "title": "Mandoline / 曼陀林, Op. 58 No. 1（高声版）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -69760,7 +71182,22 @@
         "storage_key": "scores/ab/abf471b5-6778-5b46-ae3a-4a07bacbad95.pdf",
         "storage_sha256": "781e620db97c8f7028d8cf0d0ea748fdfc7b4f08b387e7d504cf331ad31a56df",
         "storage_size": 607527,
-        "storage_synced_at": "2026-10-30T19:39:06+00:00"
+        "storage_synced_at": "2026-10-30T19:39:06+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Mandoline, Op.58 No.1（高声版）",
+            "source_work": "",
+            "original_title": "Mandoline",
+            "title_zh": "曼陀林",
+            "aliases_zh": [],
+            "catalog_number": "Op. 58 No. 1",
+            "version_label": "高声版",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "魏尔伦诗。福雷《五首威尼斯歌曲》之一。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742713,
@@ -70275,7 +71712,7 @@
     {
         "id": 1790049742700,
         "public_id": "c52f7c24-69df-5b49-8080-b469dc6b0f9d",
-        "title": "Viens! les gazons sont verts",
+        "title": "Viens! les gazons sont verts / 来吧！草地已青翠",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -70292,7 +71729,22 @@
         "storage_key": "scores/c5/c52f7c24-69df-5b49-8080-b469dc6b0f9d.pdf",
         "storage_sha256": "65f2911f6b766088ea5f8947a8b3d0656a46342810dd39e70296fe81166fea7f",
         "storage_size": 457559,
-        "storage_synced_at": "2026-10-30T19:38:59+00:00"
+        "storage_synced_at": "2026-10-30T19:38:59+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Viens! les gazons sont verts",
+            "source_work": "",
+            "original_title": "Viens! les gazons sont verts",
+            "title_zh": "来吧！草地已青翠",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "首行直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742699,
@@ -71229,7 +72681,7 @@
     {
         "id": 1790049742658,
         "public_id": "25178870-dab8-5356-8921-26db90a6d228",
-        "title": "Lolita",
+        "title": "Lolita / 洛丽塔",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -71246,7 +72698,22 @@
         "storage_key": "scores/25/25178870-dab8-5356-8921-26db90a6d228.pdf",
         "storage_sha256": "7ce6f94dfacd1b2d3b732c71609f37474ca6c44e33cb00b697ecbbfc5e6e0ac1",
         "storage_size": 131220,
-        "storage_synced_at": "2026-10-30T19:38:17+00:00"
+        "storage_synced_at": "2026-10-30T19:38:17+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Lolita",
+            "source_work": "",
+            "original_title": "Lolita",
+            "title_zh": "洛丽塔",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "人名音译；歌曲早于纳博科夫的同名小说，与小说无关。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742657,
@@ -71559,7 +73026,7 @@
     {
         "id": 1790049742643,
         "public_id": "f86b1421-5dcf-5570-bc1d-89754ffbbd44",
-        "title": "Addio, sogni di gloria",
+        "title": "Addio, sogni di gloria / 再见，荣耀之梦",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -71576,12 +73043,27 @@
         "storage_key": "scores/f8/f86b1421-5dcf-5570-bc1d-89754ffbbd44.pdf",
         "storage_sha256": "8fdeab76b2ce2d481a46d13d1ed560876e8510fa1bcec0fb84ab4b7cba2eb9ba",
         "storage_size": 100483,
-        "storage_synced_at": "2026-10-30T19:38:09+00:00"
+        "storage_synced_at": "2026-10-30T19:38:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Addio, sogni di gloria",
+            "source_work": "",
+            "original_title": "Addio, sogni di gloria",
+            "title_zh": "再见，荣耀之梦",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742642,
         "public_id": "8eb54147-80af-5dad-a95c-1b77ed415b62",
-        "title": "Aprile",
+        "title": "Aprile / 四月",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -71598,7 +73080,22 @@
         "storage_key": "scores/8e/8eb54147-80af-5dad-a95c-1b77ed415b62.pdf",
         "storage_sha256": "6e1573a22b7bc1e5c2689711e12f1e879479db73ed05f02bbc6e9ddeb30dc8da",
         "storage_size": 2092885,
-        "storage_synced_at": "2026-10-30T19:38:09+00:00"
+        "storage_synced_at": "2026-10-30T19:38:09+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Aprile",
+            "source_work": "",
+            "original_title": "Aprile",
+            "title_zh": "四月",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742641,
@@ -72486,7 +73983,7 @@
     {
         "id": 1790049742615,
         "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
-        "title": "Spanisches Liederbuch：Weltliche Lieder（世俗歌曲部分）",
+        "title": "Spanisches Liederbuch：Weltliche Lieder / 西班牙歌曲集：世俗歌曲",
         "work": "Spanisches Liederbuch",
         "category": "声乐套曲",
         "sub_category": "",
@@ -72503,7 +74000,22 @@
         "storage_key": "scores/47/473902fc-cf6a-5a0c-9ee6-049c81eafb2a.pdf",
         "storage_sha256": "106399e22514e19cc0f3e24f8a1039885734af2e3fbcdf5828286fa4995d9777",
         "storage_size": 6964900,
-        "storage_synced_at": "2026-10-30T19:37:43+00:00"
+        "storage_synced_at": "2026-10-30T19:37:43+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Spanisches Liederbuch：Weltliche Lieder（世俗歌曲部分）",
+            "source_work": "Spanisches Liederbuch",
+            "original_title": "Spanisches Liederbuch：Weltliche Lieder",
+            "title_zh": "西班牙歌曲集：世俗歌曲",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "整册标题直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742614,
@@ -72557,7 +74069,7 @@
     {
         "id": 1790049742613,
         "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
-        "title": "Spanisches Liederbuch：Geistliche Lieder（宗教歌曲部分）",
+        "title": "Spanisches Liederbuch：Geistliche Lieder / 西班牙歌曲集：宗教歌曲",
         "work": "Spanisches Liederbuch",
         "category": "声乐套曲",
         "sub_category": "",
@@ -72574,7 +74086,22 @@
         "storage_key": "scores/78/78bb6b21-0a0a-52d7-acf4-34252f2b1138.pdf",
         "storage_sha256": "9ed388ab1dc18f818f916ed471fcb73287ff055c70c814381e391721ed94bae2",
         "storage_size": 2027686,
-        "storage_synced_at": "2026-10-30T19:37:43+00:00"
+        "storage_synced_at": "2026-10-30T19:37:43+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Spanisches Liederbuch：Geistliche Lieder（宗教歌曲部分）",
+            "source_work": "Spanisches Liederbuch",
+            "original_title": "Spanisches Liederbuch：Geistliche Lieder",
+            "title_zh": "西班牙歌曲集：宗教歌曲",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "整册标题直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742612,
@@ -86518,7 +88045,7 @@
     {
         "id": 1790049742103,
         "public_id": "918e003e-e55d-4f34-82a9-90c5143ac2ec",
-        "title": "Zigeunerlieder, Op. 103 — 原四重唱版及8首独唱改编",
+        "title": "Zigeunerlieder / 吉普赛之歌, Op. 103（原四重唱版及8首独唱改编）",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -86536,7 +88063,22 @@
         "storage_key": "scores/91/918e003e-e55d-4f34-82a9-90c5143ac2ec.pdf",
         "storage_sha256": "16f7cd0a73da2bbbf8ddae8d4f2187dfce2d0bc4fa24733aae06b067996954ec",
         "storage_size": 9815515,
-        "storage_synced_at": "2026-10-04T18:57:37+00:00"
+        "storage_synced_at": "2026-10-04T18:57:37+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Zigeunerlieder, Op. 103 — 原四重唱版及8首独唱改编",
+            "source_work": "",
+            "original_title": "Zigeunerlieder",
+            "title_zh": "吉普赛之歌",
+            "aliases_zh": [],
+            "catalog_number": "Op. 103",
+            "version_label": "原四重唱版及8首独唱改编",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "中文册名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742102,
@@ -86904,7 +88446,7 @@
     {
         "id": 1790049742095,
         "public_id": "efcb1020-2c0a-4ba2-88a5-e4edac067424",
-        "title": "Albumblatt für Clara Schumann",
+        "title": "Albumblatt für Clara Schumann / 致克拉拉·舒曼的纪念册页",
         "work": "",
         "category": "艺术歌曲",
         "sub_category": "",
@@ -86922,7 +88464,22 @@
         "storage_key": "scores/ef/efcb1020-2c0a-4ba2-88a5-e4edac067424.pdf",
         "storage_sha256": "70eb0176904582d48a4d9bd21169c677bfc458fa588077ba3322a9fd8536e704",
         "storage_size": 377163,
-        "storage_synced_at": "2026-09-29T05:06:54+00:00"
+        "storage_synced_at": "2026-09-29T05:06:54+00:00",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Albumblatt für Clara Schumann",
+            "source_work": "",
+            "original_title": "Albumblatt für Clara Schumann",
+            "title_zh": "致克拉拉·舒曼的纪念册页",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "provisional",
+            "translation_sources": [],
+            "notes": "题名直译。中文题名暂译。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 1790049742094,
@@ -207472,7 +209029,7 @@
     },
     {
         "id": 157,
-        "title": "Ten Blake Songs",
+        "title": "Ten Blake Songs / 十首布莱克之歌",
         "composer": "Ralph Vaughan Williams/沃恩·威廉姆斯",
         "work": "",
         "language": "英语",
@@ -207485,7 +209042,22 @@
         "has_lyrics": false,
         "description": "诗人：William Blake / 威廉·布莱克\r\nInfant Joy no.1\r\nA Poison Tree no.2\r\nThe Piper no.3\r\nLondon no.4\r\nThe Lamb no.5\r\nThe Shepherd no.6\r\nAh, sunflower no.7\r\nCruelty has a human heart no.8\r\nThe Divine Image no.9\r\nEternity no.10",
         "sub_category": "",
-        "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06"
+        "public_id": "faadb20a-3626-56a9-a3ba-86fafe0a6a06",
+        "bilingual_title": {
+            "schema_version": 1,
+            "source_title": "Ten Blake Songs",
+            "source_work": "",
+            "original_title": "Ten Blake Songs",
+            "title_zh": "十首布莱克之歌",
+            "aliases_zh": [],
+            "catalog_number": "",
+            "version_label": "",
+            "translation_status": "legacy",
+            "translation_sources": [],
+            "notes": "沿用声乐曲目库已用的中文题。",
+            "review_status": "curated",
+            "batch_id": "bilingual-v1-songs-round46-20261224"
+        }
     },
     {
         "id": 156,

@@ -354,6 +354,36 @@ class BatchToolTest(unittest.TestCase):
         self.assertNotEqual(code, 0)
         self.assertIn('原名 / 中文名', out)
 
+    def test_poets_can_be_given_song_by_song(self):
+        args = [*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', r'Op\. 3\b', '--force']
+        code, out = run(*args, '--poet', 'Max Muster / 马克斯·穆斯特',
+                        '--poet', 'Op. 3 No. 2=Max Muster / 马克斯·穆斯特（德文译词） + 佚名（丹麦民歌原词）')
+        self.assertEqual(code, 0, out)
+        works = {w['key']: w for w in json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']}
+        poet = {'name': 'Max Muster', 'name_zh': '马克斯·穆斯特'}
+        self.assertEqual([works[k]['text_authors'] for k in ('op3', 'op3no1')], [[poet], [poet]])
+        self.assertEqual(works['op3no2']['text_authors'], [
+            {**poet, 'role': '德文译词'}, {'name_zh': '佚名', 'anonymous': True, 'role': '丹麦民歌原词'}])
+        code, out = run(*args, '--poet', 'Op. 3 No. 9=Max Muster / 马克斯·穆斯特')
+        self.assertNotEqual(code, 0)
+        self.assertIn('不在本批', out)
+        code, out = run(*args, '--poet', 'Op. 3 No. 1=Otto Anders / 奥托·安德斯')  # the catalogue names someone else
+        self.assertNotEqual(code, 0)
+        self.assertIn('op3no1', out)
+
+    def test_settings_that_share_a_title_are_kept_apart_by_their_numbers(self):
+        def row(n, catalog, note=''):
+            return {**ROWS[1], 'bilingual_title': None, 'public_id': U(n), 'title': f'Nachtlied / 夜歌, {catalog}', 'work': '', 'description': note}
+        rows = [row(6, 'D. 224', '歌词首句为 Der du。'), row(7, 'D. 768'), row(8, 'D. 768（低声部版）')]
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'export', '--batch', str(self.batch), '--composer', 'Clara Beispiel', '--match', 'Nachtlied')
+        self.assertEqual(code, 0, out)
+        works = {w['key']: w for w in json.loads((self.batch / 'batch.json').read_text(encoding='utf-8'))['works']}
+        self.assertEqual({k: w['catalog_number'] for k, w in works.items()}, {'nachtliedd224': 'D. 224', 'nachtliedd768': 'D. 768'})
+        self.assertEqual({k: sum(len(v['scores']) for v in w['versions']) for k, w in works.items()},
+                         {'nachtliedd224': 1, 'nachtliedd768': 2})
+        self.assertEqual(works['nachtliedd224']['text_authors'], [])  # 「歌词首句为」 is not a poet called 歌
+
     def test_import_follows_review_and_keeps_formal_data(self):
         self.sheets()
         review = rb.read_csv(self.batch / 'review.csv')

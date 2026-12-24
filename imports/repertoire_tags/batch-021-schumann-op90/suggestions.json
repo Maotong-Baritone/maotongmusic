@@ -1,0 +1,140 @@
+{
+  "batch": {
+    "core": [],
+    "secondary": [
+      "德国艺术歌曲"
+    ]
+  },
+  "works": {
+    "op90": {
+      "core": [
+        "爱情"
+      ],
+      "secondary": [
+        "忧伤",
+        "离别"
+      ],
+      "reason": "莱瑙六首多写爱情中的离别与哀愁，末曲以《安魂曲》收束。"
+    },
+    "op90no1": {
+      "core": [
+        "劳动者"
+      ],
+      "secondary": [
+        "信仰"
+      ],
+      "reason": "铁匠给小马钉掌，嘱咐它平安归来，把骑手驮向天国。"
+    },
+    "op90no2": {
+      "core": [
+        "花卉",
+        "爱情"
+      ],
+      "secondary": [
+        "忧伤"
+      ],
+      "reason": "给日光晒蔫的玫瑰送水，也愿把灵魂倾注在忧伤的爱人脚边。"
+    },
+    "op90no3": {
+      "core": [
+        "离别",
+        "爱情"
+      ],
+      "secondary": [
+        "春天",
+        "梦境"
+      ],
+      "reason": "她来时像林中初绿，挥手告别时，最后的青春梦也随之消失。"
+    },
+    "op90no4": {
+      "core": [
+        "劳动者",
+        "音乐与歌唱"
+      ],
+      "secondary": [
+        "离别",
+        "田园景象"
+      ],
+      "reason": "高山牧女的歌声唤醒群峰；她离去后，山崖仍会默默追想她的歌。"
+    },
+    "op90no5": {
+      "core": [
+        "孤独",
+        "忧伤"
+      ],
+      "secondary": [
+        "森林",
+        "河流",
+        "信仰"
+      ],
+      "reason": "幽暗松林里泉水低诉，心为无望的爱暗自哭泣，只有上帝懂得。"
+    },
+    "op90no6": {
+      "core": [
+        "夜晚",
+        "离别"
+      ],
+      "secondary": [
+        "忧伤",
+        "死亡",
+        "爱情"
+      ],
+      "reason": "乌云低垂的夜里两人默默徘徊，道别时他竟盼两人同死。"
+    },
+    "op90no7": {
+      "core": [
+        "死亡",
+        "信仰"
+      ],
+      "secondary": [
+        "慰藉"
+      ],
+      "reason": "从痛苦与爱的灼热中安息，进入救主的居所，星光照进墓室。"
+    }
+  },
+  "new_tags": [
+    {
+      "id": "tag-sorrow",
+      "name_zh": "忧伤",
+      "name_en": "Sorrow",
+      "category": "emotion",
+      "aliases": [
+        "悲伤",
+        "哀愁",
+        "愁绪"
+      ],
+      "definition": "以哀愁、悲伤或郁郁不乐为主要情绪。与「失恋」「绝望」不同，不要求出于爱情落空，也不到放弃希望的程度。",
+      "group_id": null,
+      "reading_id": null,
+      "recommend": true
+    },
+    {
+      "id": "tag-worker",
+      "name_zh": "劳动者",
+      "name_en": "Working people",
+      "category": "character",
+      "aliases": [
+        "工匠",
+        "匠人"
+      ],
+      "definition": "以铁匠、园丁、纺纱女、牧人等从事劳作的人为叙述者或主要人物。",
+      "group_id": null,
+      "reading_id": null,
+      "recommend": true
+    },
+    {
+      "id": "tag-consolation",
+      "name_zh": "慰藉",
+      "name_en": "Consolation",
+      "category": "emotion",
+      "aliases": [
+        "安慰",
+        "抚慰"
+      ],
+      "definition": "从自然、信仰、回忆或他人那里得到安慰，或呼求这样的安慰。",
+      "group_id": null,
+      "reading_id": null,
+      "recommend": true
+    }
+  ]
+}

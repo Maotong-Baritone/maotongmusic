@@ -1,0 +1,900 @@
+{
+  "batch_id": "batch-031-brahms-op48-49",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (48|49)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 48 No. 1=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 48 No. 2=佚名（德国民歌，见《少年的魔号》）",
+      "Op. 48 No. 3=佚名（德国民歌，见《少年的魔号》）",
+      "Op. 48 No. 4=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 48 No. 5=Johann Wolfgang von Goethe / 歌德",
+      "Op. 48 No. 6=佚名（德国民歌）",
+      "Op. 48 No. 7=Adolf Friedrich von Schack / 阿道夫·弗里德里希·冯·沙克",
+      "Op. 49 No. 1=Paul Heyse / 保罗·海泽（德文译词） + 佚名（托斯卡纳民歌原词）",
+      "Op. 49 No. 2=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂（据意大利文诗译写） + Giovanni Battista Zappi / 乔瓦尼·巴蒂斯塔·扎皮（意大利文原诗）",
+      "Op. 49 No. 3=Josef Wenzig / 约瑟夫·文齐希（德文译词） + 佚名（捷克民歌原词）",
+      "Op. 49 No. 4=佚名（第一节，见《少年的魔号》） + Georg Scherer / 格奥尔格·舍雷尔（第二节）",
+      "Op. 49 No. 5=Adolf Friedrich von Schack / 阿道夫·弗里德里希·冯·沙克"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op49",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "歌曲五首"
+      ],
+      "catalog_number": "Op. 49",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "complete"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op48",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sieben Lieder",
+      "title_zh": "七首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 48",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op48no1",
+      "parent_key": "op48",
+      "sequence": 1,
+      "title_original": "Der Gang zum Liebchen",
+      "title_zh": "在奔去心上人的路途中",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ed9b8e87-a63c-45e8-93d7-3cf075d68f43",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5b1fb6df-eb16-4a2a-a4ad-f4d2f357f157",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f0bd6347-307c-44f1-abca-9cf38398dab0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5fae9276-b128-4034-8773-49f399ff013d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no2",
+      "parent_key": "op48",
+      "sequence": 2,
+      "title_original": "Der Überläufer",
+      "title_zh": "负心人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌，见《少年的魔号》"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4223a0a5-a7fd-4264-8e9e-eeeadd2a7727",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "30720271-dbc7-4b3c-a30d-1465235cbc0e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no3",
+      "parent_key": "op48",
+      "sequence": 3,
+      "title_original": "Liebesklage des Mädchens",
+      "title_zh": "少女的爱情哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌，见《少年的魔号》"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9421999a-fd97-4d76-be9b-e23a2e57961b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8079ae84-9e70-45f0-acc5-893d0299e977",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no4",
+      "parent_key": "op48",
+      "sequence": 4,
+      "title_original": "Gold überwiegt die Liebe",
+      "title_zh": "黄金胜过爱情",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5715f5f5-d72a-42a9-a5a3-74b275c4bc90",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5a0dfb2e-36b7-4305-9aa3-b6522f7295f2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no5",
+      "parent_key": "op48",
+      "sequence": 5,
+      "title_original": "Trost in Tränen",
+      "title_zh": "泪中的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "114ff1ff-9b26-4c22-b15b-b29cc388f61d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8c67c936-1eb9-4af4-9586-d11cce66d112",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no6",
+      "parent_key": "op48",
+      "sequence": 6,
+      "title_original": "Vergangen ist mir Glück und Heil",
+      "title_zh": "我的幸福已逝",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "16598c92-947c-439c-8e57-c437a73d0c89",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ec86398b-aa00-4b29-ba5f-6aac65eea94f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op48no7",
+      "parent_key": "op48",
+      "sequence": 7,
+      "title_original": "Herbstgefühl",
+      "title_zh": "秋日感怀",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a0127d7-8431-4912-84c0-19db146b8901",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "70ad19a5-ca97-4149-a075-112bab16dac3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "686bd10d-c45f-4774-a6bd-7196e95caddd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no1",
+      "parent_key": "op49",
+      "sequence": 1,
+      "title_original": "Am Sonntag Morgen",
+      "title_zh": "星期日早晨",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在星期天的早晨"
+      ],
+      "catalog_number": "Op. 49 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "托斯卡纳民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "contained"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e58595ef-83fb-4f27-a373-f042a15e5f27",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a65e038f-166a-4aca-9fee-e95ac1b890c5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0dfe0715-ad54-454d-a2dc-f1b54708e0c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no2",
+      "parent_key": "op49",
+      "sequence": 2,
+      "title_original": "An ein Veilchen",
+      "title_zh": "致紫罗兰",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "紫罗兰"
+      ],
+      "catalog_number": "Op. 49 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂",
+          "role": "据意大利文诗译写"
+        },
+        {
+          "name": "Giovanni Battista Zappi",
+          "name_zh": "乔瓦尼·巴蒂斯塔·扎皮",
+          "role": "意大利文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "contained"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1d7450be-e6b4-430a-840c-0711fa40d00b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eee74488-55d1-4aab-9809-020f7e7752cf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9f184af-4e7f-43c3-bade-48c013dc5fb4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no3",
+      "parent_key": "op49",
+      "sequence": 3,
+      "title_original": "Sehnsucht",
+      "title_zh": "思念",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 49 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "捷克民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "contained"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "71c4a4c1-cf70-41c4-98a4-16ee72436bbf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3afde95f-66bf-4d3e-afe2-061e2ef97d19",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no4",
+      "parent_key": "op49",
+      "sequence": 4,
+      "title_original": "Wiegenlied",
+      "title_zh": "摇篮曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "晚安，我的宝贝"
+      ],
+      "catalog_number": "Op. 49 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "第一节，见《少年的魔号》"
+        },
+        {
+          "name": "Georg Scherer",
+          "name_zh": "格奥尔格·舍雷尔",
+          "role": "第二节"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "contained"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9b3c5723-5994-4074-bb52-4137715d36f1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a016e09f-6cd4-42aa-8235-0786ee93b5a2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0d31afcb-b80c-488f-aba7-d99c393fd1cd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8127bfad-d027-4817-b966-eb3b0fb0b238",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26b2e9c0-f6b5-4bce-af6b-b9de59391b8b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fd7e5324-69f3-446c-b1cd-6711e1fbe9b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op49no5",
+      "parent_key": "op49",
+      "sequence": 5,
+      "title_original": "Abenddämmerung",
+      "title_zh": "黄昏",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 49 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ed5f40db-cba0-4da2-9e23-71b5409b9370",
+          "role": "contained"
+        },
+        {
+          "public_id": "085f8368-1bde-471a-a9d8-94f14bf51082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cd605ad8-762e-4c34-b323-489ca1c2d7fc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fc5cd89e-142a-4ab6-b66b-e50d6f921d64",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

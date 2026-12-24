@@ -1,0 +1,941 @@
+{
+  "batch_id": "batch-046-schubert-songs-3",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (797 No\\. 3b|866 No\\. [1-4]|870|871|878|879|880|881|882|889|891|904|905|917|922|926|933|938|939|943|965)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d866",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Refrainlieder",
+      "title_zh": "四首带副歌的歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 866",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "alinde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Alinde",
+      "title_zh": "阿琳德",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿林德",
+        "阿琳黛"
+      ],
+      "catalog_number": "D. 904",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rochlitz",
+          "name_zh": "弗里德里希·罗赫利茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "64b52691-0c51-5099-ae68-ff4c0627641f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amfenster",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am Fenster",
+      "title_zh": "在窗边",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "窗边"
+      ],
+      "catalog_number": "D. 878",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "49a717b9-3506-5e73-9fb3-28c20572959f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andielaute",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Laute",
+      "title_zh": "致鲁特琴",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 905",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rochlitz",
+          "name_zh": "弗里德里希·罗赫利茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0091ba8c-9f4e-5c23-a7e2-2623acfd97af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ansilvia",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Silvia",
+      "title_zh": "致希尔维亚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 891",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard von Bauernfeld",
+          "name_zh": "爱德华·冯·鲍恩费尔德",
+          "role": "德文译词"
+        },
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52c0b3b1-875b-58be-95d7-e64f1a3849c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aufdemstrom",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Auf dem Strom",
+      "title_zh": "在河上",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在河流上",
+        "河上"
+      ],
+      "catalog_number": "D. 943",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Rellstab",
+          "name_zh": "路德维希·雷尔施塔布"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eee2dd4e-f46e-5567-82ba-fb3da4e97985",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasliedimgrunen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Lied im Grünen",
+      "title_zh": "绿野之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在绿野中歌唱",
+        "绿野里的歌"
+      ],
+      "catalog_number": "D. 917",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Reil",
+          "name_zh": "弗里德里希·赖尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e39535e4-5e37-560f-9f55-9ec34886d698",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasweinen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Weinen",
+      "title_zh": "落泪",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "哭泣",
+        "泪水"
+      ],
+      "catalog_number": "D. 926",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d301503c-a43d-568a-bbbc-09bd987ec863",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "daszugenglocklein",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Zügenglöcklein",
+      "title_zh": "临终的钟声",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "临终小钟",
+        "临终钟"
+      ],
+      "catalog_number": "D. 871",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13164a16-7929-5faa-a620-b9986f21f025",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derhirtaufdemfelsen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Hirt auf dem Felsen",
+      "title_zh": "岩石上的牧羊人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 965",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒",
+          "role": "首尾两段"
+        },
+        {
+          "name": "Karl August Varnhagen von Ense",
+          "name_zh": "卡尔·奥古斯特·法恩哈根·冯·恩泽",
+          "role": "中段"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "de933f92-6574-5562-99f6-0c1bada4b935",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwandererandenmond",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Wanderer an den Mond",
+      "title_zh": "流浪者对月抒怀",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 870",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1cc42854-ba7c-5cd8-bed7-8b9d6d29acb8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwinterabend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Winterabend",
+      "title_zh": "冬夜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 938",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "053edb37-2f18-5f4c-bfcd-2bec7a50dc2f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "desfischersliebesgluck",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Fischers Liebesglück",
+      "title_zh": "渔夫的恋爱之乐",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "渔夫的幸福爱情",
+        "渔夫的爱情喜悦"
+      ],
+      "catalog_number": "D. 933",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8163448c-c824-5426-ace5-340d87068b7f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesterne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sterne",
+      "title_zh": "星星",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 939",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "71970040-e2f9-50c6-989c-333e2a9a33e2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fischerweise",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fischerweise",
+      "title_zh": "渔夫之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 881",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schlechta",
+          "name_zh": "弗朗茨·冯·施莱希塔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "689b75c4-d790-5efb-8730-68a0ea1c2b7b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "heimlicheslieben",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Heimliches Lieben",
+      "title_zh": "秘密的爱情",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 922",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karoline Louise von Klenke",
+          "name_zh": "卡罗琳·路易丝·冯·克伦克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8ba158f-c2c3-5e2b-83ad-662c66844078",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imfreien",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Freien",
+      "title_zh": "在户外",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在野外",
+        "在露天"
+      ],
+      "catalog_number": "D. 880",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8107a2ec-91ab-55c5-bfde-7fa60e5777f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imfruhling",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Frühling",
+      "title_zh": "春天",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 882",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernst Schulze",
+          "name_zh": "恩斯特·舒尔策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f07f592-398e-5391-a680-845bf994867c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向往",
+        "憧憬"
+      ],
+      "catalog_number": "D. 879",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "972854c5-da8f-5547-aada-368eec0aaf54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "standchenhorchhorchdielerch",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ständchen (Horch, horch! die Lerch')",
+      "title_zh": "小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 889",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Abraham Voß",
+          "name_zh": "亚伯拉罕·福斯",
+          "role": "德文译词"
+        },
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英文原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ddc168d-2ef8-5288-bced-1e68c5960c21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d797no3b",
+      "parent_key": null,
+      "sequence": 3,
+      "title_original": "Romanze aus „Rosamunde“",
+      "title_zh": "《罗莎蒙德》浪漫曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "满月照在山巅"
+      ],
+      "catalog_number": "D. 797 No. 3b",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Helmina von Chézy",
+          "name_zh": "赫尔米娜·冯·谢齐"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "79a4256a-4e8f-5150-81e8-d86bf0ebf461",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Rosamunde, Fürstin von Zypern / 罗莎蒙德，塞浦路斯公主, D. 797"
+    },
+    {
+      "key": "d866no1",
+      "parent_key": "d866",
+      "sequence": 1,
+      "title_original": "Die Unterscheidung",
+      "title_zh": "爱与喜欢的区别",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "区别",
+        "爱与喜欢"
+      ],
+      "catalog_number": "D. 866 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88ed796b-6e85-5b65-b573-fe08b700bf60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d866no2",
+      "parent_key": "d866",
+      "sequence": 2,
+      "title_original": "Bei dir allein!",
+      "title_zh": "只在你身边！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "只在你身旁",
+        "在你身边"
+      ],
+      "catalog_number": "D. 866 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0745b037-2187-5b33-9058-fa6d9c3a71b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d866no3",
+      "parent_key": "d866",
+      "sequence": 3,
+      "title_original": "Die Männer sind méchant!",
+      "title_zh": "男人真坏！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "男人真讨厌",
+        "男人都很坏"
+      ],
+      "catalog_number": "D. 866 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d6b06b05-6613-5c83-9258-580796400dd4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d866no4",
+      "parent_key": "d866",
+      "sequence": 4,
+      "title_original": "Irdisches Glück",
+      "title_zh": "人间的幸福",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "人间幸福",
+        "尘世的幸福"
+      ],
+      "catalog_number": "D. 866 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6ad170dd-3210-59e8-9ee6-eb0dcb9d4edf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

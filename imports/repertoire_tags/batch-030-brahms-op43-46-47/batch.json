@@ -1,0 +1,942 @@
+{
+  "batch_id": "batch-030-brahms-op43-46-47",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (43|46|47)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 43 No. 1=August Heinrich Hoffmann von Fallersleben / 霍夫曼·冯·法勒斯莱本（德文译词） + 佚名（索布民歌原词）",
+      "Op. 43 No. 2=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂",
+      "Op. 43 No. 3=佚名（16世纪德国歌谣）",
+      "Op. 43 No. 4=佚名（德国民歌，见《少年的魔号》）",
+      "Op. 46 No. 1=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 46 No. 2=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 46 No. 3=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂",
+      "Op. 46 No. 4=Ludwig Christoph Heinrich Hölty / 路德维希·克里斯托夫·海因里希·赫尔蒂 + Johann Heinrich Voss / 约翰·海因里希·福斯（改编）",
+      "Op. 47 No. 1=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 47 No. 2=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默",
+      "Op. 47 No. 3=佚名（德国民歌，乌兰德辑）",
+      "Op. 47 No. 4=Paul Fleming / 保罗·弗莱明",
+      "Op. 47 No. 5=Johann Wolfgang von Goethe / 歌德"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op43",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Gesänge",
+      "title_zh": "四首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 43",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6eb03d3c-1f2f-4328-adbe-6b8669caf4a1",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op46",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Gesänge",
+      "title_zh": "四首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 46",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "727294ea-d852-47ae-b334-e8a55fd07175",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op47",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "歌曲五首"
+      ],
+      "catalog_number": "Op. 47",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op43no1",
+      "parent_key": "op43",
+      "sequence": 1,
+      "title_original": "Von ewiger Liebe",
+      "title_zh": "永恒的爱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "永远的爱"
+      ],
+      "catalog_number": "Op. 43 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本",
+          "role": "德文译词"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "索布民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6eb03d3c-1f2f-4328-adbe-6b8669caf4a1",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ec6449cb-030d-4cbe-bb6f-c70fa42367cc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eb4a5e18-b835-4b70-a66a-70372b171498",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op43no2",
+      "parent_key": "op43",
+      "sequence": 2,
+      "title_original": "Die Mainacht",
+      "title_zh": "五月之夜",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五月夜"
+      ],
+      "catalog_number": "Op. 43 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6eb03d3c-1f2f-4328-adbe-6b8669caf4a1",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bdf8813e-f990-4414-9225-8ec4b18402da",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9d325e04-17d6-407d-a3df-7d9f80ba6281",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op43no3",
+      "parent_key": "op43",
+      "sequence": 3,
+      "title_original": "Ich schell mein Horn ins Jammertal",
+      "title_zh": "我向悲谷吹响号角",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 43 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "16世纪德国歌谣"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6eb03d3c-1f2f-4328-adbe-6b8669caf4a1",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "47091e8c-6de1-4780-8b51-ea017d8d3b4b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "01373531-d3b0-407a-ad02-f192743a4726",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op43no4",
+      "parent_key": "op43",
+      "sequence": 4,
+      "title_original": "Das Lied vom Herrn von Falkenstein",
+      "title_zh": "法尔肯施泰因领主之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 43 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌，见《少年的魔号》"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6eb03d3c-1f2f-4328-adbe-6b8669caf4a1",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "535c3b7a-e210-4a7b-b221-6d4158c171ca",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "efad3e83-9cf4-40f9-833d-bbe8bf98af60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op46no1",
+      "parent_key": "op46",
+      "sequence": 1,
+      "title_original": "Die Kränze",
+      "title_zh": "花环",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 46 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "727294ea-d852-47ae-b334-e8a55fd07175",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2ca344ed-c964-467b-b7a5-52a65170cde0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "77395044-01de-4e7a-bcfc-39eb84aa7d1c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bc905445-1ad4-4cbb-863c-44e73ed79c6d",
+              "role": "standalone"
+            },
+            {
+              "public_id": "bc61ec3b-e840-4d83-b103-a604db2e5490",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op46no2",
+      "parent_key": "op46",
+      "sequence": 2,
+      "title_original": "Magyarisch",
+      "title_zh": "匈牙利风情",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 46 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "727294ea-d852-47ae-b334-e8a55fd07175",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ad379761-87ac-42cb-9b73-d28f6672d14a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "15a595cb-ad8a-498b-aa32-cc4433e0ea4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op46no3",
+      "parent_key": "op46",
+      "sequence": 3,
+      "title_original": "Die Schale der Vergessenheit",
+      "title_zh": "忘忧之杯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 46 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "727294ea-d852-47ae-b334-e8a55fd07175",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "097cc026-7e1f-41f8-bf25-659d63c8fc0a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "aba4f711-6f27-4618-8c08-cdc49401f712",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op46no4",
+      "parent_key": "op46",
+      "sequence": 4,
+      "title_original": "An die Nachtigall",
+      "title_zh": "致夜莺",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 46 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Heinrich Voss",
+          "name_zh": "约翰·海因里希·福斯",
+          "role": "改编"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "727294ea-d852-47ae-b334-e8a55fd07175",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8a509d88-ed83-4100-ab0b-7c9967cd3294",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7b27cc9a-ff28-4d50-be19-2d5acbf2a2e4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0a07851d-a0b7-4a31-afe9-12ca91116b35",
+              "role": "standalone"
+            },
+            {
+              "public_id": "fc4ff2b1-5c35-49aa-9504-77d9c0804e1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op47no1",
+      "parent_key": "op47",
+      "sequence": 1,
+      "title_original": "Botschaft",
+      "title_zh": "音讯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 47 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d2c19ee6-5890-4fdc-a3de-b5c903352a87",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0d42e3b5-3c89-4f87-b199-a962f89cac4e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5f5a1bc7-ce0f-4f52-a0d5-d7acffc6cb75",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c49d636e-91a0-41dd-8e21-013d5d81e87e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e4d2528-bada-4463-86cb-055457849e7e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op47no2",
+      "parent_key": "op47",
+      "sequence": 2,
+      "title_original": "Liebesglut",
+      "title_zh": "爱火",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情"
+      ],
+      "catalog_number": "Op. 47 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3c16eb93-90ff-4848-ac85-3e5d906b3b01",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7b91940a-cc1e-4fc9-9d11-bcab623cdb18",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op47no3",
+      "parent_key": "op47",
+      "sequence": 3,
+      "title_original": "Sonntag",
+      "title_zh": "星期天",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 47 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌，乌兰德辑"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c7e1d821-030e-42ee-b56b-2fde5408cf01",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f29f1cee-c501-4fda-8571-024a88f2a792",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "44786cb0-759f-4ca2-a811-4049197073c6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1808d2d8-5471-47fe-b3ed-121e643b6447",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op47no4",
+      "parent_key": "op47",
+      "sequence": 4,
+      "title_original": "O liebliche Wangen",
+      "title_zh": "噢，可爱的脸颊",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "噢，可爱的脸庞"
+      ],
+      "catalog_number": "Op. 47 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Fleming",
+          "name_zh": "保罗·弗莱明"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "394973f1-3e99-4090-b7f6-bb3a7dfd4440",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4091f100-caea-4edd-8aea-86bde2e28ebe",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9f77702c-1c9c-4d11-bda3-dd213789ebcd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op47no5",
+      "parent_key": "op47",
+      "sequence": 5,
+      "title_original": "Die Liebende schreibt",
+      "title_zh": "相思女子写信",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "情人正在写"
+      ],
+      "catalog_number": "Op. 47 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6f4fa4be-6476-4fe4-a999-4c4cae9635c9",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7755eda3-b1d1-4631-94af-9fceafdbac56",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "85814e38-0637-497d-8b51-10887f508f70",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

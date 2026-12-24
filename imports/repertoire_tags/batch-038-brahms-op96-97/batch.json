@@ -1,0 +1,764 @@
+{
+  "batch_id": "batch-038-brahms-op96-97",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (96|97)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 96 No. 1=Heinrich Heine / 海因里希·海涅",
+      "Op. 96 No. 2=Georg Friedrich Daumer / 格奥尔格·弗里德里希·道默（德文译词） + Sándor Petőfi / 裴多菲·山多尔（匈牙利文原诗）",
+      "Op. 96 No. 3=Heinrich Heine / 海因里希·海涅",
+      "Op. 96 No. 4=Heinrich Heine / 海因里希·海涅",
+      "Op. 97 No. 1=Christian Reinhold / 克里斯蒂安·赖因霍尔德",
+      "Op. 97 No. 2=Christian Reinhold / 克里斯蒂安·赖因霍尔德",
+      "Op. 97 No. 3=Willibald Alexis / 维利巴尔德·亚历克西斯",
+      "Op. 97 No. 4=Anton Wilhelm von Zuccalmaglio / 安东·威廉·冯·祖卡尔马利奥",
+      "Op. 97 No. 5=Klaus Groth / 克劳斯·格罗特",
+      "Op. 97 No. 6=佚名（德国民歌，施瓦本方言）"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op96",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Lieder",
+      "title_zh": "四首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 96",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+          "role": "complete"
+        },
+        {
+          "public_id": "46f8837a-6ceb-49f5-a1d0-fd26b0caf8a8",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op97",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder",
+      "title_zh": "六首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "歌曲六首"
+      ],
+      "catalog_number": "Op. 97",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op96no1",
+      "parent_key": "op96",
+      "sequence": 1,
+      "title_original": "Der Tod, das ist die kühle Nacht",
+      "title_zh": "死亡，那是凉爽的夜晚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 96 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+          "role": "contained"
+        },
+        {
+          "public_id": "46f8837a-6ceb-49f5-a1d0-fd26b0caf8a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4f1a497a-422f-412c-9171-dd86a8211a44",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "09edd7cc-3ca5-4aac-8c2a-8d0705d30dbd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9dcbafb-b48a-46c5-9b00-32ae7f87e648",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no2",
+      "parent_key": "op96",
+      "sequence": 2,
+      "title_original": "Wir wandelten",
+      "title_zh": "我们曾并肩漫步",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 96 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默",
+          "role": "德文译词"
+        },
+        {
+          "name": "Sándor Petőfi",
+          "name_zh": "裴多菲·山多尔",
+          "role": "匈牙利文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+          "role": "contained"
+        },
+        {
+          "public_id": "46f8837a-6ceb-49f5-a1d0-fd26b0caf8a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "f94c7cd3-93d1-473a-903f-b70e1c19f605",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b3cab3bc-8566-4ec2-b547-c10df822e153",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5a0f46ef-7a18-4a42-ae0e-46ceed781f8e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no3",
+      "parent_key": "op96",
+      "sequence": 3,
+      "title_original": "Es schauen die Blumen",
+      "title_zh": "花儿凝望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 96 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+          "role": "contained"
+        },
+        {
+          "public_id": "46f8837a-6ceb-49f5-a1d0-fd26b0caf8a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9545e2e2-4156-4cc3-8ed8-c16e736192f6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f7b9fd22-16b0-4e6f-aee6-f14595252731",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op96no4",
+      "parent_key": "op96",
+      "sequence": 4,
+      "title_original": "Meerfahrt",
+      "title_zh": "海上航行",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 96 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a51322cf-b009-4684-9dea-ee70b506a89b",
+          "role": "contained"
+        },
+        {
+          "public_id": "46f8837a-6ceb-49f5-a1d0-fd26b0caf8a8",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c3cc0737-091b-4c21-83b2-f1e713a93521",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a0200567-b0ed-4e4d-89e1-8db9ba561b0c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5bbc62d-6bcf-4f6b-ac7d-b9e37f3d33c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no1",
+      "parent_key": "op97",
+      "sequence": 1,
+      "title_original": "Nachtigall",
+      "title_zh": "夜莺",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 97 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Reinhold",
+          "name_zh": "克里斯蒂安·赖因霍尔德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a4b1f1ea-fcd2-469e-b2e7-0728e6beaf5e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "b51bd884-a509-4f10-be8f-d4f9b6f2c9ab",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "83ea0682-8368-4d92-ae91-e6f19b5af46a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bb662996-a450-480e-a51e-653ab04421bf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no2",
+      "parent_key": "op97",
+      "sequence": 2,
+      "title_original": "Auf dem Schiffe",
+      "title_zh": "在船上",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 97 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Reinhold",
+          "name_zh": "克里斯蒂安·赖因霍尔德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cfb11d16-c49a-4b38-bfb4-ee4e704ad281",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d6b4aa73-f9b7-4d7d-8708-63414094bed4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no3",
+      "parent_key": "op97",
+      "sequence": 3,
+      "title_original": "Entführung",
+      "title_zh": "劫走",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "诱逃"
+      ],
+      "catalog_number": "Op. 97 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Willibald Alexis",
+          "name_zh": "维利巴尔德·亚历克西斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5a14d0b2-ec23-4f1b-9667-3f7cfd75f53c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "51319b39-8456-432a-b7ae-f6dc5208d3bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no4",
+      "parent_key": "op97",
+      "sequence": 4,
+      "title_original": "Dort in den Weiden",
+      "title_zh": "柳丛里有座房子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在草场那儿",
+        "牧场里有一栋房子"
+      ],
+      "catalog_number": "Op. 97 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Anton Wilhelm von Zuccalmaglio",
+          "name_zh": "安东·威廉·冯·祖卡尔马利奥"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "73b81660-d114-4799-ab2c-5453fd0771cf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ff077659-cd6b-4eb8-a295-5f07be89ec50",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3e88ab9-0025-4129-b263-b601120543c0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1c0af96e-0d78-4fb6-8a93-d137090983a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no5",
+      "parent_key": "op97",
+      "sequence": 5,
+      "title_original": "Komm bald",
+      "title_zh": "速回",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "快回来"
+      ],
+      "catalog_number": "Op. 97 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "e2a263fe-4f5d-495c-897c-78335aa8de3e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "af6422ec-f3e5-4e1e-a3d0-52fb9eb82d18",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f963e04-2750-4f20-86cb-18b905db6c6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op97no6",
+      "parent_key": "op97",
+      "sequence": 6,
+      "title_original": "Trennung",
+      "title_zh": "离别",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 97 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "德国民歌，施瓦本方言"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "2a71a7b3-327a-44b4-a490-e9ea3372606c",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "45f8da07-a397-4561-a311-e2b02de2b9b0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "31374fc3-7e3b-48ac-8e58-c17242799727",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "862fc7cc-dedb-4511-958e-9141aadadf62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

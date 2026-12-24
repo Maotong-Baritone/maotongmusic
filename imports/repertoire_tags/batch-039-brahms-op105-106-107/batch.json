@@ -1,0 +1,997 @@
+{
+  "batch_id": "batch-039-brahms-op105-106-107",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Johannes Brahms",
+    "match": "Op\\. (105|106|107)\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 105 No. 1=Klaus Groth / 克劳斯·格罗特",
+      "Op. 105 No. 2=Hermann Lingg / 赫尔曼·林格",
+      "Op. 105 No. 3=佚名（民歌）",
+      "Op. 105 No. 4=Detlev von Liliencron / 德特勒夫·冯·利林克龙",
+      "Op. 105 No. 5=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 106 No. 1=Franz Kugler / 弗朗茨·库格勒",
+      "Op. 106 No. 2=Christian Reinhold / 克里斯蒂安·赖因霍尔德",
+      "Op. 106 No. 3=Klaus Groth / 克劳斯·格罗特",
+      "Op. 106 No. 4=Adolf Frey / 阿道夫·弗赖",
+      "Op. 106 No. 5=Christian Reinhold / 克里斯蒂安·赖因霍尔德",
+      "Op. 107 No. 1=Paul Fleming / 保罗·弗莱明",
+      "Op. 107 No. 2=Carl Lemcke / 卡尔·莱姆克",
+      "Op. 107 No. 3=Otto Friedrich Gruppe / 奥托·弗里德里希·格鲁佩",
+      "Op. 107 No. 4=Detlev von Liliencron / 德特勒夫·冯·利林克龙",
+      "Op. 107 No. 5=Paul Heyse / 保罗·海泽"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op105",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 105",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op106",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 106",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op107",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首艺术歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 107",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op105no1",
+      "parent_key": "op105",
+      "sequence": 1,
+      "title_original": "Wie Melodien zieht es mir",
+      "title_zh": "如旋律飘过",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 105 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bbe09775-6445-4eb1-a0b8-aee4abeeca51",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "33b366ab-0103-400b-8a3d-cf3d63e07b9f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d559dff7-a00a-4333-a83c-d2558770a38c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4dafa331-95f8-47b9-b10c-ed19b00e9b2c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op105no2",
+      "parent_key": "op105",
+      "sequence": 2,
+      "title_original": "Immer leiser wird mein Schlummer",
+      "title_zh": "我的睡眠越发安静",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我的睡眠日渐轻微",
+        "日益静了我的梦"
+      ],
+      "catalog_number": "Op. 105 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann Lingg",
+          "name_zh": "赫尔曼·林格"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5e7a2d2e-2ba8-43ae-8cf0-3e3bc12d0e88",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4f2d3230-b185-4104-872c-ac3d802df409",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9ff38a31-49f5-412a-927a-5845f8562626",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op105no3",
+      "parent_key": "op105",
+      "sequence": 3,
+      "title_original": "Klage",
+      "title_zh": "哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 105 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "187ad32c-bbb6-445d-8f3f-bbcc4d65d937",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fc11ff85-ab77-416f-8947-ee968059b97f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op105no4",
+      "parent_key": "op105",
+      "sequence": 4,
+      "title_original": "Auf dem Kirchhofe",
+      "title_zh": "在墓地",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在墓园里",
+        "在墓地里",
+        "墓园"
+      ],
+      "catalog_number": "Op. 105 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d819e27e-286e-4d2c-a5d8-80cbbd244864",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d95a681d-4676-467b-8b43-9732e6f24ac1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7810bf46-f4be-4bd2-aafd-8dae2024d1c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op105no5",
+      "parent_key": "op105",
+      "sequence": 5,
+      "title_original": "Verrat",
+      "title_zh": "背叛",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 105 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "21b3b1dd-cc37-4a98-99e3-6c870f619dab",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "02d9bfd4-a71a-45fe-8c12-a572cf52f170",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8c01b73f-c74c-4acf-a7b3-a879ba327919",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op106no1",
+      "parent_key": "op106",
+      "sequence": 1,
+      "title_original": "Ständchen",
+      "title_zh": "小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 106 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Kugler",
+          "name_zh": "弗朗茨·库格勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c52c6e0f-1ada-4406-8e8c-d95276c0388c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f868385e-9ed3-4da8-bab1-f7bc343c2aa6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "438dccbe-4f20-43fd-8667-d739b4a23262",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op106no2",
+      "parent_key": "op106",
+      "sequence": 2,
+      "title_original": "Auf dem See",
+      "title_zh": "湖上",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 106 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Reinhold",
+          "name_zh": "克里斯蒂安·赖因霍尔德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a7af6ea6-68a3-448e-a8d1-a948f0b38d51",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8e4088de-1840-4270-a110-0d9cdc671ff6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op106no3",
+      "parent_key": "op106",
+      "sequence": 3,
+      "title_original": "Es hing der Reif",
+      "title_zh": "霜挂枝头",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 106 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "4ce00f7d-ccf4-40d4-af23-de951f6ac046",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d05738e7-d0aa-45af-856a-88a1777ac0bf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op106no4",
+      "parent_key": "op106",
+      "sequence": 4,
+      "title_original": "Meine Lieder",
+      "title_zh": "我的歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 106 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Frey",
+          "name_zh": "阿道夫·弗赖"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "091b6380-bc49-401b-88dc-54a38ce51a03",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "72707eb2-e0f9-4798-9c7b-72096ef9a8fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op106no5",
+      "parent_key": "op106",
+      "sequence": 5,
+      "title_original": "Ein Wanderer",
+      "title_zh": "一位旅人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 106 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Reinhold",
+          "name_zh": "克里斯蒂安·赖因霍尔德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1c161fcc-62a7-44ce-b69a-cccb5bec6082",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c5d313b0-6a9e-44dc-b807-1c89c308b2b5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "58765457-0e63-4d13-9efe-8f5c707320fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no1",
+      "parent_key": "op107",
+      "sequence": 1,
+      "title_original": "An die Stolze",
+      "title_zh": "致骄傲的她",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 107 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Fleming",
+          "name_zh": "保罗·弗莱明"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "03d34ac5-ef61-48b0-823c-33fc0307e285",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "151a2665-8703-48ad-9192-3d5548777845",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no2",
+      "parent_key": "op107",
+      "sequence": 2,
+      "title_original": "Salamander",
+      "title_zh": "火蜥蜴",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 107 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Carl Lemcke",
+          "name_zh": "卡尔·莱姆克"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "702906f3-18a4-4de5-97a9-8a8b51e80917",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0587fdc6-1f5c-440f-ac08-c917361933fc",
+              "role": "standalone"
+            },
+            {
+              "public_id": "5d2738b8-32a9-4d0b-9322-2613a6a77f4d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no3",
+      "parent_key": "op107",
+      "sequence": 3,
+      "title_original": "Das Mädchen spricht",
+      "title_zh": "少女说",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 107 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Friedrich Gruppe",
+          "name_zh": "奥托·弗里德里希·格鲁佩"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3a648919-77f8-491c-ab61-17ab325fc1f9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f3d1a831-1fd2-4e1d-baa8-1e133ac0484d",
+              "role": "standalone"
+            },
+            {
+              "public_id": "40a782c7-05f4-4f62-8a4d-60364dd0ac0c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no4",
+      "parent_key": "op107",
+      "sequence": 4,
+      "title_original": "Maienkätzchen",
+      "title_zh": "五月的柔荑花",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 107 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2f111701-8ba5-4e08-a571-9ff3dea2048d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c2f48f7-7767-4444-8a39-53021093ddff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op107no5",
+      "parent_key": "op107",
+      "sequence": 5,
+      "title_original": "Mädchenlied",
+      "title_zh": "少女之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 107 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "192891e5-a5c8-4a2d-87ac-7aaffcc83276",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b9129c37-2f3b-4c9f-9662-56e3521cf16d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ca4789a6-331b-4395-a704-a3b23dc40921",
+              "role": "standalone"
+            },
+            {
+              "public_id": "2f1ce81d-d0ef-4614-a177-c0268962bf72",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "batch_id": "batch-044-schubert-songs-1",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (189|280|291|300|343|397|433|489|531|536|547|550|583|594|636|646|672|677|686|711|741|742|751|752|753|754|756|762|771|772)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "andiefreude",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Freude",
+      "title_zh": "欢乐颂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致欢乐"
+      ],
+      "catalog_number": "D. 189",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "86e23415-0ad9-5fbc-b82b-b371f435dd79",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andiemusik",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Musik",
+      "title_zh": "致音乐",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 547",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Schober",
+          "name_zh": "弗朗茨·冯·朔贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b6364d25-51ea-59da-adab-c0cb8946bc0a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ausheliopolisi",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Aus „Heliopolis“ I",
+      "title_zh": "《太阳城》选诗 I",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "太阳城 I",
+        "来自太阳城 I"
+      ],
+      "catalog_number": "D. 753",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6fa69852-3da1-5a1f-bf8b-83d6927d43be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ausheliopolisii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Aus „Heliopolis“ II",
+      "title_zh": "《太阳城》选诗 II",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "太阳城 II",
+        "来自太阳城 II"
+      ],
+      "catalog_number": "D. 754",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f38fffea-e482-5212-a3b0-9208d42bfbd5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasrosenband",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Rosenband",
+      "title_zh": "玫瑰花带",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "玫瑰丝带",
+        "玫瑰缎带"
+      ],
+      "catalog_number": "D. 280",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "183bf27c-53c7-59bf-b559-3b7ef14808cd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "demunendlichen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dem Unendlichen",
+      "title_zh": "致无限者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给无限者",
+        "致无穷者"
+      ],
+      "catalog_number": "D. 291",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f048915-fd42-5271-b240-3f6a8666db7a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglinganderquelle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling an der Quelle",
+      "title_zh": "水泉边的少年",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "泉边的少年"
+      ],
+      "catalog_number": "D. 300",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gaudenz von Salis-Seewis",
+          "name_zh": "约翰·高登茨·冯·萨利斯-塞维斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8f6bda6-7058-59cb-a173-dff3b2904c1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derkampf",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Kampf",
+      "title_zh": "挣扎",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "内心的挣扎",
+        "斗争"
+      ],
+      "catalog_number": "D. 594",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecbf66a7-ca0f-52f4-b2be-5b422517df50",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derschiffer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Schiffer",
+      "title_zh": "船夫",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "舟子"
+      ],
+      "catalog_number": "D. 536",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b66be8d8-9903-597e-ac90-657de7442767",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dertodunddasmadchen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Tod und das Mädchen",
+      "title_zh": "死神与少女",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 531",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthias Claudius",
+          "name_zh": "马蒂亚斯·克劳迪乌斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eadceba1-64d2-58e5-a5c0-d05d590966e7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwachtelschlag",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Wachtelschlag",
+      "title_zh": "鹌鹑的鸣声",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "鹌鹑之歌",
+        "鹌鹑的叫声"
+      ],
+      "catalog_number": "D. 742",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Friedrich Sauter",
+          "name_zh": "扎穆埃尔·弗里德里希·绍特尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cf522792-0320-53ce-b9e1-41da82e7655f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwanderer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Wanderer",
+      "title_zh": "流浪者",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "流浪者之歌",
+        "漂泊者"
+      ],
+      "catalog_number": "D. 489",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Philipp Schmidt von Lübeck",
+          "name_zh": "格奥尔格·菲利普·施密特·冯·吕贝克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed6aaf4c-8238-589f-a37d-de028070f675",
+              "role": "standalone"
+            },
+            {
+              "public_id": "59be42bc-66a6-5845-845b-e360fda6073d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derzwerg",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Zwerg",
+      "title_zh": "侏儒",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 771",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthäus von Collin",
+          "name_zh": "马特乌斯·冯·科林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6b490d8f-9a43-5fe3-ab1c-f7e31b6ec068",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieforelle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Forelle",
+      "title_zh": "鳟鱼",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 550",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Friedrich Daniel Schubart",
+          "name_zh": "克里斯蒂安·弗里德里希·丹尼尔·舒巴特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dae7cbaf-9258-5e81-bcd5-ddad08adaa90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diegebusche",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Gebüsche",
+      "title_zh": "灌木丛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "丛林",
+        "树丛"
+      ],
+      "catalog_number": "D. 646",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4a5ab53b-392d-593e-88a6-01da17a60d6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diegottergriechenlands",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Götter Griechenlands",
+      "title_zh": "希腊众神之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "希腊的众神",
+        "希腊诸神"
+      ],
+      "catalog_number": "D. 677",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9841ba4c-a168-5b87-afb6-5294d10e048c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieliebehatgelogen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Liebe hat gelogen",
+      "title_zh": "爱情撒了谎",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 751",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fb9d862d-541c-5365-a3fe-2df54dd11adf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duliebstmichnicht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Du liebst mich nicht",
+      "title_zh": "你不爱我",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "你并不爱我"
+      ],
+      "catalog_number": "D. 756",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f58f973-4e9c-5875-9c13-530cd84e5531",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fruhlingsglaube",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Frühlingsglaube",
+      "title_zh": "春之信念",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 686",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38278d6b-3a16-5ae9-b4cc-bc45641f9fd8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gruppeausdemtartarus",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gruppe aus dem Tartarus",
+      "title_zh": "冥府群像",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "塔尔塔罗斯群像",
+        "来自冥府的群体"
+      ],
+      "catalog_number": "D. 583",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1334698f-054f-5f00-b9c6-4755b4651dc8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "litanei",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Litanei",
+      "title_zh": "万灵节",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 343",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26b8ab3d-0ae7-580b-a1ea-0de47d92d88f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lobdertranen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lob der Tränen",
+      "title_zh": "泪的礼赞",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 711",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "afa762bf-ac2c-5a26-8c3c-093ba0a8fa9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nachtstuck",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nachtstück",
+      "title_zh": "夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 672",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36c4b2e8-406b-5c41-9cdf-433f8a7c6ae7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nachtviolen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nachtviolen",
+      "title_zh": "夜的紫罗兰",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "夜紫罗兰",
+        "夜香紫罗兰"
+      ],
+      "catalog_number": "D. 752",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0aeac8d-974b-5cb0-b3a8-a81f1727138c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rittertoggenburg",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ritter Toggenburg",
+      "title_zh": "托根堡骑士",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "托根堡的骑士"
+      ],
+      "catalog_number": "D. 397",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec50c33e-ced7-515f-8c25-91e042febf23",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schwestergruss",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schwestergruß",
+      "title_zh": "姐妹的问候",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "姊妹的问候",
+        "来自姐妹的问候"
+      ],
+      "catalog_number": "D. 762",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Bruchmann",
+          "name_zh": "弗朗茨·冯·布鲁赫曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "420b5506-c4c3-58c5-94bc-c6d0425574e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向往",
+        "憧憬"
+      ],
+      "catalog_number": "D. 636",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff76ca03-f4fa-5fe4-9c0e-dc03b051a506",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seimirgegrusst",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sei mir gegrüßt",
+      "title_zh": "我向你致意",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 741",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2e775af1-0e16-5826-b5e4-5a39e43cf5fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seligkeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Seligkeit",
+      "title_zh": "幸福",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 433",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "917111e4-c6f0-52bf-90f6-0795c08b9ed7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wehmut",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wehmut",
+      "title_zh": "忧伤",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "哀愁",
+        "惆怅"
+      ],
+      "catalog_number": "D. 772",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthäus von Collin",
+          "name_zh": "马特乌斯·冯·科林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e09aa0a-9f0a-5ad0-9730-5e4827dfd91a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

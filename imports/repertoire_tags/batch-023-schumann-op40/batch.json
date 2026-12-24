@@ -1,0 +1,421 @@
+{
+  "batch_id": "batch-023-schumann-op40",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Robert Schumann",
+    "match": "Op\\. 40\\b",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Op. 40 No. 1=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文译词） + Hans Christian Andersen / 汉斯·克里斯蒂安·安徒生（丹麦文原诗）",
+      "Op. 40 No. 2=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文译词） + Hans Christian Andersen / 汉斯·克里斯蒂安·安徒生（丹麦文原诗）",
+      "Op. 40 No. 3=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文译词） + Hans Christian Andersen / 汉斯·克里斯蒂安·安徒生（丹麦文原诗）",
+      "Op. 40 No. 4=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（德文译词） + Hans Christian Andersen / 汉斯·克里斯蒂安·安徒生（丹麦文原诗）",
+      "Op. 40 No. 5=Adelbert von Chamisso / 阿德尔伯特·冯·夏米索（据现代希腊民歌写成德文） + 佚名（希腊民歌原词）"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0007",
+    "name": "Robert Schumann"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "op40",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五首艺术歌曲",
+        "安徒生歌曲"
+      ],
+      "catalog_number": "Op. 40",
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "complete"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "complete"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op40no1",
+      "parent_key": "op40",
+      "sequence": 1,
+      "title_original": "Märzveilchen",
+      "title_zh": "三月的紫罗兰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三月紫罗兰",
+        "紫罗兰"
+      ],
+      "catalog_number": "Op. 40 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文译词"
+        },
+        {
+          "name": "Hans Christian Andersen",
+          "name_zh": "汉斯·克里斯蒂安·安徒生",
+          "role": "丹麦文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "contained"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "contained"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "96d2658f-2941-5969-94fe-ee37949a5955",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "30586508-3bfb-590d-ad5d-0e550b41965c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op40no2",
+      "parent_key": "op40",
+      "sequence": 2,
+      "title_original": "Muttertraum",
+      "title_zh": "母亲的梦",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "母亲之梦",
+        "母亲的梦想"
+      ],
+      "catalog_number": "Op. 40 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文译词"
+        },
+        {
+          "name": "Hans Christian Andersen",
+          "name_zh": "汉斯·克里斯蒂安·安徒生",
+          "role": "丹麦文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "contained"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "contained"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8c70c0c9-1156-57ba-b4ef-07c21f5ec220",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "8337bda3-debb-519d-a4a0-366e37b87717",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op40no3",
+      "parent_key": "op40",
+      "sequence": 3,
+      "title_original": "Der Soldat",
+      "title_zh": "战士",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "军人",
+        "士兵"
+      ],
+      "catalog_number": "Op. 40 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文译词"
+        },
+        {
+          "name": "Hans Christian Andersen",
+          "name_zh": "汉斯·克里斯蒂安·安徒生",
+          "role": "丹麦文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "contained"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "contained"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9bb13ea7-b0c6-5f2c-9cda-f6c2532690ce",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "68688189-3675-5c48-9560-7cab42fd4d47",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op40no4",
+      "parent_key": "op40",
+      "sequence": 4,
+      "title_original": "Der Spielmann",
+      "title_zh": "拉琴人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乐师",
+        "琴师",
+        "音乐家"
+      ],
+      "catalog_number": "Op. 40 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "德文译词"
+        },
+        {
+          "name": "Hans Christian Andersen",
+          "name_zh": "汉斯·克里斯蒂安·安徒生",
+          "role": "丹麦文原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "contained"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "contained"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0a564faa-3e56-57d0-9183-db08d30242c8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "75dad6a8-ff25-52bf-b4fe-b2f1d94334ff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "op40no5",
+      "parent_key": "op40",
+      "sequence": 5,
+      "title_original": "Verratene Liebe",
+      "title_zh": "泄露的恋情",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "背叛的爱",
+        "被泄露的爱情"
+      ],
+      "catalog_number": "Op. 40 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adelbert von Chamisso",
+          "name_zh": "阿德尔伯特·冯·夏米索",
+          "role": "据现代希腊民歌写成德文"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "希腊民歌原词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "268d99ab-b2cc-5f2c-9156-663026843c3d",
+          "role": "contained"
+        },
+        {
+          "public_id": "558e40b3-c227-5124-9ff9-7535c7d96a6b",
+          "role": "contained"
+        },
+        {
+          "public_id": "116a002f-87a3-5ccb-a2c8-d313968ca589",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "87e30934-247b-5e89-8fe4-c04052332780",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "中声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "bc103fb2-4935-592f-8f9a-f4920b18de76",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
