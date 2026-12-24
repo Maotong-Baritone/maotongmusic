@@ -462,7 +462,7 @@ assert.match(list, /class="score-tag secondary" data-score-tag="tag-longing"/);
 assert.match(list, /href="repertoire\/index.html\?work=rep-0003"/);
 assert.doesNotMatch(list, /onclick/);
 const veilchen = context.catalog.find(r => r.public_id === '204bd0c3-c7b1-5187-8ff6-4216adeaeb04');
-assert.match(evaluate(`renderListTags(${JSON.stringify(veilchen)})`), /另有 1 个/);
+assert.match(evaluate(`renderListTags(${JSON.stringify(veilchen)})`), /另有 2 个/);
 const plain = context.catalog.find(r => !evaluate(`scoreLinksFor(${JSON.stringify(r.public_id)}).length`));
 assert.equal(evaluate(`renderListTags(${JSON.stringify(plain)})`), '');
 evaluate(`renderDetailRepertoire(${JSON.stringify(F1)})`);

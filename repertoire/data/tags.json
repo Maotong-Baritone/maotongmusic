@@ -123,6 +123,7 @@
     {"id": "tag-rain", "category": "nature", "name_zh": "雨", "name_en": "Rain", "parent_id": null, "aliases": ["雨声", "雨水"], "definition": "以雨、雨声或雨滴为重要意象。以狂风暴雨为主的另标「风」。"},
     {"id": "tag-summer", "category": "nature", "name_zh": "夏天", "name_en": "Summer", "parent_id": null, "aliases": ["夏季", "夏夜"], "definition": "歌词描绘夏季的景象或夏夜。"},
     {"id": "tag-lake", "category": "nature", "name_zh": "湖泊", "name_en": "Lake", "parent_id": null, "aliases": ["湖", "湖水", "湖上"], "definition": "以湖水、湖上泛舟或湖畔为重要场景或意象。"},
-    {"id": "tag-childhood", "category": "theme", "name_zh": "童年", "name_en": "Childhood", "parent_id": null, "aliases": ["儿时", "童年回忆"], "definition": "回忆童年，或渴望回到儿时。以孩童本人为叙述者或人物的另标「孩童」。"}
+    {"id": "tag-childhood", "category": "theme", "name_zh": "童年", "name_en": "Childhood", "parent_id": null, "aliases": ["儿时", "童年回忆"], "definition": "回忆童年，或渴望回到儿时。以孩童本人为叙述者或人物的另标「孩童」。"},
+    {"id": "tag-hope", "category": "emotion", "name_zh": "希望", "name_en": "Hope", "parent_id": null, "aliases": ["期盼", "憧憬"], "definition": "以期盼更好的日子、相信将来为主要内容。明知虚幻、终会落空的景象另标「幻象」。"}
   ]
 }

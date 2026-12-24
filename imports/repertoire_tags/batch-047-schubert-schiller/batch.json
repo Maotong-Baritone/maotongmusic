@@ -1,0 +1,1342 @@
+{
+  "batch_id": "batch-047-schubert-schiller",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "D\\. (7|30|52|73|77|113|117|159|191|192|195|246|250|251|252|253|283|284|312|323|388|389|390|391|402|577|584|587|588|595|637|638|793|794|801)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ],
+    "poet": [
+      "Friedrich von Schiller / 弗里德里希·冯·席勒"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "amalia",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amalia",
+      "title_zh": "阿玛莉娅",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿玛利亚"
+      ],
+      "catalog_number": "D. 195",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6feaaa54-d557-53b3-b0ba-f20a10d9a0b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenfruhlingd283",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Frühling",
+      "title_zh": "致春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致春"
+      ],
+      "catalog_number": "D. 283",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2443fc97-eca6-5798-aebd-8095a5fc718f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenfruhlingd587",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Frühling",
+      "title_zh": "致春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致春"
+      ],
+      "catalog_number": "D. 587",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a72cc59-62b0-5541-9ef6-88d23363419f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anemma",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Emma",
+      "title_zh": "致艾玛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致爱玛"
+      ],
+      "catalog_number": "D. 113",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1ac44cb-61fd-582c-bbc7-c52899cf2b66",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasgeheimnisd250",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Geheimnis",
+      "title_zh": "秘密",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 250",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d14322be-3298-563c-bfad-a3b60fe93ea5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasgeheimnisd793",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Geheimnis",
+      "title_zh": "秘密",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 793",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb1f94a6-c4f3-5341-b9ed-1c0c19d81f34",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasmadchenausderfremded117",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Mädchen aus der Fremde",
+      "title_zh": "异乡的少女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "异乡少女",
+        "来自异乡的少女"
+      ],
+      "catalog_number": "D. 117",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45bee45c-6856-5510-8742-df742f721af8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasmadchenausderfremded252",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Mädchen aus der Fremde",
+      "title_zh": "异乡的少女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "异乡少女",
+        "来自异乡的少女"
+      ],
+      "catalog_number": "D. 252",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "266a19eb-d2c0-51c0-be62-f9837cb60616",
+              "role": "standalone"
+            },
+            {
+              "public_id": "2deda19a-37a8-553d-9102-7a378a0df440",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deralpenjager",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Alpenjäger",
+      "title_zh": "阿尔卑斯山的猎人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿尔卑斯猎人",
+        "高山猎人"
+      ],
+      "catalog_number": "D. 588",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5d7f473f-cde5-56bb-86c1-d7ade0dc62dc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derfluchtling",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Flüchtling",
+      "title_zh": "逃亡者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "出逃者"
+      ],
+      "catalog_number": "D. 402",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d1eb7b85-0dae-5535-b0bd-f83da535399f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglingambached192",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling am Bache",
+      "title_zh": "溪边的少年",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "溪畔少年"
+      ],
+      "catalog_number": "D. 192",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11daec7b-f232-5dc8-813e-905edebe5234",
+              "role": "standalone"
+            },
+            {
+              "public_id": "ba02698a-b320-5a1d-be03-de4916171eb4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglingambached30",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling am Bache",
+      "title_zh": "溪边的少年",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "溪畔少年"
+      ],
+      "catalog_number": "D. 30",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "79e8f399-d072-50df-bd9c-ce42c59e5ffa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglingambached638",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling am Bache",
+      "title_zh": "溪边的少年",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "溪畔少年"
+      ],
+      "catalog_number": "D. 638",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "35a5010b-604a-5fb0-bbdc-555458618745",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derpilgrim",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Pilgrim",
+      "title_zh": "朝圣者",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "巡礼者",
+        "朝圣人"
+      ],
+      "catalog_number": "D. 794",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f824dcaa-1880-5784-a3c0-3ce9bbd6cdaf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dertaucher",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Taucher",
+      "title_zh": "潜水者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "潜水人"
+      ],
+      "catalog_number": "D. 77",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "09341e46-8177-5f68-ba01-f5023d7b27a6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "desmadchensklaged191",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Mädchens Klage",
+      "title_zh": "少女的哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少女的哀诉",
+        "少女的悲歌"
+      ],
+      "catalog_number": "D. 191",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a1add8fe-8f26-575b-bcb0-9d91d5bfa83d",
+              "role": "standalone"
+            },
+            {
+              "public_id": "c1939d79-d1a6-5b74-80e6-b0c666663543",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "desmadchensklaged389",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Mädchens Klage",
+      "title_zh": "少女的哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少女的哀诉",
+        "少女的悲歌"
+      ],
+      "catalog_number": "D. 389",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6c3e0049-74e2-5a65-ab72-bc9b70337335",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieburgschaft",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Bürgschaft",
+      "title_zh": "担保",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "人质",
+        "作保"
+      ],
+      "catalog_number": "D. 246",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "41c173b3-9ebb-563d-88d6-cdbfe02b6f15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieentzuckunganlaurad390",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Entzückung an Laura",
+      "title_zh": "为劳拉着迷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "为劳拉陶醉"
+      ],
+      "catalog_number": "D. 390",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b396e216-d73b-574b-b875-0daad6dd136a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieentzuckunganlaurad577",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Entzückung an Laura",
+      "title_zh": "为劳拉着迷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "为劳拉陶醉"
+      ],
+      "catalog_number": "D. 577",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4cebe410-9a42-5d9c-aae3-51f6002f84da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieerwartung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Erwartung",
+      "title_zh": "期待",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "盼望"
+      ],
+      "catalog_number": "D. 159",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "376faa55-b2cb-57b0-89f4-bd605937dbde",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diehoffnung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Hoffnung",
+      "title_zh": "希望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 637",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecf1ef7c-ad22-58ea-8caf-4c4b8011af6e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dievierweltalter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die vier Weltalter",
+      "title_zh": "世界的四个时代",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "四个时代"
+      ],
+      "catalog_number": "D. 391",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "952aef51-daf6-53aa-a47b-ffe051f93210",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dithyrambe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dithyrambe",
+      "title_zh": "酒神颂",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "酒神赞歌"
+      ],
+      "catalog_number": "D. 801",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48f47852-d0ee-518c-bd93-2d924cafe4e1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "elysium",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Elysium",
+      "title_zh": "极乐之境",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "极乐世界",
+        "极乐原野"
+      ],
+      "catalog_number": "D. 584",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a227fa4-d450-5334-a30c-0d580b296cd4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hektorsabschied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hektors Abschied",
+      "title_zh": "赫克托耳的告别",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "海克托告别",
+        "赫克托告别",
+        "赫克托尔的告别"
+      ],
+      "catalog_number": "D. 312",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6ac02944-bd40-598c-8b8a-dbb27870d6f0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hoffnung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hoffnung",
+      "title_zh": "希望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 251",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b234215-4d2b-5afb-8800-b19913f7eb9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "klagederceres",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Klage der Ceres",
+      "title_zh": "刻瑞斯的哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "刻瑞斯之叹",
+        "刻瑞斯的哀诉"
+      ],
+      "catalog_number": "D. 323",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26945906-c92a-5627-ba80-28b069c9c6e7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lauraamklavier",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Laura am Klavier",
+      "title_zh": "钢琴前的劳拉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "劳拉在钢琴前"
+      ],
+      "catalog_number": "D. 388",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b39d0e1c-5aab-519f-9beb-2d626bba8985",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "leichenfantasie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Leichenfantasie",
+      "title_zh": "葬礼幻想",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "葬礼幻想曲"
+      ],
+      "catalog_number": "D. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ea840e50-1fd4-51b9-a7d4-5c717133777a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedesistsoangenehm",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied (Es ist so angenehm)",
+      "title_zh": "歌（多么惬意）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "多么惬意"
+      ],
+      "catalog_number": "D. 284",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒",
+          "role": "谱面署名，归属存疑"
+        },
+        {
+          "name": "Caroline von Wolzogen",
+          "name_zh": "卡罗琳·冯·沃尔佐根",
+          "role": "另一说"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c589747f-677e-5343-a9c8-11a62ba7fe30",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "punschliedimnordenzusingen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Punschlied. Im Norden zu singen",
+      "title_zh": "潘趣酒之歌（在北方唱）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "北方的潘趣酒之歌",
+        "潘趣酒歌"
+      ],
+      "catalog_number": "D. 253",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c81c60c5-64ca-5944-8968-98d4d01e74d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sehnsucht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向往",
+        "憧憬"
+      ],
+      "catalog_number": "D. 52",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a34a154-3e9e-5304-8867-124d4b20fc8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "theklaeinegeisterstimmed595",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Thekla (Eine Geisterstimme)",
+      "title_zh": "泰克拉（幽灵之声）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "泰克拉：幽灵之声",
+        "苔克拉"
+      ],
+      "catalog_number": "D. 595",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4de4ac7a-1a71-5106-b911-df11e0cd5f60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "theklaeinegeisterstimmed73",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Thekla (Eine Geisterstimme)",
+      "title_zh": "泰克拉（幽灵之声）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "泰克拉：幽灵之声",
+        "苔克拉"
+      ],
+      "catalog_number": "D. 73",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e35a6115-4557-5b63-8c2a-ce6b0994cc67",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
