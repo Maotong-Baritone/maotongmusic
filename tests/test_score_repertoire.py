@@ -346,14 +346,16 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
         anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
-                       "795e3b46-dcda-5c83-8ce0-bd938038db89"}  # Duparc's thirteen Mélodies, no set of the composer's own
+                       "795e3b46-dcda-5c83-8ce0-bd938038db89",  # Duparc's thirteen Mélodies, no set of the composer's own
+                       "f25554c6-3a36-5126-a532-37ee46b55476"}  # Grieg's sixty selected songs, drawn from many sets
         shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
                   "ec74046a-851b-5097-be8c-88413a303fb1",
                   "6cc1aeee-f814-505d-be13-07b75b01d5fe",
                   "122c7ec1-d145-5d5e-99c4-4c099583961a",
-                  "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb"}
+                  "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb",
+                  "9a01e390-b359-5eac-a397-d86ba017c885"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])
