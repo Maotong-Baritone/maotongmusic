@@ -1,0 +1,9 @@
+﻿确认,中文名,英文名,分类,别名,定义,分组,百科条目,用到的作品数,AI建议,id
+,受难,Passiontide,theme,圣周、十字架、受难节,以基督受难与十字架为重要内容，适合受难节与圣周演唱。,,,4,推荐,tag-passiontide
+,复活,Easter and resurrection,theme,复活节,以基督复活或死人复活为重要内容，适合复活节演唱。,,,3,推荐,tag-easter
+,圣体圣事,Eucharist,theme,圣餐、圣体,以圣体或圣餐为内容，适合圣餐礼与圣体敬礼演唱。,,,1,推荐,tag-eucharist
+,和平,Peace,theme,祈求和平,歌颂或祈求和平，包括内心的平安与人间的和平。,,,4,推荐,tag-peace
+,礼仪经文,Liturgical text,literary-features,弥撒经文、仪式经文,歌词是教会礼仪中固定使用的经文，如弥撒常规、安魂弥撒、对经与赞美诗。,,,47,推荐,tag-liturgical-text
+,无伴奏合唱,A cappella,musical-features,a cappella,合唱不需要乐器伴奏；谱上仅供排练的钢琴不算伴奏。,,,3,推荐,tag-a-cappella
+,双合唱,Double and multiple choirs,musical-features,多合唱团、复合唱,分成两组或更多合唱团，或声部数达到八部以上，形成呼应与层叠。,,,6,推荐,tag-polychoral
+,爵士风格,Jazz idiom,musical-features,爵士,明显使用爵士和声、节奏或演唱语汇。,,,2,推荐,tag-jazz-idiom

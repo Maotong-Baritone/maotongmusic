@@ -1,0 +1,1116 @@
+{
+  "batch_id": "batch-079-oratorios",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Vivaldi",
+      "name_zh": "维瓦尔第",
+      "route_key": "antonio-vivaldi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Felix Mendelssohn",
+      "name_zh": "门德尔松",
+      "route_key": "felix-mendelssohn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Joseph Haydn",
+      "name_zh": "海顿",
+      "route_key": "franz-joseph-haydn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Liszt",
+      "name_zh": "李斯特",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0037",
+      "name": "Georg Friedrich Händel",
+      "name_zh": "亨德尔",
+      "route_key": "georg-friedrich-handel"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Carissimi",
+      "name_zh": "卡里西米",
+      "route_key": "giacomo-carissimi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Johann Sebastian Bach",
+      "name_zh": "巴赫",
+      "route_key": "johann-sebastian-bach"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "name_zh": "莫扎特",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0013",
+      "name": "Reynaldo Hahn",
+      "name_zh": "哈恩",
+      "route_key": "reynaldo-hahn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0005",
+      "name": "Ralph Vaughan Williams",
+      "name_zh": "沃恩·威廉姆斯",
+      "route_key": "ralph-vaughan-williams"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0027",
+      "name": "Arnold Schönberg",
+      "name_zh": "勋伯格",
+      "route_key": "arnold-schonberg"
+    }
+  ],
+  "works": [
+    {
+      "key": "s4090c8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Juditha triumphans",
+      "title_zh": "朱迪达的胜利",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "RV 644",
+      "genre": "oratorio",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [
+        {
+          "name": "Giacomo Cassetti",
+          "name_zh": "贾科莫·卡塞蒂"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "4090c860-2fff-5510-bceb-f80227a4e824",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonio-vivaldi"
+    },
+    {
+      "key": "elijah",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Elijah",
+      "title_zh": "以利亚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 70",
+      "genre": "oratorio",
+      "period": "romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Julius Schubring",
+          "name_zh": "尤利乌斯·舒布林"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c5ab2247-0d7e-529b-a144-f76c746f3ca2",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "felix-mendelssohn"
+    },
+    {
+      "key": "creation",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Schöpfung",
+      "title_zh": "创世纪",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "The Creation"
+      ],
+      "catalog_number": "Hob. XXI:2",
+      "genre": "oratorio",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0d58d65f-3803-577b-8b5e-bbe011cbb88b",
+          "role": "complete"
+        },
+        {
+          "public_id": "62d1b546-f2af-548b-98be-2faaa438d979",
+          "role": "complete"
+        },
+        {
+          "public_id": "a19a3ec9-eebc-5319-be9e-aab51ed3a9de",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "seasons",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Jahreszeiten",
+      "title_zh": "四季",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "The Seasons"
+      ],
+      "catalog_number": "Hob. XXI:3",
+      "genre": "oratorio",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        },
+        {
+          "name": "James Thomson",
+          "name_zh": "詹姆斯·汤姆森",
+          "role": "原诗"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fe6b0119-c858-5df6-a9b7-7865bc0de96c",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "se89e08",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Legende von der heiligen Elisabeth",
+      "title_zh": "圣伊丽莎白传奇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Roquette",
+          "name_zh": "奥托·罗凯特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e89e08b3-87f3-561b-8684-c766cc10a897",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "israel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Israel in Egypt",
+      "title_zh": "以色列人在埃及",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "HWV 54",
+      "genre": "oratorio",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5c5e89e1-7f03-5559-a4dd-8f87957a9cbc",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "messiah",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messiah",
+      "title_zh": "弥赛亚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "HWV 56",
+      "genre": "oratorio",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯",
+          "role": "选编"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dff02b4c-9014-5d8b-bbd3-6125303be518",
+          "role": "complete"
+        },
+        {
+          "public_id": "821d546a-19f7-5b4e-9ebf-25f0b4d5ac91",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s637ae5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Historia di Jephte",
+      "title_zh": "耶弗他",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Histoire de Jephté"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "637ae5b8-6de8-592a-8390-597036f77c93",
+          "role": "complete"
+        },
+        {
+          "public_id": "4f4ce6e3-d72b-5c02-a145-0537df75508b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    },
+    {
+      "key": "s42f4ab",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Weihnachtsoratorium",
+      "title_zh": "圣诞清唱剧",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 248",
+      "genre": "oratorio",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "42f4ab68-d180-5bd8-a327-5fb7e38b95be",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sb1e66d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Davide penitente",
+      "title_zh": "悔罪的大卫",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 469",
+      "genre": "cantata",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "b1e66df1-e839-567d-bfd3-b976b28c6e1b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "sc21669",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pastorale de Noël",
+      "title_zh": "圣诞牧歌剧",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La pastorale de Noël"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "fr",
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c2166992-ea41-4798-a734-32ef8f832066",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "reynaldo-hahn"
+    },
+    {
+      "key": "s6894d0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Esther",
+      "title_zh": "以斯帖",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Racine",
+          "name_zh": "让·拉辛"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6894d0e9-eaf2-4488-aa00-066741fd9dd1",
+          "role": "excerpt"
+        },
+        {
+          "public_id": "2518d13b-7e22-42f4-b4c6-f2a1bfd1bedd",
+          "role": "excerpt"
+        },
+        {
+          "public_id": "06b0aad1-02b1-40be-a296-0cc49b1456f0",
+          "role": "excerpt"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "reynaldo-hahn"
+    },
+    {
+      "key": "s2f2f10",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Peacemakers",
+      "title_zh": "缔造和平者",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "contemporary",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2f2f10c4-d8a3-501e-b32d-7bb9690c8e2f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s311ac6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dona nobis pacem",
+      "title_zh": "赐予我们和平",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "20th-early",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "text_authors": [
+        {
+          "name": "Walt Whitman",
+          "name_zh": "沃尔特·惠特曼",
+          "role": "部分歌词"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "311ac66f-8e42-59cc-a0a9-2b10cb24603b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "s4f1094",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Five Mystical Songs",
+      "title_zh": "五首神秘之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "George Herbert",
+          "name_zh": "乔治·赫伯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Kalmus管弦乐总谱，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f109492-245e-512a-8ac8-967110838395",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "s0760b8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Kol nidre",
+      "title_zh": "一切誓愿",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 39",
+      "genre": "cantata",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0760b8a4-faa7-5652-acbf-2c1f75e8b724",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "arnold-schonberg"
+    },
+    {
+      "key": "s1914e4",
+      "parent_key": "israel",
+      "sequence": null,
+      "title_original": "Thou shalt bring them in",
+      "title_zh": "你必将他们领进来",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Bringe sie hinein"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1914e481-0a22-50fa-ba08-4e6b90422fe4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8cb525c0-8ab7-51d1-a1d6-7953ba6763ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sc04e93",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "But Thou didst not leave His soul in hell",
+      "title_zh": "你没有将他的灵魂撇在阴间",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c04e9318-6f1e-51d7-a19d-07680e59a801",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sb4e8b1",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "Comfort ye... Ev'ry valley shall be exalted",
+      "title_zh": "你们要安慰……一切山谷都要填满",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b4e8b1ad-53f0-5992-88c9-bb5b502c71ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sc8cfd7",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "He shall feed His flock",
+      "title_zh": "他必牧养自己的羊群",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c8cfd7dc-ba1e-5b27-9bc1-be8d374f9de9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s50145e",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "He was despised",
+      "title_zh": "他被藐视",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "contralto"
+          ],
+          "scores": [
+            {
+              "public_id": "50145e0b-c381-5cc6-876e-6af7796edb5b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sc26d92",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "How beautiful are the feet",
+      "title_zh": "他们的脚踪何等佳美",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c26d92c3-65d3-57a0-b8c0-793e2055ba2e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s87cae9",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "I know that my Redeemer liveth",
+      "title_zh": "我知道我的救赎主活着",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "87cae901-6c82-51e5-ac63-d4e01877559d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s91d5ba",
+      "parent_key": "messiah",
+      "sequence": null,
+      "title_original": "The trumpet shall sound",
+      "title_zh": "号角将鸣响",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "号角响起"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "91d5ba05-78ae-5c66-b89e-a3ae97d3e4f5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s568f8f",
+      "parent_key": "elijah",
+      "sequence": null,
+      "title_original": "It is enough",
+      "title_zh": "够了",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Es ist genug"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Julius Schubring",
+          "name_zh": "尤利乌斯·舒布林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone"
+          ],
+          "scores": [
+            {
+              "public_id": "568f8ff3-2ea9-5847-89fc-57b36b8cb132",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "felix-mendelssohn"
+    },
+    {
+      "key": "s29e989",
+      "parent_key": "elijah",
+      "sequence": null,
+      "title_original": "As God the Lord of Israel liveth",
+      "title_zh": "我指着永生的主以色列的神起誓",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "So wahr der Herr, der Gott Israels lebet"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Julius Schubring",
+          "name_zh": "尤利乌斯·舒布林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone"
+          ],
+          "scores": [
+            {
+              "public_id": "29e989f9-cf41-585e-908c-444387ea148c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "felix-mendelssohn"
+    },
+    {
+      "key": "scc173f",
+      "parent_key": "seasons",
+      "sequence": null,
+      "title_original": "Schon eilet froh der Ackersmann",
+      "title_zh": "农夫已欢快地赶去田间",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "cc173fc6-7d95-5df0-9294-d146674bc470",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "sbe3363",
+      "parent_key": "seasons",
+      "sequence": null,
+      "title_original": "Seht auf die breiten Wiesen hin",
+      "title_zh": "看那宽阔的草地",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Seht auf die breiten"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "be33636c-e679-5c26-9941-1aa669662f03",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "sdc5d7d",
+      "parent_key": "creation",
+      "sequence": null,
+      "title_original": "And God Made The Firmament",
+      "title_zh": "上帝造出穹苍",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "dc5d7d41-58d7-54a5-b991-50f001d256a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "s1087d7",
+      "parent_key": "creation",
+      "sequence": null,
+      "title_original": "Rolling in foaming billows",
+      "title_zh": "翻滚着泡沫的巨浪",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Rolling in foaming"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried van Swieten",
+          "name_zh": "戈特弗里德·范·斯维滕"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "1087d757-9ca3-5031-86fb-c52c19fc276a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    }
+  ]
+}

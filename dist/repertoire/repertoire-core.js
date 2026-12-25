@@ -11,7 +11,7 @@
         de: '德语', it: '意大利语', fr: '法语', en: '英语', ru: '俄语', es: '西班牙语', la: '拉丁语',
         zh: '汉语', cs: '捷克语', pl: '波兰语', pt: '葡萄牙语', ca: '加泰罗尼亚语', hu: '匈牙利语',
         no: '挪威语', sv: '瑞典语', da: '丹麦语', fi: '芬兰语', nl: '荷兰语', ja: '日语', he: '希伯来语',
-        ko: '韩语',
+        ko: '韩语', el: '希腊语', ar: '阿拉伯语', arc: '阿拉米语', xh: '科萨语', zu: '祖鲁语',
     };
     const VOICES = {
         soprano: '女高音', 'mezzo-soprano': '女中音', contralto: '女低音', countertenor: '假声男高音',
@@ -21,7 +21,8 @@
     const GENRES = {
         'art-song': '艺术歌曲', 'solo-madrigal': '独唱牧歌', 'song-cycle': '声乐套曲', 'song-collection': '歌曲集', aria: '歌剧咏叹调',
         'opera-ensemble': '歌剧重唱', 'concert-aria': '音乐会咏叹调', 'oratorio-aria': '清唱剧与康塔塔咏叹调',
-        'sacred-song': '宗教声乐作品', operetta: '轻歌剧选段', 'musical-theatre': '音乐剧选段',
+        'sacred-song': '独唱宗教歌曲', mass: '弥撒曲', requiem: '安魂曲与追思音乐', passion: '受难曲', oratorio: '清唱剧',
+        cantata: '康塔塔', motet: '经文歌', 'psalm-hymn': '诗篇、赞歌与圣母悼歌', 'sacred-chorus': '宗教合唱曲', operetta: '轻歌剧选段', 'musical-theatre': '音乐剧选段',
         'folk-song-arrangement': '民歌改编',
     };
     const PERIODS = {
@@ -377,7 +378,7 @@
     // Legacy singles often have no bilingual_title. Match their title before the
     // translation or version suffix, never just another song by the same composer.
     function sameSingle(work, row) {
-        const title = row.bilingual_title?.original_title || row.title.split(/[/（(]/, 1)[0].replace(/,\s*(?:Op|K|KV|D|WWV)\.?\s*\d.*$/i, '');
+        const title = row.bilingual_title?.original_title || row.title.split(/[/（(]/, 1)[0].replace(/,\s*(?:(?:Op|K|KV|D|WWV|BWV|HWV|WAB|RV|SWV)\.?\s*\d|Hob\.\s*[IVX]).*$/i, '');
         if (!work.titleKeys.includes(normalize(title))) return false;
         const number = row.bilingual_title?.catalog_number ||
             row.title.match(/\b(?:Op|KV?|D|WWV)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b/i)?.[0];

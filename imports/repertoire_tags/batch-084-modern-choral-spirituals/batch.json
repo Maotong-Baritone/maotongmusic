@@ -1,0 +1,605 @@
+{
+  "batch_id": "batch-084-modern-choral-spirituals",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0056",
+      "name": "Benjamin Britten",
+      "name_zh": "布里顿",
+      "route_key": "benjamin-britten"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Z. Randall Stroope",
+      "name_zh": "兰德尔·斯特鲁普",
+      "route_key": "z-randall-stroope"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "John Tavener",
+      "name_zh": "约翰·塔文纳",
+      "route_key": "john-tavener"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0054",
+      "name": "Aaron Copland",
+      "name_zh": "阿隆·科普兰",
+      "route_key": "aaron-copland"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Kevin T. Padworski",
+      "name_zh": "凯文·帕德沃斯基",
+      "route_key": "kevin-t-padworski"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Michael Cox",
+      "name_zh": "迈克尔·考克斯",
+      "route_key": "michael-cox"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Craig Curry",
+      "name_zh": "克雷格·柯里",
+      "route_key": "craig-curry"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0139",
+      "name": "佚名（民歌）",
+      "name_zh": null,
+      "route_key": "佚名-民歌"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "André J. Thomas",
+      "name_zh": "安德烈·托马斯",
+      "route_key": "andre-j-thomas"
+    }
+  ],
+  "works": [
+    {
+      "key": "s6eccad",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "A Ceremony of Carols",
+      "title_zh": "圣诞颂歌仪式",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 28",
+      "genre": "sacred-chorus",
+      "period": "20th-early",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Mathias Charton 2013排版，女声三部与竖琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6eccad84-e3e4-536c-a41c-34c6b2ce0106",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "sd0df49",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rejoice in the Lamb",
+      "title_zh": "羔羊颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 30",
+      "genre": "cantata",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Christopher Smart",
+          "name_zh": "克里斯托弗·斯马特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d0df4947-bace-5de2-b73e-86046d8e08f6",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "s8145ad",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Joy to the World",
+      "title_zh": "普世欢腾",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "九首圣诞颂歌合唱组曲，钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8145ad0b-25bc-59e8-8172-2d7f9bac08bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s2b8031",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stella natalis",
+      "title_zh": "诞生之星",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en",
+        "la",
+        "zu"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Boosey & Hawkes完整钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b803123-d488-5049-8d02-4a60a51e0fda",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s980998",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hodie! (This Day)",
+      "title_zh": "今天！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hodie!"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en",
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "980998db-1319-5934-a4dd-bfb74730ab49",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "z-randall-stroope"
+    },
+    {
+      "key": "s5ba4c4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Lamb",
+      "title_zh": "羔羊",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Blake",
+          "name_zh": "威廉·布莱克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "分析注释谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5ba4c45a-e67f-5062-abcd-de8d7a45da6d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "john-tavener"
+    },
+    {
+      "key": "s6a046b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In the Beginning",
+      "title_zh": "起初",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6a046b3c-cd06-5965-a1cc-ab44fd978a2b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "s15bfff",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Confessions of St. Augustine",
+      "title_zh": "圣奥古斯丁忏悔录",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Augustine of Hippo",
+          "name_zh": "圣奥古斯丁",
+          "role": "英语译文"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "15bfff05-7303-543d-8a04-01a5aae7dd99",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "kevin-t-padworski"
+    },
+    {
+      "key": "s191ae8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sing a Joyful Alleluia!",
+      "title_zh": "欢唱哈利路亚",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Wesley Forbis",
+          "name_zh": "韦斯利·福比斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "合唱与伴奏缩编谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "191ae8d2-e049-575b-83e3-2490ea2dd3c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "michael-cox"
+    },
+    {
+      "key": "s29d627",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jazz Alleluia",
+      "title_zh": "爵士哈利路亚",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Alfred混声SATB与伴奏版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "29d6271f-5ad4-57c7-9a73-054127784c04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "craig-curry"
+    },
+    {
+      "key": "s167902",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amazing Grace",
+      "title_zh": "奇异恩典",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": null,
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "John Newton",
+          "name_zh": "约翰·牛顿"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "奇异恩典，无伴奏版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "167902ca-fe57-5c22-acd4-39aee652e956",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "佚名-民歌"
+    },
+    {
+      "key": "s73ee63",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Go Down ’n the Valley and Pray!",
+      "title_zh": "下到山谷去祈祷",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "73ee6391-8499-5b54-ba13-4b893e294f57",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "andre-j-thomas"
+    },
+    {
+      "key": "s3108ae",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gone Home",
+      "title_zh": "回家了",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": null,
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3108ae32-d5c9-5d71-b1f0-c177f2662e39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "佚名-民歌"
+    },
+    {
+      "key": "se24cb2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "This Little Light of Mine",
+      "title_zh": "我这小小的光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": null,
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "女声三部版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e24cb24a-705f-5c55-98fe-9bce57bba4c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "佚名-民歌"
+    },
+    {
+      "key": "sd922df",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Indodana",
+      "title_zh": "圣子",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": null,
+      "languages": [
+        "xh"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d922df63-7405-56d5-a319-eec1ba80f863",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "佚名-民歌"
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1344",
+      "versions": [
+        {
+          "label": "男声四部合唱版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7d5996d3-e16a-5998-bab7-64db1280f8c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

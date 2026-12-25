@@ -132,6 +132,24 @@
     {"id": "tag-italian-art-song", "category": "musical-features", "name_zh": "意大利艺术歌曲", "name_en": "Italian art song", "parent_id": null, "aliases": ["浪漫曲（意大利）", "Romanza", "da", "camera"], "definition": "19 世纪至 20 世纪初以意大利语诗歌写成、由钢琴伴奏的室内独唱歌曲传统。"},
     {"id": "tag-classical-chinese-verse", "category": "literary-features", "name_zh": "古典诗词", "name_en": "Classical Chinese verse", "parent_id": null, "aliases": ["古诗词", "古诗词歌曲", "旧体诗词"], "definition": "歌词是中国古代诗、词、曲，或后人按旧体格律写成的诗词；外文译本入歌的也可标注。"},
     {"id": "tag-american-art-song", "category": "musical-features", "name_zh": "美国艺术歌曲", "name_en": "American art song", "parent_id": null, "aliases": ["美国歌曲"], "definition": "美国作曲家以英语诗歌或本国民间曲调写成、由钢琴伴奏的独唱歌曲传统。"},
-    {"id": "tag-russian-romance", "category": "musical-features", "name_zh": "俄罗斯浪漫曲", "name_en": "Russian romance", "parent_id": null, "aliases": ["俄国艺术歌曲", "Романс"], "definition": "以俄语诗歌与钢琴伴奏结合的独唱歌曲传统，重视抒情旋律。"}
+    {"id": "tag-russian-romance", "category": "musical-features", "name_zh": "俄罗斯浪漫曲", "name_en": "Russian romance", "parent_id": null, "aliases": ["俄国艺术歌曲", "Романс"], "definition": "以俄语诗歌与钢琴伴奏结合的独唱歌曲传统，重视抒情旋律。"},
+    {"id": "tag-bible-story", "category": "theme", "name_zh": "圣经故事", "name_en": "Bible story", "parent_id": null, "aliases": ["圣经人物"], "definition": "取材于《圣经》人物或事件的叙述与戏剧性唱段。直接取用经文的另标「圣经经文」。"},
+    {"id": "tag-thanksgiving", "category": "theme", "name_zh": "节庆与感恩", "name_en": "Festivity and thanksgiving", "parent_id": null, "aliases": ["庆典", "加冕", "献堂"], "definition": "为庆典、加冕、祝圣或感恩等场合而作，或内容适合这些场合。"},
+    {"id": "tag-penitence", "category": "theme", "name_zh": "悔罪", "name_en": "Penitence", "parent_id": null, "aliases": ["忏悔", "悔改"], "definition": "承认罪过、祈求赦免或洁净。"},
+    {"id": "tag-praise", "category": "emotion", "name_zh": "赞美", "name_en": "Praise", "parent_id": null, "aliases": ["颂赞", "哈利路亚"], "definition": "以颂扬、赞美上帝为主要内容或情绪。"},
+    {"id": "tag-psalm", "category": "literary-features", "name_zh": "诗篇", "name_en": "Psalm", "parent_id": null, "aliases": ["圣咏集"], "definition": "歌词取自《圣经·诗篇》或其诗体改写。"},
+    {"id": "tag-passiontide", "category": "theme", "name_zh": "受难", "name_en": "Passiontide", "parent_id": null, "aliases": ["圣周", "十字架", "受难节"], "definition": "以基督受难与十字架为重要内容，适合受难节与圣周演唱。"},
+    {"id": "tag-easter", "category": "theme", "name_zh": "复活", "name_en": "Easter and resurrection", "parent_id": null, "aliases": ["复活节"], "definition": "以基督复活或死人复活为重要内容，适合复活节演唱。"},
+    {"id": "tag-eucharist", "category": "theme", "name_zh": "圣体圣事", "name_en": "Eucharist", "parent_id": null, "aliases": ["圣餐", "圣体"], "definition": "以圣体或圣餐为内容，适合圣餐礼与圣体敬礼演唱。"},
+    {"id": "tag-peace", "category": "theme", "name_zh": "和平", "name_en": "Peace", "parent_id": null, "aliases": ["祈求和平"], "definition": "歌颂或祈求和平，包括内心的平安与人间的和平。"},
+    {"id": "tag-liturgical-text", "category": "literary-features", "name_zh": "礼仪经文", "name_en": "Liturgical text", "parent_id": null, "aliases": ["弥撒经文", "仪式经文"], "definition": "歌词是教会礼仪中固定使用的经文，如弥撒常规、安魂弥撒、对经与赞美诗。"},
+    {"id": "tag-a-cappella", "category": "musical-features", "name_zh": "无伴奏合唱", "name_en": "A cappella", "parent_id": null, "aliases": ["a", "cappella"], "definition": "合唱不需要乐器伴奏；谱上仅供排练的钢琴不算伴奏。"},
+    {"id": "tag-polychoral", "category": "musical-features", "name_zh": "双合唱", "name_en": "Double and multiple choirs", "parent_id": null, "aliases": ["多合唱团", "复合唱"], "definition": "分成两组或更多合唱团，或声部数达到八部以上，形成呼应与层叠。"},
+    {"id": "tag-jazz-idiom", "category": "musical-features", "name_zh": "爵士风格", "name_en": "Jazz idiom", "parent_id": null, "aliases": ["爵士"], "definition": "明显使用爵士和声、节奏或演唱语汇。"},
+    {"id": "tag-funeral-music", "category": "theme", "name_zh": "葬礼与追思", "name_en": "Funeral and remembrance", "parent_id": null, "aliases": ["追思", "追思礼拜"], "definition": "为葬礼或悼念而作，或内容适合在追思仪式中演唱。"},
+    {"id": "tag-chorale", "category": "musical-features", "name_zh": "圣咏", "name_en": "Chorale", "parent_id": null, "aliases": ["众赞歌"], "definition": "以路德宗会众圣咏的歌词或旋律为基础。"},
+    {"id": "tag-christmas", "category": "theme", "name_zh": "圣诞", "name_en": "Christmas", "parent_id": null, "aliases": ["圣诞节", "将临期"], "definition": "讲述、预言或庆祝耶稣降生，适合将临期与圣诞期演唱。"},
+    {"id": "tag-marian", "category": "theme", "name_zh": "圣母", "name_en": "Marian devotion", "parent_id": null, "aliases": ["马利亚", "圣母马利亚"], "definition": "以圣母马利亚为歌颂、祈求或叙述的对象。"},
+    {"id": "tag-spiritual", "category": "musical-features", "name_zh": "黑人灵歌", "name_en": "Spiritual", "parent_id": null, "aliases": ["灵歌"], "definition": "源自非裔美国人灵歌传统的歌曲及其改编。"}
   ]
 }

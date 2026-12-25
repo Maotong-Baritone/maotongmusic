@@ -1,0 +1,1618 @@
+{
+  "batch_id": "batch-082-motets",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Anton Bruckner",
+      "name_zh": "布鲁克纳",
+      "route_key": "anton-bruckner"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Lotti",
+      "name_zh": "洛蒂",
+      "route_key": "antonio-lotti"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0023",
+      "name": "Saint-Saëns",
+      "name_zh": "圣桑",
+      "route_key": "saint-saens"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "name_zh": "莫扎特",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Carissimi",
+      "name_zh": "卡里西米",
+      "route_key": "giacomo-carissimi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Roderick Williams",
+      "name_zh": "罗德里克·威廉姆斯",
+      "route_key": "roderick-williams"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "name_zh": "舒伯特",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0013",
+      "name": "Reynaldo Hahn",
+      "name_zh": "哈恩",
+      "route_key": "reynaldo-hahn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Francisco Guerrero",
+      "name_zh": "弗朗西斯科·格雷罗",
+      "route_key": "francisco-guerrero"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giovanni Pierluigi da Palestrina",
+      "name_zh": "帕莱斯特里纳",
+      "route_key": "giovanni-pierluigi-da-palestrina"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0039",
+      "name": "Giuseppe Verdi",
+      "name_zh": "威尔第",
+      "route_key": "giuseppe-verdi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Liszt",
+      "name_zh": "李斯特",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Alessandro Grandi",
+      "name_zh": "格兰迪",
+      "route_key": "alessandro-grandi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Heinrich Ignaz Franz Biber",
+      "name_zh": "比伯",
+      "route_key": "heinrich-ignaz-franz-biber"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0014",
+      "name": "Charles Gounod",
+      "name_zh": "古诺",
+      "route_key": "charles-gounod"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Vladimir Vavilov",
+      "name_zh": "弗拉基米尔·瓦维洛夫",
+      "route_key": "vladimir-vavilov"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0012",
+      "name": "Johannes Brahms",
+      "name_zh": "勃拉姆斯",
+      "route_key": "johannes-brahms"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Henryk Mikołaj Górecki",
+      "name_zh": "亨里克·米科瓦伊·戈雷茨基",
+      "route_key": "henryk-mikołaj-gorecki"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Ola Gjeilo",
+      "name_zh": "奥拉·耶伊洛",
+      "route_key": "ola-gjeilo"
+    }
+  ],
+  "works": [
+    {
+      "key": "s38f6ad",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria II",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 6",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Peters合唱版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38f6ad6a-435c-5792-8516-8bf7c1def13e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "sd869c9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria I",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 5",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Alexander Reuter总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d869c991-7d77-57df-82f2-5b2e835e4fbe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s7791c4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria III",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 7",
+      "genre": "sacred-song",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "2016年排谱本",
+          "key": null,
+          "voices": [
+            "contralto"
+          ],
+          "scores": [
+            {
+              "public_id": "7791c49e-c6ee-5ebd-9a91-8ca5121654a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "sff8cae",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Christus factus est",
+      "title_zh": "基督为我们顺从至死",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 11",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Alexander Reuter版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff8cae83-c088-5b0a-a69b-a8307eb18d31",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "see812e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Christus factus est II",
+      "title_zh": "基督为我们顺从至死",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 10",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Alexander Reuter总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ee812ed2-a27f-5fe9-8648-07af899f53d5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "sf17544",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ecce sacerdos magnus",
+      "title_zh": "看哪，这位大司祭",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 13",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Peters、Berberich版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f17544ec-0097-5f6e-bc05-88888b3355c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "sc1bd28",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Locus iste",
+      "title_zh": "此地乃上帝所造",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 23",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "LilyPond 2020版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1bd285f-09c1-5633-ac49-0c1a87a6f6d5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "旧版扫描",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f2de143-9f95-5d34-9501-5e8c207ac685",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "现代排谱版",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "270bf9fe-be69-5bf9-9891-8656d4d408dc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s2b517d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Os justi",
+      "title_zh": "义人的口",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 30",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Alexander Reuter版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b517de1-e1cf-5baa-8b19-f98f36aa4ebe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s0abc3c",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Crucifixus a 8",
+      "title_zh": "钉十字架",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Raymond Nagem版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0abc3cd7-efa8-5434-9b01-b963015a6b90",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "据Graulich、Horn版调整本",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8386e3e2-cbd1-5b0f-bcd1-4e252dd406ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "seb7fd4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Crucifixus a 6",
+      "title_zh": "钉十字架",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "James Gibb六声部版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb7fd4b0-4b47-5560-abc7-80d694dd3194",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "sef131b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Crucifixus a 10",
+      "title_zh": "钉十字架",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "十声部长页总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ef131b97-f1b5-5d82-884f-97b01a0a4117",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "s3e8680",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Crucifixus",
+      "title_zh": "钉十字架",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Davison男声改编",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e868018-75f0-5530-b280-6b280a89a1b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "s6d2102",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis",
+      "title_zh": "短弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6d2102d5-ecbb-55fe-a22a-7f8377f681e3",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "sbdc553",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave verum corpus",
+      "title_zh": "圣体颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bdc553b3-1494-5c49-8f6e-9e16ffa81ecc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "saint-saens"
+    },
+    {
+      "key": "secba22",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Verum Corpus",
+      "title_zh": "圣体颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 618",
+      "genre": "motet",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ecba224e-87fd-5e8b-8d3b-a542b9cb7f66",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "se58b6a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave verum corpus",
+      "title_zh": "圣体颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e58b6a34-5751-5b86-8e89-117386cd2789",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    },
+    {
+      "key": "s59dc3f",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Verum Corpus Re-imagined",
+      "title_zh": "圣体颂·重构",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "59dc3f5a-89e4-554d-97dc-e7db5a59d9c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "roderick-williams"
+    },
+    {
+      "key": "s6817fa",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave verum",
+      "title_zh": "圣体颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "女高音与男中音二重唱",
+          "key": null,
+          "voices": [
+            "soprano",
+            "baritone"
+          ],
+          "scores": [
+            {
+              "public_id": "6817fa0c-e9f4-5666-b1bc-101cc1ca5faf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s0c8a55",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tantum ergo",
+      "title_zh": "如此伟大的圣事",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 460",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集总谱",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c8a5594-0ae7-5071-811e-d93e4b5206c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sec5708",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tantum ergo",
+      "title_zh": "如此伟大的圣事",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 730",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Carvaz 2023总谱",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec5708a9-6257-506a-a7aa-64f71cad0892",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "scf7a0d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O salutaris",
+      "title_zh": "救恩圣祭",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O salutaris hostia"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "男高音版",
+          "key": null,
+          "voices": [
+            "tenor"
+          ],
+          "scores": [
+            {
+              "public_id": "cf7a0db2-2255-4cdd-8a43-7951a23607b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "reynaldo-hahn"
+    },
+    {
+      "key": "s6cadc8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Duo Seraphim",
+      "title_zh": "两位撒拉弗",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6cadc871-69f5-589b-ba3b-1e8c20cf02ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "francisco-guerrero"
+    },
+    {
+      "key": "se6c375",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O magnum mysterium",
+      "title_zh": "何等奇妙的奥秘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "古谱号双部分版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e6c37592-1963-5e0c-83f9-ff69900657e2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "现代谱号版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8c04f27-45c3-5334-8a54-6a5ae7478d8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giovanni-pierluigi-da-palestrina"
+    },
+    {
+      "key": "sca5ab4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pater noster",
+      "title_zh": "主祷文",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Alighieri",
+          "name_zh": "但丁",
+          "role": "旧题"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "现代排谱本",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ca5ab41c-9dd4-5e95-9180-7a14621c17fa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "s14b357",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pater noster I: Das Vater unser",
+      "title_zh": "主祷文第一首",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14b357e0-d929-5905-9e9c-6426333cace7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "sc306b0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pater noster II",
+      "title_zh": "主祷文第二首",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c306b0ec-a718-540a-aae7-66772f8bffde",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "se48c34",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Ave Maria",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谜样音阶四声部版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e48c3404-c920-555d-b30f-31217111e748",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Quattro pezzi sacri",
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "s61a667",
+      "parent_key": null,
+      "sequence": 3,
+      "title_original": "Laudi alla Vergine Maria",
+      "title_zh": "圣母玛利亚赞歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Dante Alighieri",
+          "name_zh": "但丁"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "现代排谱本",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61a6674a-9058-5201-a34e-2b0e6aab4d22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Quattro pezzi sacri",
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "s2b50c2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Regina coelorum",
+      "title_zh": "天后，万福",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Allen Garvin排谱本",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b50c268-a490-5f07-a62a-2746752eedc3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "alessandro-grandi"
+    },
+    {
+      "key": "s720ac6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O quam tu pulchra es",
+      "title_zh": "你是多么美丽",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "声乐与琉特琴指法谱",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "720ac622-8ad8-5b67-912e-c86f63c65b62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "alessandro-grandi"
+    },
+    {
+      "key": "s611006",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Veni sponsa Christi",
+      "title_zh": "来吧，基督的新娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61100685-20e8-59a2-b9c2-b7371b8b305b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    },
+    {
+      "key": "s1215e3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Plaudite tympana à 54",
+      "title_zh": "击鼓欢呼",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "54声部总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1215e38d-9a9b-55e3-bfe7-e375ba1edb76",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "heinrich-ignaz-franz-biber"
+    },
+    {
+      "key": "s78d735",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Exsultate, jubilate",
+      "title_zh": "欢欣，雀跃",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 165 (158a)",
+      "genre": "motet",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集管弦乐总谱",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "78d7354e-42f5-59a3-9201-c51511246c61",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "bachgounod",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria",
+      "title_zh": "圣母颂",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "巴赫／古诺圣母颂"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D大调",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4bd3c8d1-9f58-585c-a538-eed164763fb8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G大调",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d6420bbf-dedf-5d3c-879c-4ddbbb3ae9bd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Henry Geehl合唱版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5438c22d-53ce-58a0-acd2-fd979631c896",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "charles-gounod"
+    },
+    {
+      "key": "s106214",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "20th-late",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "常托名卡契尼版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10621410-3538-5b95-977e-85e40f5b03c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "vladimir-vavilov"
+    },
+    {
+      "key": "s8403e2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ave Maria",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 12",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel全集总谱",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8403e267-fb8a-4749-91f8-f447daecf578",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann 初版重印管弦乐总谱",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3dde9bd1-3f47-4140-a0a2-9fbe5274fa74",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann 初版声乐钢琴谱",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ccbc5f2b-817d-4108-92ef-4e5358bd1f7a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "声乐钢琴谱",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8ebbc1c4-695b-4fad-bd98-b13c8b1f6705",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s1be6b7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei geistliche Chöre",
+      "title_zh": "三首宗教合唱曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "3 geistliche Chöre"
+      ],
+      "catalog_number": "Op. 37",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1be6b732-d27e-4faf-98cd-1b9a75bdc651",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "sbed210",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Totus Tuus",
+      "title_zh": "全然属于你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 60",
+      "genre": "motet",
+      "period": "20th-late",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [
+        {
+          "name": "Maria Bogusławska",
+          "name_zh": "玛丽亚·博古斯瓦夫斯卡"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Boosey & Hawkes无伴奏合唱谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bed21006-451a-5767-a9e7-ef11a9e48530",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henryk-mikołaj-gorecki"
+    },
+    {
+      "key": "s1b9541",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amen",
+      "title_zh": "阿门",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 35",
+      "genre": "motet",
+      "period": "20th-late",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "八声部无伴奏合唱谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1b954148-ea04-5a7b-ba32-526343a48c76",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henryk-mikołaj-gorecki"
+    },
+    {
+      "key": "sc16ba6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Noctem quietam",
+      "title_zh": "愿赐宁静之夜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "男高音与混声合唱",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c16ba646-e1e1-4dbd-80b4-58e603ccfd3d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "reynaldo-hahn"
+    },
+    {
+      "key": "s08e05d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Prelude",
+      "title_zh": "前奏曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "08e05dde-3331-5af4-b068-2dd1c06e2a56",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ola-gjeilo"
+    },
+    {
+      "key": "sf2a85c",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Ground",
+      "title_zh": "大地",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Walton SATB分部与钢琴版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2a85cfe-b915-56ae-8224-ccfb505472ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ola-gjeilo"
+    }
+  ]
+}

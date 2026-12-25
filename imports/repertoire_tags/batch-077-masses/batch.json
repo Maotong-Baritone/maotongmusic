@@ -1,0 +1,1449 @@
+{
+  "batch_id": "batch-077-masses",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Alessandro Grandi",
+      "name_zh": "格兰迪",
+      "route_key": "alessandro-grandi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Anton Bruckner",
+      "name_zh": "布鲁克纳",
+      "route_key": "anton-bruckner"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Lotti",
+      "name_zh": "洛蒂",
+      "route_key": "antonio-lotti"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Vivaldi",
+      "name_zh": "维瓦尔第",
+      "route_key": "antonio-vivaldi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonín Dvořák",
+      "name_zh": "德沃夏克",
+      "route_key": "antonin-dvorak"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Joseph Haydn",
+      "name_zh": "海顿",
+      "route_key": "franz-joseph-haydn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Liszt",
+      "name_zh": "李斯特",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "name_zh": "舒伯特",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Carissimi",
+      "name_zh": "卡里西米",
+      "route_key": "giacomo-carissimi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Puccini",
+      "name_zh": "普契尼",
+      "route_key": "giacomo-puccini"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0035",
+      "name": "Gioachino Rossini",
+      "name_zh": "罗西尼",
+      "route_key": "gioachino-rossini"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0017",
+      "name": "Hector Berlioz",
+      "name_zh": "柏辽兹",
+      "route_key": "hector-berlioz"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Johann Sebastian Bach",
+      "name_zh": "巴赫",
+      "route_key": "johann-sebastian-bach"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Francesco Durante；J.S. Bach",
+      "name_zh": "杜兰特、巴赫",
+      "route_key": "francesco-durante-j-s-bach"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0030",
+      "name": "Ludwig van Beethoven",
+      "name_zh": "贝多芬",
+      "route_key": "ludwig-van-beethoven"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Marc-Antoine Charpentier",
+      "name_zh": "夏庞蒂埃",
+      "route_key": "marc-antoine-charpentier"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0005",
+      "name": "Ralph Vaughan Williams",
+      "name_zh": "沃恩·威廉姆斯",
+      "route_key": "ralph-vaughan-williams"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "name_zh": "莫扎特",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Bob Chilcott",
+      "name_zh": "鲍勃·奇尔科特",
+      "route_key": "bob-chilcott"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "John Leavitt",
+      "name_zh": "约翰·莱维特",
+      "route_key": "john-leavitt"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Steve Dobrogosz",
+      "name_zh": "史蒂夫·多布罗戈什",
+      "route_key": "steve-dobrogosz"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    }
+  ],
+  "works": [
+    {
+      "key": "sdbf62b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messa seconda a 8",
+      "title_zh": "第二弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "dbf62b37-5648-5d52-a55a-f2fe2947b388",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "alessandro-grandi"
+    },
+    {
+      "key": "seab049",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 1 in d-Moll",
+      "title_zh": "d小调第一弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 26",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "eab049fa-46e2-5117-b823-591859f0e01a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s1dfce2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 2 in e-Moll",
+      "title_zh": "e小调第二弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Messe in e-Moll"
+      ],
+      "catalog_number": "WAB 27",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1dfce2ad-64e2-5682-b53e-5bed1371a339",
+          "role": "complete"
+        },
+        {
+          "public_id": "40dcfbec-1235-59b1-8a85-a5d1d77a7f8a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s1da5a6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 3 in f-Moll",
+      "title_zh": "f小调第三弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 28",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1da5a64f-a4bb-5823-872e-822841988a55",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s30df06",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa solemnis in B",
+      "title_zh": "降B大调庄严弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 29",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "30df060d-6aa9-5a85-bc39-ebd16f6d23d8",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s5a6584",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Choralmesse für den Gründonnerstag",
+      "title_zh": "圣周四合唱弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 9",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5a6584b4-e869-5d82-a2e0-0d6253e24543",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s2702ab",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Kronstorfer Messe",
+      "title_zh": "克龙斯托夫弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 146",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2702abb5-fd24-50ed-8c73-9da11dfeaeb0",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s0e7834",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Windhaager Messe",
+      "title_zh": "温德哈格弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 25",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0e7834e2-35ef-5bda-83d8-6a9193ac78f1",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "s071f39",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Credo in F",
+      "title_zh": "信经",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "071f398c-50e6-5309-92a1-dfb007593426",
+          "role": "complete"
+        },
+        {
+          "public_id": "42e27367-4185-5292-b1ff-4315d877a8b9",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "se05ff2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Credo",
+      "title_zh": "信经",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RV 591",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "e05ff24f-3b78-5a6d-87ef-ad0a7d38b6e9",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonio-vivaldi"
+    },
+    {
+      "key": "s6215ca",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gloria",
+      "title_zh": "荣耀经",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "RV 589",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6215ca71-bf86-59a2-bcc2-c2f668dbb45b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonio-vivaldi"
+    },
+    {
+      "key": "s0a047d",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Gloria in excelsis Deo",
+      "title_zh": "荣耀归于至高上帝",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RV 588 No. 1",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "第1乐章总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0a047d72-deb3-51cc-8967-4b11462e0f97",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Gloria, RV 588",
+      "composer": "antonio-vivaldi"
+    },
+    {
+      "key": "s3186c1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mass in D major",
+      "title_zh": "D大调弥撒",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 8",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "3186c15f-f9bf-5d58-826b-9bf37874196f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonin-dvorak"
+    },
+    {
+      "key": "s5cccb2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in F",
+      "title_zh": "F大调短弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Hob. XXII:1",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5cccb29c-dd68-54d9-b795-fee1e24e4f34",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "s30fb2e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in angustiis (Nelsonmesse)",
+      "title_zh": "纳尔逊弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Messe No.3",
+        "Messe à 4 Voix"
+      ],
+      "catalog_number": "Hob. XXII:11",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "30fb2ea5-03b1-584b-a65f-0228c37db039",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "sd9f4a8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in tempore belli",
+      "title_zh": "战争时期弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Paukenmesse"
+      ],
+      "catalog_number": "Hob. XXII:9",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "d9f4a8c5-821a-5793-8a6d-aad96120a1c7",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "sa0defc",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Theresienmesse",
+      "title_zh": "特蕾西亚弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Hob. XXII:12",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "a0defc46-11c5-5425-bdca-e3694cf4bfcd",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "heiligmesse",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Heiligmesse",
+      "title_zh": "圣弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Missa Sancti Bernardi von Offida"
+      ],
+      "catalog_number": "Hob. XXII:10",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c87b4d3c-5c86-5ef0-93f4-fdab159996df",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "s0468f5",
+      "parent_key": "heiligmesse",
+      "sequence": null,
+      "title_original": "Gloria",
+      "title_zh": "荣耀经",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Heiligmesse选段",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0468f5e6-cfc7-52da-82da-dc6502ca8069",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "s00b0be",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe für Männerchor",
+      "title_zh": "男声弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "00b0bee9-3851-5ed4-aaa7-b93bfdfc0693",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "s4527f6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa choralis",
+      "title_zh": "合唱弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "4527f680-2aae-5518-b93d-83b09229fa60",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "s7b65a4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa solennis zur Einweihung der Basilika in Gran",
+      "title_zh": "格兰大教堂祝圣庄严弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "7b65a450-b9bd-599b-acf6-568797b304a6",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "sf9a5ac",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ungarische Krönungsmesse",
+      "title_zh": "匈牙利加冕弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "f9a5ac9d-a2dd-536e-bf43-846372fccadd",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "sad5e24",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Deutsche Messe",
+      "title_zh": "德语弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 872",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Philipp Neumann",
+          "name_zh": "约翰·菲利普·诺伊曼"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ad5e24ee-1a6a-5b35-b25d-51eb7900284c",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sfd0156",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 2 in G-Dur",
+      "title_zh": "G大调第二弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mass No. 2 in G major",
+        "G大调弥撒"
+      ],
+      "catalog_number": "D. 167",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "fd0156e3-7ba6-5e06-8e4f-0e101af716ff",
+          "role": "complete"
+        },
+        {
+          "public_id": "cc3b3340-6a0a-5a07-a43d-ca3235cc863e",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sa73a85",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 1 in F-Dur",
+      "title_zh": "F大调第一弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 105",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "a73a859d-0bbe-509a-9f8f-bb730745a3aa",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sdfc105",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 3 in B-Dur",
+      "title_zh": "降B大调第三弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 324",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "dfc10525-206e-5640-b68a-428d83f60f19",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sba7436",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 4 in C-Dur",
+      "title_zh": "C大调第四弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48, D. 452；附D. 961",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "ba74363a-8cf1-52cf-ae28-efdf53225957",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "s529ca0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 5 in As-Dur",
+      "title_zh": "降A大调第五弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 678",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "529ca0a3-f182-59da-97f0-1f60ce5ffe83",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "s1528dd",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe Nr. 6 in Es-Dur",
+      "title_zh": "降E大调第六弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 950",
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1528dd27-c1aa-5549-9467-9852e9b3459d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "s6150ed",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa L’Homme armé a 12",
+      "title_zh": "武装的人弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6150ed35-8a9b-53a2-a175-aab560b9b19b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    },
+    {
+      "key": "s85f0d5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messa di Gloria",
+      "title_zh": "荣耀弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "85f0d5a1-0783-5dc7-8b70-f7bcd4615f85",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "giacomo-puccini"
+    },
+    {
+      "key": "s250ac3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Petite Messe solennelle",
+      "title_zh": "小庄严弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "250ac357-8024-5500-8077-1c70bbed93a7",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "gioachino-rossini"
+    },
+    {
+      "key": "s242209",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe solennelle",
+      "title_zh": "庄严弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "24220993-3191-5367-b136-05dd7ad859fb",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "hmoll",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe in h-Moll",
+      "title_zh": "b小调弥撒",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Mass in B minor"
+      ],
+      "catalog_number": "BWV 232",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "ecc1a160-9173-5c83-92f9-1529a4454f1a",
+          "role": "complete"
+        },
+        {
+          "public_id": "91353465-95ab-5e97-aa2b-e633784e7341",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s1ec602",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missen, BWV 233–236",
+      "title_zh": "四首弥撒曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1ec602a2-0fac-5ace-b21c-6e0210786973",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "se3b3dc",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Kyrie aus der Missa in c mit Christe in g",
+      "title_zh": "垂怜经（含巴赫的基督垂怜经）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "BWV Anh. 26、BWV 242",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3b3dc8f-a745-5b34-9f79-81270a55f510",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "francesco-durante-j-s-bach"
+    },
+    {
+      "key": "seb0249",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe in C-Dur",
+      "title_zh": "C大调弥撒",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Mass in C major"
+      ],
+      "catalog_number": "Op. 86",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "eb0249a2-a525-5d97-bca5-21533a5fd0f4",
+          "role": "complete"
+        },
+        {
+          "public_id": "e5431b25-08bb-54b9-b38b-4199fb4da3c0",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "s9f2d72",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa solemnis",
+      "title_zh": "庄严弥撒",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Missa Solemnis in D major"
+      ],
+      "catalog_number": "Op. 123",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "9f2d7208-2b13-52f6-ada3-a436281ddb04",
+          "role": "complete"
+        },
+        {
+          "public_id": "f9342a6f-335c-5173-8c04-7237e5db4fb8",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "s665395",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe à 8 voix et 8 violons et flûtes",
+      "title_zh": "八人声与八件弦管乐器弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "H. 3",
+      "genre": "mass",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "66539508-bfb0-50f8-8dd8-0a689855f8ce",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "marc-antoine-charpentier"
+    },
+    {
+      "key": "sb1c928",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mass in G minor",
+      "title_zh": "g小调弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "20th-early",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "b1c92848-2409-57ec-93bb-b5b01ea9f63d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "sc7a37b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Great Mass in c minor",
+      "title_zh": "c小调大弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 427 (417a)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c7a37b1b-e9a4-5cbc-a5e5-a94619b1333d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "s0c10fd",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa solemnis in C",
+      "title_zh": "C大调庄严弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 337",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0c10fd4e-7992-58e5-8348-1ab1b4e9add8",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "s53baa3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "A Little Jazz Mass",
+      "title_zh": "小爵士弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "53baa3b9-091e-5ab8-b557-60a1e3f48370",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "bob-chilcott"
+    },
+    {
+      "key": "saedc41",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa Festiva",
+      "title_zh": "节庆弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "aedc413b-51d4-54eb-ad58-aaa7a569102a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "john-leavitt"
+    },
+    {
+      "key": "s6692d5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mass",
+      "title_zh": "弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6692d5cd-c39d-571c-96ad-7ab1e2ff3699",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "steve-dobrogosz"
+    },
+    {
+      "key": "sabcefb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Armed Man: A Mass for Peace",
+      "title_zh": "武装的人：和平弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "mass",
+      "period": "contemporary",
+      "languages": [
+        "la",
+        "fr",
+        "en",
+        "el",
+        "ar"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "abcefbba-ea63-528d-a510-7eab660a8ba4",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "sfe483e",
+      "parent_key": "hmoll",
+      "sequence": null,
+      "title_original": "Et in Spiritum Sanctum",
+      "title_zh": "我信圣灵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Et in Spritm Sanctum"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone"
+          ],
+          "scores": [
+            {
+              "public_id": "fe483e45-1561-5eb6-8f58-8f8f09d64d0b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    }
+  ]
+}

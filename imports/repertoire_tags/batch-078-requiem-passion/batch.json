@@ -1,0 +1,978 @@
+{
+  "batch_id": "batch-078-requiem-passion",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Anton Bruckner",
+      "name_zh": "布鲁克纳",
+      "route_key": "anton-bruckner"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonín Dvořák",
+      "name_zh": "德沃夏克",
+      "route_key": "antonin-dvorak"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0056",
+      "name": "Benjamin Britten",
+      "name_zh": "布里顿",
+      "route_key": "benjamin-britten"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Liszt",
+      "name_zh": "李斯特",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "name_zh": "舒伯特",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Frederick Delius",
+      "name_zh": "戴留斯",
+      "route_key": "frederick-delius"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0003",
+      "name": "Gabriel Fauré",
+      "name_zh": "福雷",
+      "route_key": "gabriel-faure"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0039",
+      "name": "Giuseppe Verdi",
+      "name_zh": "威尔第",
+      "route_key": "giuseppe-verdi"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0012",
+      "name": "Johannes Brahms",
+      "name_zh": "勃拉姆斯",
+      "route_key": "johannes-brahms"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "name_zh": "莫扎特",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0023",
+      "name": "Saint-Saëns",
+      "name_zh": "圣桑",
+      "route_key": "saint-saens"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Maurice Duruflé",
+      "name_zh": "杜吕弗莱",
+      "route_key": "maurice-durufle"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Puccini",
+      "name_zh": "普契尼",
+      "route_key": "giacomo-puccini"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Heinrich Schütz",
+      "name_zh": "许茨",
+      "route_key": "heinrich-schutz"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Johann Sebastian Bach",
+      "name_zh": "巴赫",
+      "route_key": "johann-sebastian-bach"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "佚名",
+      "name_zh": null,
+      "route_key": "佚名"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Luigi Rossi",
+      "name_zh": "路易吉·罗西",
+      "route_key": "luigi-rossi"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0030",
+      "name": "Ludwig van Beethoven",
+      "name_zh": "贝多芬",
+      "route_key": "ludwig-van-beethoven"
+    }
+  ],
+  "works": [
+    {
+      "key": "s8f20fd",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem in d-Moll",
+      "title_zh": "d小调安魂曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WAB 39",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "8f20fd6c-fb77-5f14-9049-f83ace3d21e5",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "anton-bruckner"
+    },
+    {
+      "key": "sbd8ed0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem in B♭ minor",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 89",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "bd8ed0ca-9059-5720-8df6-9d010619713a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "antonin-dvorak"
+    },
+    {
+      "key": "se2e805",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "War Requiem",
+      "title_zh": "战争安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 66",
+      "genre": "requiem",
+      "period": "20th-late",
+      "languages": [
+        "la",
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilfred Owen",
+          "name_zh": "威尔弗雷德·欧文",
+          "role": "英语诗歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e2e805cb-062d-5f13-b4fd-aef5d1c7e638",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "s547717",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "S. 12",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "547717a6-9e54-5bb2-80f2-8db3387438ba",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "s2488d6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem in c-Moll",
+      "title_zh": "c小调安魂曲残篇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 453",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "2488d669-9cdb-5d7d-a7f9-f76368ea0ff2",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "s28af2a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "requiem",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Simon",
+          "name_zh": "海因里希·西蒙"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "28af2a0e-7f2d-5b0f-9d6b-87b02ee556d0",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "frederick-delius"
+    },
+    {
+      "key": "saf6358",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Requiem in D Minor"
+      ],
+      "catalog_number": "Op. 48",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "af635882-c3c7-51a5-8f0c-b63e4d0a8828",
+          "role": "complete"
+        },
+        {
+          "public_id": "c91a8e6b-4387-5899-9b65-09d05b08e010",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "sc81d2f",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messa da Requiem",
+      "title_zh": "安魂弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "c81d2f64-85d9-5a9d-8459-3363079fc61b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "s98a726",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ein deutsches Requiem",
+      "title_zh": "德意志安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 45",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "98a726f7-b697-5c08-8d38-61edb4124fad",
+          "role": "complete"
+        },
+        {
+          "public_id": "52f8163b-7c08-5925-8ac7-dacfde83436f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "mozartreq",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Requiem in D minor"
+      ],
+      "catalog_number": "K. 626",
+      "genre": "requiem",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "470aaea1-7c79-5b5b-8a75-b0c915913782",
+          "role": "complete"
+        },
+        {
+          "public_id": "db44a76b-82e9-5503-bd59-7b27e43ab00a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "sebf6f4",
+      "parent_key": "mozartreq",
+      "sequence": null,
+      "title_original": "Lacrimosa",
+      "title_zh": "流泪之日",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "requiem",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ebf6f4a8-e07a-5750-98d6-81956a78507a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "scf69ca",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Messe de Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 54",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "cf69cacc-5fec-5b9f-9475-0a173e7109c0",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "saint-saens"
+    },
+    {
+      "key": "sae76b2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 9",
+      "genre": "requiem",
+      "period": "20th-early",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "ae76b275-5a1b-5127-940c-c39831825e59",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "maurice-durufle"
+    },
+    {
+      "key": "s5d3053",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "requiem",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "5d30535b-310d-54ef-ba45-30303bd2dcf0",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "giacomo-puccini"
+    },
+    {
+      "key": "s005c91",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Deutsche Trauermesse",
+      "title_zh": "德语追思弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 621",
+      "genre": "requiem",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "005c91cf-4f25-51cb-93b5-0a5c6f38421d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "s6bbd7a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Requiem",
+      "title_zh": "安魂曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "requiem",
+      "period": "contemporary",
+      "languages": [
+        "la",
+        "ja"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6bbd7a51-d687-560b-b676-c692090de5cc",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s429454",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Musikalische Exequien I: Nacket bin ich vom Mutterleibe kommen",
+      "title_zh": "葬礼音乐第一部：我赤身出于母胎",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 7 No. 1, SWV 279",
+      "genre": "requiem",
+      "period": "early-baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "42945472-3e23-50ef-b9a3-4323244fb578",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "heinrich-schutz"
+    },
+    {
+      "key": "s9bb795",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Johannespassion",
+      "title_zh": "约翰受难曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "SWV 481",
+      "genre": "passion",
+      "period": "early-baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "9bb79526-dd3d-5fc4-bc2e-be7ff7ddff13",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "heinrich-schutz"
+    },
+    {
+      "key": "sacdc1e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lukaspassion",
+      "title_zh": "路加受难曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "SWV 480",
+      "genre": "passion",
+      "period": "early-baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "acdc1e0f-1c83-5095-8dc8-2e4485660b38",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "heinrich-schutz"
+    },
+    {
+      "key": "s979107",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Matthäuspassion",
+      "title_zh": "马太受难曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "SWV 479",
+      "genre": "passion",
+      "period": "early-baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "97910753-4488-5429-8cc2-e88e4aa15c5a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "heinrich-schutz"
+    },
+    {
+      "key": "s7372d8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Johannes-Passion",
+      "title_zh": "圣约翰受难曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 245",
+      "genre": "passion",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "7372d838-d789-5e31-9816-b595cee05a68",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "matthaus",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Matthäus-Passion",
+      "title_zh": "马太受难曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "St. Matthew Passion"
+      ],
+      "catalog_number": "BWV 244",
+      "genre": "passion",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Picander",
+          "name_zh": "皮坎德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "39e9d906-33cc-5211-9188-db3ccf99e2ca",
+          "role": "complete"
+        },
+        {
+          "public_id": "5bf7a2b6-0f34-5ee8-930a-c3f0a06ff4b2",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s190a8c",
+      "parent_key": "matthaus",
+      "sequence": null,
+      "title_original": "Befiehl du deine Wege",
+      "title_zh": "交托你的道路",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "BWV 244 No. 44",
+      "genre": "passion",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Gerhardt",
+          "name_zh": "保罗·格哈特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "人声合唱谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "190a8c41-6faa-5416-b736-6ebce078d185",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sbdb3b0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lukas-Passion",
+      "title_zh": "路加受难曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 246",
+      "genre": "passion",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "bdb3b011-d995-5439-a670-9dc6473c4ce7",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "佚名"
+    },
+    {
+      "key": "s45f3eb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Oratorio per la Settimana Santa",
+      "title_zh": "圣周清唱剧",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "early-baroque",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "45f3eb24-b7dc-5ad0-ba00-71bc60071c41",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "luigi-rossi"
+    },
+    {
+      "key": "sa9b247",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Christus am Ölberge",
+      "title_zh": "基督在橄榄山上",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 85",
+      "genre": "oratorio",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Xaver Huber",
+          "name_zh": "弗朗茨·克萨韦尔·胡贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a9b24722-a1c8-5a93-b806-b52d6a8d7e3e",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "sae2c15",
+      "parent_key": "matthaus",
+      "sequence": null,
+      "title_original": "Gebt mir meinen Jesum wieder",
+      "title_zh": "把我的耶稣还给我",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Picander",
+          "name_zh": "皮坎德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "ae2c1505-665a-5ef7-b133-1251629eee21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sde2486",
+      "parent_key": "matthaus",
+      "sequence": null,
+      "title_original": "Komm, süßes Kreuz",
+      "title_zh": "来吧，甜美的十字架",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Picander",
+          "name_zh": "皮坎德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "de2486b8-b077-529c-9659-0e35a6132a59",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sff3fdf",
+      "parent_key": "matthaus",
+      "sequence": null,
+      "title_original": "Mache dich, mein Herze, rein",
+      "title_zh": "我的心啊，洁净你自己",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Picander",
+          "name_zh": "皮坎德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "ff3fdfce-a90c-568b-a00c-07f9cbb47b9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    }
+  ]
+}

@@ -1,0 +1,1471 @@
+{
+  "batch_id": "batch-076-oratorio-arias",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0037",
+      "name": "Georg Friedrich Händel",
+      "name_zh": "亨德尔",
+      "route_key": "georg-friedrich-handel"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Johann Sebastian Bach",
+      "name_zh": "巴赫",
+      "route_key": "johann-sebastian-bach"
+    }
+  ],
+  "works": [
+    {
+      "key": "s955e69",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Bacchus, ever fair and young",
+      "title_zh": "酒神永远青春而美丽",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "John Dryden",
+          "name_zh": "约翰·德莱顿"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "955e692b-c755-5869-80ee-bdefffbde383",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Alexander's Feast, HWV 75",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s9b616b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Revenge, Timotheus cries",
+      "title_zh": "复仇，提摩太在呼唤",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "John Dryden",
+          "name_zh": "约翰·德莱顿"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "9b616b59-b970-5077-9d15-4ea99c34e735",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Alexander's Feast, HWV 75",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sda148c",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gentle airs, melodious strains",
+      "title_zh": "轻柔的曲调，悦耳的旋律",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Humphreys",
+          "name_zh": "塞缪尔·汉弗莱斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "da148cc3-1dd0-5c8e-9fd8-e8d7ddfb6054",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Athalia, HWV 52",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s2af636",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Will God, whose mercies ever flow",
+      "title_zh": "慈悲长流的上帝，难道会",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Humphreys",
+          "name_zh": "塞缪尔·汉弗莱斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2af636ae-d1b2-5170-968d-fe195886d070",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Athalia, HWV 52",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sb25088",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Great God! Who yet but darkly known",
+      "title_zh": "伟大的神，我还只是朦胧地认识你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2508862-797b-544f-9234-5e0fd3ae5a22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Belshazzar, HWV 61",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s5e7349",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O sacred oracles of truth",
+      "title_zh": "啊，神圣的真理之言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e73493c-0175-5333-bdee-20426576c014",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Belshazzar, HWV 61",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s3ba1ca",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Thus saith the Lord to Cyrus His anointed",
+      "title_zh": "上帝对他的受膏者居鲁士如此说",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ba1caee-5c72-5e8a-bbf6-8bbc41ab352e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Belshazzar, HWV 61",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s591bbb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In the battle, fame pursuing",
+      "title_zh": "在战场上追逐荣名",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In the battle tame pursuing"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Humphreys",
+          "name_zh": "塞缪尔·汉弗莱斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "591bbb57-899a-5db0-a6e9-05378b0251f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Deborah, HWV 51",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s272894",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tears such as tender fathers shed",
+      "title_zh": "泪水，正如慈父所流",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Humphreys",
+          "name_zh": "塞缪尔·汉弗莱斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "272894a3-0a2f-5054-adb6-c517cd49edcc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "57f20c5c-afa7-55c8-a93c-9c4a4e63e57b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Deborah, HWV 51",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sac4219",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O beauteous Queen",
+      "title_zh": "啊，美丽的王后",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac4219a5-7f62-516e-9016-e45e90d5d5c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Esther, HWV 50",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sa94039",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Turn not, O Queen, thy face away",
+      "title_zh": "王后啊，请不要转过脸去",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "a940396a-9176-5915-85bb-968e04a61356",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Esther, HWV 50",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s5eccbf",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Farewell, ye limpid springs and floods",
+      "title_zh": "别了，清澈的泉水与溪流",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5eccbf28-0c2c-54c4-b5d5-284ca3c5e01e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Jephtha, HWV 70",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "seabb7f",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Waft her, angels",
+      "title_zh": "天使啊，带她飞升",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eabb7fce-e969-5b64-8845-4611a8281473",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Jephtha, HWV 70",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s0b584a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Heroes, when with glory burning",
+      "title_zh": "当英雄燃起荣光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0b584a7a-960f-5376-ba59-b4f413ae213f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Joshua, HWV 64",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sb512c7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Oh, had I Jubal's lyre",
+      "title_zh": "啊，若我有犹八的竖琴",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b512c782-b002-533a-9ed1-95987bd7dd60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Joshua, HWV 64",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s0ac27c",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "See the raging flames arise",
+      "title_zh": "看那烈火升腾",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "0ac27cd2-98a9-544f-92ac-7dbdc55c9058",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "40be593d-0735-51d6-a9e7-0889be93ceae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Joshua, HWV 64",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sc623dc",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Shall I in Mamre's fertile plain",
+      "title_zh": "我要在幔利肥沃的平原上",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "c623dcdd-28d2-5ff5-8a56-ab1f69da4bda",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Joshua, HWV 64",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s8b5093",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Arm, arm, ye brave!",
+      "title_zh": "拿起武器，勇士们！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b5093b5-5bba-5f6e-9e5f-baa49c886915",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Judas Maccabaeus, HWV 63",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s9b8a2e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Father of Heaven",
+      "title_zh": "天上的父",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b8a2e86-8dd9-5bba-acc7-a49386038a02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Judas Maccabaeus, HWV 63",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s5e2ed9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "From mighty kings",
+      "title_zh": "从强大的君王手中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e2ed982-0dcb-5503-b465-ee543a8c8c7b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Judas Maccabaeus, HWV 63",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s145ad8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sound an alarm!",
+      "title_zh": "吹响警号！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "145ad8e6-0a69-590a-85e2-b1bb72deb5b7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Judas Maccabaeus, HWV 63",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s5e00f9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Thus when the sun",
+      "title_zh": "正如那太阳",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Newburgh Hamilton",
+          "name_zh": "纽伯格·汉密尔顿"
+        },
+        {
+          "name": "John Milton",
+          "name_zh": "约翰·弥尔顿",
+          "role": "原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e00f9be-a094-5efe-a9a7-f293120d8234",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Samson, HWV 57",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s48a76a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Total eclipse!",
+      "title_zh": "全然的日蚀！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Newburgh Hamilton",
+          "name_zh": "纽伯格·汉密尔顿"
+        },
+        {
+          "name": "John Milton",
+          "name_zh": "约翰·弥尔顿",
+          "role": "原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48a76a04-cd41-566d-8aa8-773d6b4ff5e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Samson, HWV 57",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sfc6ae7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Honor and Arms",
+      "title_zh": "荣誉与武装",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Newburgh Hamilton",
+          "name_zh": "纽伯格·汉密尔顿"
+        },
+        {
+          "name": "John Milton",
+          "name_zh": "约翰·弥尔顿",
+          "role": "原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "fc6ae71e-e560-552e-aa8d-cb4046aa2d16",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Samson, HWV 57",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "se8f1ea",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "How willing my paternal love",
+      "title_zh": "我多么愿以父爱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Newburgh Hamilton",
+          "name_zh": "纽伯格·汉密尔顿"
+        },
+        {
+          "name": "John Milton",
+          "name_zh": "约翰·弥尔顿",
+          "role": "原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "e8f1ea5a-5a13-54e9-a61f-91639c83d951",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Samson, HWV 57",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sb0e787",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Thy glorious deeds inspired my tongue",
+      "title_zh": "你的光辉功绩曾启发我的歌喉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Newburgh Hamilton",
+          "name_zh": "纽伯格·汉密尔顿"
+        },
+        {
+          "name": "John Milton",
+          "name_zh": "约翰·弥尔顿",
+          "role": "原诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "b0e787dc-a224-5c3f-88c5-5bd6858371bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Samson, HWV 57",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s333dbb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fell rage and black despair",
+      "title_zh": "狂怒与黑暗的绝望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "333dbb1f-7f7d-57e0-a234-335e8a3f6506",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Saul, HWV 53",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s613266",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O Lord, whose mercies numberless",
+      "title_zh": "主啊，你的慈悲无数",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61326663-5d1e-5089-8060-a998d4df7310",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Saul, HWV 53",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s8d72c1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sin not, O King",
+      "title_zh": "王啊，不要犯罪",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Jennens",
+          "name_zh": "查尔斯·詹南斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d72c1e6-0c40-5c79-84c7-7ec31d0f5049",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Saul, HWV 53",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "se15ad7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "With thee th' unsheltered moor I'd tread",
+      "title_zh": "我愿与你同行在无遮的荒原",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "e15ad727-5e34-564e-9298-bbc1ef614cb7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Solomon, HWV 67",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sdc2135",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "What though I trace",
+      "title_zh": "纵使我识遍草木花卉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dc2135dc-b798-57ad-bfb3-84ed024251bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Solomon, HWV 67",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "saebe09",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "If guiltless blood be your intent",
+      "title_zh": "若你们要的是无辜者的血",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aebe098e-a03d-510c-aeba-cbdeb046a189",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Susanna, HWV 66",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sb81146",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "False destructive ways of pleasure",
+      "title_zh": "虚假而毁人的享乐之路",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔",
+          "role": "英语改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "b81146f9-6ddc-5135-b322-5783277065bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "The Triumph of Time and Truth, HWV 71",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s062bec",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Loathsome urns disclose your treasure",
+      "title_zh": "可怖的骨瓮，展露你们的藏物",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔",
+          "role": "英语改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "062becd3-22a4-58de-9425-36f3ffbfaec2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "The Triumph of Time and Truth, HWV 71",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s8cb90a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Angels, ever bright and fair",
+      "title_zh": "永远光明美丽的天使",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8cb90ab0-f52d-57f6-8d18-a21b210be476",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Theodora, HWV 68",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s065e8b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "As with rosy steps the morn",
+      "title_zh": "当清晨踏着玫瑰色的脚步",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "065e8b50-5a53-59ad-8eee-a3615133a6f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Theodora, HWV 68",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s6874f4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lord, to Thee each night and day",
+      "title_zh": "主啊，我日日夜夜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Morell",
+          "name_zh": "托马斯·莫雷尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6874f4fa-f271-585c-8931-0de03015876c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Theodora, HWV 68",
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s92e0b6",
+      "parent_key": null,
+      "sequence": 4,
+      "title_original": "Der Herr segne euch",
+      "title_zh": "愿主赐福你们",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "BWV196，第4乐章",
+          "key": null,
+          "voices": [
+            "tenor",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "92e0b67c-18e7-5646-a873-0b84bcf547bf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Der Herr denket an uns, BWV 196",
+      "composer": "johann-sebastian-bach"
+    }
+  ]
+}

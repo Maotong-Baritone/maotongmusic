@@ -283,7 +283,7 @@ assert.ok([...R.works.values()].every(w => w.tagLinks.length));
 assert.deepEqual(ids(S, 'q=flowers').sort(), ['rep-0002','rep-0006']);
 assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
 // Goethe: Das Veilchen, plus Schumann's Wilhelm Meister set and its nine songs.
-assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096', 'rep-1220', 'rep-1222', 'rep-1226', 'rep-1230', 'rep-1232', 'rep-1268', 'rep-1275', 'rep-1389'].sort());
+assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096', 'rep-1220', 'rep-1222', 'rep-1226', 'rep-1230', 'rep-1232', 'rep-1268', 'rep-1275', 'rep-1389', 'rep-1787'].sort());
 assert.deepEqual(ids(R, 'q=Op.+14+No.+1'), ['rep-0424']);
 assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
 assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
@@ -441,6 +441,13 @@ assert.ok(C.isEmptyCriteria(C.parseCriteria('sort=year')));
 """)
 
 
+SACRED_GENRES = {"mass", "requiem", "passion", "oratorio", "oratorio-aria", "cantata", "motet", "psalm-hymn",
+                 "sacred-chorus", "sacred-song"}
+SACRED_CATEGORIES = {"宗教声乐作品", "宗教声乐作品总谱", "合唱作品"}
+# The catalogue credits one person under two spellings; js/composer-index.js joins them.
+COMPOSER_SPELLINGS = {"J.S. Bach": "Johann Sebastian Bach", "Camille Saint-Saëns": "Saint-Saëns"}
+
+
 class RepertoireDataTest(unittest.TestCase):
     """Checks against the site catalogue and encyclopedia without loading them into the page."""
 
@@ -463,9 +470,16 @@ class RepertoireDataTest(unittest.TestCase):
                 self.assertEqual(counts.get(score["public_id"]), 1)
                 row = rows[score["public_id"]]
                 name = composers[work["composer_id"]]["name"]
-                self.assertTrue(row["composer"].split("/")[0].strip() == name, row["composer"])
-                if work["genre"] == "sacred-song" and score["role"] == "standalone":
-                    self.assertEqual(row["category"], "宗教声乐作品")
+                credits = [row["composer"].split("/")[0].strip()]
+                if row["composer"].startswith("Johann Sebastian Bach/巴赫、"):  # the Bach/Gounod Ave Maria
+                    credits = [part.split("/")[0].strip() for part in row["composer"].split("、")]
+                self.assertIn(name, [COMPOSER_SPELLINGS.get(c, c) for c in credits], row["composer"])
+                if work["genre"] in SACRED_GENRES:
+                    self.assertIn(row["category"], SACRED_CATEGORIES)
+                elif work["title_original"] == "Five Mystical Songs":
+                    self.assertEqual(row["category"], "宗教声乐作品总谱")
+                elif work["id"] == "rep-1344" and row["category"] == "合唱作品":
+                    self.assertIn("Zion", row["title"])
                 elif work["id"] == "rep-0239" and score["role"] == "excerpt":
                     self.assertEqual(row["category"], "合唱作品")
                     self.assertIn("Ineffabile ardore", row["title"])
@@ -485,16 +499,25 @@ class RepertoireDataTest(unittest.TestCase):
         rows = {row["public_id"]: row for row in self.catalogue if row.get("public_id")}
         works = {w["id"]: w for w in self.data["works"]}
         names = {"it": "意大利语", "de": "德语", "fr": "法语", "ru": "俄语", "en": "英语", "zh": "汉语",
-                 "cs": "捷克语", "la": "拉丁语", "ko": "韩语"}
+                 "cs": "捷克语", "la": "拉丁语", "ko": "韩语", "he": "希伯来语", "xh": "科萨语"}
         for version in self.data["versions"]:
             work = works[version["work_id"]]
             for score in version["scores"]:
                 row = rows[score["public_id"]]
                 with self.subTest(score=score["public_id"]):
-                    if work["languages"]:  # 无词歌唱不填语言
+                    if len(work["languages"]) > 1 and row["language"] == "多语种":
+                        pass
+                    elif work["genre"] == "oratorio-aria" and row["language"] != names[work["languages"][0]]:
+                        # The catalogue files some of Handel's English arias as Italian and a Latin Credo aria as German.
+                        self.assertIn((row["language"], work["languages"]), [("意大利语", ["en"]), ("德语", ["la"])])
+                    elif work["languages"]:  # 无词歌唱不填语言
                         self.assertEqual(row["language"], names[work["languages"][0]])
-                    self.assertTrue(any(t in row["title"] for t in [work["title_original"], *work["aliases"]]), row["title"])
-                    self.assertIn(work["title_zh"], row["title"])
+                    # Sacred scores keep their filed capitals, commas and apostrophes, and may have no Chinese title yet.
+                    sacred = work["genre"] in SACRED_GENRES or work["id"] == "rep-1344"
+                    plain = (lambda t: re.sub(r"[\W_]+", "", t).lower()) if sacred else (lambda t: t)
+                    self.assertTrue(any(plain(t) in plain(row["title"]) for t in [work["title_original"], *work["aliases"]]), row["title"])
+                    if not sacred or (work["title_zh_status"] != "provisional" and "/" in row["title"]):
+                        self.assertIn(work["title_zh"], row["title"])
                     if version.get("key"):
                         self.assertEqual(row["tonality"].replace("调", ""), version["key"].replace(" ", "").replace("调", ""))
 

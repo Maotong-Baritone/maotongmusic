@@ -1,0 +1,527 @@
+{
+  "batch_id": "batch-083-german-sacred",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0012",
+      "name": "Johannes Brahms",
+      "name_zh": "勃拉姆斯",
+      "route_key": "johannes-brahms"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "name_zh": "舒伯特",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0003",
+      "name": "Gabriel Fauré",
+      "name_zh": "福雷",
+      "route_key": "gabriel-faure"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0013",
+      "name": "Reynaldo Hahn",
+      "name_zh": "哈恩",
+      "route_key": "reynaldo-hahn"
+    }
+  ],
+  "works": [
+    {
+      "key": "s1924db",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Motetten",
+      "title_zh": "三首经文歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 110",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Simrock初版，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1924db47-21e8-44e6-9090-bed245a7dda2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "旧全集合唱总谱，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6ccc55a4-f123-50b9-a1fa-2498291c9f4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s9bffb0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwei Motetten",
+      "title_zh": "两首经文歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 74",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Simrock初版，两册整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9bffb0be-9b38-4bc1-b892-8de7ce102995",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "旧全集合唱总谱，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f2cd0c9-5a2b-54fa-b68b-988b1ee37e04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "op29",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwei Motetten",
+      "title_zh": "两首经文歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 29",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel全集版，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dd4ae6d4-b6d1-46ca-808d-d4e1a6440cc3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "sc1201d",
+      "parent_key": "op29",
+      "sequence": 2,
+      "title_original": "Schaffe in mir, Gott",
+      "title_zh": "上帝啊，求你在我里面造清洁的心",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 29 No. 2",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel 初版",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1201d93-56ee-472e-a229-879c8aeb4603",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s772b95",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fest- und Gedenksprüche",
+      "title_zh": "节庆与纪念箴言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 109",
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel全集版，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "772b951b-ec92-4a50-b3a3-d03c64797887",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "女低音Ⅰ、Ⅱ分谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e29712d0-0044-4129-b1cf-5032b5ed02c3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "女高音Ⅰ、Ⅱ分谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21d0409b-f5f2-4e61-a435-4598fab90e27",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s2712aa",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Geistliches Lied",
+      "title_zh": "圣歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 30",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Flemming",
+          "name_zh": "保罗·弗莱明"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel初版",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2712aa7a-c198-4cbd-a76e-0f37dda1a117",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Russell 英语唱词版",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "91782ee1-ad8e-4f1c-a25b-c556e10ce363",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s616599",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Triumphlied",
+      "title_zh": "凯旋之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 55",
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Simrock 初版管弦乐总谱",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6165997c-2e93-41a4-8850-97794e96321b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Schirmer 英语唱词声乐钢琴谱",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "363d9088-4ddd-4385-9551-ec12438f625d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s37ade7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Marienlieder",
+      "title_zh": "圣母之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 22",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel全集版，整套",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "37ade7d9-9a73-4bc6-88a5-f2e855306aaf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "sa4a7f7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Begräbnisgesang",
+      "title_zh": "葬礼之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 13",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Michael Weisse",
+          "name_zh": "米夏埃尔·魏塞"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版，合唱与管乐",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4a7f7bb-0cb0-4ebe-a41d-ca871a8926ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "sf10520",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Chor der Engel",
+      "title_zh": "天使合唱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 440",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f105200e-9505-5377-bd0d-c4eb09b098b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "se04068",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cantique de Jean Racine",
+      "title_zh": "拉辛赞歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 11",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Racine",
+          "name_zh": "让·拉辛"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "CPDL 2025版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e04068b8-c0f8-5642-9c24-1a45418fb950",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "据Kalmus 6177转录版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e74896a7-efe2-5f9f-90ac-f345e4a2603b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "s5bb383",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cantique sur le bonheur des justes et sur le malheur des réprouvés",
+      "title_zh": "义人的福乐与被弃者的苦难之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Cantique sur le bonheur des justes et le malheur des réprouvés"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Racine",
+          "name_zh": "让·拉辛"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Heugel歌曲集第二册版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5bb383e0-bb3b-4719-8f00-aeeeb6b4e42d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "reynaldo-hahn"
+    }
+  ]
+}

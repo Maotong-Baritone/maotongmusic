@@ -1,0 +1,821 @@
+{
+  "batch_id": "batch-080-bach-cantatas",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Johann Sebastian Bach",
+      "name_zh": "巴赫",
+      "route_key": "johann-sebastian-bach"
+    }
+  ],
+  "works": [
+    {
+      "key": "s3de35b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ach Gott, vom Himmel sieh darein",
+      "title_zh": "噢，上帝，请从天上垂顾",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 2",
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Martin Luther",
+          "name_zh": "马丁·路德",
+          "role": "圣咏"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3de35b5b-5ea8-5f9a-af27-892acb40e865",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s1f72b5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Herz und Mund und Tat und Leben",
+      "title_zh": "心与口、业绩与生平",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 147",
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1f72b564-0eb8-5679-ac13-b09d1d574190",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "bwv82",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich habe genug",
+      "title_zh": "我满足了",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 82",
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0fe0e5c3-795a-5202-b07c-eaf03d9235ef",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s43153a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich will den Kreuzstab gerne tragen",
+      "title_zh": "我愿欣然背负苦架",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 56",
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "43153a6e-4b91-57f9-853e-303a34c5d46e",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "se107a4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 01：教会康塔塔集1",
+      "title_zh": "巴赫旧全集 BGA 01：教会康塔塔集1",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "e107a446-d03b-53e7-886f-3de7133fbdfb",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s4ca7fb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 02：教会康塔塔集2",
+      "title_zh": "巴赫旧全集 BGA 02：教会康塔塔集2",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "4ca7fb85-a3c0-50a0-9b76-cb20f9994e32",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s7d2014",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 05.1：教会康塔塔集3",
+      "title_zh": "巴赫旧全集 BGA 05.1：教会康塔塔集3",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "7d20146e-eb81-59ab-adb9-17b1280c3a0b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "se0d9a2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 07：教会康塔塔集4",
+      "title_zh": "巴赫旧全集 BGA 07：教会康塔塔集4",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "e0d9a28f-eb5a-5674-8db9-2376b84dd23f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sfe2388",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 10：教会康塔塔集5",
+      "title_zh": "巴赫旧全集 BGA 10：教会康塔塔集5",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "fe238834-6f06-5ff0-bff7-eeb936309e0f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sfce57d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 12：约翰受难曲与教会康塔塔集6",
+      "title_zh": "巴赫旧全集 BGA 12：约翰受难曲与教会康塔塔集6",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "fce57d0e-88e3-5866-885e-ab5a8ae78116",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s24c389",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 18：教会康塔塔集8",
+      "title_zh": "巴赫旧全集 BGA 18：教会康塔塔集8",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "24c389ba-76eb-55e1-b543-03fd6e613e84",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s48ed2e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 22：教会康塔塔集10",
+      "title_zh": "巴赫旧全集 BGA 22：教会康塔塔集10",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "48ed2e9d-f2c4-54a5-a16d-28a8a98dd47d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s49c6c6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 23：教会康塔塔集11",
+      "title_zh": "巴赫旧全集 BGA 23：教会康塔塔集11",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "49c6c662-24e2-560a-8ff7-cfc2ebd85a9c",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s8c8c2c",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 24：教会康塔塔集12",
+      "title_zh": "巴赫旧全集 BGA 24：教会康塔塔集12",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "8c8c2c7c-b987-5ca0-81a4-e0ca9663d9c5",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s834bbd",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 26：教会康塔塔集13",
+      "title_zh": "巴赫旧全集 BGA 26：教会康塔塔集13",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "834bbd38-d6fe-5f6e-ae5c-73127f6472e7",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "secddd4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 28：教会康塔塔集14",
+      "title_zh": "巴赫旧全集 BGA 28：教会康塔塔集14",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "ecddd49f-e94b-5629-8848-75f681442656",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s6c9ae4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 30：教会康塔塔集15",
+      "title_zh": "巴赫旧全集 BGA 30：教会康塔塔集15",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "6c9ae421-3a69-52a7-94be-ca2c2c76b7d5",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s0566c5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 32：教会康塔塔集16",
+      "title_zh": "巴赫旧全集 BGA 32：教会康塔塔集16",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "0566c5f2-43a8-54e6-b3b8-72376deca9c8",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s8bf09b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 33：教会康塔塔集17",
+      "title_zh": "巴赫旧全集 BGA 33：教会康塔塔集17",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "8bf09bd2-9407-578c-89e8-8d108fb46d44",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s68e011",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 35：教会康塔塔集18",
+      "title_zh": "巴赫旧全集 BGA 35：教会康塔塔集18",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "68e01159-3663-51e7-a6d6-abebf2d65798",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s1d8aed",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 37：教会康塔塔集19",
+      "title_zh": "巴赫旧全集 BGA 37：教会康塔塔集19",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "1d8aed19-e847-5f6f-baa1-4af2c754c4f5",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s729a1f",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 41：宗教声乐作品补编",
+      "title_zh": "巴赫旧全集 BGA 41：宗教声乐作品补编",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "cantata",
+      "period": "baroque",
+      "languages": [
+        "la",
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [
+        {
+          "public_id": "729a1fad-ca77-5ed7-8680-9b818f039606",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s74fab5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "巴赫旧全集 BGA 39：经文歌、圣咏与歌曲",
+      "title_zh": "巴赫旧全集 BGA 39：经文歌、圣咏与歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "74fab591-09a4-5704-a5f8-89435598dfc1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s068065",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "四声部圣咏集",
+      "title_zh": "四声部圣咏集",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Four-Part Chorales"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Four-Part Chorales",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06806590-1993-593f-8374-a3360c8167ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "sa295bb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jesu, meine Freude",
+      "title_zh": "耶稣，我的欢乐",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "BWV 227",
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Franck",
+          "name_zh": "约翰·弗兰克",
+          "role": "圣咏"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "指挥合唱谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a295bb84-ed87-5933-b4be-89cf7b1c86ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s61a79a",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ach Gott, erhör mein Seufzen",
+      "title_zh": "啊，上帝，请听我的叹息",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "BWV 254",
+      "genre": "sacred-chorus",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "无歌词短谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61a79a77-e0db-59f5-a8ae-21db407ce5af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s049404",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Was Gott tut, das ist wohlgetan",
+      "title_zh": "上帝所做的尽都美善",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "BWV 250",
+      "genre": "sacred-chorus",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Samuel Rodigast",
+          "name_zh": "萨穆埃尔·罗迪加斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04940404-2d46-5ea6-93df-19492f5695de",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s2164ca",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Komm, süßer Tod",
+      "title_zh": "来吧，甜美的死亡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "BWV 478",
+      "genre": "sacred-song",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "baritone",
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "2164ca8c-07a4-59ed-89f9-3d2eec3d853e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    },
+    {
+      "key": "s546a2e",
+      "parent_key": "bwv82",
+      "sequence": null,
+      "title_original": "Ich habe genug",
+      "title_zh": "我满足了",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ich habe genung"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio-aria",
+      "period": "baroque",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "bass-baritone",
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "546a2e71-f0b0-5dab-95ad-d089543868a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johann-sebastian-bach"
+    }
+  ]
+}

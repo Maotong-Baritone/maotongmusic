@@ -1,0 +1,1590 @@
+{
+  "batch_id": "batch-081-psalms-hymns",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库宗教声乐作品、宗教声乐作品总谱，以及合唱作品中的宗教曲目"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "id": null,
+      "name": "Claudio Monteverdi",
+      "name_zh": "蒙特威尔第",
+      "route_key": "claudio-monteverdi"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "name_zh": "莫扎特",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Orazio Benevoli",
+      "name_zh": "贝内沃利",
+      "route_key": "orazio-benevoli"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giacomo Carissimi",
+      "name_zh": "卡里西米",
+      "route_key": "giacomo-carissimi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Vivaldi",
+      "name_zh": "维瓦尔第",
+      "route_key": "antonio-vivaldi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Heinrich Ignaz Franz Biber",
+      "name_zh": "比伯",
+      "route_key": "heinrich-ignaz-franz-biber"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Liszt",
+      "name_zh": "李斯特",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0012",
+      "name": "Johannes Brahms",
+      "name_zh": "勃拉姆斯",
+      "route_key": "johannes-brahms"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Henry Purcell",
+      "name_zh": "珀塞尔",
+      "route_key": "henry-purcell"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0037",
+      "name": "Georg Friedrich Händel",
+      "name_zh": "亨德尔",
+      "route_key": "georg-friedrich-handel"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Marc-Antoine Charpentier",
+      "name_zh": "夏庞蒂埃",
+      "route_key": "marc-antoine-charpentier"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0039",
+      "name": "Giuseppe Verdi",
+      "name_zh": "威尔第",
+      "route_key": "giuseppe-verdi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Karl Jenkins",
+      "name_zh": "卡尔·詹金斯",
+      "route_key": "karl-jenkins"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0005",
+      "name": "Ralph Vaughan Williams",
+      "name_zh": "沃恩·威廉姆斯",
+      "route_key": "ralph-vaughan-williams"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "name_zh": "舒伯特",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "John Rutter",
+      "name_zh": "约翰·鲁特",
+      "route_key": "john-rutter"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Franz Joseph Haydn",
+      "name_zh": "海顿",
+      "route_key": "franz-joseph-haydn"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0035",
+      "name": "Gioachino Rossini",
+      "name_zh": "罗西尼",
+      "route_key": "gioachino-rossini"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Giovanni Battista Pergolesi",
+      "name_zh": "佩尔戈莱西",
+      "route_key": "giovanni-battista-pergolesi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Louis Lewandowski",
+      "name_zh": "路易斯·莱万多夫斯基",
+      "route_key": "louis-lewandowski"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Caroline Shaw",
+      "name_zh": "卡罗琳·肖",
+      "route_key": "caroline-shaw"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Felix Mendelssohn",
+      "name_zh": "门德尔松",
+      "route_key": "felix-mendelssohn"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Alessandro Grandi",
+      "name_zh": "格兰迪",
+      "route_key": "alessandro-grandi"
+    },
+    {
+      "status": "new",
+      "id": null,
+      "name": "Antonio Lotti",
+      "name_zh": "洛蒂",
+      "route_key": "antonio-lotti"
+    }
+  ],
+  "works": [
+    {
+      "key": "s4f9ee3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vespro della Beata Vergine",
+      "title_zh": "圣母晚祷",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "SV 206",
+      "genre": "psalm-hymn",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Eulenburg、Roche总谱，前言及附录有删节",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f9ee3ac-2081-5921-8c26-045ead8a153e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "claudio-monteverdi"
+    },
+    {
+      "key": "s2a83c6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vesperae solennes de confessore",
+      "title_zh": "忏悔者庄严晚祷",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 339",
+      "genre": "psalm-hymn",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集管弦乐总谱",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2a83c6cf-7628-5729-9e5f-bd7d4b5f4e01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "s26b432",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dixit Dominus a 12 voci, VI toni",
+      "title_zh": "主对我主说",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "第三合唱团低音声部缺失",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26b43248-10a3-5087-b9a9-89fddbccd192",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "orazio-benevoli"
+    },
+    {
+      "key": "s947234",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dixit Dominus a 8 voci",
+      "title_zh": "主对我主说",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "总谱及人声、管风琴分谱合订",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "947234b7-a2a5-5ca4-a94c-7f5ee46bfe95",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    },
+    {
+      "key": "s10bad7",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Beatus vir",
+      "title_zh": "有福的人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RV 597 No. 1",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "第1乐章总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10bad787-4162-5b0d-bf07-31c2b4a23bb6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Beatus vir, RV 597",
+      "composer": "antonio-vivaldi"
+    },
+    {
+      "key": "s3f58db",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "De profundis",
+      "title_zh": "自深处",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Wim Looyestijn总谱及分谱合订",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f58db74-4dfd-581e-b172-f33648cde6f0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "heinrich-ignaz-franz-biber"
+    },
+    {
+      "key": "s4216d4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der 13. Psalm",
+      "title_zh": "诗篇第十三篇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧版管弦乐总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4216d41a-43d6-5b99-a520-9d1e07ccd671",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "se60d6b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der 137. Psalm",
+      "title_zh": "诗篇第一百三十七篇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Gyula Pfeiffer整理版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e60d6bcd-88fd-5eb9-980a-dc2335c8b38f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "sec09bb",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der 23. Psalm",
+      "title_zh": "诗篇第二十三篇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "sacred-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [
+            "soprano",
+            "tenor"
+          ],
+          "scores": [
+            {
+              "public_id": "ec09bb6a-0889-5433-a278-d961d3f29e8f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "s1c8dda",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der 13. Psalm",
+      "title_zh": "诗篇第13篇",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Psalm 13",
+        "Der dreizehnte Psalm"
+      ],
+      "catalog_number": "Op. 27",
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C. A. Spina初版",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1c8dda4d-2618-4357-81b8-6ddf660d2344",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "johannes-brahms"
+    },
+    {
+      "key": "s974975",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Behold now, praise the Lord",
+      "title_zh": "看哪，你们当赞美主",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Novello总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "974975fb-a58a-5f66-ab6e-ad2ad448d774",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henry-purcell"
+    },
+    {
+      "key": "s605d81",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jehova, quam multi sunt hostes mei",
+      "title_zh": "耶和华啊，我的仇敌何其多",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Z. 135",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "605d81e1-0d28-5100-af6d-a212b31e9640",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henry-purcell"
+    },
+    {
+      "key": "s605128",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hear my prayer, O Lord",
+      "title_zh": "主啊，请听我的祈祷",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6051284a-9f0e-5398-bd00-ff06a81a573e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henry-purcell"
+    },
+    {
+      "key": "s36be49",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O be joyful in the Lord",
+      "title_zh": "你们当向主欢呼",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 246",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "第一首Chandos颂歌总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36be497d-6db4-5f1b-a781-16043f2c6172",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sefebff",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Utrecht Jubilate",
+      "title_zh": "乌得勒支欢呼颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 279",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Chrysander总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "efebfff7-6c64-5a59-8a67-da284fb5cd91",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s4846e4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Utrecht Te Deum",
+      "title_zh": "乌得勒支感恩赞",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 278",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Adrio、Grote总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4846e49b-d89d-53d3-9069-2fa9938a0930",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "sbe34b0",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zadok the Priest",
+      "title_zh": "祭司撒督",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 258",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Oxford总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "be34b072-1e29-5e35-b961-6f437a70a4f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "s305af8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum and Jubilate",
+      "title_zh": "感恩赞与欢呼颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Novello总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "305af81e-1750-5053-9b81-89b46c819ab4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "henry-purcell"
+    },
+    {
+      "key": "sd2c641",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum",
+      "title_zh": "感恩赞",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "H. 146",
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Eulenburg总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d2c641b9-ad81-543d-a431-355ff78a78bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "marc-antoine-charpentier"
+    },
+    {
+      "key": "s5b3976",
+      "parent_key": null,
+      "sequence": 4,
+      "title_original": "Te Deum",
+      "title_zh": "感恩赞",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Ricordi 1898总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b39762e-f23e-5e53-8398-bd1604d53204",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Quattro pezzi sacri",
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "sa819b9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum laudamus I",
+      "title_zh": "感恩赞第一首",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a819b9f8-7f8f-52ae-ae65-2d25aacd1379",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "sd63857",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum laudamus II",
+      "title_zh": "感恩赞第二首",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d63857f9-f88e-5dc3-b44f-059b675c9e97",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-liszt"
+    },
+    {
+      "key": "s7dd25e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum",
+      "title_zh": "感恩赞",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "contemporary",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Boosey & Hawkes完整钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7dd25e8b-9e11-52d7-a901-34c00e8184ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s778a6e",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Te Deum in G",
+      "title_zh": "G大调感恩赞",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Oxford 1928版",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "778a6e88-d329-5f6f-af77-7b4fb7d1a89e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "s754ed9",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Magnificat",
+      "title_zh": "尊主颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "长笛与钢琴缩编谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "754ed951-8f24-5729-95e9-f9c79a866893",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "sd93285",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Magnificat",
+      "title_zh": "尊主颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 486",
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集总谱",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d9328591-febc-5d4f-9561-d97e0b31f082",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sac5db8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Magnificat",
+      "title_zh": "尊主颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "contemporary",
+      "languages": [
+        "la",
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Oxford完整钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac5db85a-ed9d-515d-bc15-9bebdee3d1ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "john-rutter"
+    },
+    {
+      "key": "s7afd56",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Hob. XXbis",
+      "genre": "psalm-hymn",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Bärenreiter BA 4346管弦乐总谱正文",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7afd5601-bf4c-50e6-874b-49f10b60243c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-joseph-haydn"
+    },
+    {
+      "key": "s525699",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 383",
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "旧全集总谱",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52569975-6388-5ddd-9992-b943094060c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "franz-schubert"
+    },
+    {
+      "key": "sc7b05f",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Carus、Klaus Döge袖珍总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c7b05f46-dff4-57a7-b778-530f10791719",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Eulenburg、Lucian Tomelleri总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "39bfb192-4521-5c0c-a894-df54c87a811e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ricordi钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "148ca21c-e3af-53a8-a17d-410eb936a1bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "gioachino-rossini"
+    },
+    {
+      "key": "s0b65cd",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "T.B. Pratt合唱管风琴改编",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0b65cd18-610c-5d81-b058-152e9bd49ddc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "弦乐伴奏总谱",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec501fae-bb11-54bf-b3c2-e3734e38310d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giovanni-battista-pergolesi"
+    },
+    {
+      "key": "sd4cae5",
+      "parent_key": null,
+      "sequence": 2,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Ricordi 1898总谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4cae576-23b4-5a32-be73-a74244d76704",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Quattro pezzi sacri",
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "s076548",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Stabat Mater",
+      "title_zh": "圣母悼歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "contemporary",
+      "languages": [
+        "la",
+        "en",
+        "ar",
+        "arc",
+        "he",
+        "el"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Boosey & Hawkes完整钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07654864-97ae-50b8-80c0-d1a0eca137e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s0c5938",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gloria",
+      "title_zh": "荣耀颂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "contemporary",
+      "languages": [
+        "la",
+        "he",
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "Boosey & Hawkes完整钢琴声乐谱",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c593861-7220-5877-a68a-afa482542c43",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "karl-jenkins"
+    },
+    {
+      "key": "s8dd9e7",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Psalm 150",
+      "title_zh": "诗篇第一百五十篇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "he"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "英语译配版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8dd9e7f4-dc9c-5052-865f-068a5712fe4c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "louis-lewandowski"
+    },
+    {
+      "key": "s9888e5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "and the swallow (psalm 84)",
+      "title_zh": "与那燕子（诗篇第84篇）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "and the swallow"
+      ],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9888e5ea-04cb-5706-aa29-f0e4d0faa9ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "caroline-shaw"
+    },
+    {
+      "key": "s4af904",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O clap your hands",
+      "title_zh": "万民哪，你们当拍掌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "psalm-hymn",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "作曲家管风琴缩编版",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4af90458-8dca-5f59-815f-c3fec11f4016",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "sed00b4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hear my Prayer",
+      "title_zh": "请听我的祈祷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hör mein Bitten",
+        "Hör mein Bitten, MWV B 49"
+      ],
+      "catalog_number": "MWV B 49",
+      "genre": "psalm-hymn",
+      "period": "romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Bartholomew",
+          "name_zh": "威廉·巴塞洛缪"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed00b45a-50c8-5fa7-b187-3ec533ca81f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "felix-mendelssohn"
+    },
+    {
+      "key": "sb9bba6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cantate Domino",
+      "title_zh": "你们当向主歌唱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9bba647-abaf-52db-8a13-5466215abe44",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "claudio-monteverdi"
+    },
+    {
+      "key": "sb60185",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cantabo Domino in vita mea",
+      "title_zh": "我要一生歌颂上主",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b60185d7-f942-5d16-85de-dc6c5ff41714",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "alessandro-grandi"
+    },
+    {
+      "key": "s5bad82",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Miserere mei",
+      "title_zh": "求主垂怜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5bad8250-0f3f-51d0-9601-b4b64752063a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "antonio-lotti"
+    },
+    {
+      "key": "sd94e3d",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Exsultabunt justi",
+      "title_zh": "义人必欢欣",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "early-baroque",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d94e3d5d-77b5-59b2-9a2e-a80fd6aeadd4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": null,
+      "composer": "giacomo-carissimi"
+    }
+  ]
+}

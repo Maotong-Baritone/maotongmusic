@@ -32,7 +32,8 @@
         ['Bedřich Smetana/斯美塔那', 'Smetana, Bedřich/斯美塔那'],
         ['Thomas Adès'],
         ['Georg Friedrich Händel/亨德尔', 'George Frideric Handel', 'Handel', '亨德尔'],
-        ['Franz Joseph Haydn/海顿', 'Joseph Haydn', '海顿']
+        ['Franz Joseph Haydn/海顿', 'Joseph Haydn', '海顿'],
+        ['Saint-Saëns/圣桑', 'Camille Saint-Saëns', 'Camille Saint-Saëns/圣-桑']
     ];
     const NON_PERSON_COMPOSERS = new Set(['ABRSM', '多位作曲家', '未署名（待核）', '杨林，莫若伟等', '佚名（民歌）', '佚名（古曲）', '中央乐团（集体创作）']);
     function normalizeComposerName(value) {
