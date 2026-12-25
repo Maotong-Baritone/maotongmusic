@@ -187,6 +187,13 @@
     {"id": "composer-0183", "name": "Jules Massenet", "name_zh": "马斯奈", "route_key": "jules-massenet", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0184", "name": "Adolf Jensen", "name_zh": "阿道夫·延森", "route_key": "adolf-jensen", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0185", "name": "Peter Cornelius", "name_zh": "彼得·科内利乌斯", "route_key": "peter-cornelius", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0186", "name": "Fanny Hensel", "name_zh": "范妮·亨塞尔", "route_key": "fanny-hensel", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0186", "name": "Fanny Hensel", "name_zh": "范妮·亨塞尔", "route_key": "fanny-hensel", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0187", "name": "César Cui", "name_zh": "居伊", "route_key": "cesar-cui", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0188", "name": "Anton Stepanovich Arensky", "name_zh": "阿连斯基", "route_key": "anton-stepanovich-arensky", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0189", "name": "Anton Rubinstein", "name_zh": "安东·鲁宾斯坦", "route_key": "anton-rubinstein", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0190", "name": "Mikhail Mikhaylovich Ippolitov-Ivanov", "name_zh": "伊波利托夫-伊万诺夫", "route_key": "mikhail-mikhaylovich-ippolitov-ivanov", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0191", "name": "Aleksandr Glazunov", "name_zh": "格拉祖诺夫", "route_key": "aleksandr-glazunov", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0192", "name": "Sergey Taneyev", "name_zh": "塔涅耶夫", "route_key": "sergey-taneyev", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0193", "name": "Georgy Catoire", "name_zh": "卡图阿尔", "route_key": "georgy-catoire", "birth_year": null, "birth_year_source": null}
   ]
 }

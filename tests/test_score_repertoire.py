@@ -352,7 +352,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
                   "ec74046a-851b-5097-be8c-88413a303fb1",
                   "6cc1aeee-f814-505d-be13-07b75b01d5fe",
-                  "122c7ec1-d145-5d5e-99c4-4c099583961a"}
+                  "122c7ec1-d145-5d5e-99c4-4c099583961a",
+                  "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])
