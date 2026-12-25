@@ -345,7 +345,14 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64"}  # Fifty Songs by Hugo Wolf, drawn from many sets
+        anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
+                       "795e3b46-dcda-5c83-8ce0-bd938038db89"}  # Duparc's thirteen Mélodies, no set of the composer's own
+        shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
+                  "95575014-0080-5706-8e34-c2cad2f8cfa8"}  # Op. 38 is scanned two printed pages to a PDF page
+        volumes, singles = {}, {}
+        for v in versions:
+            volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])
+            singles.setdefault(v["work_id"], []).extend(s["public_id"] for s in v["scores"] if s["role"] == "standalone")
         unlisted = {"213ee2f1-3ed0-595a-ba63-e809b96ece49", "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
                     "78bb6b21-0a0a-52d7-acf4-34252f2b1138"}  # descriptions without a full track list
         held = {}
@@ -357,10 +364,15 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                     row = rows[score["public_id"]]
                     self.assertEqual(score["role"], "contained")
                     if score["public_id"] not in anthologies:
-                        self.assertIn(score["public_id"], {s["public_id"] for s in works[work["parent_id"]]["scores"]})
-                    if score["public_id"] not in unlisted:
-                        self.assertTrue(any(plain(t) in plain(row["description"]) for t in [work["title_original"], *work["aliases"]]))
+                        self.assertIn(score["public_id"], {s["public_id"] for s in works[work["parent_id"]]["scores"]}
+                                      | volumes.get(work["parent_id"], set()))
                     first, last = score["page_start"], score.get("page_end", score["page_start"])
+                    if score["public_id"] not in unlisted and not any(
+                            plain(t) in plain(row["description"]) for t in [work["title_original"], *work["aliases"]]):
+                        # The volume does not name the song: the song's own file says which of its pages it was cut from.
+                        pages = f"第{first}–{last}页按首拆出" if last > first else f"第{first}页按首拆出"
+                        self.assertTrue(any(pages in rows[s]["description"] and "score=" + score["public_id"] in rows[s]["description"]
+                                            for s in singles.get(work["id"], [])))
                     count = re.search(r"PDF共(\d+)页", row["description"])
                     if count:
                         self.assertLessEqual(last, int(count[1]))
@@ -369,7 +381,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         for public_id, ranges in held.items():
             ranges.sort()
             with self.subTest(score=public_id):
-                self.assertTrue(all(a[1] < b[0] for a, b in zip(ranges, ranges[1:])), ranges)
+                gap = 0 if public_id in shared else 1
+                self.assertTrue(all(a[1] + gap <= b[0] for a, b in zip(ranges, ranges[1:])), ranges)
 
 
 @unittest.skipUnless(shutil.which("node"), "requires Node.js")

@@ -1,0 +1,3146 @@
+{
+  "batch_id": "batch-089-wolf-full",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0025",
+    "name": "Hugo Wolf",
+    "route_key": "hugo-wolf"
+  },
+  "works": [
+    {
+      "key": "mh-13",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 13,
+      "title_original": "Im Frühling",
+      "title_zh": "在春天",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f49f1b0f-9390-5155-aa30-a29461a2bda8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "90756fca-3b85-5a15-94bf-dc7ee0ef3e8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 42,
+          "page_end": 47
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "mh-14",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 14,
+      "title_original": "Agnes",
+      "title_zh": "阿格内斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a0a4838-da78-50a1-8e46-6d91ba07c127",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "319f7738-8cf5-54be-bc50-3f66ddea616e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 48,
+          "page_end": 50
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "mh-16",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 16,
+      "title_original": "Elfenlied",
+      "title_zh": "小精灵之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "adda344d-efee-50e0-9ecc-751da8afd15f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4b32b86a-ec64-56dc-ad4c-afd3b73f50c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 56,
+          "page_end": 59
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "mh-18",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 18,
+      "title_original": "Zitronenfalter im April",
+      "title_zh": "四月的黄粉蝶",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0ac397fa-c79f-5865-8ac1-49e925ea6c30",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cf50b965-2bea-5a5b-9075-9b8bdbb73c55",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 62,
+          "page_end": 63
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "mh-19",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 19,
+      "title_original": "Um Mitternacht",
+      "title_zh": "在午夜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b66ffaeb-6f95-5441-954d-03c73f17ee59",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a5888113-913e-56c0-b444-1a6f1d4111e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 64,
+          "page_end": 66
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "mh-20",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 20,
+      "title_original": "Auf eine Christblume I",
+      "title_zh": "致圣诞玫瑰（一）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b693ed80-4f21-5901-822d-d475506df8ed",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ed44a90e-a961-548b-b13a-3d7149fad5d3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 67,
+          "page_end": 71
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 39
+        }
+      ]
+    },
+    {
+      "key": "mh-21",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 21,
+      "title_original": "Auf eine Christblume II",
+      "title_zh": "致圣诞玫瑰（二）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "931a592a-89cb-5844-a094-ce773ecf3c4a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "269bfbec-4563-5c11-9720-72013156f7e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 72,
+          "page_end": 73
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 41
+        }
+      ]
+    },
+    {
+      "key": "mh-22",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 22,
+      "title_original": "Seufzer",
+      "title_zh": "叹息",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "570cd3be-32b4-5bbb-9834-10a4eb0f67a5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5bca9044-903d-5b91-90c6-e81a179e4b6b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 74,
+          "page_end": 75
+        },
+        {
+          "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+          "role": "contained",
+          "page_start": 42,
+          "page_end": 43
+        }
+      ]
+    },
+    {
+      "key": "mh-25",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 25,
+      "title_original": "Schlafendes Jesuskind",
+      "title_zh": "熟睡的圣婴",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "746773f5-c154-5d08-9f88-b2dc5fd2d676",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4839d481-95a1-5b31-8611-1a427acd48a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 80,
+          "page_end": 81
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 5
+        }
+      ]
+    },
+    {
+      "key": "mh-26",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 26,
+      "title_original": "Karwoche",
+      "title_zh": "圣周",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e351ba87-fd3f-5932-aa58-07fd0432fa8c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "572b4792-bfd8-564f-9079-bb3704db6654",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 82,
+          "page_end": 85
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "mh-27",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 27,
+      "title_original": "Zum neuen Jahr",
+      "title_zh": "新年",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5dd38b10-0acd-546e-997a-c0d061d287e5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4e219b0d-f0de-57c6-b840-9576cd2f2550",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 86,
+          "page_end": 88
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "mh-29",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 29,
+      "title_original": "An den Schlaf",
+      "title_zh": "致睡眠",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a2f459d8-86e1-5171-8e7e-8e59499d97d2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bdc15eba-91df-55a5-9734-fb556295b86a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 91,
+          "page_end": 92
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 17
+        }
+      ]
+    },
+    {
+      "key": "mh-31",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 31,
+      "title_original": "Wo find' ich Trost",
+      "title_zh": "我去哪里寻找安慰",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e1517419-20e5-512a-b142-846c4d4a8136",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fbd98dcf-45a2-538e-8f7b-a30283927287",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 96,
+          "page_end": 100
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "mh-32",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 32,
+      "title_original": "An die Geliebte",
+      "title_zh": "致爱人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d8d38a21-8dca-5cfa-9d15-d6549c8c7d3a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bc74b18c-778b-563f-a2b4-ea8fec14f0fa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 101,
+          "page_end": 103
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "mh-33",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 33,
+      "title_original": "Peregrina I",
+      "title_zh": "佩蕾格丽娜（一）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ccd3632a-7fe7-5eaa-8d01-018ab12197ae",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cb0a35b2-3c7a-51a5-a6bd-a11b01db45c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 104,
+          "page_end": 105
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 31
+        }
+      ]
+    },
+    {
+      "key": "mh-34",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 34,
+      "title_original": "Peregrina II",
+      "title_zh": "佩蕾格丽娜（二）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "00ff8362-cfa1-5093-aedb-d751fac0aafb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a74345a0-b78d-5680-a2fb-960e26379075",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 106,
+          "page_end": 108
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 35
+        }
+      ]
+    },
+    {
+      "key": "mh-35",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 35,
+      "title_original": "Frage und Antwort",
+      "title_zh": "问与答",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4eac7f5-3465-52ea-ac55-9c9ece626d08",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b522644b-d6c6-5cb7-980f-531a6ac58c95",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 109,
+          "page_end": 110
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 36,
+          "page_end": 37
+        }
+      ]
+    },
+    {
+      "key": "mh-37",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 37,
+      "title_original": "Heimweh",
+      "title_zh": "乡愁",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b87e694e-590f-5001-b34a-4aee2e373faf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0abbbe1d-a661-5b97-a3bf-adda38e611e7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 113,
+          "page_end": 115
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 42
+        }
+      ]
+    },
+    {
+      "key": "mh-38",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 38,
+      "title_original": "Lied vom Winde",
+      "title_zh": "风之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "41cfa091-4fd0-57ce-b8fd-fe70fdcc4b29",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a326faa0-4aa4-58ee-a9d6-c7878ae57eff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 116,
+          "page_end": 121
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 43,
+          "page_end": 49
+        }
+      ]
+    },
+    {
+      "key": "mh-39",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 39,
+      "title_original": "Denk' es, o Seele!",
+      "title_zh": "想一想吧，灵魂！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cece8ca7-6ed8-5056-bdc7-2a941372c75d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ae1d7f32-4ea7-5b04-9b9c-8eda98eaf108",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 122,
+          "page_end": 124
+        },
+        {
+          "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+          "role": "contained",
+          "page_start": 50,
+          "page_end": 52
+        }
+      ]
+    },
+    {
+      "key": "mh-41",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 41,
+      "title_original": "Rat einer Alten",
+      "title_zh": "老妇人的忠告",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "78ed6d2b-6e3d-5056-bd42-3c87ca81df33",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a50634d9-c8e3-597e-bee1-518bc9f0436c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 131,
+          "page_end": 134
+        },
+        {
+          "public_id": "78b2c996-e60a-548d-a486-ab28418d2979",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "mh-43",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 43,
+      "title_original": "Lied eines Verliebten",
+      "title_zh": "恋人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "511c16be-61c5-5a72-8eee-10520f126626",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9a5f81b0-fbd1-5835-861e-64e92bf0ce9a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 140,
+          "page_end": 144
+        },
+        {
+          "public_id": "78b2c996-e60a-548d-a486-ab28418d2979",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 24
+        }
+      ]
+    },
+    {
+      "key": "mh-45",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 45,
+      "title_original": "Nixe Binsefuß",
+      "title_zh": "水仙宾泽福斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4aa34462-ae69-5521-b413-8724f530e649",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "12896c8d-73b0-537f-be3f-5000859b11c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 154,
+          "page_end": 159
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "mh-47",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 47,
+      "title_original": "Die Geister am Mummelsee",
+      "title_zh": "穆默尔湖的幽灵",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1372e6eb-e286-5af6-9129-ea941fcfba81",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "976e124b-060f-54e2-bc62-57c89787fe8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 162,
+          "page_end": 167
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 16
+        }
+      ]
+    },
+    {
+      "key": "mh-48",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 48,
+      "title_original": "Storchenbotschaft",
+      "title_zh": "鹳鸟的报信",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e0dd75d-60ed-5e14-b046-f646c1e4328c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "38a12d0b-866f-5620-a02b-e7e91ecb190d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 168,
+          "page_end": 172
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "mh-49",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 49,
+      "title_original": "Zur Warnung",
+      "title_zh": "警示",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "44e6d5bf-bb56-51c8-b885-96933365077c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "91674824-6fca-5e88-8831-4b687a319913",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 173,
+          "page_end": 176
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 27
+        }
+      ]
+    },
+    {
+      "key": "mh-51",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 51,
+      "title_original": "Bei einer Trauung",
+      "title_zh": "婚礼上",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f182464-4f1e-5c10-8cd9-01bf333c5a59",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8a4a7b47-521f-5d87-8509-c8d92d51f565",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 181,
+          "page_end": 182
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "mh-52",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 52,
+      "title_original": "Selbstgeständnis",
+      "title_zh": "自我招供",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "af8c752e-f5de-5636-bc60-946a93cb745a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 183,
+          "page_end": 184
+        }
+      ]
+    },
+    {
+      "key": "mh-53",
+      "parent_key": null,
+      "parent_id": "rep-1805",
+      "sequence": 53,
+      "title_original": "Abschied",
+      "title_zh": "告别",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d1a729e8-53a4-5375-b439-8d8999a75456",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "41f36e11-e18f-5632-a7d6-4d4d335122ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+          "role": "contained",
+          "page_start": 185,
+          "page_end": 190
+        },
+        {
+          "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 39
+        }
+      ]
+    },
+    {
+      "key": "it-02",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 2,
+      "title_original": "Mir ward gesagt, du reisest in die Ferne",
+      "title_zh": "听说你要远行",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "33762a07-8bd4-56b5-ac01-59a1c66ba9e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "it-05",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 5,
+      "title_original": "Selig ihr Blinden",
+      "title_zh": "有福了，盲人啊",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e546c0b7-ac94-5ca4-9020-e9d78b6a2731",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "it-06",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 6,
+      "title_original": "Wer rief dich denn?",
+      "title_zh": "谁叫你来了？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "20ecd0ec-2f56-595b-a146-bffd84d845c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "it-09",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 9,
+      "title_original": "Dass doch gemalt all' deine Reize wären",
+      "title_zh": "愿你的魅力全被画下",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5951ea45-8995-51e5-af35-f5b66ff5883e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "it-10",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 10,
+      "title_original": "Du denkst mit einem Fädchen mich zu fangen",
+      "title_zh": "你想用一根细线把我套住",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "883b2e33-fac6-5715-8c17-8de119403521",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "it-11",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 11,
+      "title_original": "Wie lange schon war immer mein Verlangen",
+      "title_zh": "我早就盼望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45002da2-29dd-5aa7-942d-27f5cd1ab500",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "it-12",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 12,
+      "title_original": "Nein, junger Herr",
+      "title_zh": "不，年轻的先生",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8367a7c9-3e69-56ae-93de-63197fea9e61",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 27
+        }
+      ]
+    },
+    {
+      "key": "it-13",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 13,
+      "title_original": "Hoffärtig seid Ihr, schönes Kind",
+      "title_zh": "美丽的姑娘，您太高傲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04a43fe1-621e-50a2-b5c1-af2e6e4e7a71",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "it-14",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 14,
+      "title_original": "Geselle, woll'n wir uns in Kutten hüllen",
+      "title_zh": "伙计，咱们披上修士袍",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f87f531-a6db-5795-8c21-c72d201f854d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 32
+        }
+      ]
+    },
+    {
+      "key": "it-16",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 16,
+      "title_original": "Ihr jungen Leute",
+      "title_zh": "你们这些年轻人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f03eafca-6bfb-5d2d-a86a-83e3bae381a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 36,
+          "page_end": 37
+        }
+      ]
+    },
+    {
+      "key": "it-20",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 20,
+      "title_original": "Mein Liebster singt",
+      "title_zh": "我的爱人在歌唱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3bd8466c-62ea-56ac-8c89-867cbe5427e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 44,
+          "page_end": 45
+        }
+      ]
+    },
+    {
+      "key": "it-21",
+      "parent_key": null,
+      "parent_id": "rep-1807",
+      "sequence": 21,
+      "title_original": "Man sagt mir, deine Mutter woll' es nicht",
+      "title_zh": "听说你母亲不答应",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "39dbc20e-8560-5540-a063-38b8b6e837d1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 47
+        }
+      ]
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1271",
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "27fc151f-d5ae-5305-bd7c-289c8bc4cfcd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "50e439d8-4512-50fc-9ccf-a2461a3212bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1272",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "42d77969-66b9-55c9-a182-62385bde32cf",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "84a98326-da04-5b16-8b07-2d77e9885864",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1273",
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26eb7fd2-ac94-5dcd-a6b7-b8eb533d4a99",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1805",
+      "versions": [
+        {
+          "label": "原调 · 全集53首 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f67963b0-0be2-5c5b-a6bd-373201aca801",
+              "role": "complete"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 第二册第13–24首 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a8722cf7-aa5b-5576-af5a-5236e48a64cb",
+              "role": "excerpt"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 第三册第25–39首 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4c930560-474e-522d-9682-30fd1b1f4e18",
+              "role": "excerpt"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 第四册第40–44首 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "78b2c996-e60a-548d-a486-ab28418d2979",
+              "role": "excerpt"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 第五册第45–51、53首 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bb94add7-0fe7-557b-b7b7-78357770302a",
+              "role": "excerpt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1807",
+      "versions": [
+        {
+          "label": "原调 · 全集两册46首 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "54144ebf-55b2-5f63-97f4-4ef99f0b54b9",
+              "role": "complete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1815",
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f855cdf-9432-55b4-8678-f2bc17494398",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1816",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e4ff045-98f8-5672-bc1a-89651013e341",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1817",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8213926d-d06b-54c1-82dc-f04202cfd50d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1818",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d52400f7-dcfd-5d18-8e51-7bd7cb6fdbdb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1819",
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0683bb69-e6fe-5017-b233-88d39d52fa8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1820",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2653bd1-d58f-5318-9b2f-d0d61705ce1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1821",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b23720e6-a753-545b-a31b-2c52c459cc54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1822",
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c5f0ddf5-63c1-56eb-b94a-d87b88d29c3b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1823",
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "086ef14e-db69-5721-98c9-aead8b44b9a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1824",
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d83baf42-5a2d-5f98-a781-c3b49f9093fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1825",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd4967b8-6379-52aa-a7eb-3bea25a147a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1826",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4eeeab2e-3ee5-5cce-bd8f-cacedb0b3541",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "02c72aa1-9214-5d15-a889-c7183a1d165c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1827",
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9c82d118-8b1c-5805-85e5-a52227849baa",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7c3a387a-d6d6-502c-8a76-9bf87b2901fe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1828",
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb407517-4359-5eab-934f-1b3a9d0f878a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1023ee87-386c-5857-950f-10e66a63adb3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1829",
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d230a208-d8ba-5b73-bfdf-62dff7472137",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "def915f0-4106-50a6-8d88-c26e9d6519d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1830",
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "450f2e0d-3d64-5279-a62c-ccf40ad9aa14",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "53680272-f46f-5704-af45-79f9425523bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1831",
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "035109fd-9246-5400-9b1e-76df0c07bd27",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "863a631c-d24d-50de-abba-70f983b7addf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1832",
+      "versions": [
+        {
+          "label": "原调 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e2a4361-feb4-5ed7-8833-80f898fe66d8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fa7f6770-d82e-5f30-ba99-55b4a0921e9a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1833",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "079a3e1d-b5e2-5f36-ad3c-573bb2fde95f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "4cde3f6b-d94c-5d83-92e7-424730d3f6ff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1834",
+      "versions": [
+        {
+          "label": "原调 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4d67b24d-3f2e-53be-ae18-be77c38bda05",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6af03264-b07e-5112-af5a-5ced61281beb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1835",
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9ab028de-b0c0-5559-8cf8-41f161335fd8",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0acc65de-354e-5395-81e7-ea8bde8ca0a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1905",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cf02c081-27ff-5f2e-801d-a5a0a26d9866",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1906",
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c9fa33b2-10c5-55f6-b1d1-74daa573d52f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1907",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "923df142-1712-54be-bf51-70238a5bcec1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1908",
+      "versions": [
+        {
+          "label": "原调 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e44bc6d-3be2-5dec-aff6-11b56849d773",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1909",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5fe503af-8f2a-543c-897f-0d0ed22825ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1910",
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "efc3ef65-5e05-5800-af23-62ee9bf3518b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1911",
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6cdb3b26-4cc3-56aa-b9f6-d6da28a176ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1912",
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d088894a-a511-5b4b-beb2-f32365a12a79",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1913",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8bbb22ac-0557-5290-84df-42765d6c5231",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1914",
+      "versions": [
+        {
+          "label": "原调 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c76d48cb-eabf-57be-920e-e07258e9d86d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": []
+}
