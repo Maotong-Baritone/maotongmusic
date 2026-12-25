@@ -1,0 +1,4134 @@
+{
+  "batch_id": "batch-088-wolf-singles",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0025",
+    "name": "Hugo Wolf",
+    "route_key": "hugo-wolf"
+  },
+  "works": [
+    {
+      "key": "rep-1268-02",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 2,
+      "title_original": "An die Türen will ich schleichen",
+      "title_zh": "我将悄悄走到门前",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Harfenspieler II"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce0fdbe1-9b77-5429-bcb9-38a10f98144e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-03",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 3,
+      "title_original": "Wer nie sein Brot mit Tränen aß",
+      "title_zh": "谁不曾含泪吃过面包",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Harfenspieler III"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "65faa0c7-ae68-54f4-90a8-b18a34138ce1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-04",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 4,
+      "title_original": "Spottlied aus Wilhelm Meister",
+      "title_zh": "《威廉·迈斯特》中的讽刺歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "006fcba3-1a50-5737-9127-bbfcb6e31978",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-05",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 5,
+      "title_original": "Mignon I",
+      "title_zh": "迷娘之一",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Heiß mich nicht reden"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cc500c10-172f-59cd-a923-15671889b46f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-08",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 8,
+      "title_original": "Philine",
+      "title_zh": "菲莉娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Singet nicht in Trauertönen"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aefc8a15-4070-54e4-a793-322670dba37e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 24
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-09",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 9,
+      "title_original": "Mignon (Kennst du das Land?)",
+      "title_zh": "迷娘（你可知道那地方？）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Kennst du das Land"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a52e54d9-a176-536e-a11e-7153e89a62c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 31
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-10",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 10,
+      "title_original": "Der Sänger",
+      "title_zh": "歌者",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e7b5a2e-1121-51bf-8a78-c2037911812b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 38
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-11",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 11,
+      "title_original": "Der Rattenfänger",
+      "title_zh": "捕鼠人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f29ea9c-bfe7-576b-84a8-f96d7be34a2c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 39,
+          "page_end": 45
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-12",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 12,
+      "title_original": "Ritter Kurts Brautfahrt",
+      "title_zh": "骑士库尔特迎亲记",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3d9fe700-710c-54da-8ee7-8b2a1b597244",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 55
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-13",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 13,
+      "title_original": "Gutmann und Gutweib",
+      "title_zh": "老好人和他的老婆",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5502df9b-2497-54ec-8774-d67c69fc849a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 56,
+          "page_end": 64
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-14",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 14,
+      "title_original": "Coptisches Lied I",
+      "title_zh": "科普特之歌 I",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Lasset Gelehrte sich zanken und streiten"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10b9c4ae-3801-508e-a1f7-e6311a7795f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 65,
+          "page_end": 68
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-15",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 15,
+      "title_original": "Coptisches Lied II",
+      "title_zh": "科普特之歌 II",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Geh! gehorche meinen Winken"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3e7144c-539e-5a33-b8aa-71591aeb4913",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 69,
+          "page_end": 70
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-16",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 16,
+      "title_original": "Frech und Froh I",
+      "title_zh": "放肆而快活 I",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mit Mädchen sich vertragen"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b7a86cdd-68b1-51e7-8145-a0ab8d4bff8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 71,
+          "page_end": 74
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-17",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 17,
+      "title_original": "Frech und Froh II",
+      "title_zh": "放肆而快活 II",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Liebesqual verschmäht mein Herz"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d0692a28-4bbf-5a84-94e2-1709af6b2d00",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 75,
+          "page_end": 76
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-18",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 18,
+      "title_original": "Beherzigung (Ach, was soll der Mensch verlangen?)",
+      "title_zh": "铭记于心（啊，人该求什么？）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ach, was soll der Mensch verlangen"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2fbad18c-6b68-5b2e-9a1d-0e2be934978d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 77,
+          "page_end": 79
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-19",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 19,
+      "title_original": "Epiphanias",
+      "title_zh": "主显节",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die heiligen drei König"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e7d49597-f85f-5664-8edf-78edfb99bfa6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 80,
+          "page_end": 85
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-20",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 20,
+      "title_original": "St. Nepomuks Vorabend",
+      "title_zh": "圣内波穆克节前夕",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Lichtlein schwimmen auf dem Strome"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1ec2924f-21de-5557-a8fc-fe2596e08619",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 86,
+          "page_end": 87
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-21",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 21,
+      "title_original": "Genialisch Treiben",
+      "title_zh": "天才的作为",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "So wälz ich ohne Unterlass"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c4ff7acb-1d96-5642-a35d-e609f62914dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 88,
+          "page_end": 91
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-22",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 22,
+      "title_original": "Der Schäfer",
+      "title_zh": "牧羊人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ba4baaaa-672e-5e04-bc45-f03666a29890",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 92,
+          "page_end": 93
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-23",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 23,
+      "title_original": "Der neue Amadis",
+      "title_zh": "新阿玛迪斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4449570e-3755-5b23-a14f-3a50b7d0b17c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 94,
+          "page_end": 98
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-24",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 24,
+      "title_original": "Blumengruß",
+      "title_zh": "花的问候",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9de8a19b-5277-5ca0-9a97-1cfb55b6b1ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 99
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-25",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 25,
+      "title_original": "Gleich und Gleich",
+      "title_zh": "彼此相配",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ccd09e9-03c7-59bc-835f-9484f931a45c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 100
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-26",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 26,
+      "title_original": "Die Spröde",
+      "title_zh": "冷漠的女人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10e60d01-d094-5091-9628-9ed6a6233a97",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 101,
+          "page_end": 105
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-27",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 27,
+      "title_original": "Die Bekehrte",
+      "title_zh": "回心转意的女子",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d3050c54-6a0c-57f8-aa83-7ac98f556f88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 106,
+          "page_end": 109
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-28",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 28,
+      "title_original": "Frühling übers Jahr",
+      "title_zh": "四季如春",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9bfa8c0a-8445-50e9-af3b-3dbbf64a5756",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 110,
+          "page_end": 113
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-30",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 30,
+      "title_original": "Dank des Paria",
+      "title_zh": "贱民的感恩",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fc96a965-392e-57cf-83db-c323b603c5da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 116,
+          "page_end": 117
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-31",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 31,
+      "title_original": "Königlich Gebet",
+      "title_zh": "国王的祈祷",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9401528-b90b-5ad9-a421-6c50ba47e121",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 118,
+          "page_end": 119
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-32",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 32,
+      "title_original": "Phänomen",
+      "title_zh": "现象",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wenn zu der Regenwand"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c39eff8-1c6a-5993-863b-c69e0f668ce5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 120,
+          "page_end": 121
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-33",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 33,
+      "title_original": "Erschaffen und Beleben",
+      "title_zh": "创造与赋予生命",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hans Adam war ein Erdenkloß"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "665f326c-8464-5712-b650-554d84845e69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 122,
+          "page_end": 125
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-34",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 34,
+      "title_original": "Ob der Koran von Ewigkeit sei?",
+      "title_zh": "古兰经是否亘古即有？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53fff929-422b-5a90-b903-c88174d09431",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 126,
+          "page_end": 127
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-37",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 37,
+      "title_original": "Sie haben wegen der Trunkenheit",
+      "title_zh": "他们因我醉酒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2d9deff3-13a6-54f2-acbe-e86c3c0c3de1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 135,
+          "page_end": 137
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-38",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 38,
+      "title_original": "Was in der Schenke waren heute",
+      "title_zh": "今早酒馆里多么喧闹",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "74d59d23-0dbd-5f66-b81e-06d03bf4e282",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 138,
+          "page_end": 141
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-41",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 41,
+      "title_original": "Als ich auf dem Euphrat schiffte",
+      "title_zh": "当我泛舟幼发拉底河",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3d4c3e0-3137-5a4f-83e9-93c1d3eaedab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 148,
+          "page_end": 149
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-42",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 42,
+      "title_original": "Dies zu deuten bin erbötig!",
+      "title_zh": "我愿为你解梦",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "da2d51e3-de2a-5a17-bdc7-6a4e3e5035c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 150,
+          "page_end": 152
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-43",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 43,
+      "title_original": "Hätt ich irgend wohl Bedenken",
+      "title_zh": "我哪里会有什么犹豫",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "32aaeae2-3ad2-566f-acf3-42718358c012",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 153,
+          "page_end": 154
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-44",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 44,
+      "title_original": "Komm, Liebchen, komm!",
+      "title_zh": "来吧，亲爱的，来！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f6368e8e-ee93-5646-a3db-4634913105c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 155,
+          "page_end": 159
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-45",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 45,
+      "title_original": "Wie sollt ich heiter bleiben",
+      "title_zh": "我怎能保持欢愉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d6adbd82-ab02-558e-a60c-d4066afcca27",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 160,
+          "page_end": 161
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-46",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 46,
+      "title_original": "Wenn ich dein gedenke",
+      "title_zh": "每当我想起你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b53708a8-6231-568a-bbb8-dcf9bbde3415",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 162,
+          "page_end": 163
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-47",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 47,
+      "title_original": "Locken, haltet mich gefangen",
+      "title_zh": "鬈发啊，将我俘获",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac68a867-21f0-5f77-b77c-a79d3094e7e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 164,
+          "page_end": 167
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-48",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 48,
+      "title_original": "Nimmer will ich dich verlieren!",
+      "title_zh": "我永远不愿失去你！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1578609-64b4-5c2d-9e0a-0a3c55f9c317",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 168,
+          "page_end": 169
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-49",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 49,
+      "title_original": "Prometheus",
+      "title_zh": "普罗米修斯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c7c1eb1a-4b9d-57a5-a137-cee1976b8bfb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 170,
+          "page_end": 179
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-50",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 50,
+      "title_original": "Ganymed",
+      "title_zh": "甘尼美",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "87448b51-fb28-55d3-a1c2-bc12fe877595",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 180,
+          "page_end": 184
+        }
+      ]
+    },
+    {
+      "key": "rep-1268-51",
+      "parent_key": null,
+      "parent_id": "rep-1268",
+      "sequence": 51,
+      "title_original": "Grenzen der Menschheit",
+      "title_zh": "人类的限度",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "297a03af-d5ae-5dd2-9dad-e360af755e71",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 185,
+          "page_end": 189
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-03",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 3,
+      "title_original": "Seltsam ist Juanas Weise",
+      "title_zh": "胡安娜的脾气真怪",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4344f4d8-82b3-589a-b492-29c5df03cb68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-07",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 7,
+      "title_original": "Wer sein holdes Lieb verloren",
+      "title_zh": "谁失去了心爱的人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "72449c99-d5bc-53a5-98b1-26d455904169",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 24
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-09",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 9,
+      "title_original": "Blindes Schauen, dunkle Leuchte",
+      "title_zh": "盲目的注视，昏暗的明灯",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自科塔的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f732b447-c905-5768-aabb-67134d50001e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-10",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 10,
+      "title_original": "Eide, so die Liebe schwur",
+      "title_zh": "爱情立下的誓言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "181d3152-599b-5a83-8304-ccc840ae1f5b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 32
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-11",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 11,
+      "title_original": "Herz, verzage nicht geschwind",
+      "title_zh": "心啊，别轻易气馁",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a0d381d-672e-50c0-8e80-f423405f6dea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 33,
+          "page_end": 36
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-12",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 12,
+      "title_original": "Sagt, seid Ihr es, feiner Herr",
+      "title_zh": "说吧，是您吗，俊俏的先生",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b1a021f6-8b99-5696-86c8-80dfaf8e0bde",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 37,
+          "page_end": 40
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-13",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 13,
+      "title_original": "Mögen alle bösen Zungen",
+      "title_zh": "任凭恶语流言",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f245da27-0ed7-51a4-9529-5dc673a595e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 41,
+          "page_end": 44
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-14",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 14,
+      "title_original": "Köpfchen, Köpfchen, nicht gewimmert",
+      "title_zh": "小脑袋，别呻吟",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自塞万提斯的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2d257732-ef8a-5786-8a3e-59ba665f891b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 45,
+          "page_end": 46
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-15",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 15,
+      "title_original": "Sagt ihm, dass er zu mir komme",
+      "title_zh": "告诉他，叫他来我这里",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4eb0f77-2944-5798-8157-841fa4c35cc4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 47,
+          "page_end": 49
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-16",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 16,
+      "title_original": "Bitt' ihn, o Mutter",
+      "title_zh": "求求他，母亲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Bitt' ihn, o Mutter, bitte den Knaben"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ae0f52a5-012a-5174-8e43-1712a971f668",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 50,
+          "page_end": 52
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-18",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 18,
+      "title_original": "Schmerzliche Wonnen und wonnige Schmerzen",
+      "title_zh": "痛苦的欢乐与欢乐的痛苦",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d8080b4-a363-55e4-ba14-e17fa62440c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 56,
+          "page_end": 59
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-19",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 19,
+      "title_original": "Trau nicht der Liebe",
+      "title_zh": "别相信爱情",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9841364b-d663-5da3-8520-d6bf7775e9a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 60,
+          "page_end": 63
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-21",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 21,
+      "title_original": "Alle gingen, Herz, zur Ruh",
+      "title_zh": "心啊，众人都已安睡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a2835c02-9d0b-56fd-b161-f0ff455a0896",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 68,
+          "page_end": 69
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-22",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 22,
+      "title_original": "Dereinst, dereinst, Gedanke mein",
+      "title_zh": "终有一日，我的思绪啊",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自卡斯蒂列霍的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1e098ef5-cbaa-5b21-a39b-dde06a904b89",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 70,
+          "page_end": 71
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-23",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 23,
+      "title_original": "Tief im Herzen trag' ich Pein",
+      "title_zh": "我把痛苦深藏心底",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自卡蒙斯的诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ebb0880f-877a-545a-8848-4281f5c5a44e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 72,
+          "page_end": 73
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-24",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 24,
+      "title_original": "Komm, o Tod, von Nacht umgeben",
+      "title_zh": "来吧，死神，披着夜色",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自埃斯克里瓦的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d803eb72-94e6-598f-a455-2e13334f8d98",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 74,
+          "page_end": 76
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-25",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 25,
+      "title_original": "Ob auch finstre Blicke glitten",
+      "title_zh": "纵然目光阴沉掠过",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "84740297-9de7-5bd0-881c-04a26360c45e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 77,
+          "page_end": 78
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-26",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 26,
+      "title_original": "Bedeckt mich mit Blumen",
+      "title_zh": "用鲜花将我覆盖",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自玛丽亚·多塞奥的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "89d6aa39-9c79-5fd0-927d-d0d7eb4bbf6f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 79,
+          "page_end": 81
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-27",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 27,
+      "title_original": "Und schläfst du, mein Mädchen",
+      "title_zh": "我的姑娘，你若还睡着",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自吉尔·维森特的诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "567fbbe7-41d3-592d-b383-ec5d554e1da1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 82,
+          "page_end": 83
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-28",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 28,
+      "title_original": "Sie blasen zum Abmarsch",
+      "title_zh": "出征的号角吹响了",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e07f4dad-3a3d-5837-bb41-1cb36d047989",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 84,
+          "page_end": 86
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-29",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 29,
+      "title_original": "Weint nicht, ihr Äuglein!",
+      "title_zh": "别哭，小眼睛！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自洛佩·德·维加的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2195e837-ba3b-5031-906b-0e3b0de12c43",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 87,
+          "page_end": 88
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-30",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 30,
+      "title_original": "Wer tat deinem Füßlein weh?",
+      "title_zh": "谁弄疼了你的小脚？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wer that deinem Füsslein weh?"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "24fa71aa-b1c1-574a-8ff8-ab2639cdf6a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 89,
+          "page_end": 93
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-31",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 31,
+      "title_original": "Deine Mutter, süßes Kind",
+      "title_zh": "可爱的孩子，你的母亲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自路易斯·埃尔·奇科的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "600c68b8-2540-5b73-a297-a28d2c03b9bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 94,
+          "page_end": 95
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-32",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 32,
+      "title_original": "Da nur Leid und Leidenschaft",
+      "title_zh": "既然只有苦与激情",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d550ba0-afc4-5901-b043-c5467161895e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 96,
+          "page_end": 100
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-33",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 33,
+      "title_original": "Wehe der, die mir verstrickte",
+      "title_zh": "诅咒那迷住我爱人的女子",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自吉尔·维森特的诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f908cf2f-b4ac-5ba4-ba2e-8527c22f4afc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 101,
+          "page_end": 103
+        }
+      ]
+    },
+    {
+      "key": "rep-1269-34",
+      "parent_key": null,
+      "parent_id": "rep-1269",
+      "sequence": 34,
+      "title_original": "Geh, Geliebter, geh jetzt!",
+      "title_zh": "走吧，爱人，现在就走！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b45d4c75-7c07-5d3e-882c-dc0b95856896",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 104,
+          "page_end": 109
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-02",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 2,
+      "title_original": "Die du Gott gebarst, du Reine",
+      "title_zh": "你这诞下上帝的圣洁者",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自尼古拉斯·努涅斯的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f8dfa819-6406-5403-943b-72dfc82a33dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-04",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 4,
+      "title_original": "Die ihr schwebet um diese Palmen",
+      "title_zh": "在棕榈间翩飞的天使",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自洛佩·德·维加的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f8122f21-2632-5348-9c92-11f7494de795",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 11,
+          "page_end": 16
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-05",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 5,
+      "title_original": "Führ mich, Kind, nach Bethlehem",
+      "title_zh": "孩子，带我去伯利恒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ada7359f-a746-5e3a-bd4b-64786e428d77",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-06",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 6,
+      "title_original": "Ach, des Knaben Augen",
+      "title_zh": "啊，那男孩的双眼",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自洛佩斯·德·乌韦达的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "40f742d1-76e0-50e6-836f-5d775a9618d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-08",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 8,
+      "title_original": "Ach, wie lang die Seele schlummert",
+      "title_zh": "啊，灵魂沉睡多久",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1eb59d15-2f34-527e-b6a2-3db6cf9f3b3a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 26
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-09",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 9,
+      "title_original": "Herr, was trägt der Boden hier",
+      "title_zh": "主啊，这片土地长出什么",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "125ccb79-0881-5c35-b5da-73d2a8ae2584",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 27,
+          "page_end": 28
+        }
+      ]
+    },
+    {
+      "key": "rep-1270-10",
+      "parent_key": null,
+      "parent_id": "rep-1270",
+      "sequence": 10,
+      "title_original": "Wunden trägst du, mein Geliebter",
+      "title_zh": "我所爱的，你带着伤",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自何塞·德·巴尔迪维耶尔索的西班牙诗"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1c86608-e249-5630-aae9-90e513247248",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 32
+        }
+      ]
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1273",
+      "versions": [
+        {
+          "label": "Peters低声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6416e888-7d48-53b5-9936-cd66e1f65bdc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1274",
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "32e6c412-9554-556a-8a79-c8f3ad2a36f6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1275",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cdb62210-2882-53e0-80ac-712d3d18701f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1815",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5cc35b3f-8539-5ad9-9c78-87b9426134b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1816",
+      "versions": [
+        {
+          "label": "Peters低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e289940d-7b85-57f9-b8ea-72c8604e2ea7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1817",
+      "versions": [
+        {
+          "label": "Peters低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "af37ae56-5aca-5457-80d2-90d4abbe833a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1818",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5aaaa90b-5686-55fc-be85-d97cf49a13b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1819",
+      "versions": [
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b1db2582-9612-522b-bbb1-6b3b9893f98a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1820",
+      "versions": [
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bb38234a-1b7d-5181-aa11-c7e6f0936fb1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1821",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9de6bf95-744f-53e4-83db-fc4360a21b69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1822",
+      "versions": [
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b87c55b6-c9ce-567a-95fd-2ce776b2575f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1823",
+      "versions": [
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b2555d84-cd56-5ea3-b507-144781406cd4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1824",
+      "versions": [
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8967fc30-c56b-571c-bc23-f1eb6881d810",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1825",
+      "versions": [
+        {
+          "label": "Peters低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2a5831c0-230c-5604-aae8-916a2032fa1c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1836",
+      "versions": [
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bb4ecd0a-09b3-5230-a391-f87d8d483a9c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1837",
+      "versions": [
+        {
+          "label": "Peters低声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "33b1b4ad-b099-5610-864a-229305b4d8a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1838",
+      "versions": [
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6cc6f862-0944-5c20-aee7-0c3e61596804",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1839",
+      "versions": [
+        {
+          "label": "Peters低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "70247ef5-a9b7-53fb-9e8d-358156a4a516",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1840",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "703c86c8-be77-59d7-be0a-084bbb7ab83d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1841",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 b 小调 · 独唱与钢琴",
+          "key": "降 b 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "39e538e2-1fc5-575a-9577-33980f9aac4b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1842",
+      "versions": [
+        {
+          "label": "Peters低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "82165d98-905b-5534-b397-7b0d0831a83b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1843",
+      "versions": [
+        {
+          "label": "Peters低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "18846483-a8f0-5f4d-804a-1f468652427c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1844",
+      "versions": [
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "af5e2510-0493-5007-82ee-0995df02af99",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1845",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "60eb5ab2-fe86-5817-930d-25e046b09cf4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1847",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fde0b958-ae88-58d3-b44a-7bdeae7fbcc0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1848",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5d2531b7-2981-52c2-84c6-586f6cbec876",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1849",
+      "versions": [
+        {
+          "label": "原调 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "110c235f-a745-5a4b-9ade-4cb058eef0de",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1850",
+      "versions": [
+        {
+          "label": "原调 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2dbd532-1aa2-5fa2-b780-8763c4d55031",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1851",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c832126-5eb6-5150-bcf3-657a663ee24b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1852",
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d66edb26-7051-5a11-b1c5-c5bbf2ecdf59",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1853",
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52aa28c5-397c-5e8a-8b66-b3bd000e9093",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1854",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "496574c2-3f15-51e5-90e1-d29b897ce145",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1855",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e599c73d-78d4-513d-9c1b-6c1236065441",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1856",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b992ef8-32f6-54ee-9202-f9278a63c19c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1857",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16b8be33-d847-5142-a04e-69ce38fb8148",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1858",
+      "versions": [
+        {
+          "label": "原调 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "533f0020-f930-55a1-b19b-8276d6bdb679",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1859",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fc22cd9f-a2a8-56af-9ef2-b57b8cc154aa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1860",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "176d549a-f024-5e01-a59e-8a7720502b4a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1861",
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5a9c9b7a-6edd-5636-baa2-df4f8b0f6002",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1862",
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45bcad27-6ed7-5678-bd26-ac81a901a38f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1863",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8fcef5eb-0988-56df-808e-c468ede6c03a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-1275",
+      "title_original": "Mignon II",
+      "parent_id": "rep-1268"
+    },
+    {
+      "id": "rep-1274",
+      "title_original": "In dem Schatten meiner Locken",
+      "parent_id": "rep-1269"
+    }
+  ]
+}

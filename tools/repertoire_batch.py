@@ -770,13 +770,20 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
                              'voices': v['voices'], 'difficulty': None, 'assessments': [], 'scores': v['scores']})
         notes.append(f"已有作品 {extra['work_id']}（{target['title_original']}）补 {len(extra['versions'])} 个谱件版本，其余字段不变")
     for a in batch.get('attach', []):
-        if a['parent_key'] not in ids:
+        target = next((w for w in works if w['id'] == a['id']), None)
+        if a.get('parent_id'):  # the set is already in the repertoire
+            home = next((w for w in works if w['id'] == a['parent_id']), None)
+            if home is None or home['genre'] not in SET_GENRES or not target or home['composer_id'] != target['composer_id']:
+                raise BatchError(f"{a['id']}：{a['parent_id']} 不是同一作曲家的已有套曲或曲集，不能挂接")
+            home = home['id']
+        elif a['parent_key'] not in ids:
             notes.append(f"{a['id']}：所属套曲 {a['parent_key']} 本次未导入，暂不挂接")
             continue
-        target = next((w for w in works if w['id'] == a['id']), None)
+        else:
+            home = ids[a['parent_key']]
         if target is None or target.get('parent_id'):
             raise BatchError(f"{a['id']} 不存在或已有所属作品，不能挂接")
-        target['parent_id'] = ids[a['parent_key']]
+        target['parent_id'] = home
         notes.append(f"已有作品 {a['id']}（{target['title_original']}）挂到 {target['parent_id']} 之下，其余字段不变")
     notes.insert(0, f"本次导入 {len(chosen)} 首作品（{', '.join(ids.values())}），未确认 {len(batch['works']) - len(chosen)} 首" if chosen
                  else f"本次不新增作品，只给 {len(batch['add_versions'])} 首已有作品补谱件版本")

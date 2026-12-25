@@ -499,6 +499,33 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(after['versions']['versions'][-1]['id'], works[0]['id'] + '-v2')
         self.assertTrue(any('补 1 个谱件版本' in n for n in notes))
 
+    def test_an_existing_song_can_be_hung_under_a_set_the_repertoire_already_has(self):
+        self.sheets()
+        path = self.batch / 'batch.json'
+        batch = json.loads(path.read_text(encoding='utf-8'))
+        data, _ = rb.plan_import(self.batch, rb.load_data(self.data), True)
+        added = [w for w in data['works']['works'] if w.get('batch_id') == batch['batch_id']]
+        home, song = added[0], added[1]
+        self.assertEqual(song['parent_id'], home['id'])
+        song['parent_id'] = None
+        for name in ('review.csv', 'new_tags.csv'):
+            rb.write_csv(self.batch / name, list(rb.read_csv(self.batch / name)[0]), [])
+        public_id = U(9)
+        write = lambda parent: path.write_text(json.dumps(
+            {'batch_id': 'batch-later', 'composer': batch['composer'], 'works': [],
+             'add_versions': [{'work_id': song['id'], 'versions': [
+                 {'label': '谱件', 'key': None, 'voices': [], 'scores': [{'public_id': public_id, 'role': 'standalone'}]}]}],
+             'attach': [{'id': song['id'], 'title_original': song['title_original'], 'parent_id': parent}]}, ensure_ascii=False), encoding='utf-8')
+        write(home['id'])
+        after, notes = rb.plan_import(self.batch, data, True)
+        self.assertEqual(after['works']['works'], [{**w, 'parent_id': home['id']} if w['id'] == song['id'] else w for w in data['works']['works']])
+        self.assertTrue(any(f"挂到 {home['id']} 之下" in n for n in notes))
+        other = next(w for w in data['works']['works'] if w['genre'] in rb.SET_GENRES and w['composer_id'] != home['composer_id'])
+        for wrong in ('rep-9999', added[2]['id'], other['id']):  # not there, only a song, someone else's set
+            write(wrong)
+            with self.assertRaises(rb.BatchError):
+                rb.plan_import(self.batch, data, True)
+
     def test_a_new_song_can_join_a_set_the_repertoire_already_has(self):
         self.sheets()
         path = self.batch / 'batch.json'
