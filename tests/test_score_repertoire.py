@@ -347,7 +347,14 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
         anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
                        "795e3b46-dcda-5c83-8ce0-bd938038db89",  # Duparc's thirteen Mélodies, no set of the composer's own
-                       "f25554c6-3a36-5126-a532-37ee46b55476"}  # Grieg's sixty selected songs, drawn from many sets
+                       "f25554c6-3a36-5126-a532-37ee46b55476",  # Grieg's sixty selected songs, drawn from many sets
+                       "388447d3-4019-56cd-b2fe-705fc424076e",
+                       "bb3bffca-8f68-509e-83de-cb1a1b3f7dc6",
+                       "9169e81e-b413-5522-ada5-f0548fec1223",
+                       "9bd5eed8-2c1d-5797-88b4-90283a5abf43",
+                       "5372f026-d868-555a-bcea-521709944984",
+                       "7b55443e-8a7f-549c-b822-86a9170e323c",
+                       "fb9635e6-69b8-5367-a8e8-eba30e4a185b"}  # volumes of the collected Loewe edition
         shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
@@ -357,7 +364,10 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                   "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb",
                   "9a01e390-b359-5eac-a397-d86ba017c885",
                   "325b978c-2794-504c-8d92-81093161f208",
-                  "ab2f5cb9-dce1-59ed-a710-d211a724cfc3"}
+                  "ab2f5cb9-dce1-59ed-a710-d211a724cfc3",
+                  "bb3bffca-8f68-509e-83de-cb1a1b3f7dc6",
+                  "9bd5eed8-2c1d-5797-88b4-90283a5abf43",
+                  "388447d3-4019-56cd-b2fe-705fc424076e"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])

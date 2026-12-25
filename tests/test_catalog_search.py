@@ -32,7 +32,8 @@ assert(!context.matchesSearch({title:'No. 10 Capriccio, Op. 116',composer:'Johan
 
     def test_delisted_instrumental_op116_is_absent_from_catalog_search(self):
         self.run_js(r"""
-const hits = catalog.filter(item => context.matchesSearch(item, 'Op. 116'));
+// Loewe's ballads Op. 116 are vocal and listed; anything else would be Brahms's delisted piano pieces.
+const hits = catalog.filter(item => context.matchesSearch(item, 'Op. 116') && !/Loewe/.test(item.composer));
 assert.equal(hits.length, 0);
 """)
 
