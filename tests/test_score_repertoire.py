@@ -345,7 +345,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
+        anthologies = {"e6b13fb9-61e7-5214-8e71-b3b435a4935e",  # Le promenoir des deux amants: No. 1 also belongs to Trois chansons de France
+                       "76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
                        "795e3b46-dcda-5c83-8ce0-bd938038db89",  # Duparc's thirteen Mélodies, no set of the composer's own
                        "f25554c6-3a36-5126-a532-37ee46b55476",  # Grieg's sixty selected songs, drawn from many sets
                        "388447d3-4019-56cd-b2fe-705fc424076e",

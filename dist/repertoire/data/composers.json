@@ -198,6 +198,12 @@
     {"id": "composer-0194", "name": "Edvard Grieg", "name_zh": "爱德华·格里格", "route_key": "edvard-grieg", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0195", "name": "Halfdan Kjerulf", "name_zh": "哈夫丹·谢鲁尔夫", "route_key": "halfdan-kjerulf", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0196", "name": "Agathe Backer Grøndahl", "name_zh": "阿加特·巴克尔-格伦达尔", "route_key": "agathe-backer-grøndahl", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0197", "name": "Christian Sinding", "name_zh": "克里斯蒂安·辛丁", "route_key": "christian-sinding", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0197", "name": "Christian Sinding", "name_zh": "克里斯蒂安·辛丁", "route_key": "christian-sinding", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0198", "name": "Ernest Chausson", "name_zh": "埃内斯特·肖松", "route_key": "ernest-chausson", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0199", "name": "Léo Delibes", "name_zh": "莱奥·德利布", "route_key": "leo-delibes", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0200", "name": "Benjamin Godard", "name_zh": "本雅明·戈达尔", "route_key": "benjamin-godard", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0201", "name": "Émile Pessard", "name_zh": "埃米尔·佩萨尔", "route_key": "emile-pessard", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0202", "name": "Gabriel Pierné", "name_zh": "加布里埃尔·皮埃尔内", "route_key": "gabriel-pierne", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0203", "name": "Charles-Marie Widor", "name_zh": "夏尔-玛丽·维多尔", "route_key": "charles-marie-widor", "birth_year": null, "birth_year_source": null}
   ]
 }
