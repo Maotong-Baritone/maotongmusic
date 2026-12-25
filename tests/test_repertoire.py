@@ -215,7 +215,7 @@ assert.equal(sets.length, 2);
 for (const song of cycle.children) {
     assert.equal(song.catalog_number, 'Op. 48 No. ' + song.sequence);
     assert.deepEqual(song.scoreLinks.filter(s => s.role === 'contained').map(s => s.public_id).sort(), sets, song.id);
-    assert.equal(song.versions.length, song.sequence === 7 ? 1 : 3, song.id);
+    assert.equal(song.versions.length, song.sequence === 7 ? 3 : 4, song.id);
 }
 assert.deepEqual(ids(R, 'q=' + encodeURIComponent('我不怨恨')), ['rep-0014']);
 const lied = new Set(ids(R, 'tags=tag-german-lied'));

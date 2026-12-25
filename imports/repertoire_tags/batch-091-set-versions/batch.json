@@ -1,0 +1,3848 @@
+{
+  "batch_id": "batch-091-set-versions",
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0007",
+      "name": "Robert Schumann",
+      "route_key": "robert-schumann"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0008",
+      "name": "Franz Schubert",
+      "route_key": "franz-schubert"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0009",
+      "name": "George Butterworth",
+      "route_key": "george-butterworth"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0012",
+      "name": "Johannes Brahms",
+      "route_key": "johannes-brahms"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0065",
+      "name": "Roger Quilter",
+      "route_key": "roger-quilter"
+    }
+  ],
+  "works": [],
+  "add_versions": [
+    {
+      "work_id": "rep-0008",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d94209e2-5679-5f4f-b58d-21a252593e2f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0009",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3dfc5630-1edd-5859-94a0-b5d7e9ea9e8f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0010",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "959676fd-8401-5c7d-be18-d072d188a750",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0011",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8362cdde-bbab-5860-99ad-ac6225f04f35",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0012",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7bd7c65c-e5d8-537b-bd71-fd6b85d2b303",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0013",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a08b922c-8167-59c7-9dd3-0ddc06a4439b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0014",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8144e040-f76e-5a8c-bf91-75258e7ffefb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Peters中声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "medium"
+          ],
+          "scores": [
+            {
+              "public_id": "bf4c542e-a38b-5f5f-af23-004715833f9f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0015",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04a155f7-30b3-5d51-8271-23dd76c0e2be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0016",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "069e4b6c-4957-5193-8f6c-ef7d41ec91aa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0017",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ccc32dd2-b9ca-5df0-9feb-e67eb4a9a445",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0018",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e8cf132-9356-5271-9cc0-a58767120a56",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0019",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7ecb4628-ad0b-5e63-83d0-1232b544385a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0020",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "22bdf8e3-9e06-5acc-83d7-7ab1370bac1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0021",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "15aa2d86-fff5-57a2-94b3-d67d9f77af39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0022",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5ad620b-49dd-5f32-9fc5-dc9546d3deac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0023",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c5240930-20fa-5f64-9334-bdc2fc03443c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0033",
+      "versions": [
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c62c5c4a-d436-5b49-a5ca-354e255dc339",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0067",
+      "versions": [
+        {
+          "label": "低调版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ef733d3d-504a-5ba7-97f6-8804ea5cf25f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0068",
+      "versions": [
+        {
+          "label": "低调版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e169d865-9465-52af-8c90-ade4c2396832",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0069",
+      "versions": [
+        {
+          "label": "低调版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d99b4e43-6bec-5a42-ad6f-6765bc2dd79c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0070",
+      "versions": [
+        {
+          "label": "低调版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e17d9f7f-8f42-533b-be32-7bfd66531248",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0071",
+      "versions": [
+        {
+          "label": "低调版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "38e023e4-2871-5671-aa44-c90aa7f31bdf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0072",
+      "versions": [
+        {
+          "label": "低调版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "68233ea0-d6f8-59e2-97db-7736bba6accc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0157",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97fe4db9-ff09-5aa0-b707-e8462440be1f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0158",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9505d69-dbdb-534d-8511-0a58566a0885",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0159",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c62837d9-927c-55c8-a112-3cefec106465",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0160",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b7d34f18-6997-54c0-a083-6709a8874acb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0161",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6eeb9e6d-7e96-515b-ab3c-63422f05e0ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0162",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7124dfce-f320-54e3-8c84-9ccb2b0827c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0163",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "93679a2a-b8de-51f2-9d7d-57282f6d5880",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0164",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "58b9d8d9-407d-5a55-814a-9db2267e81ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0165",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · 降 b 小调 · 独唱与钢琴",
+          "key": "降 b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ae5c39fb-9ab5-542f-abc7-e03a6cf7a7d1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0166",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "857887da-9332-556a-ae18-a7616b73f7aa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0167",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7717fdd7-08d8-5ed3-868b-58e79cd724c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0168",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8994718b-df1e-5075-9acd-a32dd0eb0871",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0169",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7b75facc-ecbc-5c32-be1f-1a8f9e123680",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0170",
+      "versions": [
+        {
+          "label": "Breitkopf旧全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c62bb005-e3da-5559-819b-4409a714295d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0172",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ffab1fc5-5a28-5916-a80e-d6ac9de2866f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0173",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd95b897-f39a-5253-8adb-b944d8e4ed2d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0174",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16845bb7-b460-5d59-a11f-7ff1f8148092",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0175",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e2c2307-560c-51c5-929a-733313f5b004",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0176",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9beb3894-af46-5741-8331-622b288843b0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0177",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9494e5ea-5f8d-543f-afc4-76a45e24e167",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0178",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7795515-fbf7-5bfb-be9b-e57c4fd55147",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0179",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "418c9ac8-d5da-5720-bb2f-757519882118",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0180",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f642898-cc81-5a93-b4dc-bb8126e9f6db",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0181",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "971de60b-c32e-50e5-aefd-d88ff93fd08f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0182",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "031c68cc-e7bd-53e9-a3c1-8a979d44e0b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0183",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1ebf9515-3e08-57a6-93af-6e495b224420",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0184",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "351172c4-450e-503f-a94c-297f4070d159",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0185",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9806df7d-51da-5754-bac5-44f5f0cb4fdf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0186",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45516679-3a08-5b32-ad61-1ec86e8a2f1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0187",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d33a595d-d324-51b5-83a1-8492260f540c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0188",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9d4a02a6-1f23-5398-b6dc-7b7da1af4124",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0189",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e1b4a20b-b04f-56f7-b479-b6bcb8da5747",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0190",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e76f4030-6ff0-5df0-b065-9761829c3151",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0191",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "805652e0-75ba-5524-a34f-5c1f1b0bf6aa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0192",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f64d5e42-d9be-524f-902e-59e75d85097f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0193",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "50183b2c-2c8d-5001-9f5c-fbe9b738a6a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0194",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2bed6634-530d-5409-85d4-821589f1282d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0195",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e9ff2bc-3bcf-5832-afc7-094fc165b527",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0196",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "510a9f90-f103-523b-90bb-e892032ec827",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0197",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "759351af-1138-542a-bd5f-a0c492c2dea1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0291",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a17f7d4-bcc6-5cd6-b5f2-586cd8be96f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0292",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "170d8bde-c8fd-5ae4-bfa4-697df0228d74",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0293",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5fccee68-b7a6-55a3-b9ee-c2ec66aa6921",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0294",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bceb5055-b1cd-5299-aed1-3e9ea6c893ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0295",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d50f5724-b8d5-598d-ad09-04a019455795",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0296",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3cc8d1e4-c52e-5104-84d1-9d61ac054330",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0297",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a3387f43-bb17-5de6-b001-d25047630925",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0298",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d59dfea-fa7c-5628-a486-c99295b22feb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0330",
+      "versions": [
+        {
+          "label": "低声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "584913c2-ee1a-586c-bd83-f0264e02c329",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0331",
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c2f60941-f720-50d5-a651-723df66915c0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0332",
+      "versions": [
+        {
+          "label": "低声部版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c42783a6-4848-57c4-97ea-b21aaf678e6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0333",
+      "versions": [
+        {
+          "label": "低声部版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0a4064b8-757c-5aed-9c84-c0df5afcbfbf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0334",
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "43e9be0b-cf4f-5f24-a0da-f922d5d3257f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0366",
+      "versions": [
+        {
+          "label": "Peters高声部版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dd59e364-56d0-5ca6-b87c-31b2afc7d937",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0399",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e0302bd-266b-5649-a4d9-63ee4e00d0b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0400",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c27f9a25-63bf-5cea-b26b-2ea9dbfd398b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0401",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0399ee4d-0e40-56a1-8ca9-f55f29cd9110",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0402",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "28e6b70b-3f5a-5154-9acb-727415e1c37b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0403",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "795b7549-a206-58cd-ab31-5509b8dca459",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0404",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b393f1ea-3248-58f7-b723-99bd030928e1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0405",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "620286b4-08e4-5be3-aebb-b9c2ed7da2bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0406",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "880bfcb2-ed61-53d1-8a23-0447bb1730b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0407",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07427781-e907-5c89-a3fd-a7a4058f96ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0416",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8949e328-07af-5af7-b3a2-de8b38fe35c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0417",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4b8062b8-e943-5d19-bd63-9dca10f8f4fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0418",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "03042aae-21ac-5184-b4f6-ddf87bc729c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0419",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3015ba63-bf34-5e67-9d22-a47aebda010e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0420",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04ed4606-2c0f-582a-a216-25bbdfdc1042",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0421",
+      "versions": [
+        {
+          "label": "Breitkopf初版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "012ed904-bf93-58cc-91c0-83900ca25e7c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0424",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "312c2fc6-96dc-5cff-9867-e46e7d164e29",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1bb2db22-7e2c-54f0-9ea3-08940039b518",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0425",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7c40deb4-bc7b-5816-8166-a38c481aa386",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e96ebbef-1a26-581c-8a09-117f06054bcd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0426",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "911660d1-3bc5-53f4-94fb-b627b84b4154",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "84f5f708-2d8b-580b-a18e-d7658b4d745d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0427",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "57bfe7f6-1fd6-5fd4-971d-b9fb571be361",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4fcc1d40-3b0c-528d-8c0b-6b62175b68d8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0428",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7fc03185-2c91-53d3-8bde-7dbf7c141472",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45943869-a5e5-5436-848c-6701121778fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0429",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "50e99ec9-cffd-5a96-b8e3-b062a3d5c4b0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21ec5f06-6aab-532c-babf-af2fef1a443e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0430",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a024e3b0-e558-5727-b251-b152d294fdc9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3173bea6-a693-588a-936a-c52f8640ff6e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0431",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2162cd8c-6f91-5f2d-9e88-2c4f251ff21a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Rieter-Biedermann初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bcaf4249-91a3-516c-ac14-8ba4a1d887c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0432",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a47a8df9-c4df-5ad9-b4a4-2bc5b90ba90b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0433",
+      "versions": [
+        {
+          "label": "Simrock初版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b14f3e08-f3b4-5227-8350-84e50db5f52a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0434",
+      "versions": [
+        {
+          "label": "Simrock初版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04a62c6b-e2c1-5b53-bf3a-dec18666c230",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0435",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3da0e6fd-bd68-53d1-8597-6c92fd80360e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0436",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2dbc86b2-d082-5780-8ac8-5ea4aa93d09a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0440",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9b68f18-a3a4-5fbd-8ddb-a7a333ded2c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0441",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8c1fed4-c1ca-5dc3-a349-0d6085d282e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0442",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · 降 B 大调 · 男高音为宜与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "tenor"
+          ],
+          "scores": [
+            {
+              "public_id": "fe0cd2a8-2d78-59e2-9738-fd4b048d7b1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0443",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann初版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3efd71f5-ac6d-5476-9ea7-0e1771e91a01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0444",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "793366d1-49ec-580c-8c96-f114271447ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0445",
+      "versions": [
+        {
+          "label": "Simrock初版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7337ed89-6ce7-538d-8591-c0848b8715c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0446",
+      "versions": [
+        {
+          "label": "Simrock初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "42ce7ab0-2fe8-52a4-853b-f4b4b3f42e4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0447",
+      "versions": [
+        {
+          "label": "Simrock初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53ed36d8-c4c8-5cba-b05a-7ae4ad6991ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0448",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "56246f1b-7aea-5aa4-bf01-3bb1873b561c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0449",
+      "versions": [
+        {
+          "label": "Simrock初版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2fa889b5-9424-5acb-a294-e367d6d1ccd1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0450",
+      "versions": [
+        {
+          "label": "Simrock初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "de58e82c-b233-5db1-b07c-e72f4cec1035",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0451",
+      "versions": [
+        {
+          "label": "Simrock初版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06a5a545-e317-5cb3-8865-4d4db9b1baf2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0452",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ccd2a7f4-6dfa-53ef-890e-5bbcca0e0f86",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0455",
+      "versions": [
+        {
+          "label": "Simrock初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e1d34f73-5baf-53a1-9560-8040f239ec24",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0456",
+      "versions": [
+        {
+          "label": "Simrock初版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c61d2a14-723c-5899-8872-481ede8df30a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0457",
+      "versions": [
+        {
+          "label": "Simrock初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0b6f2fe7-c32f-535f-b17f-92db3fc1b33e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0458",
+      "versions": [
+        {
+          "label": "Simrock初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f469b073-436e-5aaa-b9eb-c8a5b835d3c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0459",
+      "versions": [
+        {
+          "label": "Simrock初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d011ed7d-2631-5c32-be58-f1b67a8f96c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0460",
+      "versions": [
+        {
+          "label": "Simrock初版 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a891e5cf-c58d-5f42-b178-1efaaa714c94",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0461",
+      "versions": [
+        {
+          "label": "Simrock初版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c35f8d77-2477-5ff0-b390-9e2f7f41c007",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0462",
+      "versions": [
+        {
+          "label": "Simrock低调版，附英译 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2debdf8e-3f34-5020-92cf-840d890f83aa",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c9a59e9-1b4b-53b3-bbb5-000aad64cb21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0463",
+      "versions": [
+        {
+          "label": "Simrock低调版，附英译 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ce4981fe-3951-5748-9837-0bff0b108f2f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9b84a0a4-a440-5a53-be3c-474dc036fcc7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0464",
+      "versions": [
+        {
+          "label": "Simrock低调版，附英译 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "66e93b8d-2da9-5928-aaf8-ab40355919cc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e463f4ab-960a-5881-8f6e-d2856e07fb69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0465",
+      "versions": [
+        {
+          "label": "Simrock原调版，附英译 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7674be55-934b-5a1c-8144-ddbe2199d619",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a22f29cd-2f66-5e73-815d-5755043fa737",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0466",
+      "versions": [
+        {
+          "label": "Simrock低调版，附英译 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eb6722d8-90c6-5b89-be1c-544a4ac02ec6",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "768a53b8-fdc3-5a72-a41e-32e2b99c3295",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0469",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fc31f3ab-e2dc-586c-8012-2f2a89126c9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0470",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "68c44f74-bd07-5cdc-b177-e6576cb43e68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0471",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "228ceed9-1d56-5fa5-a5f9-955703486bf5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0472",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7a007b60-998e-5979-8cd8-aa663158bd02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0473",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8082f72d-9381-554b-be3c-0b56ca038a53",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0474",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13e2f3dd-c4a0-5bfb-ab0e-3b5080a953b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0475",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4123e101-a24e-5a73-97b2-aeaf8ab7135a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0476",
+      "versions": [
+        {
+          "label": "Breitkopf全集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53727eba-9aee-5530-afa7-c8c7190064ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0477",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d94c21cb-25f1-5f49-b3dd-0304290f29d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0478",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f03e818d-332a-5bc1-9cf3-ecede535ef2e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0479",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fa031a82-9592-5588-b3fd-2b49b5999cc0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0480",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b0fdd60-19e4-50ad-ae41-c98c76815bed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0481",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec4db015-b77c-5f6e-b1a2-7b8185b400f2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0482",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "345bdc92-1f5b-523b-82b8-7786f8f59252",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0483",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d7f5cde-40d6-53c9-b819-4e09302a0ea9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0484",
+      "versions": [
+        {
+          "label": "Rieter-Biedermann版，附英译 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c11af7e4-fc39-5515-ad45-f0fea73a2069",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0486",
+      "versions": [
+        {
+          "label": "Peters初版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fb1bee75-4891-53ae-baa7-b9a7829307eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0487",
+      "versions": [
+        {
+          "label": "Peters初版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "426c1ea2-26e9-5682-a496-02f3ce40ee40",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0488",
+      "versions": [
+        {
+          "label": "Peters初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5ea7b50a-db13-5d0c-9615-128a187297e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0489",
+      "versions": [
+        {
+          "label": "Peters初版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "94ee6625-d0c2-5826-985e-120ac668b7db",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0490",
+      "versions": [
+        {
+          "label": "Peters初版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "89f29c14-d932-5ac4-8aeb-57886d7bb393",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0491",
+      "versions": [
+        {
+          "label": "Peters初版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5248b5b-52f8-506b-8e2f-9c10206ef1fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0492",
+      "versions": [
+        {
+          "label": "Peters初版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1585a3b5-0860-5d6b-a029-c12045de8ea5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0493",
+      "versions": [
+        {
+          "label": "Peters初版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cf907e4b-8a09-58a1-a81a-b606e19095cd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0494",
+      "versions": [
+        {
+          "label": "Peters初版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "85d46b2b-28d4-53b1-a395-63a50e99fc0d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0497",
+      "versions": [
+        {
+          "label": "Simrock初版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "32fd17aa-d207-58c2-9339-7359d582cb12",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0498",
+      "versions": [
+        {
+          "label": "Simrock初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52177f31-d2b4-5e25-ae33-425f94da6d7e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0499",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06ca7585-95c5-5213-b864-3f9db6f018d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0500",
+      "versions": [
+        {
+          "label": "Simrock初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16f5d69f-9cb4-5376-945f-04187d871e85",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0501",
+      "versions": [
+        {
+          "label": "Simrock初版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4413cbbc-492a-5754-8d27-ea4faf1bed3c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0502",
+      "versions": [
+        {
+          "label": "Simrock初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "08520a7b-ec01-5f3d-a821-3d74fc9b8b24",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0503",
+      "versions": [
+        {
+          "label": "Simrock初版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e874b375-66f5-5617-a2cd-5cb255abfddd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0504",
+      "versions": [
+        {
+          "label": "Simrock初版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7227bfb-7ed1-5c31-b1f2-4a850374f711",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0505",
+      "versions": [
+        {
+          "label": "Simrock初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0553bb75-09fa-537a-94c0-d6ce67e93fa1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0506",
+      "versions": [
+        {
+          "label": "Peters低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "10873ae2-2c95-5e69-b3ef-719a4904ca59",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6dedd4de-2d66-5e31-8ff6-4fcdd49f3cb2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0507",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eed2a1ff-6cd2-5ab3-8a20-078084d24067",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "054037d2-90e6-57a1-8685-2d9ba33b2390",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0508",
+      "versions": [
+        {
+          "label": "Simrock初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c10e2c1b-7e7c-57dc-9c60-abf9e1b57105",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0509",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f9aa32af-367f-59fd-bc8f-289dae6298b9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Simrock初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2496ea58-0ef9-5c7e-9798-3464a2ecf6e7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0512",
+      "versions": [
+        {
+          "label": "Simrock初版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f8cbcad8-07c8-522c-b38f-a1a8d0e5e7ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0513",
+      "versions": [
+        {
+          "label": "Simrock初版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2682ea0c-a896-5e9f-a570-30c561f97c88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0514",
+      "versions": [
+        {
+          "label": "Simrock初版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "938e3477-ff4a-5047-8b9f-444d28467063",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0515",
+      "versions": [
+        {
+          "label": "Simrock初版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "969fe528-115f-5e78-947e-4ba785560318",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0516",
+      "versions": [
+        {
+          "label": "Simrock初版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a1096ae4-7c72-5f1f-b78e-b31c27c67cc2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0517",
+      "versions": [
+        {
+          "label": "Simrock初版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "15099c89-077c-5f06-991a-6e99baf165e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0518",
+      "versions": [
+        {
+          "label": "Simrock初版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2af1579e-4adf-5a25-b634-374b79987536",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0519",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b8f961f7-7465-5533-883c-2b4e401a6fa5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0520",
+      "versions": [
+        {
+          "label": "Simrock初版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a5a3f6a-2b5e-5325-86e2-a82c522140d1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0521",
+      "versions": [
+        {
+          "label": "Simrock初版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dd00c591-9e3c-541a-9bae-86c38d16710e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0525",
+      "versions": [
+        {
+          "label": "Simrock初版 · d 小调 · 独唱或二重唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac416b25-d630-5899-aad9-711ec6317734",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0526",
+      "versions": [
+        {
+          "label": "Simrock初版 · g 小调 · 独唱或二重唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6dc13d77-2175-5cc3-b780-9a0e1a9cd49b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0527",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 E 大调 · 独唱或二重唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "728da1e8-a744-5467-80ed-c30a80803675",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0528",
+      "versions": [
+        {
+          "label": "Simrock初版 · A 大调 · 独唱或二重唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff869090-de61-55c9-882c-46880c8b03a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0529",
+      "versions": [
+        {
+          "label": "Simrock初版 · a 小调 · 独唱或二重唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a5ec7939-d16b-5764-90af-7ebf078dc038",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0530",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "92b24287-f0a0-5e36-b766-d5955b6aaed4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0531",
+      "versions": [
+        {
+          "label": "Simrock初版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "669728dc-22fb-5640-8e7d-448e0a9f7a18",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0532",
+      "versions": [
+        {
+          "label": "Simrock初版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0df12dc5-42e6-5f75-97df-38a33d4c01a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0533",
+      "versions": [
+        {
+          "label": "Simrock初版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8e138cb-6ed3-5baf-8311-a79ded70902b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0534",
+      "versions": [
+        {
+          "label": "Simrock初版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "28bf25d3-a489-5f27-92b1-34e5bdc35e85",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0535",
+      "versions": [
+        {
+          "label": "Simrock初版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "670ba284-076e-5285-ba2e-4f9de490a9b3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0536",
+      "versions": [
+        {
+          "label": "Simrock初版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9d35ab1b-ef85-5e99-a86d-90a227cef5f4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0537",
+      "versions": [
+        {
+          "label": "Simrock初版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e852a5a8-c202-53ed-9152-3cd5cfb5b151",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0538",
+      "versions": [
+        {
+          "label": "Simrock初版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a88e124a-b5c2-52c3-aeac-d3a93ef80869",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0539",
+      "versions": [
+        {
+          "label": "Simrock初版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "34cafc86-b0f8-51f4-8388-676cedd14cc1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0540",
+      "versions": [
+        {
+          "label": "Simrock初版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "028e4ec7-b47d-5ab2-adc1-0b233ab3f7e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0541",
+      "versions": [
+        {
+          "label": "Simrock初版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e0f943d5-2db7-5eeb-b154-432dba8a77f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0558",
+      "versions": [
+        {
+          "label": "Schirmer低调版，附英译 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8b826d81-446a-51e2-8a01-1b09e84022cc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0559",
+      "versions": [
+        {
+          "label": "Schirmer低调版，附英译 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "756b8251-0e6d-56b0-85d3-be537a27cb10",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0560",
+      "versions": [
+        {
+          "label": "Schirmer低调版，附英译 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8102f131-abf4-5dfb-a591-3d0be0aa3947",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0561",
+      "versions": [
+        {
+          "label": "Schirmer低调版，附英译 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2d7955ab-eaab-581f-9424-413d265dce7e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0622",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cb64f384-192e-5649-8486-94f4bcf23f88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0623",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5ecc7347-71d3-5fee-ba52-49277685eee1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0624",
+      "versions": [
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1d4771ea-e7ae-5d11-a023-3e5dc2f7ee2a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0625",
+      "versions": [
+        {
+          "label": "Peters低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f8882fcb-97b2-5f26-9f7f-eda7b3785f08",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0626",
+      "versions": [
+        {
+          "label": "Peters低声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f3bc7d7c-955d-5344-801e-a4f62a360905",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0627",
+      "versions": [
+        {
+          "label": "Peters低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ff69db1b-caf7-5a30-9d8f-85e2949b95c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2293",
+      "versions": [
+        {
+          "label": "英语译唱版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "691603b9-8e22-573e-92cd-f901d7b29c39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2294",
+      "versions": [
+        {
+          "label": "英语译唱版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "44748046-f6e3-5f07-9ef6-7cf367787c8f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2295",
+      "versions": [
+        {
+          "label": "英语译唱版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bca80d8c-5976-540a-9b3e-dcb095292b88",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2296",
+      "versions": [
+        {
+          "label": "英语译唱版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5485d203-4547-554b-92af-66620a64e273",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2297",
+      "versions": [
+        {
+          "label": "英语译唱版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e79654b1-bc1c-502a-a4e0-53b0af2094c1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2298",
+      "versions": [
+        {
+          "label": "英语译唱版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f0c37bb1-41fc-5017-a265-81db83df34fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2299",
+      "versions": [
+        {
+          "label": "英语译唱版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "44260218-910f-5317-9d10-e4cc20def044",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2300",
+      "versions": [
+        {
+          "label": "英语译唱版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5842e972-5a77-51ed-9104-8263afd949d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2301",
+      "versions": [
+        {
+          "label": "英语译唱版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f9ab9e1-ed5f-5848-b436-013110bb015a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2302",
+      "versions": [
+        {
+          "label": "英语译唱版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9ee30cbc-839f-5311-b08e-c01a694acaf7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2303",
+      "versions": [
+        {
+          "label": "英语译唱版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fe4f757e-35cd-5f96-add2-70dcd756c6cc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2304",
+      "versions": [
+        {
+          "label": "英语译唱版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ab78dc3-183a-52de-997a-21cb3a1a52bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2305",
+      "versions": [
+        {
+          "label": "英语译唱版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "041aa46a-550f-5c06-87aa-3ea99cab067d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2306",
+      "versions": [
+        {
+          "label": "英语译唱版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2df9c62a-a5e7-5c4b-8467-1528457e1700",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2320",
+      "versions": [
+        {
+          "label": "Boosey低声版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "31074a5f-d3f2-5fbe-8128-0057d219c498",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2321",
+      "versions": [
+        {
+          "label": "Boosey低声版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c64ab5ed-3307-5b70-956b-ef15a18b68b3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-2322",
+      "versions": [
+        {
+          "label": "Boosey低声版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "593d40e2-ad49-504b-9b67-e9f01f419410",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": []
+}

@@ -46,7 +46,7 @@ class SchwanengesangTitlesTest(unittest.TestCase):
         numbers = {row['bilingual_title']['catalog_number'] for row in after if row.get('bilingual_title') and row['bilingual_title']['catalog_number'].startswith('D. 957 No.')}
         self.assertEqual(numbers, {f'D. 957 No. {i}' for i in range(1, 14)})
         am_meer = [row for row in after if row.get('bilingual_title', {}).get('catalog_number') == 'D. 957 No. 12']
-        self.assertEqual(len(am_meer), 2)
+        self.assertEqual(len(am_meer), 3)
         self.assertTrue(any('降A大调' in row['title'] for row in am_meer))
         for change in changes:
             for key in change['before'].keys() | change['after'].keys():
