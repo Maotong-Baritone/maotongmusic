@@ -354,7 +354,12 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "9bd5eed8-2c1d-5797-88b4-90283a5abf43",
                        "5372f026-d868-555a-bcea-521709944984",
                        "7b55443e-8a7f-549c-b822-86a9170e323c",
-                       "fb9635e6-69b8-5367-a8e8-eba30e4a185b"}  # volumes of the collected Loewe edition
+                       "fb9635e6-69b8-5367-a8e8-eba30e4a185b",
+                       "2ef03757-d87d-5d2a-9d3f-c4e0847e9cfa",
+                       "4b6b3cc7-4e6b-59a3-bf73-0621660ab5a1",
+                       "849efea1-4056-54a6-bf16-a139fe5fd0b3",
+                       "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
+                       "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
         shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
@@ -367,7 +372,9 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                   "ab2f5cb9-dce1-59ed-a710-d211a724cfc3",
                   "bb3bffca-8f68-509e-83de-cb1a1b3f7dc6",
                   "9bd5eed8-2c1d-5797-88b4-90283a5abf43",
-                  "388447d3-4019-56cd-b2fe-705fc424076e"}
+                  "388447d3-4019-56cd-b2fe-705fc424076e",
+                  "2ef03757-d87d-5d2a-9d3f-c4e0847e9cfa",
+                  "7e18085a-18d5-51c9-9086-d129ff184886"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])
