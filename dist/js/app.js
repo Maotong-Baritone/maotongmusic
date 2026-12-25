@@ -11,6 +11,7 @@ let currentPdfUrl = '';
 let currentDetailId = null;
 let currentDetailPublicId = null;
 let publishedLyrics = null;
+let publishedCatalog = null;
 // Work tags from the vocal repertoire. The score list never waits for them.
 let scoreRepertoire = null;
 let scoreRepertoireState = 'idle';
@@ -397,15 +398,15 @@ async function loadData() {
     const listSection = document.getElementById('recentList');
     listSection.innerHTML = '<div class="alert alert-light w-100 text-center font-serif">正在加载数据...</div>';
 
-    const repertoireRequest = requestScoreRepertoire();
     try {
         const config = await loadSiteConfig();
-        const published = await WebsiteCatalog.load(config);
+        const published = await WebsiteCatalog.load(config, { parts: ['scores', 'logs'] });
+        publishedCatalog = published;
         window.ScoreComments?.configure(config.scoreComments, published?.commentScoreIds);
         if (published) {
             musicData = published.scores;
             changeLog = published.logs;
-            publishedLyrics = published.lyrics;
+            publishedLyrics = published.lyrics || published.loadLyrics;
         } else {
             const [dataRes, logRes] = await Promise.all([
                 fetch('data.json', { cache: 'no-cache' }),
@@ -417,6 +418,8 @@ async function loadData() {
             publishedLyrics = null;
         }
 
+        // Requested after the list, so a slow connection reaches search first.
+        const repertoireRequest = requestScoreRepertoire();
         initComposerDirectory(musicData);
         migrateLegacyFavorites();
         initStatsAndDropdowns(); 
@@ -425,11 +428,25 @@ async function loadData() {
         applyFilters();
         openDetailFromUrl();
         connectScoreRepertoire(repertoireRequest);
+        connectSearchText(published);
 
     } catch (error) {
         console.error(error);
         listSection.innerHTML = `<div class="alert alert-danger w-100 text-center">数据加载失败: ${escapeHtml(error.message)}<br>请稍后刷新重试。</div>`;
     }
+}
+
+// Poets, roles and editions become searchable a moment after the list itself.
+async function connectSearchText(published) {
+    if (!published?.loadSearchText) return;
+    try {
+        await published.loadSearchText();
+    } catch (error) {
+        console.warn('乐谱说明暂时无法参与搜索，曲名和作曲家搜索不受影响。', error);
+        return;
+    }
+    searchDocuments = new WeakMap();
+    if (filters.search) applyFilters();
 }
 
 /* ---------- work tags (vocal repertoire) ---------- */
@@ -753,16 +770,19 @@ function compileSearchQuery(query) {
     return { references, text, tokens: text.split(' ').filter(Boolean) };
 }
 
+let commonNamesFor;
 function searchDocumentFor(item) {
     if (searchDocuments.has(item)) return searchDocuments.get(item);
+    commonNamesFor ??= window.SearchAliases?.create(normalizeSearch) || (() => '');
     const titleMetadata = item.bilingual_title || {};
-    const titleAliases = [titleMetadata.source_title, ...(titleMetadata.aliases_original || []), ...(titleMetadata.aliases_zh || [])].filter(Boolean).join(' ');
-    const fields = [item.title, item.work, composerSearchText(item.composer), normalizeVoiceType(item.voice_types), item.description, titleAliases]
+    const titleAliases = [titleMetadata.source_title, ...(titleMetadata.aliases_original || []), ...(titleMetadata.aliases_zh || []), commonNamesFor(item)].filter(Boolean).join(' ');
+    const fields = [item.title, item.work, composerSearchText(item.composer), normalizeVoiceType(item.voice_types), item.search_text ?? item.description, titleAliases]
         .map(value => normalizeSearch(normalizeVoiceType(String(value || '').replace(/https?:\/\/[^\s；;，。<>]+/g, ''))));
     const document = {
         fields,
         words: fields.map(field => field.split(' ')),
         compact: fields.map(field => field.replace(/ /g, '')),
+        pinyin: window.SearchAliases?.pinyinFor(composerSearchText(item.composer)) || new Set(),
         references: new Set(catalogReferences(`${item.title || ''} ${item.work || ''}`).map(reference => reference.key))
     };
     searchDocuments.set(item, document);
@@ -784,6 +804,7 @@ function searchScore(item, query) {
             const exact = /\d/.test(token) ? document.words[index].includes(token) : field.includes(token);
             if (exact) tokenScore = Math.max(tokenScore, weights[index]);
         });
+        if (!tokenScore && document.pinyin.has(token)) tokenScore = weights[2];
         if (!tokenScore && token.length >= 5 && !/\d/.test(token)) {
             document.words.forEach((words, index) => {
                 if (words.some(word => withinOneEdit(token, word))) tokenScore = Math.max(tokenScore, weights[index] / 4);
@@ -792,6 +813,7 @@ function searchScore(item, query) {
         if (!tokenScore) {
             // 保留省音与连写检索，例如 Dagl'immortali / Dagli immortali。
             const joined = compiled.text.replace(/ /g, '');
+            if (document.pinyin.has(joined)) return score + weights[2];
             const index = document.compact.findIndex(field => field.includes(joined));
             if (joined.length >= 5 && !/\d/.test(joined) && index >= 0) return score + weights[index];
             if (joined.length >= 8 && !/\d/.test(joined)) {
@@ -1513,6 +1535,11 @@ window.copyDetailLink = async function() {
     window.setTimeout(() => { button.textContent = '🔗 复制详情链接'; }, 1800);
 }
 
+function renderDetailDescription(item) {
+    document.getElementById('mDescription').innerText = item.description || '';
+    document.getElementById('descCard').style.display = item.description ? 'block' : 'none';
+}
+
 window.openDetail = function(id, { syncUrl = true } = {}) {
     const stableId = String(id);
     const item = musicData.find(m => getStableId(m) === stableId || String(m.id) === stableId);
@@ -1547,12 +1574,17 @@ window.openDetail = function(id, { syncUrl = true } = {}) {
         submitterRow.hidden = !name;
     }
 
-    const descCard = document.getElementById('descCard');
-    if (item.description) {
-        document.getElementById('mDescription').innerText = item.description;
-        descCard.style.display = 'block';
-    } else {
-        descCard.style.display = 'none';
+    renderDetailDescription(item);
+    if (publishedCatalog?.needsDetail?.(item)) {
+        renderDetailDescription({ description: '正在读取说明…' });
+        const detailId = currentDetailId;
+        publishedCatalog.loadDetail(item).then(() => {
+            if (currentDetailId !== detailId) return;
+            document.getElementById('mTitleMetadata').innerHTML = renderTitleMetadata(item);
+            renderDetailDescription(item);
+        }, () => {
+            if (currentDetailId === detailId) renderDetailDescription({ description: '说明暂时无法读取，请稍后重新打开这份乐谱。预览和下载不受影响。' });
+        });
     }
 
     const dlBtn = document.getElementById('mDownload');
@@ -1655,6 +1687,7 @@ window.openLyricsReader = async function() {
     try {
         let data;
         if (publishedLyrics !== null) {
+            if (typeof publishedLyrics === 'function') publishedLyrics = await publishedLyrics();
             data = publishedLyrics[String(currentLyricsId)];
             if (!data) throw new Error('Lyrics not found');
         } else {

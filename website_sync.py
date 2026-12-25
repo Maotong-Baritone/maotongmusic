@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 import score_storage
+import website_lite
 from tools.sync_object_storage import S3Target
 
 PREFIX = 'website'
@@ -188,6 +189,17 @@ def get_pointer(target):
         raise
 
 
+def publish_lite(target, files, previous, base, verifier):
+    """Upload only the pieces that the last verified release did not already contain."""
+    pending = sorted(set(files) - set(previous.get('lite_files', [])))
+    def put(key):
+        target.client.put_object(Bucket=target.bucket, Key=key, Body=files[key], ContentType='application/json; charset=utf-8',
+                                 CacheControl='public, max-age=31536000, immutable')
+        verifier(base + '/' + key, files[key])
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        list(pool.map(put, pending))
+
+
 def verify_references(root, bundle, target, previous, progress):
     """Check local bytes when present and verify new or newly archived references."""
     root = Path(root).resolve()
@@ -269,7 +281,9 @@ def publish(root=Path('.'), *, target=None, verifier=verify_public, progress=lam
         key = f'{PREFIX}/releases/{revision}.json'
         same_snapshot = bool(current and current['revision'] == revision)
         comment_ids = comment_score_ids(bundle['scores'])
-        unchanged = same_snapshot and current.get('comment_score_ids') == comment_ids
+        lite, lite_files = website_lite.build(bundle)
+        unchanged = (same_snapshot and current.get('comment_score_ids') == comment_ids
+                     and current.get('lite') == lite)
         backup = state_dir(root) / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ-') + revision[:12])
         backup.mkdir(parents=True)
         (backup / 'snapshot.json').write_bytes(content)
@@ -278,19 +292,21 @@ def publish(root=Path('.'), *, target=None, verifier=verify_public, progress=lam
             target.client.put_object(Bucket=target.bucket, Key=key, Body=content, ContentType='application/json; charset=utf-8',
                                      CacheControl='public, max-age=31536000, immutable', Metadata={'sha256': revision})
         verifier(base + '/' + key, content)
+        publish_lite(target, lite_files, previous, base, verifier)
         # Another local edit during a CLI sync must not silently be omitted.
         if load_bundle(root)[1] != sources:
             raise WebsiteSyncError('同步期间本地资料发生变化，请重新同步；线上仍使用上次版本。')
         pointer = current if unchanged else dict(schema_version=1, revision=revision, key=key,
                     published_at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
                     score_count=len(bundle['scores']), document_count=len(bundle['literature']['documents']),
-                    comment_score_ids=comment_ids)
+                    comment_score_ids=comment_ids, lite=lite)
         pointer_content = encoded(pointer)
         if not unchanged:
             condition = {'IfMatch': etag} if etag else {'IfNoneMatch': '*'}
             target.client.put_object(Bucket=target.bucket, Key=POINTER_KEY, Body=pointer_content,
                 ContentType='application/json; charset=utf-8', CacheControl='no-store, max-age=0, must-revalidate', **condition)
-        receipt = dict(pointer, status='verification_pending', unchanged=unchanged, local_pdfs=local_pdfs, remote_pdfs=remote_pdfs)
+        receipt = dict(pointer, status='verification_pending', unchanged=unchanged, local_pdfs=local_pdfs, remote_pdfs=remote_pdfs,
+                       lite_files=sorted(lite_files))
         atomic_json(backup / 'receipt.json', receipt)
         # A random query also avoids a previously cached missing pointer during bootstrap.
         verifier(base + '/' + POINTER_KEY + '?v=' + uuid.uuid4().hex, pointer_content)

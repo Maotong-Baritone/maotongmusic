@@ -1,0 +1,541 @@
+/* Search only: names Chinese singers commonly use, and pinyin for composers. Displayed titles are unaffected. */
+(function (root) {
+    'use strict';
+
+    // [start of the original title, other names]. A third value limits the entry to one composer.
+    const TITLES = [
+        ['Una furtiva lagrima', '偷洒一滴泪 偷洒一滴眼泪 一滴情泪 一滴晶莹的泪'],
+        ['Caro mio ben', '卡罗米奥本 我亲爱的 我亲爱的宝贝'],
+        ['O mio babbino caro', '啊我亲爱的爸爸 我亲爱的父亲'],
+        ['La donna è mobile', '女人善变 女人爱变心 女人多变'],
+        ['Che gelida manina', '冰凉的小手 多么冰凉的小手 你那冰凉的小手'],
+        ['Mi chiamano Mimì', '人们叫我咪咪 我叫咪咪 我的名字叫咪咪'],
+        ['Quando me n’vo', '漫步街上 当我漫步街头 穆塞塔圆舞曲'],
+        ["Quando m'en vo", '漫步街上 当我漫步街头 穆塞塔圆舞曲'],
+        ['Donde lieta', '离别 咪咪的告别'],
+        ['Vecchia zimarra', '破旧的大衣 旧外套'],
+        ["Vissi d'arte", '为艺术为爱情 为了艺术为了爱情'],
+        ['E lucevan le stelle', '星光灿烂 今夜星光灿烂'],
+        ['Recondita armonia', '奇妙的和谐'],
+        ['Un bel dì', '晴朗的一天 美好的一天', 'Puccini'],
+        ['Addio, fiorito asil', '永别了幸福的家'],
+        ['Donna non vidi mai', '从未见过这样的美人 我从未见过这样的姑娘'],
+        ['In quelle trine morbide', '在这柔软的花边里'],
+        ['Sola, perduta, abbandonata', '孤独失落被抛弃'],
+        ["Signore, ascolta", '主人请听我说'],
+        ['Tu che di gel', '冰冷的公主 冰冷的心'],
+        ['Chi il bel sogno', '多蕾塔的美梦 多瑞塔的美梦'],
+        ['Senza mamma', '没有妈妈 没有母亲'],
+        ["Ch'ella mi creda", '让她相信我已自由'],
+        ['Largo al factotum', '快给大忙人让路 忙人之歌 费加罗之歌 给忙人让路'],
+        ['Una voce poco fa', '我听到美妙的歌声 我心里有个声音 美妙的歌声'],
+        ['La calunnia', '诽谤像微风 造谣中伤像微风 谣言像微风 诽谤之歌', 'Rossini'],
+        ['Ecco ridente in cielo', '在这美丽的天空 看天空在微笑'],
+        ['Di tanti palpiti', '心儿这样跳'],
+        ['Bel raggio lusinghier', '美丽迷人的光'],
+        ['Non più andrai', '不要再去做情郎 再不要去做情郎 你再不要去做情郎'],
+        ['Voi che sapete', '你们可知道 你们可知道什么是爱情'],
+        ['Non so più', '我不知道我是谁 不知为何我心跳', 'Mozart'],
+        ['Porgi, amor', '求爱神给我安慰 爱神请垂怜'],
+        ['Dove sono', '美好时光在哪里 何处寻觅那美妙的好时光 美妙时刻今何在'],
+        ['Deh vieni, non tardar', '美妙时刻即将来临 快来吧别迟延'],
+        ['Deh, vieni alla finestra', '到窗前来吧 唐璜小夜曲'],
+        ['Se vuol ballare', '如果你想跳舞 我亲爱的伯爵'],
+        ['Madamina', '登记册之歌 花名册之歌 列波莱洛的咏叹调'],
+        ['Batti, batti', '打吧打吧 鞭打我吧'],
+        ['Vedrai, carino', '亲爱的你要是听话'],
+        ['Fin ch’han dal vino', '香槟之歌 香槟咏叹调'],
+        ["Fin ch'han dal vino", '香槟之歌 香槟咏叹调'],
+        ['Il mio tesoro', '我的宝贝 我的珍宝', 'Mozart'],
+        ['Dalla sua pace', '她的安宁就是我的安宁'],
+        ["Un'aura amorosa", '爱情的气息 爱的微风'],
+        ['Come scoglio', '坚如磐石'],
+        ['Smanie implacabili', '难以平息的痛苦'],
+        ['Der Hölle Rache', '夜后咏叹调 复仇的火焰 地狱的复仇 复仇的火焰在我心中燃烧'],
+        ['O zittre nicht', '夜后咏叹调 不要害怕'],
+        ['Ach, ich fühl’s', '啊我感到爱情已消失'],
+        ["Ach, ich fühl's", '啊我感到爱情已消失'],
+        ['Der Vogelfänger', '捕鸟人之歌 我是一个快乐的捕鸟人'],
+        ['Ein Mädchen oder Weibchen', '帕帕盖诺想要一个姑娘 姑娘或妇人'],
+        ['Dies Bildnis', '多么美丽的肖像 这肖像真美丽'],
+        ['In diesen heil’gen Hallen', '在这神圣的殿堂里'],
+        ["In diesen heil'gen Hallen", '在这神圣的殿堂里'],
+        ['Casta diva', '圣洁的女神 贞洁的女神'],
+        ['Ah! non credea mirarti', '啊没想到你会这样快凋谢'],
+        ['Come per me sereno', '今天对我多么晴朗'],
+        ['O rendetemi la speme', '啊给我希望'],
+        ['Son vergin vezzosa', '我是美丽的少女'],
+        ['Oh! quante volte', '啊多少次'],
+        ['Vaga luna', '美丽的月亮 游移的月亮'],
+        ['Malinconia, ninfa gentile', '忧郁温柔的仙女'],
+        ['Vanne, o rosa fortunata', '去吧幸运的玫瑰'],
+        ['Per pietà, bell’idol mio', '可怜我吧我美丽的偶像'],
+        ['Regnava nel silenzio', '四周寂静 夜色笼罩寂静'],
+        ['Spargi d’amaro pianto', '疯狂场景 香烟缭绕'],
+        ['Il dolce suono', '疯狂场景 香烟缭绕 那温柔的声音'],
+        ['Ah! mes amis', '啊朋友们 九个高音C'],
+        ['Ah, mes amis', '啊朋友们 九个高音C'],
+        ['Quel guardo il cavaliere', '那骑士的目光'],
+        ['Prendi, per me sei libero', '拿着吧你自由了'],
+        ['O luce di quest', '我心灵的光 啊我灵魂的光'],
+        ['Caro nome', '亲爱的名字'],
+        ['Questa o quella', '不管这位还是那位 这个那个都一样'],
+        ['Cortigiani, vil razza', '你们这些奴才 狗强盗'],
+        ['Tutte le feste al tempio', '每逢节日在教堂'],
+        ['Libiamo', '饮酒歌 让我们高举起欢乐的酒杯'],
+        ["Ah, fors'è lui", '啊也许是他 他也许是我渴望见到的人'],
+        ["È strano", '啊也许是他 多么奇怪'],
+        ['Sempre libera', '及时行乐 永远自由'],
+        ['Addio, del passato', '永别了过去的美梦 告别了往日的美梦 再见吧往日的美梦'],
+        ['Addio del passato', '永别了过去的美梦 告别了往日的美梦 再见吧往日的美梦'],
+        ['Di Provenza il mar', '普罗旺斯的陆地和海洋 你可记得普罗旺斯'],
+        ["De' miei bollenti spiriti", '沸腾的心 我那沸腾的心'],
+        ['Stride la vampa', '熊熊烈火 烈火在燃烧'],
+        ['Di quella pira', '看那熊熊烈火 柴堆上火焰熊熊'],
+        ['Tacea la notte placida', '寂静的夜晚'],
+        ["D'amor sull'ali rosee", '爱情乘着玫瑰色的翅膀'],
+        ['Il balen del suo sorriso', '她明亮的微笑 她的微笑多迷人'],
+        ['Celeste Aida', '圣洁的阿依达 天仙般的阿依达'],
+        ['Ritorna vincitor', '愿你凯旋归来 祝你凯旋'],
+        ['O patria mia', '啊我的祖国 啊我的故乡'],
+        ['Pace, pace, mio Dio', '安宁安宁我的上帝 赐我安宁'],
+        ['O don fatale', '啊致命的美貌 可怕的天赋'],
+        ['Ella giammai m', '她从来没有爱过我'],
+        ['Tu che le vanità', '你深知世上的虚荣'],
+        ['Eri tu', '是你玷污了这个灵魂 是你毁了我的心'],
+        ['Ave Maria', '圣母颂'],
+        ['Credo in un Dio crudel', '雅戈的信条 我相信残酷的上帝'],
+        ['Va, pensiero', '飞吧思想 乘着金色的翅膀 希伯来奴隶合唱'],
+        ['Vesti la giubba', '穿上戏装 粉墨登场 披上彩衣'],
+        ['Mattinata', '黎明 晨歌 清晨', 'Leoncavallo'],
+        ['Voi lo sapete', '妈妈你知道 好妈妈你知道'],
+        ['Ebben', '那么我要去远方 我就要远离家乡', 'Catalani'],
+        ['La mamma morta', '妈妈死了 母亲被杀死'],
+        ['Io son l’umile ancella', '我是艺术的仆人 我是谦卑的仆人'],
+        ["Io son l'umile ancella", '我是艺术的仆人 我是谦卑的仆人'],
+        ['È la solita storia', '弗雷德里克的哀歌 牧童的故事'],
+        ['Cielo e mar', '天空与大海'],
+        ['Habanera', '哈巴涅拉 爱情像一只自由的小鸟'],
+        ["L'amour est un oiseau rebelle", '哈巴涅拉 爱情像一只自由的小鸟 爱情是只自由的鸟'],
+        ['Près des remparts de Séville', '塞吉迪亚 在塞维利亚城墙边'],
+        ['Votre toast', '斗牛士之歌'],
+        ['La fleur que tu m’avais jetée', '花之歌 你抛给我的这朵花'],
+        ["La fleur que tu m'avais jetée", '花之歌 你抛给我的这朵花'],
+        ["Je dis que rien ne m'épouvante", '米卡埃拉的咏叹调 我说没有什么能让我害怕'],
+        ['Je crois entendre encore', '我仍然听到 我仿佛又听见'],
+        ['Mon coeur s’ouvre à ta voix', '我心花怒放 你的声音使我心花开放 我的心花开放'],
+        ["Mon cœur s'ouvre à ta voix", '我心花怒放 你的声音使我心花开放 我的心花开放'],
+        ["Mon coeur s'ouvre à ta voix", '我心花怒放 你的声音使我心花开放 我的心花开放'],
+        ['Ah! je ris de me voir', '珠宝之歌'],
+        ['Je veux vivre', '我愿生活在美梦中 朱丽叶的圆舞曲 我要生活在梦幻里'],
+        ['Avant de quitter ces lieux', '瓦伦丁的咏叹调 在离开故乡之前'],
+        ['Salut! demeure chaste', '你好纯洁的小屋 贞洁的小屋'],
+        ['Le veau d’or', '金牛犊之歌'],
+        ["Le veau d'or", '金牛犊之歌'],
+        ['Pourquoi me réveiller', '春风为何将我唤醒 为什么把我唤醒 奥西安之歌'],
+        ['Adieu, notre petite table', '再见吧我们的小桌子'],
+        ['Où va la jeune Hindoue', '铃铛之歌 银铃之歌'],
+        ['Les oiseaux dans la charmille', '玩偶之歌 木偶之歌'],
+        ['Belle nuit', '船歌 霍夫曼船歌', 'Offenbach'],
+        ['Connais-tu le pays', '你可知道那地方 你可知道那柠檬花开的地方'],
+        ['Che farò senza Euridice', '世上没有优丽狄茜我怎能活 失去尤丽狄茜我怎么办 没有优丽狄茜'],
+        ["J'ai perdu mon Eurydice", '世上没有优丽狄茜我怎能活 失去尤丽狄茜'],
+        ['O del mio dolce ardor', '啊我亲爱的 我温柔的热望'],
+        ["Lascia ch'io pianga", '让我痛哭吧 让我哭泣吧'],
+        ['Ombra mai fu', '绿树成荫 广板 在绿树荫下'],
+        ['Piangerò', '我要哭泣命运 我将为命运哭泣'],
+        ["V'adoro, pupille", '我崇拜你的眼睛 我爱你明亮的眼睛'],
+        ['Da tempeste', '暴风雨中的小船'],
+        ['Tornami a vagheggiar', '再回来吧我的爱人'],
+        ['When I am laid in earth', '当我被埋葬在地下 狄朵的哀歌'],
+        ['Dich, teure Halle', '你啊亲爱的殿堂'],
+        ['O du mein holder Abendstern', '晚星之歌 啊晚星 你温柔的晚星'],
+        ['Winterstürme', '冬天的风暴已经过去'],
+        ['Mild und leise', '爱之死 伊索尔德的爱之死'],
+        ['Mein Herr Marquis', '笑之歌 侯爵请听 阿黛勒的咏叹调'],
+        ['Klänge der Heimat', '恰尔达什 故乡的声音'],
+        ['Lippen schweigen', '风流寡妇圆舞曲 双唇沉默'],
+        ['Vilja', '维利亚之歌'],
+        ['Měsíčku', '月亮颂 月亮之歌 水仙女'],
+        ['Куда, куда', '连斯基咏叹调 青春你在哪里'],
+        ['Kuda, kuda', '连斯基咏叹调 青春你在哪里'],
+        ['Куда', '连斯基咏叹调 青春你在哪里', 'Tchaikovsky'],
+        ["'O sole mio", '我的太阳 噢我的太阳'],
+        ['Torna a Surriento', '重归苏莲托 归来吧苏莲托'],
+        ['Non ti scordar di me', '勿忘我 请你别忘了我'],
+        ['Santa Lucia', '桑塔露琪亚'],
+        ['Sebben, crudele', '虽然你冷酷无情'],
+        ['Amarilli', '阿玛丽莉 阿玛丽丽'],
+        ['Se tu m', '你若爱我 假如你爱我', 'Pergolesi'],
+        ['Già il sole dal Gange', '太阳已从恒河升起 恒河上的太阳'],
+        ['Le violette', '紫罗兰', 'Scarlatti'],
+        ['O cessate di piagarmi', '不要再伤害我 别再使我受苦'],
+        ['Vergin, tutto amor', '圣母充满仁爱 慈爱的圣母'],
+        ['Per la gloria', '我多么爱你 为了崇拜你的光荣'],
+        ['Tu lo sai', '你可知道'],
+        ['Star vicino', '在你身旁 靠近你'],
+        ['Lasciatemi morire', '让我死亡吧 让我死去'],
+        ['Danza, danza', '跳吧跳吧年轻的姑娘 跳舞吧'],
+        ['Nel cor più non mi sento', '我心里不再感到青春火焰燃烧 我心中不再感到'],
+        ['Tre giorni son che Nina', '妮娜 尼娜'],
+        ['Sento nel core', '我心中感到'],
+        ['Alma del core', '我心中的灵魂 心灵的灵魂'],
+        ['Come raggio di sol', '犹如阳光照耀 像太阳的光芒'],
+        ['Pietà, Signore', '上帝怜悯我 主啊怜悯我'],
+        ['Ideale', '理想佳人 理想', 'Tosti'],
+        ['Sogno', '梦 梦境', 'Tosti'],
+        ['Non t’amo più', '我不再爱你 不再爱你', 'Tosti'],
+        ["Non t'amo più", '我不再爱你 不再爱你', 'Tosti'],
+        ['La serenata', '小夜曲', 'Tosti'],
+        ['Malìa', '魅力 迷惑', 'Tosti'],
+        ['La danza', '塔兰泰拉 那不勒斯舞曲', 'Rossini'],
+        ['Erlkönig', '魔王'],
+        ['Die Forelle', '鳟鱼 鳟鱼之歌'],
+        ['Ständchen', '小夜曲'],
+        ['Gretchen am Spinnrade', '纺车旁的玛格丽特 纺车旁的格蕾琴 纺车旁的葛丽卿'],
+        ['Der Lindenbaum', '菩提树'],
+        ['An die Musik', '致音乐 音乐颂'],
+        ['Heidenröslein', '野玫瑰'],
+        ['Wiegenlied', '摇篮曲'],
+        ['Widmung', '献词 奉献'],
+        ['Du bist wie eine Blume', '你好像一朵鲜花 你像一朵花'],
+        ['Die Lotosblume', '莲花 荷花'],
+        ['Im wunderschönen Monat Mai', '在美丽的五月 灿烂鲜艳的五月里'],
+        ['Ich grolle nicht', '我不怨恨 我不抱怨'],
+        ['Auf Flügeln des Gesanges', '乘着歌声的翅膀 歌之翼'],
+        ['Von ewiger Liebe', '永恒的爱情 永恒的爱'],
+        ['Morgen', '明晨 明天', 'Strauss'],
+        ['Zueignung', '奉献 献给你', 'Strauss'],
+        ['Après un rêve', '梦后 梦醒之后'],
+        ['Beau soir', '美丽的黄昏 美丽的傍晚'],
+        ['Clair de lune', '月光'],
+        ['Mandoline', '曼陀铃'],
+        ['L’invitation au voyage', '邀游 遨游 旅行邀约'],
+        ["L'invitation au voyage", '邀游 遨游 旅行邀约'],
+        ['Chanson triste', '悲歌 忧伤的歌'],
+        ['Élégie', '悲歌 哀歌', 'Massenet'],
+        ['Voi, che', '你们可知道', 'Mozart'],
+    ];
+
+    const PINYIN = Object.fromEntries((
+        '丁ding 三san 东dong 中zhong 为wei 主zhu 乌wu 乐yue 乔qiao 云yun 亚ya 亢kang 亨heng 什shi 任ren 伊yi 伦lun 伯bo 伴ban 体ti 佚yi 作zuo 佩pei 保bao 健jian 儒ru 元yuan 光guang 克ke 兰lan 关guan 兵bing 兹zi 内nei 军jun 农nong 冠guan 冼xian 凯kai 切qie 刘liu 创chuang 利li 别bie 力li 加jia 努nu 劳lao 劼jie 勃bo 勇yong 勋xun 勒le 华hua 卓zhuo 南nan 博bo 卡ka 卫wei 印yin 历li 友you 发fa 古gu 可ke 吉ji 名ming 吕lv 吴wu 周zhou 咏yong 哈ha 唐tang 喜xi 嘎ga 因yin 圣sheng 在zai 坦tan 垚yao 埃ai 基ji 塔ta 塞sai 士shi 声sheng 夏xia 夔kui 多duo 大da 夫fu 奇qi 奈nai 奎kui 契qi 奥ao 妮ni 姆mu 姜jiang 威wei 娃wa 娅ya 娜na 孝xiao 孟meng 季ji 安an 宏hong 宝bao 家jia 小xiao 尔er 尼ni 居ju 山shan 峡xia 左zuo 巴ba 布bu 帅shuai 帆fan 帕pa 幡fan 平ping 庆qing 库ku 庞pang 庵an 康kang 廉lian 建jian 弓gong 弗fu 张zhang 当dang 彪biao 彼bi 律lv 徐xu 得de 德de 心xin 忠zhong 思si 恩en 恰qia 惠hui 慈ci 戈ge 成cheng 戚qi 才cai 扎zha 托tuo 拉la 振zhen 捷jie 敖ao 文wen 斯si 施shi 旭xu 昂ang 昌chang 易yi 星xing 晃huang 晓xiao 普pu 曲qu 曹cao 曼man 朗lang 木mu 本ben 朱zhu 李li 村cun 杜du 杰jie 松song 林lin 枫feng 柏bo 查cha 柴chai 科ke 秦qin 格ge 栾luan 桑sang 梅mei 棣di 森sen 楠nan 樊fan 欢huan 歌ge 武wu 殿dian 比bi 民min 永yong 汀ting 汪wang 沃wo 沛pei 治zhi 泉quan 法fa 波bo 泰tai 洛luo 洪hong 洲zhou 海hai 涅nie 温wen 滕teng 烈lie 热re 熙xi 爱ai 特te 玉yu 王wang 玛ma 珀po 珂ke 理li 琦qi 琳lin 琴qin 琼qiong 瑙nao 瑞rui 瑟se 瓦wa 生sheng 田tian 登deng 皆jie 皮pi 石shi 砚yan 祖zu 福fu 秋qiu 竹zhu 第di 米mi 索suo 约yue 纳na 维wei 绿lv 罗luo 美mei 群qun 翁weng 翕xi 翰han 耀yao 耳er 耶ye 聪cong 肖xiao 胡hu 自zi 舒shu 良liang 艾ai 芬fen 苏su 英ying 茂mao 范fan 茨ci 荣rong 莉li 莫mo 莱lai 萨sa 蒂di 蒙meng 西xi 解xie 詹zhan 让rang 许xu 诃he 诚cheng 诺nuo 谢xie 谷gu 贝bei 贺he 赖lai 赛sai 赫he 赵zhao 超chao 越yue 路lu 践jian 辛xin 辽liao 达da 进jin 迪di 道dao 邓deng 邦bang 郑zheng 郭guo 采cai 里li 金jin 鑫xin 镇zhen 镕rong 门men 阿a 陆lu 陈chen 陶tao 隆long 雄xiong 雪xue 雷lei 霍huo 青qing 韦wei 顿dun 颂song 额e 饶rao 高gao 马ma 魏wei 鲁lu 鲍bao 鹤he 黄huang 黎li 齐qi 龙long 核he 雨yu 孔kong 图tu 宾bin 冯feng 江jiang 何he 宋song 沈shen 蒋jiang 谭tan 彭peng 余yu 叶ye 方fang 尚shang 丹dan 朴piao'
+    ).split(' ').map(entry => [entry[0], entry.slice(1)]));
+
+    const names = new Map();
+    // Whole names and surnames only: 「bote」 must keep finding Der Bote, not every 舒伯特 song.
+    function pinyinFor(text) {
+        const key = String(text || '');
+        if (names.has(key)) return names.get(key);
+        const result = new Set();
+        for (const part of key.split(/[^\p{Script=Han}·\-\s]+/u)) {
+            const syllables = part.split(/[·\-\s]+/).map(piece => [...piece].map(char => PINYIN[char])).filter(list => list.length);
+            if (!syllables.length || syllables.some(list => list.includes(undefined))) continue;
+            for (const list of [...syllables, syllables.flat()]) {
+                if (list.length < 2) continue;
+                const joined = list.join('');
+                result.add(joined);
+                if (joined.includes('lv')) result.add(joined.replace(/lv/g, 'lu'));
+            }
+        }
+        names.set(key, result);
+        return result;
+    }
+
+    // Chinese names shown before the December 2026 review; people may still search for them.
+    const FORMER = new Map(`
+9e18376f 我像麻雀一样快乐
+7d8c484a 保持沉默
+5b881aaf 为你的歌声
+10083b4c 野蛮人，不，没有你
+73f5df39 残忍的人，没有你
+70d32028 被阿维尔诺女神笼罩
+0b809785 哦，命运的无情主宰
+b30f9183 我时而呻吟，时而颤抖
+e349346b 永别了，欢乐已逝
+7cb637b8 残忍，不，你冷酷的心永不会
+e4a117cd 光辉的造光者！
+ac7a926b 我命运的必然
+94d0bbb2 伊菲革涅亚，唉！你已让人太过了解
+942a275c 人民向我致敬的誓言
+b56600a7 哦，你，最可爱的对象
+3f32b163 我多么爱看这谄媚的致敬
+34b1f877 他的额头被胜利之手加冕
+a0a43788 活下去，活下去，为了我的兄弟俄瑞斯忒斯
+064011dc 一幅画像，唉！太过珍爱
+98524a93 在这动人的事物中
+5bf12edd 不祥的预感，我胆怯的灵魂
+63e6b62e 伟大灵魂的神性！
+3b07bf1c 这些动人的遗憾对我心多么有魅力
+57691d0c 什么！你总是对我的愿望如此固执？
+fcc4c13c 噢，你延长了我的生命
+dda12416 我曾描绘战斗的恐怖
+508651f4 虔诚的人们
+147dd3d4 我如此寻找我的爱人
+0f151d3c 我为我心爱的人如此哭泣
+250ba618 爱神，请收敛你的目光
+661e4b75 你们会成为暴君
+bb601153 爱神，请归还我的灵魂
+beb07674 与命运为敌！
+c46c5b90 我失去了我的欧律狄刻
+b268fd74 何等新的天空装点此地？
+0fe63bfa 臣服于寂静
+48d662fe 哦，我甜蜜的渴望
+945b52df 来自他金色星辰的温柔鸽子 帕里德与埃莱娜
+3bc6b2b7 你的命运在欺骗你 帕里德与埃莱娜
+25b67efe 被点燃的天才
+9adc2154 太阳黯淡，星辰无光
+c353befa 来吧，晴朗的时光
+5b2ff7c9 你们，我的生命
+a9c07893 父亲，你听不见我内心的声音
+dca1e7a1 但愿我还能看见
+a860a48d 自然万物皆空
+b19cd9b9 啊！不，不，这个名字
+cdf41770 噢！灵魂多么甜蜜
+0196faae 宛如纯真少女…无人能及
+00d4c086 自那日她失踪后…啊！在欢乐的日子里
+7414fcf8 自那纯真之日
+7c411011 你相信我在沉睡吗，哦，迷人的
+b5a9582f 我不愿再忍受屈辱与荣辱…死亡，死亡，侮辱已太多
+834b72ec 莫为这歌声心绪难平
+a2004606 噢，大地上的上帝
+8d877648 祖国敬爱的太阳
+02ceb0fa 士兵，我梦见了胜利
+44d4cada 我祖先崇拜的土地
+aba508a3 多么亲切
+f03d8d49 宽恕宽恕我的父亲
+d52aed84 缺席者
+43399dea 为何哭泣，宝石
+122e8ae8 一座祭坛，一条绷带
+bba5a37b 耳边响起一个声音
+af14f739 你为何流泪
+bf329aae 你美丽形象的魅力
+63ba747b 听我的爱人 计划疯子
+b6210dd0 美好的事物，亲爱的朋友 夜半钟声
+f034defb 斟吧，斟吧，愿风消散 夜半钟声
+d63af6a7 刚拥抱，她已来到
+fdd0ed1e 在那受敬重的圣柜中
+19ec87b0 你无故将我抛弃
+668132b4 父亲的影子
+a4b0f9a1 在羽毛中安眠
+26b210e2 此刻伊梅内将我们相连
+e7b1e001 我愿你沉默
+c3bf7714 看那当芦荟
+2c3a6d7c 为子泣血的母亲
+d9e95fb1 在你无情的双眸上
+ca32b1b5 俊美的帕里斯
+62cacd8b 请听，我已是自由身
+59fba063 多么美丽，多么珍贵
+349c0917 一滴隐秘的泪
+e910426a 罗马之魂！……那时我沉默，我离弃……若心已属他人
+050fe30c 进入马戏团
+9874247b 纯洁的天使（高贵的精神）
+e995cdbd 是，你的声音激励着我（是的，仅你一声叹息）
+cb2b684a 金色光芒（甜蜜的微风，第二首）
+84555264 啊！朋友们，这是多么欢乐的日子！…为我的灵魂
+3a0a06eb 少女们，请进
+04f629b1 如此伟大的诺言会实现吗
+66622bd9 你以为我女儿会怎样 剧院之益与剧院之弊
+c6930b30 若对人们如此不公
+dfcc9add 露琪亚所在房间
+df3b5c56 他那甜蜜的声音以嗓音击中了我
+ec2a8b5c 怜悯归于他
+b1fa48c3 卑微的渔夫
+68d9090f 恨我，啊，恨我
+b6ca5af4 在里米尼的致命一天
+56aa48d2 是的，来自忏悔的修道院
+48f284fa 全胜或死亡，哦上帝！... 在两座坟墓两个幽灵之间
+85f0475b 若你为痛苦而悸动
+598300ae 或许命运，可曾知晓
+ae1fd655 献身于火焰
+0ddd4ed7 为何流下甜蜜的泪水... 为何因愚蠢的狂喜
+c62375af 你那美丽容颜的影像……不，那刀剑并非无情
+af396eb7 负心人，你竟在她身边
+f948e7af 啊！莫颤抖
+687ab074 我曾在她美妙的诗歌中聆听
+3067699d 我甘居托尔夸托之后
+012e9b39 刮起一阵不祥的暴风雨/起了一阵不祥的飓风
+c21c720d 听那复仇女神的蛇在嘶鸣/复仇女神的嘶鸣
+d796d36e 在牢笼中
+6c0b9d3d 在那快乐的地方
+92bb717f 在那孤独的远方
+3245f016 重返幸福
+ff312c63 你，你小小的神明
+350a020c 啊，曼侬，你背叛了我
+036dbcff 在那柔软的锦缎中
+00ed9c7b 温柔的，我的主人
+5e5db039 叹息之歌
+cb6d871f 你可知道我们的茅屋
+2fe91669 在爱情甜蜜的驱使下
+3d50499e 战斗在微笑的姐妹中
+d0e4c003 为何你初次相见... 此刻莫要离我而去
+046408d1 静止吧
+100e66fe 天边升起一轮朝阳
+4cc95a4f 啊，归还我亲爱的丈夫
+eb05f678 朦胧的幻影
+3dfa3247 亡者居所
+0709880c 我的血脉，帕拉斯所赐
+ebd0979d 千怒之声
+b6aa7679 我心中有个重担
+03a7b327 请容爱神稍作喘息
+2cc80f62 我的主人是位男子汉 贼遇贼 谩藏诲盗
+2abf9550 谁能找到正道，米尔的深处
+8c8fec98 啊，但愿如此
+034703e9 我愿它缄默
+2518bbd1 我的复仇已准备就绪
+67af234b 袜带与袜针
+0aacf32e 最英勇的战士
+69765213 我的恩典
+1f87c556 天啊，我该说什么！
+d7dcca60 那灵魂之窗
+1df2d6dd 若为你们我重返亲爱的人们
+52e26a52 英勇的召唤
+503807ef 莫惧卑贱之爱
+91e8c900 请你们升起
+c767fdf7 我终得爱？谁人不爱？
+b487a5af 啊，为何我毫无感觉
+f44fa9a0 杨柳树下
+99506d60 柳树下 剧院之益与剧院之弊
+e3ec4cef 美妙歌声随风荡漾
+07cfe67e 啊，我灵魂中的主
+013697b1 最不幸的罪恶灵魂
+6f42c542 宁静的居所…可爱的目标
+c61a7795 梦中的欢愉
+fe696602 你是你作品的延续
+0496dabb 我心灵多么甜蜜
+aa947d77 我心中充满激情
+f470d5c2 不，死亡并非如此
+f7021b6b 天啊！……啊！我徒然试图标记
+3798baa5 仁慈的天空，慈悲的天空
+f4141fb6 让我独自哭泣
+721de9f0 诽谤，我的主人
+ec1bcaac 渴望知道
+6c4af132 确实是他错了，是真的
+cf833014 可憎的对手…祭司们已聚集
+8760d2ef 啊，我亲爱的祖国
+bf623320 凯旋归来！
+66f2cf2d 古斯曼在脆弱的小船上
+50c099d5 啊！来自永恒的天庭
+036d3b96 在野蛮人手中的埃拉
+921d2de4 唯有爱是我们的卡洛
+a89383ed 在美丽的花园里
+0f2e249d 啊，残酷的命运
+1aa51d94 不幸啊！..你曾相信
+78a918b9 我蔑视一切埃尔纳尼
+459e0096 随我来吧，银币与玫瑰
+251f34d8 天穹紧逼我现身
+8e162a1f 我就是弗兰科
+10f7ba64 致最忠实的朋友
+64c39a3c 老父今有女慰望
+ac62e31d 这就是那邪恶的奖赏……那致命的青铜
+88b62c7b 倘若祈祷是徒劳……不，上帝行事无偏私
+b1e5f762 她生命之灯
+ea08b04a 我仿佛从欢乐的宴会起身
+bca767ff 你来到我卡尔洛的身旁
+7e443017 未知的三月如今将成
+4b89ac73 致敬，阿拉！全然如此
+bf4d2d20 啊，我亲爱的……从那可怕的柴堆
+423585ad 尘世荒漠
+ed73e056 双生之子
+f67354da 那沉醉，至高的幸福
+8ad432ad 死！多么可怕！……我命运中注定的骨灰瓮
+7218769f 背叛吧，背叛吧，哦，不忠的人
+33106d75 逃离，高贵的幽灵
+0c98b895 那么，都来吧
+5d4faab9 我也曾一度绽放……我已登上黄金宝座
+01b873aa 你在我唇上
+5a974838 是那夜晚
+cfb7070d 向你飞升，仁慈的上帝
+734ebc93 啊，从永恒的天座
+3e786056 笑对人生
+25e9daf4 你若是忠诚
+ab6c5bcd 大地回旋
+9743ea1f 母亲对我意味着什么，父亲对我意味着什么
+26c60d99 母亲对我意味着什么，父亲对我意味着什么
+fda1f120 我不擅长忧郁的伤感（奥尔加的咏叹调）
+133b1e1f 你们去了哪里（连斯基的咏叹调）
+07be02a2 爱情对每个年龄都屈服（格雷明公爵的咏叹调）
+21daea07 难道那就是那个塔蒂亚娜吗（奥涅金的小咏叹调）
+dc3548d4 没有温柔魅力的叛逆之美
+cdfda381 我们的生活不需要死去
+9b72bd70 我爱你（王子的咏叹调/耶列茨基公爵的咏叹调）
+86a5d026 在天空中燃尽
+5d8f68d5 灵魂在祈祷，心在破碎
+d733d6a6 爱着、恨着、希望着、恐惧着/哈莱金的咏叹调
+c56bdd8d 年轻的子民们，向前来吧
+ae32f37b 如初之时（埃尔达的警告）
+dc0a7f2b 你难道不想要那一天
+d4a8d0a6 每位大师之歌的酒吧
+2df8976a 鞋匠与诗人
+19cd670f 我不能再叫弗里德蒙德
+4429868d 春之歌/冬日风暴已消逝在美妙的五月里
+de5878ba 渎神的天神！
+847178de 向你们倾诉，我的哀怨
+36469b86 不！让他蒙着面纱
+c021f639 我等你到地老天荒
+54edf5cd 全能的天父（里恩齐的祈祷）
+f3d0510e 如嬉戏的孩童
+6ee7095f 我曾长久漂泊（齐格弗里德牧歌）
+5b6ca770 全能的贞女
+24ec3e5f 当你以勇敢之歌向我们走来
+25a10cfe 你，可爱的殿堂
+e23e993d 赞歌响彻天际！
+5f231b62 她那迷人的微笑
+599b0889 原谅，原谅
+4b6c28a8 人们已经睡了；阿列科小咏叹调
+bf3af9b7 倘若我如此（啊，亲爱的，我们本可一同成长）
+32cf1c2d 坚如磐石/心如磐石/心若磐石
+0341446a 如磐石般坚定不移
+15ef9368 我们女人总是这样做
+e77b39fb 啊，我多么痛苦
+e4af27a6 以温柔与谄媚
+8aa29379 摩尔姑娘被囚在摩尔国
+6ce0ea52 你的魔力声音多么强烈
+d277e262 在何处...那颗忘恩负义的心背叛了我
+a56f2123 奥雷斯特与阿贾克斯
+5d21ff59 我胸中翻腾着另一片海洋（带花腔/跑花）
+4dbfe108 是什么扰乱了我的理智……我胸中翻腾着另一片海洋
+8f6f6917 我心中感受到你们
+5a6afd4e 我将在周围看到
+0b2b94c9 若众星能环绕王座
+5c30eadf 若非泪水
+daefd25f 悔悟已迟
+fc96aed5 回到提图斯身边
+682e19d8 "苏珊娜还不来！... 美好时光何处寻"
+73f8aca2 你们已经赢了官司……难道让我眼睁睁看着你们得意
+15fd189c 在那青春年少时
+71fc2059 不知道我干了什么
+20c46c94 温柔地安息，你曾闯入我的生命
+e4e7ce8c 美酒驱散悲伤（饮酒歌）
+29c80ad0 帕里德与埃莱娜
+57fdcc71 贼遇贼 谩藏诲盗
+8efa56ac 帕里德与埃莱娜
+f8a413d3 帕里德与埃莱娜
+890181a4 帕里德与埃莱娜
+5be95511 帕里德与埃莱娜
+39e49c0e 帕里德与埃莱娜
+721e0cfa 帕里德与埃莱娜
+61d279f5 帕里德与埃莱娜
+5d7f039a 帕里德与埃莱娜
+0dc836e0 剧院之益与剧院之弊
+d729b69a 剧院之益与剧院之弊
+5e32a687 计划疯子
+4f0bc1a8 贾尼·迪·卡莱斯
+7409a6cb 贼遇贼 谩藏诲盗
+00b754ac 贼遇贼 谩藏诲盗
+`.trim().split('\n').map(line => [line.slice(0, 8), line.slice(9)]));
+
+    function create(normalize) {
+        const entries = TITLES.map(([title, aliases, composer]) => ({title: normalize(title), aliases, composer: composer && normalize(composer)}));
+        return item => {
+            const metadata = item.bilingual_title || {};
+            const titles = [item.title, metadata.original_title].filter(Boolean).map(normalize);
+            const composer = normalize(item.composer);
+            return entries.filter(entry => (!entry.composer || composer.includes(entry.composer)) &&
+                titles.some(title => (title + ' ').startsWith(entry.title + (entry.title.length < 9 ? ' ' : '')) ||
+                    (entry.title.length >= 9 && title.includes(' ' + entry.title)))).map(entry => entry.aliases)
+                .concat(FORMER.get(String(item.public_id || '').slice(0, 8)) || []).join(' ');
+        };
+    }
+
+    root.SearchAliases = {create, pinyinFor, titles: TITLES};
+})(window);

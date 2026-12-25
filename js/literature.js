@@ -93,7 +93,7 @@ window.addEventListener('load',async()=>{
         const configResponse=await fetch('site-config.json',{cache:'no-store'});
         if(!configResponse.ok)throw new Error('存储配置加载失败');
         const config=await configResponse.json();
-        const published=await WebsiteCatalog.load(config);
+        const published=await WebsiteCatalog.load(config,{parts:['literature']});
         if(published)literatureCatalog=published.literature;
         else {
             const catalogResponse=await fetch('literature.json',{cache:'no-cache'});
