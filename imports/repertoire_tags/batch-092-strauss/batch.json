@@ -1,0 +1,2496 @@
+{
+  "batch_id": "batch-092-strauss",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0031",
+    "name": "Richard Strauss",
+    "route_key": "richard-strauss"
+  },
+  "works": [
+    {
+      "key": "op10",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Acht Gedichte aus „Letzte Blätter“",
+      "title_zh": "《最后的书页》诗八首",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Acht Gedichte aus Letzte Blätter",
+        "8 Gedichte aus „Letzte Blätter“",
+        "《最后的叶子》诗八首"
+      ],
+      "catalog_number": "Op. 10",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op19",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder aus „Lotosblätter“",
+      "title_zh": "《莲叶集》歌曲六首",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sechs Lieder aus Lotosblätter",
+        "6 Lieder aus Lotosblätter"
+      ],
+      "catalog_number": "Op. 19",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op21",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schlichte Weisen",
+      "title_zh": "质朴的曲调",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Fünf Gedichte von Felix Dahn",
+        "朴素的歌"
+      ],
+      "catalog_number": "Op. 21",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op26",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwei Lieder",
+      "title_zh": "两首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "2 Lieder (Lenau)"
+      ],
+      "catalog_number": "Op. 26",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c578c129-bec5-5773-a8c9-3c3c81c25c6d",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op27",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Lieder",
+      "title_zh": "四首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "4 Lieder Op. 27"
+      ],
+      "catalog_number": "Op. 27",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        },
+        {
+          "name": "Heinrich Hart",
+          "name_zh": "海因里希·哈特"
+        },
+        {
+          "name": "John Henry Mackay",
+          "name_zh": "约翰·亨利·麦凯"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "9281781f-2a07-5d13-81f7-a5f21ba477ab",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op29",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Lieder nach Gedichten von Otto Julius Bierbaum",
+      "title_zh": "比尔鲍姆诗歌曲三首",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Drei Lieder Op. 29"
+      ],
+      "catalog_number": "Op. 29",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Julius Bierbaum",
+          "name_zh": "奥托·尤利乌斯·比尔鲍姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "170e0b5d-02fd-56e8-9efd-ade906b90917",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op32",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Lieder",
+      "title_zh": "五首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "5 Lieder Op. 32"
+      ],
+      "catalog_number": "Op. 32",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        },
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op36",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Lieder",
+      "title_zh": "四首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "4 Lieder Op. 36"
+      ],
+      "catalog_number": "Op. 36",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        },
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "de4241d3-28f0-5209-88cb-4bdb4243c619",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op37",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "6 Lieder Op. 37"
+      ],
+      "catalog_number": "Op. 37",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        },
+        {
+          "name": "Gustav Falke",
+          "name_zh": "古斯塔夫·法尔克"
+        },
+        {
+          "name": "Richard Dehmel",
+          "name_zh": "理查德·德默尔"
+        },
+        {
+          "name": "Emanuel von Bodman",
+          "name_zh": "埃马努埃尔·冯·博德曼"
+        },
+        {
+          "name": "Anton Lindner",
+          "name_zh": "安东·林德纳"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "op56",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder",
+      "title_zh": "六首歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "6 Lieder Op. 56"
+      ],
+      "catalog_number": "Op. 56",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        },
+        {
+          "name": "Conrad Ferdinand Meyer",
+          "name_zh": "康拉德·费迪南德·迈耶尔"
+        },
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "op10-1",
+      "parent_key": "op10",
+      "sequence": 1,
+      "title_original": "Zueignung",
+      "title_zh": "献词",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "奉献"
+      ],
+      "catalog_number": "Op. 10 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "122c0f29-a66e-5dcd-ab82-62fd88fb59c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "op10-4",
+      "parent_key": "op10",
+      "sequence": 4,
+      "title_original": "Die Georgine",
+      "title_zh": "大丽花",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "6cfc40bf-13bc-55b1-84c0-4ea1a1bee1ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "op10-5",
+      "parent_key": "op10",
+      "sequence": 5,
+      "title_original": "Geduld",
+      "title_zh": "忍耐",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0a5237c8-f5d5-58a2-a8e0-21d5c8561690",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "op10-6",
+      "parent_key": "op10",
+      "sequence": 6,
+      "title_original": "Die Verschwiegenen",
+      "title_zh": "守口如瓶者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "沉默的花儿"
+      ],
+      "catalog_number": "Op. 10 No. 6",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "f90e876e-7e08-5a2b-b4b3-15c8cf817b3d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "op10-7",
+      "parent_key": "op10",
+      "sequence": 7,
+      "title_original": "Die Zeitlose",
+      "title_zh": "秋水仙",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 7",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0fb350fd-54e4-5cf9-bb05-0a6db643b1a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "419617a7-0732-5363-8e27-6237acf32481",
+          "role": "contained",
+          "page_start": 37
+        }
+      ]
+    },
+    {
+      "key": "op19-1",
+      "parent_key": "op19",
+      "sequence": 1,
+      "title_original": "Wozu noch, Mädchen, soll es frommen",
+      "title_zh": "姑娘，何必再掩饰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wozu noch, Mädchen"
+      ],
+      "catalog_number": "Op. 19 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1a0195c5-26f4-579b-b65d-e2d4754c94d6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "op19-2",
+      "parent_key": "op19",
+      "sequence": 2,
+      "title_original": "Breit über mein Haupt dein schwarzes Haar",
+      "title_zh": "让你的黑发披覆我的头",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Breit' über mein Haupt"
+      ],
+      "catalog_number": "Op. 19 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "7d09c033-af72-5aa6-8b21-6df0ce3b034b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "op19-3",
+      "parent_key": "op19",
+      "sequence": 3,
+      "title_original": "Schön sind, doch kalt die Himmelssterne",
+      "title_zh": "天上的星辰美丽却冰冷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Schön sind, doch kalt"
+      ],
+      "catalog_number": "Op. 19 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "bfd6a28c-afc6-58ed-91e8-c5cc99c764e6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "op19-4",
+      "parent_key": "op19",
+      "sequence": 4,
+      "title_original": "Wie sollten wir geheim sie halten",
+      "title_zh": "我们怎能将它隐藏",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 19 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9e0b27a3-e093-5c81-aa82-41082447561d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "op19-5",
+      "parent_key": "op19",
+      "sequence": 5,
+      "title_original": "Hoffen und wieder verzagen",
+      "title_zh": "希望，又再绝望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hoffen und wieder versagen"
+      ],
+      "catalog_number": "Op. 19 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "17abd381-5d49-52dd-be6c-35b3c9812d04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 27
+        }
+      ]
+    },
+    {
+      "key": "op19-6",
+      "parent_key": "op19",
+      "sequence": 6,
+      "title_original": "Mein Herz ist stumm, mein Herz ist kalt",
+      "title_zh": "我的心沉默，我的心冰冷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mein Herz ist stumm"
+      ],
+      "catalog_number": "Op. 19 No. 6",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf Friedrich von Schack",
+          "name_zh": "阿道夫·弗里德里希·冯·沙克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 a 小调 · 独唱与钢琴",
+          "key": "降 a 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "afd809b6-3db4-5cbb-a508-3892795d78f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d36afffd-3073-593a-b7aa-830183d047b0",
+          "role": "contained",
+          "page_start": 31,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "op21-1",
+      "parent_key": "op21",
+      "sequence": 1,
+      "title_original": "All mein Gedanken, mein Herz und mein Sinn",
+      "title_zh": "我所有的思念、我的心与神",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "All mein' Gedanken",
+        "All' mein Gedanken, mein Herz und mein Sinn"
+      ],
+      "catalog_number": "Op. 21 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d712ef44-701a-51b2-b8fa-26651e2b96a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "op21-2",
+      "parent_key": "op21",
+      "sequence": 2,
+      "title_original": "Du meines Herzens Krönelein",
+      "title_zh": "你是我心中的小冠冕",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 21 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "591732f7-5325-5e4d-aff6-a91d2e8b5433",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "op21-3",
+      "parent_key": "op21",
+      "sequence": 3,
+      "title_original": "Ach Lieb, ich muss nun scheiden",
+      "title_zh": "啊，爱人，我如今必须离去",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ach Lieb, ich muß nun scheiden"
+      ],
+      "catalog_number": "Op. 21 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "f3aa1b8b-96b7-5b68-9c40-19da8d1b4a7e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "op21-4",
+      "parent_key": "op21",
+      "sequence": 4,
+      "title_original": "Ach weh mir unglückhaftem Mann",
+      "title_zh": "唉，我这不幸的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ach weh mir unglückhaften Mann"
+      ],
+      "catalog_number": "Op. 21 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "8b81297d-f269-5df0-8e27-ba70cd01bcfa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "op21-5",
+      "parent_key": "op21",
+      "sequence": 5,
+      "title_original": "Die Frauen sind oft fromm und still",
+      "title_zh": "女人常常虔诚而沉静",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Frauen"
+      ],
+      "catalog_number": "Op. 21 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Felix Dahn",
+          "name_zh": "费利克斯·达恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "c3d7577c-b224-5fd8-bd1e-ae7396bad7e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19339470-0f48-5bd9-a7b8-d3f2b87cf521",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "op26-1",
+      "parent_key": "op26",
+      "sequence": 1,
+      "title_original": "Frühlingsgedränge",
+      "title_zh": "春天的喧涌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 26 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "76c92901-17c2-5575-b31a-d191d1af3516",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c578c129-bec5-5773-a8c9-3c3c81c25c6d",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "op26-2",
+      "parent_key": "op26",
+      "sequence": 2,
+      "title_original": "O wärst du mein!",
+      "title_zh": "哦，愿你属于我！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O wärst du mein"
+      ],
+      "catalog_number": "Op. 26 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "46468834-2bfd-5738-8b03-77783a37fc22",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c578c129-bec5-5773-a8c9-3c3c81c25c6d",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "op27-1",
+      "parent_key": "op27",
+      "sequence": 1,
+      "title_original": "Ruhe, meine Seele!",
+      "title_zh": "安息吧，我的灵魂！",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ruhe, meine Seele"
+      ],
+      "catalog_number": "Op. 27 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3b46aff7-dbf4-58b6-9b1e-3a5dc937170c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9281781f-2a07-5d13-81f7-a5f21ba477ab",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "op27-2",
+      "parent_key": "op27",
+      "sequence": 2,
+      "title_original": "Cäcilie",
+      "title_zh": "塞西莉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Cecilie",
+        "Wenn du es wüßtest"
+      ],
+      "catalog_number": "Op. 27 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Hart",
+          "name_zh": "海因里希·哈特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "506d1331-8879-53b1-9af0-7049126a008a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9281781f-2a07-5d13-81f7-a5f21ba477ab",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "op27-3",
+      "parent_key": "op27",
+      "sequence": 3,
+      "title_original": "Heimliche Aufforderung",
+      "title_zh": "秘密的邀约",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "秘密邀请"
+      ],
+      "catalog_number": "Op. 27 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "John Henry Mackay",
+          "name_zh": "约翰·亨利·麦凯"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "9ba7a5ad-589b-5f7b-bf5d-434848d4431d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9281781f-2a07-5d13-81f7-a5f21ba477ab",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "op29-1",
+      "parent_key": "op29",
+      "sequence": 1,
+      "title_original": "Traum durch die Dämmerung",
+      "title_zh": "暮色中的梦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "穿过黄昏的梦",
+        "Weite Wiesen im Dämmergrau"
+      ],
+      "catalog_number": "Op. 29 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Julius Bierbaum",
+          "name_zh": "奥托·尤利乌斯·比尔鲍姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dc8d8ee8-4ac5-5d1e-8c0c-c17c9729895d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "170e0b5d-02fd-56e8-9efd-ade906b90917",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "op29-2",
+      "parent_key": "op29",
+      "sequence": 2,
+      "title_original": "Schlagende Herzen",
+      "title_zh": "跳动的心",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Über Wiesen und Felder ein Knabe ging"
+      ],
+      "catalog_number": "Op. 29 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Julius Bierbaum",
+          "name_zh": "奥托·尤利乌斯·比尔鲍姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2e97a00c-61ec-572d-9d66-8abd201f0660",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "170e0b5d-02fd-56e8-9efd-ade906b90917",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "op29-3",
+      "parent_key": "op29",
+      "sequence": 3,
+      "title_original": "Nachtgang",
+      "title_zh": "夜行",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wir gingen durch die stille, milde Nacht"
+      ],
+      "catalog_number": "Op. 29 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Julius Bierbaum",
+          "name_zh": "奥托·尤利乌斯·比尔鲍姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ab576027-c32e-5583-b1bb-8d49effb8b93",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "170e0b5d-02fd-56e8-9efd-ade906b90917",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "op32-1",
+      "parent_key": "op32",
+      "sequence": 1,
+      "title_original": "Ich trage meine Minne",
+      "title_zh": "我怀着我的爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ich trage meine Minne vor Wonne stumm"
+      ],
+      "catalog_number": "Op. 32 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "119de459-a5d1-5045-bc2c-804e8c1dff13",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "op32-2",
+      "parent_key": "op32",
+      "sequence": 2,
+      "title_original": "Sehnsucht",
+      "title_zh": "渴望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "思念",
+        "Ich ging den Weg entlang, der einsam lag"
+      ],
+      "catalog_number": "Op. 32 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dc3e6c5d-7898-5366-b6b5-466a952973af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "op32-3",
+      "parent_key": "op32",
+      "sequence": 3,
+      "title_original": "Liebeshymnus",
+      "title_zh": "爱的颂歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Heil jenem Tag, der dich geboren"
+      ],
+      "catalog_number": "Op. 32 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d7fa7c46-5190-5231-bf10-2ac3242595a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "op32-4",
+      "parent_key": "op32",
+      "sequence": 4,
+      "title_original": "O süsser Mai",
+      "title_zh": "甜美的五月",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O süßer Mai"
+      ],
+      "catalog_number": "Op. 32 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "f65bdca4-8a57-503c-8330-30cad8058e65",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "op32-5",
+      "parent_key": "op32",
+      "sequence": 5,
+      "title_original": "Himmelsboten zu Liebchens Himmelbett",
+      "title_zh": "天国使者来到爱人的床前",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Himmelsboten",
+        "Der Mondschein, der ist schon verblichen"
+      ],
+      "catalog_number": "Op. 32 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "3756a02e-1e03-5ea2-8232-c3718dd16138",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e021d348-6883-5ba2-b24a-f4d88ec085c5",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 31
+        }
+      ]
+    },
+    {
+      "key": "op36-1",
+      "parent_key": "op36",
+      "sequence": 1,
+      "title_original": "Das Rosenband",
+      "title_zh": "玫瑰花带",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "玫瑰丝带"
+      ],
+      "catalog_number": "Op. 36 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Gottlieb Klopstock",
+          "name_zh": "弗里德里希·戈特利布·克洛普施托克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "48a1b6f7-730e-53c2-83dd-ba7b79f1685a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "de4241d3-28f0-5209-88cb-4bdb4243c619",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "op36-2",
+      "parent_key": "op36",
+      "sequence": 2,
+      "title_original": "Für fünfzehn Pfennige",
+      "title_zh": "为了十五芬尼",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Für funfzehn Pfennige"
+      ],
+      "catalog_number": "Op. 36 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ddbb5f11-fbea-576d-b185-1b3ee63717ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "de4241d3-28f0-5209-88cb-4bdb4243c619",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 17
+        }
+      ]
+    },
+    {
+      "key": "op36-3",
+      "parent_key": "op36",
+      "sequence": 3,
+      "title_original": "Hat gesagt – bleibt's nicht dabei",
+      "title_zh": "说归说，可不作数",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hat gesagt - bleibt's nicht dabei",
+        "Mein Vater hat gesagt"
+      ],
+      "catalog_number": "Op. 36 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "0d29a17c-a5f0-5725-b5e0-e694472b8b66",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "de4241d3-28f0-5209-88cb-4bdb4243c619",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "op36-4",
+      "parent_key": "op36",
+      "sequence": 4,
+      "title_original": "Anbetung",
+      "title_zh": "崇拜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱慕"
+      ],
+      "catalog_number": "Op. 36 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 升 C 大调 · 独唱与钢琴",
+          "key": "升 C 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "64a3969d-b7ee-5a30-bd3e-b0f794712681",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "de4241d3-28f0-5209-88cb-4bdb4243c619",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "op37-2",
+      "parent_key": "op37",
+      "sequence": 2,
+      "title_original": "Ich liebe dich",
+      "title_zh": "我爱你",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Vier adlige Rosse"
+      ],
+      "catalog_number": "Op. 37 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Detlev von Liliencron",
+          "name_zh": "德特勒夫·冯·利林克龙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1e46272a-e7ae-5d48-9d75-19574113fe8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "op37-3",
+      "parent_key": "op37",
+      "sequence": 3,
+      "title_original": "Meinem Kinde",
+      "title_zh": "致我的孩子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Du schläfst"
+      ],
+      "catalog_number": "Op. 37 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Falke",
+          "name_zh": "古斯塔夫·法尔克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d2f14a74-8f39-5a52-a2cf-a4421000e089",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "op37-4",
+      "parent_key": "op37",
+      "sequence": 4,
+      "title_original": "Mein Auge",
+      "title_zh": "我的眼睛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Du bist mein Auge"
+      ],
+      "catalog_number": "Op. 37 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Richard Dehmel",
+          "name_zh": "理查德·德默尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1e5ade55-b1f8-5f5e-a54b-03c871e8ea24",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "op37-5",
+      "parent_key": "op37",
+      "sequence": 5,
+      "title_original": "Herr Lenz",
+      "title_zh": "春天先生",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春先生",
+        "Herr Lenz springt heute durch die Stadt"
+      ],
+      "catalog_number": "Op. 37 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel von Bodman",
+          "name_zh": "埃马努埃尔·冯·博德曼"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "d51541f6-4e29-5102-bfcc-97b039823d76",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "op37-6",
+      "parent_key": "op37",
+      "sequence": 6,
+      "title_original": "Hochzeitlich Lied",
+      "title_zh": "婚礼之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 37 No. 6",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Anton Lindner",
+          "name_zh": "安东·林德纳"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "33d958e0-1e2d-51dc-8267-8c5a2a097e16",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "op56-1",
+      "parent_key": "op56",
+      "sequence": 1,
+      "title_original": "Gefunden",
+      "title_zh": "找到了",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "发现",
+        "Ich ging im Walde so für mich hin"
+      ],
+      "catalog_number": "Op. 56 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "471e7892-e906-5569-a294-0884c2271f7c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 56,
+          "page_end": 58
+        }
+      ]
+    },
+    {
+      "key": "op56-2",
+      "parent_key": "op56",
+      "sequence": 2,
+      "title_original": "Blindenklage",
+      "title_zh": "盲人的哀诉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 56 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Henckell",
+          "name_zh": "卡尔·亨克尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "dacfd965-08bb-5783-869c-ba73f681fd67",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 43,
+          "page_end": 47
+        }
+      ]
+    },
+    {
+      "key": "op56-3",
+      "parent_key": "op56",
+      "sequence": 3,
+      "title_original": "Im Spätboot",
+      "title_zh": "在晚班船上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "晚船"
+      ],
+      "catalog_number": "Op. 56 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Conrad Ferdinand Meyer",
+          "name_zh": "康拉德·费迪南德·迈耶尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · 降 D 大调 · 男低音与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "fe2d5f30-3d59-5204-a5a8-c51a74c75c06",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 35
+        }
+      ]
+    },
+    {
+      "key": "op56-4",
+      "parent_key": "op56",
+      "sequence": 4,
+      "title_original": "Mit deinen blauen Augen",
+      "title_zh": "你用蓝色的眼睛",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 56 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "55d0fc9b-edcd-5c4e-983c-8f15adf80c6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 22
+        }
+      ]
+    },
+    {
+      "key": "op56-5",
+      "parent_key": "op56",
+      "sequence": 5,
+      "title_original": "Frühlingsfeier",
+      "title_zh": "春天的祭典",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春之祭",
+        "Das ist des Frühlings traurige Lust"
+      ],
+      "catalog_number": "Op. 56 No. 5",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "2e524a2c-4eac-5c1d-86cd-818e6314569e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 68,
+          "page_end": 75
+        }
+      ]
+    },
+    {
+      "key": "op56-6",
+      "parent_key": "op56",
+      "sequence": 6,
+      "title_original": "Die heiligen drei Könige aus Morgenland",
+      "title_zh": "来自东方的三圣王",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三王来朝"
+      ],
+      "catalog_number": "Op. 56 No. 6",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock原调版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "449e33f0-608a-5e44-aa63-48f1ad815d9e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d2139da1-68e1-5b7d-8712-2dcdcff1ebd9",
+          "role": "contained",
+          "page_start": 9,
+          "page_end": 13
+        }
+      ]
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1290",
+      "versions": [
+        {
+          "label": "Aibl高声部版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "ee60b8ca-f8e6-5394-93f2-4a5b25c5a137",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1292",
+      "versions": [
+        {
+          "label": "Aibl高声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "be0582a7-6d6b-52fb-93ce-15511233e8ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1294",
+      "versions": [
+        {
+          "label": "Aibl高声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "fb157794-ffbc-51fc-940a-265f51a5b952",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1293",
+      "versions": [
+        {
+          "label": "Aibl高声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "5a9434bd-21e7-5ce6-868d-c4335a9f74d6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-1290",
+      "title_original": "Nichts",
+      "parent_key": "op10"
+    },
+    {
+      "id": "rep-1292",
+      "title_original": "Die Nacht",
+      "parent_key": "op10"
+    },
+    {
+      "id": "rep-1294",
+      "title_original": "Allerseelen",
+      "parent_key": "op10"
+    },
+    {
+      "id": "rep-1293",
+      "title_original": "Morgen!",
+      "parent_key": "op27"
+    }
+  ]
+}
