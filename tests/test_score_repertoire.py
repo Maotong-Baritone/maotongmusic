@@ -355,7 +355,9 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                   "6cc1aeee-f814-505d-be13-07b75b01d5fe",
                   "122c7ec1-d145-5d5e-99c4-4c099583961a",
                   "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb",
-                  "9a01e390-b359-5eac-a397-d86ba017c885"}
+                  "9a01e390-b359-5eac-a397-d86ba017c885",
+                  "325b978c-2794-504c-8d92-81093161f208",
+                  "ab2f5cb9-dce1-59ed-a710-d211a724cfc3"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])

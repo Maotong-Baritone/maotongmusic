@@ -196,6 +196,8 @@
     {"id": "composer-0192", "name": "Sergey Taneyev", "name_zh": "塔涅耶夫", "route_key": "sergey-taneyev", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0193", "name": "Georgy Catoire", "name_zh": "卡图阿尔", "route_key": "georgy-catoire", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0194", "name": "Edvard Grieg", "name_zh": "爱德华·格里格", "route_key": "edvard-grieg", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0195", "name": "Halfdan Kjerulf", "name_zh": "哈夫丹·谢鲁尔夫", "route_key": "halfdan-kjerulf", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0195", "name": "Halfdan Kjerulf", "name_zh": "哈夫丹·谢鲁尔夫", "route_key": "halfdan-kjerulf", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0196", "name": "Agathe Backer Grøndahl", "name_zh": "阿加特·巴克尔-格伦达尔", "route_key": "agathe-backer-grøndahl", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0197", "name": "Christian Sinding", "name_zh": "克里斯蒂安·辛丁", "route_key": "christian-sinding", "birth_year": null, "birth_year_source": null}
   ]
 }
