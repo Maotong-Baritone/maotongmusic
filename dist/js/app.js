@@ -432,7 +432,9 @@ async function loadData() {
 
     } catch (error) {
         console.error(error);
-        listSection.innerHTML = `<div class="alert alert-danger w-100 text-center">数据加载失败: ${escapeHtml(error.message)}<br>请稍后刷新重试。</div>`;
+        listSection.innerHTML = `<div class="alert alert-danger w-100 text-center">数据加载失败: ${escapeHtml(error.message)}<br><button type="button" class="btn btn-sm btn-outline-danger mt-2" onclick="loadData()">重新加载</button></div>`;
+        document.querySelectorAll('.count-badge').forEach(badge => { badge.innerText = '–'; });
+        document.getElementById('filteredCount').innerText = '未加载';
     }
 }
 
@@ -747,7 +749,7 @@ function matchesVoiceType(value, query) {
     const needle = normalizeStr(normalizeVoiceType(query));
     if (!needle) return true;
     // 高/中/低声部不能互相替代；低男中音也保留独立入口。
-    if (needle === '男中音') return /(?<!低)男中音/.test(voice);
+    if (needle === '男中音') return /(^|[^低])男中音/.test(voice);
     return voice.includes(needle);
 }
 
@@ -773,7 +775,7 @@ function compileSearchQuery(query) {
 let commonNamesFor;
 function searchDocumentFor(item) {
     if (searchDocuments.has(item)) return searchDocuments.get(item);
-    commonNamesFor ??= window.SearchAliases?.create(normalizeSearch) || (() => '');
+    if (!commonNamesFor) commonNamesFor = window.SearchAliases?.create(normalizeSearch) || (() => '');
     const titleMetadata = item.bilingual_title || {};
     const titleAliases = [titleMetadata.source_title, ...(titleMetadata.aliases_original || []), ...(titleMetadata.aliases_zh || []), commonNamesFor(item)].filter(Boolean).join(' ');
     const fields = [item.title, item.work, composerSearchText(item.composer), normalizeVoiceType(item.voice_types), item.search_text ?? item.description, titleAliases]

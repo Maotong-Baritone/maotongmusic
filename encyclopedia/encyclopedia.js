@@ -56,10 +56,10 @@
         const byId = new Map(rows.map(row => [row.id, row]));
         if (byId.size !== rows.length) throw new Error('Duplicate category ID');
         return rows.flatMap(row => {
-            if (!Object.hasOwn(row, 'target_id')) return [row];
+            if (!Object.prototype.hasOwnProperty.call(row, 'target_id')) return [row];
             const target = byId.get(row.target_id);
             const parent = byId.get(row.parent_id);
-            if (!target || !parent || Object.hasOwn(target, 'target_id') || Object.hasOwn(parent, 'target_id')) return [];
+            if (!target || !parent || Object.prototype.hasOwnProperty.call(target, 'target_id') || Object.prototype.hasOwnProperty.call(parent, 'target_id')) return [];
             const {name_zh, name_en, description, icon, date_label} = target;
             return [{name_zh, name_en, description, icon, date_label, ...row}];
         });

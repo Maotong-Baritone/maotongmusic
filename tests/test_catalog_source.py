@@ -19,7 +19,7 @@ let bundle={schema_version:1,scores:[{title:'重复曲目'}],logs:[],literature:
 let requests=[],broken=false,tamper=false,invalidKey=false;
 function bytes(){return new TextEncoder().encode(JSON.stringify(bundle));}
 function hash(){return crypto.createHash('sha256').update(bytes()).digest('hex');}
-const context={window:{},document:{baseURI:'https://maotong.me/maotongmusic/'},URL,Date,TextDecoder,Uint8Array,crypto:crypto.webcrypto,
+const context={AbortController,setTimeout,clearTimeout,window:{},document:{baseURI:'https://maotong.me/maotongmusic/'},URL,Date,TextDecoder,Uint8Array,crypto:crypto.webcrypto,
  fetch:async(url,options)=>{requests.push({url,options});assert(!url.endsWith('/data.json'));
   if(url.includes('current.json'))return {ok:!broken,json:async()=>({schema_version:1,revision:hash(),key:invalidKey?'../private.json':`website/releases/${hash()}.json`,score_count:bundle.scores.length,document_count:0})};
   return {ok:true,arrayBuffer:async()=>tamper?new TextEncoder().encode('wrong bytes').buffer:bytes().buffer};}};

@@ -20,8 +20,8 @@
     };
     MUSIC_RESOURCES.forEach(item => {
         const fallback = legacyTaxonomy[item.category] || ['其他', '其他专业资源'];
-        item.area ||= fallback[0];
-        item.usage ||= fallback[1];
+        item.area = item.area || fallback[0];
+        item.usage = item.usage || fallback[1];
     });
 
     const areas = ['全部', '表演', '创作与理论', '研究', '教育', '职业'];

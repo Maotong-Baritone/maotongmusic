@@ -4,10 +4,26 @@
     const PARTS = ['scores', 'logs', 'literature', 'lyrics'];
     const HASH = /^[a-f0-9]{64}$/;
 
+    // A connection that never answers must not leave the page waiting for ever: give up and ask once more.
+    async function request(address, options) {
+        for (let attempt = 0; ; attempt++) {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), 15000);
+            try {
+                const response = await fetch(address, Object.assign({signal: controller.signal}, options));
+                if (response.ok || response.status < 500 || attempt) return response;
+            } catch (error) {
+                if (attempt) throw new Error('暂时连不上乐谱目录，可能是网络不稳定');
+            } finally {
+                clearTimeout(timer);
+            }
+        }
+    }
+
     async function readVerified(address, expected) {
         const url = new URL(address);
         for (let attempt=0;attempt<2;attempt++) {
-            const response = await fetch(url.href, {cache:attempt?'no-store':'force-cache'});
+            const response = await request(url.href, {cache:attempt?'no-store':'force-cache'});
             if (!response.ok) throw new Error('暂时无法读取云端资料，请稍后刷新重试');
             const bytes = await response.arrayBuffer();
             const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)), b => b.toString(16).padStart(2,'0')).join('');
@@ -42,7 +58,7 @@
                 return piece.rows.map((row, position) => {
                     row.public_id = publicId(row.p);
                     delete row.p;
-                    row.filename ??= `${row.public_id}.pdf`;
+                    row.filename = row.filename || `${row.public_id}.pdf`;
                     places.set(row, {piece, position});
                     return row;
                 });
@@ -80,7 +96,7 @@
         const manifestUrl = new URL(source.manifestUrl, document.baseURI);
         if (manifestUrl.protocol !== 'https:') throw new Error('云端目录必须使用 HTTPS');
         manifestUrl.searchParams.set('v', Date.now().toString());
-        const response = await fetch(manifestUrl.href, {cache:'no-store'});
+        const response = await request(manifestUrl.href, {cache:'no-store'});
         if (!response.ok) throw new Error('暂时无法读取云端目录，请稍后刷新重试');
         const pointer = await response.json();
         if (pointer.schema_version !== 1 || !HASH.test(pointer.revision) ||

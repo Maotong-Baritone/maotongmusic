@@ -252,7 +252,7 @@
             if (!s || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(s.public_id || '')) err(where, '谱件 public_id 无效');
             else if (seen.has(s.public_id)) err(where, '谱件重复 ' + s.public_id);
             else seen.add(s.public_id);
-            if (s && s.role != null && !Object.hasOwn(SCORE_ROLES, s.role)) err(where, '未知谱件类型 ' + s.role);
+            if (s && s.role != null && !Object.prototype.hasOwnProperty.call(SCORE_ROLES, s.role)) err(where, '未知谱件类型 ' + s.role);
             // Pages count PDF file pages from 1. Leave them out unless checked against the file.
             const page = value => Number.isInteger(value) && value >= 1;
             if (s && s.page_start != null && !page(s.page_start)) err(where, '起始页须为正整数');
@@ -464,7 +464,7 @@
         c.yearFrom = year(params.get('year_from'));
         c.yearTo = year(params.get('year_to'));
         if (c.yearFrom != null && c.yearTo != null && c.yearFrom > c.yearTo) [c.yearFrom, c.yearTo] = [c.yearTo, c.yearFrom];
-        if (Object.hasOwn(SORTS, params.get('sort'))) c.sort = params.get('sort');
+        if (Object.prototype.hasOwnProperty.call(SORTS, params.get('sort'))) c.sort = params.get('sort');
         return c;
     }
 

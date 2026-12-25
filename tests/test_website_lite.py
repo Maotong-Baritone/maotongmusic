@@ -72,7 +72,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const {entry,full,files}=JSON.parse(fs.readFileSync(process.argv[1],'utf8'));
 const fullBytes=new TextEncoder().encode(JSON.stringify(full)),revision=crypto.createHash('sha256').update(fullBytes).digest('hex');
 let requests=[],missing=null;
-const context={window:{},document:{baseURI:'https://maotong.me/maotongmusic/'},URL,Date,TextDecoder,Uint8Array,atob,console:{warn(){}},crypto:crypto.webcrypto,
+const context={AbortController,setTimeout,clearTimeout,window:{},document:{baseURI:'https://maotong.me/maotongmusic/'},URL,Date,TextDecoder,Uint8Array,atob,console:{warn(){}},crypto:crypto.webcrypto,
  fetch:async url=>{const key=new URL(url).pathname.slice(1);requests.push(key);
   if(key==='website/current.json')return {ok:true,json:async()=>({schema_version:1,revision,key:`website/releases/${revision}.json`,score_count:full.scores.length,document_count:0,lite:entry})};
   if(key===`website/releases/${revision}.json`)return {ok:true,arrayBuffer:async()=>fullBytes.buffer};
