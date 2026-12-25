@@ -348,7 +348,9 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
                        "795e3b46-dcda-5c83-8ce0-bd938038db89"}  # Duparc's thirteen Mélodies, no set of the composer's own
         shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
-                  "95575014-0080-5706-8e34-c2cad2f8cfa8"}  # Op. 38 is scanned two printed pages to a PDF page
+                  "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
+                  "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
+                  "ec74046a-851b-5097-be8c-88413a303fb1"}
         volumes, singles = {}, {}
         for v in versions:
             volumes.setdefault(v["work_id"], set()).update(s["public_id"] for s in v["scores"])

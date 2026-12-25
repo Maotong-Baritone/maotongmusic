@@ -182,6 +182,8 @@
     {"id": "composer-0178", "name": "Kevin T. Padworski", "name_zh": "凯文·帕德沃斯基", "route_key": "kevin-t-padworski", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0179", "name": "Michael Cox", "name_zh": "迈克尔·考克斯", "route_key": "michael-cox", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0180", "name": "Craig Curry", "name_zh": "克雷格·柯里", "route_key": "craig-curry", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0181", "name": "André J. Thomas", "name_zh": "安德烈·托马斯", "route_key": "andre-j-thomas", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0181", "name": "André J. Thomas", "name_zh": "安德烈·托马斯", "route_key": "andre-j-thomas", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0182", "name": "Georges Bizet", "name_zh": "比才", "route_key": "georges-bizet", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0183", "name": "Jules Massenet", "name_zh": "马斯奈", "route_key": "jules-massenet", "birth_year": null, "birth_year_source": null}
   ]
 }
