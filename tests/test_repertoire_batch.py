@@ -491,6 +491,30 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(after['versions']['versions'][-1]['id'], works[0]['id'] + '-v2')
         self.assertTrue(any('补 1 个谱件版本' in n for n in notes))
 
+    def test_a_new_song_can_join_a_set_the_repertoire_already_has(self):
+        self.sheets()
+        path = self.batch / 'batch.json'
+        batch = json.loads(path.read_text(encoding='utf-8'))
+        data, _ = rb.plan_import(self.batch, rb.load_data(self.data), True)
+        home = next(w for w in data['works']['works'] if w.get('batch_id') == batch['batch_id'])
+        song = {**batch['works'][0], 'key': 'spaet', 'title_original': 'Spätes Lied', 'parent_key': None, 'parent_id': home['id'],
+                'sequence': 9, 'scores': [], 'versions': []}
+        person = {'status': 'existing', 'id': home['composer_id'], 'name': batch['composer']['name'], 'route_key': batch['composer']['route_key']}
+        write = lambda **change: path.write_text(json.dumps(
+            {'batch_id': 'batch-later', 'composer': {**person, **change.pop('person', {})}, 'works': [{**song, **change}]}, ensure_ascii=False), encoding='utf-8')
+        review = rb.read_csv(self.batch / 'review.csv')
+        rb.write_csv(self.batch / 'review.csv', list(review[0]), [{**review[0], '编号': 'spaet'}])
+        new_tags = self.batch / 'new_tags.csv'
+        rb.write_csv(new_tags, list(rb.read_csv(new_tags)[0]), [])
+        write()
+        after, _ = rb.plan_import(self.batch, data, True)
+        self.assertEqual((after['works']['works'][-1]['parent_id'], after['works']['works'][-1]['sequence']), (home['id'], 9))
+        self.assertEqual(after['works']['works'][:-1], data['works']['works'])
+        for wrong in ({'parent_id': 'rep-9999'}, {'person': {'id': 'composer-9999'}}):
+            write(**wrong)
+            with self.assertRaises(rb.BatchError):
+                rb.plan_import(self.batch, data, True)
+
     def test_a_work_must_name_one_of_the_batch_composers(self):
         self.sheets()
         path = self.batch / 'batch.json'

@@ -1,0 +1,5317 @@
+{
+  "batch_id": "batch-085-wolf-songs",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0025",
+    "name": "Hugo Wolf",
+    "route_key": "hugo-wolf"
+  },
+  "works": [
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Gedichte von Eduard Mörike",
+        "默里克歌曲集"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "excerpt",
+          "note": "第1–12首，低声部版"
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mörike-Lieder",
+      "title_zh": "莫里克歌曲集",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Gedichte von Joseph von Eichendorff"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "excerpt",
+          "note": "第1–10首，低声部版"
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Eichendorff-Lieder",
+      "title_zh": "艾兴多夫歌曲集",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "excerpt",
+          "note": "低声部选曲15首"
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "excerpt",
+          "note": "第二册，第23–46首"
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Italienisches Liederbuch",
+      "title_zh": "意大利歌曲集",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sechs Gedichte von Gottfried Keller"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Alte Weisen",
+      "title_zh": "古老的曲调",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "6 Lieder für eine Frauenstimme",
+      "title_zh": "女声歌曲六首",
+      "genre": "song-cycle",
+      "text_authors": []
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "6 Gedichte von Scheffel, Mörike, Goethe und Kerner",
+      "title_zh": "舍费尔、莫里克、歌德与凯尔纳诗六首",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Joseph Victor von Scheffel",
+          "name_zh": "约瑟夫·维克多·冯·舍费尔"
+        },
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Drei Gedichte von Michelangelo"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "0500aa88-4d3b-5ad6-b232-9577bd36d65f",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "michelangelo-lieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gedichte von Michelangelo",
+      "title_zh": "米开朗基罗诗三首",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Michelangelo Buonarroti",
+          "name_zh": "米开朗基罗",
+          "role": "意大利语原诗"
+        },
+        {
+          "name": "Walter Robert-tornow",
+          "name_zh": "瓦尔特·罗伯特-托尔诺",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "71fb848c-334c-510b-8b85-8c10ebdf223c",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "reinick-lieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "3 Gedichte von Robert Reinick",
+      "title_zh": "莱尼克诗三首",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "434704d2-6c2e-55cf-b1ca-25b6dda0700a",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "vier-gedichte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "4 Gedichte nach Heine, Shakespeare und Lord Byron",
+      "title_zh": "海涅、莎士比亚与拜伦诗四首",
+      "genre": "song-cycle",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        },
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英语原诗"
+        },
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔",
+          "role": "德译"
+        },
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英语原诗"
+        },
+        {
+          "name": "Otto Gildemeister",
+          "name_zh": "奥托·吉尔德迈斯特",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder aus der Jugendzeit",
+      "title_zh": "青年时代歌曲集",
+      "genre": "song-cycle",
+      "text_authors": []
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8051546e-0b95-5c9d-8c10-0808820543ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 65,
+          "page_end": 67
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 7
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-01",
+      "parent_key": "moerike-lieder",
+      "sequence": 1,
+      "title_original": "Der Genesene an die Hoffnung",
+      "title_zh": "病愈者致希望",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-02",
+      "parent_key": "moerike-lieder",
+      "sequence": 2,
+      "title_original": "Der Knabe und das Immlein",
+      "title_zh": "男孩与小蜜蜂",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-03",
+      "parent_key": "moerike-lieder",
+      "sequence": 3,
+      "title_original": "Ein Stündlein wohl vor Tag",
+      "title_zh": "黎明前的一小时",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-04",
+      "parent_key": "moerike-lieder",
+      "sequence": 4,
+      "title_original": "Jägerlied",
+      "title_zh": "猎人之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "05a50ca8-90dd-5439-b2ee-dbdf9fba2f12",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 48,
+          "page_end": 51
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-05",
+      "parent_key": "moerike-lieder",
+      "sequence": 5,
+      "title_original": "Der Tambour",
+      "title_zh": "鼓手",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1035882f-adb0-5b2c-88cd-189ac547951c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 94,
+          "page_end": 95
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 27
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-07",
+      "parent_key": "moerike-lieder",
+      "sequence": 7,
+      "title_original": "Das verlassene Mägdlein",
+      "title_zh": "被遗弃的小女仆",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 31
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-08",
+      "parent_key": "moerike-lieder",
+      "sequence": 8,
+      "title_original": "Begegnung",
+      "title_zh": "相遇",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b0dace73-630c-588f-8f4d-be1eac897a0e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 58,
+          "page_end": 60
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 34
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-09",
+      "parent_key": "moerike-lieder",
+      "sequence": 9,
+      "title_original": "Nimmersatte Liebe",
+      "title_zh": "永不满足的爱",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Fußreise"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e215e101-f531-5469-9e1c-e645ffc7dc6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 88,
+          "page_end": 93
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 35,
+          "page_end": 39
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-10",
+      "parent_key": "moerike-lieder",
+      "sequence": 10,
+      "title_original": "Fussreise",
+      "title_zh": "徒步旅行",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 45
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-11",
+      "parent_key": "moerike-lieder",
+      "sequence": 11,
+      "title_original": "An eine Aeolsharfe",
+      "title_zh": "致风弦琴",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "52f758fa-c235-5821-a320-2588a03909f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 79,
+          "page_end": 82
+        },
+        {
+          "public_id": "83128890-a520-5e6c-9166-4534ff9e20cb",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 48
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-12",
+      "parent_key": "moerike-lieder",
+      "sequence": 12,
+      "title_original": "Verborgenheit",
+      "title_zh": "隐居",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a9dad868-d0d6-5ea3-8615-b6818c016c6f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 71,
+          "page_end": 76
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-15",
+      "parent_key": "moerike-lieder",
+      "sequence": 15,
+      "title_original": "Auf einer Wanderung",
+      "title_zh": "在徒步旅途中",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e78c65da-4683-5ab8-8928-7ec775b05a1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 68,
+          "page_end": 70
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-17",
+      "parent_key": "moerike-lieder",
+      "sequence": 17,
+      "title_original": "Der Gärtner",
+      "title_zh": "园丁",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a28f6004-941d-5a3f-8585-9f492b31ad64",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 98,
+          "page_end": 99
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-23",
+      "parent_key": "moerike-lieder",
+      "sequence": 23,
+      "title_original": "Auf ein altes Bild",
+      "title_zh": "题一幅古画",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "099d68a4-b348-5a91-b57a-1ceee0f19f94",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 104,
+          "page_end": 105
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-24",
+      "parent_key": "moerike-lieder",
+      "sequence": 24,
+      "title_original": "In der Frühe",
+      "title_zh": "在清晨",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0481b986-b1a4-558e-aabb-e3a53c23ecc1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 77,
+          "page_end": 78
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-28",
+      "parent_key": "moerike-lieder",
+      "sequence": 28,
+      "title_original": "Gebet",
+      "title_zh": "祈祷",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3e8c8401-ff06-5573-bb02-916c2012501e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 106,
+          "page_end": 108
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-30",
+      "parent_key": "moerike-lieder",
+      "sequence": 30,
+      "title_original": "Neue Liebe",
+      "title_zh": "新的爱",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6fedf8b2-5d1c-522e-acb5-04021e6d1394",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 96,
+          "page_end": 97
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-36",
+      "parent_key": "moerike-lieder",
+      "sequence": 36,
+      "title_original": "Lebe wohl",
+      "title_zh": "永别了",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "98886ba8-2911-50ae-840e-1773097f726f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 83,
+          "page_end": 87
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-42",
+      "parent_key": "moerike-lieder",
+      "sequence": 42,
+      "title_original": "Erstes Liebeslied eines Mädchens",
+      "title_zh": "女孩的第一首情歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Gesang Weyla's"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fd90d6ae-c601-561a-8e7e-01e3d9fd002a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 109,
+          "page_end": 110
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-46",
+      "parent_key": "moerike-lieder",
+      "sequence": 46,
+      "title_original": "Gesang Weylas",
+      "title_zh": "薇拉之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "72e32d41-54c4-504c-ac0f-1393319bf5eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 61,
+          "page_end": 64
+        }
+      ],
+      "collection_title": null,
+      "key": "moerike-lieder-50",
+      "parent_key": "moerike-lieder",
+      "sequence": 50,
+      "title_original": "Auftrag",
+      "title_zh": "差遣",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-01",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 1,
+      "title_original": "Der Freund",
+      "title_zh": "朋友",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-02",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 2,
+      "title_original": "Der Musikant",
+      "title_zh": "流浪艺人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 12
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-03",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 3,
+      "title_original": "Verschwiegene Liebe",
+      "title_zh": "沉默的爱",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2853ee06-9e1d-5a65-b198-d9d846a4cdf3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 44,
+          "page_end": 47
+        },
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-04",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 4,
+      "title_original": "Das Ständchen",
+      "title_zh": "小夜曲",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "士兵（第一首）"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ba7f2061-9a6f-5514-9287-70a1d2149f60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 37,
+          "page_end": 39
+        },
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-05",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 5,
+      "title_original": "Der Soldat I",
+      "title_zh": "士兵 I",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "士兵（第二首）"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "02677433-ed62-569f-a626-7fb4f938999e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 35,
+          "page_end": 36
+        },
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-06",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 6,
+      "title_original": "Der Soldat II",
+      "title_zh": "士兵 II",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 29
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-07",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 7,
+      "title_original": "Die Zigeunerin",
+      "title_zh": "吉普赛女郎",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 35
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-08",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 8,
+      "title_original": "Nachtzauber",
+      "title_zh": "夜之魔力",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 36,
+          "page_end": 39
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-09",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 9,
+      "title_original": "Der Schreckenberger",
+      "title_zh": "施莱肯贝格人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "d4fd1328-795e-5ff2-a066-b15a6573124a",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 43
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-10",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 10,
+      "title_original": "Der Glücksritter",
+      "title_zh": "寻欢作乐的骑士",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "1ed570d6-c1b1-5b98-89df-ac6be6a72df9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 43
+        }
+      ],
+      "collection_title": null,
+      "key": "eichendorff-lieder-17",
+      "parent_key": "eichendorff-lieder",
+      "sequence": 17,
+      "title_original": "Seemanns Abschied",
+      "title_zh": "水手的告别",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "竖琴师 I",
+        "Harfenspieler I",
+        "Wer sich der Einsamkeit ergibt"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d8752bf2-2f80-592f-aa7a-e9a532a93829",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 111,
+          "page_end": 113
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 3
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-01",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Wer sich der Einsamkeit ergiebt",
+      "title_zh": "投身孤独的人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "迷娘 III",
+        "Mignon III",
+        "So laßt mich scheinen"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a1fe254e-eb52-5ef7-9cca-118ec44dd249",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 116,
+          "page_end": 118
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 19
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-07",
+      "parent_key": null,
+      "sequence": 7,
+      "title_original": "So lasst mich scheinen, bis ich werde",
+      "title_zh": "请让我保持这幻象，直到梦圆",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Anakreon's Grab"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9195b8d1-2d0f-58f9-94a2-57388070f6da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 114,
+          "page_end": 115
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 114,
+          "page_end": 115
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-29",
+      "parent_key": null,
+      "sequence": 29,
+      "title_original": "Anakreons Grab",
+      "title_zh": "安纳克里翁的坟墓",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d69beb85-d5e9-5198-8e88-b2e93ffb68b7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 122,
+          "page_end": 125
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 128,
+          "page_end": 131
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-35",
+      "parent_key": null,
+      "sequence": 35,
+      "title_original": "Trunken müssen wir alle sein",
+      "title_zh": "我们都必须醉一场",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "ef0c414e-fd3d-5df3-9d19-7a463d3d6503",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 119,
+          "page_end": 121
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 132,
+          "page_end": 134
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-36",
+      "parent_key": null,
+      "sequence": 36,
+      "title_original": "So lang man nüchtern ist",
+      "title_zh": "只要人还清醒",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "92b8cc8a-2ce8-5d9a-b597-9d0a084bc27e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 126,
+          "page_end": 127
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 142,
+          "page_end": 143
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-39",
+      "parent_key": null,
+      "sequence": 39,
+      "title_original": "Nicht Gelegenheit macht Diebe",
+      "title_zh": "机会并不造就小偷",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Hoch beglückt in deiner Liebe"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3a3743c3-e17f-568c-95ce-7889a19ec851",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 128,
+          "page_end": 132
+        },
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "contained",
+          "page_start": 144,
+          "page_end": 147
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1268-40",
+      "parent_key": null,
+      "sequence": 40,
+      "title_original": "Hochbeglückt in deiner Liebe",
+      "title_zh": "在你的爱中无比幸福",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "parent_id": "rep-1268"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "cdc504fa-e385-5f88-b099-928bce17d262",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 146,
+          "page_end": 149
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 4
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-01",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Klinge, klinge, mein Pandero",
+      "title_zh": "响吧，响吧，我的小手鼓",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自阿尔瓦罗·费尔南德斯·德·阿尔梅达的西班牙诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7eaea50b-0ddc-581f-befb-9f358da10737",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 143,
+          "page_end": 145
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-04",
+      "parent_key": null,
+      "sequence": 4,
+      "title_original": "Treibe nur mit Lieben Spott",
+      "title_zh": "尽管嘲笑爱吧",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Auf dem grünen Balcon"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9ef64947-a548-5af0-b9c1-683be55cba7d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 150,
+          "page_end": 154
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 18
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-05",
+      "parent_key": null,
+      "sequence": 5,
+      "title_original": "Auf dem grünen Balkon",
+      "title_zh": "在绿色的阳台上",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "08c8ced8-e5fa-54d5-a559-fba6002c567b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 136,
+          "page_end": 139
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 21
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-06",
+      "parent_key": null,
+      "sequence": 6,
+      "title_original": "Wenn du zu den Blumen gehst",
+      "title_zh": "当你走向花丛",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b2b27864-2641-5278-94bb-df4723da9b52",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 133,
+          "page_end": 135
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 27
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-08",
+      "parent_key": null,
+      "sequence": 8,
+      "title_original": "Ich fuhr über Meer",
+      "title_zh": "我曾漂洋过海",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Liebe mir im Busen zündet' einen Brand"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "177a6012-5168-597f-9367-819dce2dff81",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 167,
+          "page_end": 169
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 53,
+          "page_end": 55
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-17",
+      "parent_key": null,
+      "sequence": 17,
+      "title_original": "Liebe mir im Busen",
+      "title_zh": "爱在我心中",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "71139ec1-95f6-5fd5-8c69-d072cf859789",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 163,
+          "page_end": 166
+        },
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "contained",
+          "page_start": 64,
+          "page_end": 67
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1269-20",
+      "parent_key": null,
+      "sequence": 20,
+      "title_original": "Ach, im Maien war's, im Maien",
+      "title_zh": "啊，那是在五月，在五月里",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "parent_id": "rep-1269"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9dcd2158-ce02-507c-a31c-09051ae302e5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 159,
+          "page_end": 162
+        },
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 4
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1270-01",
+      "parent_key": null,
+      "sequence": 1,
+      "title_original": "Nun bin ich dein",
+      "title_zh": "现今我是你的",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自伊塔大司铎的西班牙诗"
+        }
+      ],
+      "parent_id": "rep-1270"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0a01063e-837e-5dd9-b8a0-e859013f00b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 140,
+          "page_end": 142
+        },
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 10
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1270-03",
+      "parent_key": null,
+      "sequence": 3,
+      "title_original": "Nun wandre, Maria",
+      "title_zh": "走吧，玛丽亚",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自奥卡尼亚的西班牙诗"
+        }
+      ],
+      "parent_id": "rep-1270"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Müh'voll komm' ich und beladen"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "68b4d56f-8ad6-56f6-b984-f276dce7d19c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 155,
+          "page_end": 158
+        },
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 24
+        }
+      ],
+      "collection_title": null,
+      "key": "rep-1270-07",
+      "parent_key": null,
+      "sequence": 7,
+      "title_original": "Mühvoll komm' ich und beladen",
+      "title_zh": "我满怀辛劳与重担而来",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "谱面署译自唐·曼努埃尔·德尔·里奥的西班牙诗"
+        }
+      ],
+      "parent_id": "rep-1270"
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "faa6e3ef-1b13-5520-aa18-50569b628028",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 170,
+          "page_end": 173
+        },
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 4
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-01",
+      "parent_key": "alte-weisen",
+      "sequence": 1,
+      "title_original": "Tretet ein, hoher Krieger",
+      "title_zh": "进来吧，高贵的战士",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-02",
+      "parent_key": "alte-weisen",
+      "sequence": 2,
+      "title_original": "Singt mein Schatz wie ein Fink",
+      "title_zh": "我的爱人若像燕雀歌唱",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 8
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-03",
+      "parent_key": "alte-weisen",
+      "sequence": 3,
+      "title_original": "Du milchjunger Knabe",
+      "title_zh": "你这乳臭未干的少年",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 9,
+          "page_end": 11
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-04",
+      "parent_key": "alte-weisen",
+      "sequence": 4,
+      "title_original": "Wandl' ich in dem Morgentau",
+      "title_zh": "我漫步在晨露中",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 15
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-05",
+      "parent_key": "alte-weisen",
+      "sequence": 5,
+      "title_original": "Das Köhlerweib ist trunken",
+      "title_zh": "烧炭人的妻子醉了",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b1c1afb7-c892-5d43-86ad-272e1e61584f",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 18
+        }
+      ],
+      "collection_title": null,
+      "key": "alte-weisen-06",
+      "parent_key": "alte-weisen",
+      "sequence": 6,
+      "title_original": "Wie glänzt der helle Mond",
+      "title_zh": "明月多么清冷",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Gottfried Keller",
+          "name_zh": "戈特弗里德·凯勒"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-01",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 1,
+      "title_original": "Morgentau",
+      "title_zh": "晨露",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "歌词取自旧歌本"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-02",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 2,
+      "title_original": "Das Vöglein",
+      "title_zh": "小鸟",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-03",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 3,
+      "title_original": "Die Spinnerin",
+      "title_zh": "纺纱女",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-04",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 4,
+      "title_original": "Wiegenlied im Sommer",
+      "title_zh": "夏日摇篮曲",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-05",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 5,
+      "title_original": "Wiegenlied im Winter",
+      "title_zh": "冬日摇篮曲",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "51f5635a-5293-5633-b83b-90ffd1320b98",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 30
+        },
+        {
+          "public_id": "a41bab2e-fe13-5173-8600-d1f73a8761b0",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 25
+        }
+      ],
+      "collection_title": null,
+      "key": "lieder-frauenstimme-06",
+      "parent_key": "lieder-frauenstimme",
+      "sequence": 6,
+      "title_original": "Mausfallen-Sprüchlein",
+      "title_zh": "捕鼠咒",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 5
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-01",
+      "parent_key": "sechs-gedichte",
+      "sequence": 1,
+      "title_original": "Wächterlied auf der Wartburg",
+      "title_zh": "瓦特堡守夜人之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph Victor von Scheffel",
+          "name_zh": "约瑟夫·维克多·冯·舍费尔"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-02",
+      "parent_key": "sechs-gedichte",
+      "sequence": 2,
+      "title_original": "Der König bei der Krönung",
+      "title_zh": "加冕时的国王",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "比特罗尔夫",
+        "Biterolf im Lager von Akkon, 1190"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2139534b-5177-5e3f-9efc-c0f591fab244",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 33,
+          "page_end": 34
+        },
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-03",
+      "parent_key": "sechs-gedichte",
+      "sequence": 3,
+      "title_original": "Biterolf",
+      "title_zh": "比特罗夫",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Joseph Victor von Scheffel",
+          "name_zh": "约瑟夫·维克多·冯·舍费尔"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 11
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-04",
+      "parent_key": "sechs-gedichte",
+      "sequence": 4,
+      "title_original": "Beherzigung",
+      "title_zh": "铭记于心",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-05",
+      "parent_key": "sechs-gedichte",
+      "sequence": 5,
+      "title_original": "Wanderers Nachtlied",
+      "title_zh": "流浪者的夜歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "33956ce7-b787-51dc-9d3d-dde6d713c54c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 31,
+          "page_end": 32
+        },
+        {
+          "public_id": "835e939a-1149-5e1d-92cf-5c29e89658d4",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "collection_title": null,
+      "key": "sechs-gedichte-06",
+      "parent_key": "sechs-gedichte",
+      "sequence": 6,
+      "title_original": "Zur Ruh, zur Ruh!",
+      "title_zh": "安息吧，安息吧！",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "0500aa88-4d3b-5ad6-b232-9577bd36d65f",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "collection_title": null,
+      "key": "michelangelo-lieder-01",
+      "parent_key": "michelangelo-lieder",
+      "sequence": 1,
+      "title_original": "Wohl denk' ich oft",
+      "title_zh": "我时常想起",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Michelangelo Buonarroti",
+          "name_zh": "米开朗基罗",
+          "role": "意大利语原诗"
+        },
+        {
+          "name": "Walter Robert-tornow",
+          "name_zh": "瓦尔特·罗伯特-托尔诺",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c2a9213b-e870-5bb9-9f6b-c05a979a625c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 186,
+          "page_end": 188
+        },
+        {
+          "public_id": "0500aa88-4d3b-5ad6-b232-9577bd36d65f",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 5
+        }
+      ],
+      "collection_title": null,
+      "key": "michelangelo-lieder-02",
+      "parent_key": "michelangelo-lieder",
+      "sequence": 2,
+      "title_original": "Alles endet, was entstehet",
+      "title_zh": "一切生成的必将毁灭",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Michelangelo Buonarroti",
+          "name_zh": "米开朗基罗",
+          "role": "意大利语原诗"
+        },
+        {
+          "name": "Walter Robert-tornow",
+          "name_zh": "瓦尔特·罗伯特-托尔诺",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "0500aa88-4d3b-5ad6-b232-9577bd36d65f",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 9
+        }
+      ],
+      "collection_title": null,
+      "key": "michelangelo-lieder-03",
+      "parent_key": "michelangelo-lieder",
+      "sequence": 3,
+      "title_original": "Fühlt meine Seele",
+      "title_zh": "我的灵魂可感到",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Michelangelo Buonarroti",
+          "name_zh": "米开朗基罗",
+          "role": "意大利语原诗"
+        },
+        {
+          "name": "Walter Robert-tornow",
+          "name_zh": "瓦尔特·罗伯特-托尔诺",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "71fb848c-334c-510b-8b85-8c10ebdf223c",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 5
+        }
+      ],
+      "collection_title": null,
+      "key": "reinick-lieder-01",
+      "parent_key": "reinick-lieder",
+      "sequence": 1,
+      "title_original": "Gesellenlied",
+      "title_zh": "学徒之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "71fb848c-334c-510b-8b85-8c10ebdf223c",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 8
+        }
+      ],
+      "collection_title": null,
+      "key": "reinick-lieder-02",
+      "parent_key": "reinick-lieder",
+      "sequence": 2,
+      "title_original": "Morgenstimmung",
+      "title_zh": "清晨的心境",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "71fb848c-334c-510b-8b85-8c10ebdf223c",
+          "role": "contained",
+          "page_start": 9,
+          "page_end": 12
+        }
+      ],
+      "collection_title": null,
+      "key": "reinick-lieder-03",
+      "parent_key": "reinick-lieder",
+      "sequence": 3,
+      "title_original": "Skolie",
+      "title_zh": "饮酒歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Robert Reinick",
+          "name_zh": "罗伯特·莱尼克"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "434704d2-6c2e-55cf-b1ca-25b6dda0700a",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "collection_title": null,
+      "key": "vier-gedichte-01",
+      "parent_key": "vier-gedichte",
+      "sequence": 1,
+      "title_original": "Wo wird einst",
+      "title_zh": "何处将是",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "434704d2-6c2e-55cf-b1ca-25b6dda0700a",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 4
+        }
+      ],
+      "collection_title": null,
+      "key": "vier-gedichte-02",
+      "parent_key": "vier-gedichte",
+      "sequence": 2,
+      "title_original": "Lied des transferierten Zettel",
+      "title_zh": "变形的波顿之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英语原诗"
+        },
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "434704d2-6c2e-55cf-b1ca-25b6dda0700a",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 7
+        }
+      ],
+      "collection_title": null,
+      "key": "vier-gedichte-03",
+      "parent_key": "vier-gedichte",
+      "sequence": 3,
+      "title_original": "Sonne der Schlummerlosen",
+      "title_zh": "不眠者的太阳",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英语原诗"
+        },
+        {
+          "name": "Otto Gildemeister",
+          "name_zh": "奥托·吉尔德迈斯特",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "434704d2-6c2e-55cf-b1ca-25b6dda0700a",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 10
+        }
+      ],
+      "collection_title": null,
+      "key": "vier-gedichte-04",
+      "parent_key": "vier-gedichte",
+      "sequence": 4,
+      "title_original": "Keine gleicht von allen Schönen",
+      "title_zh": "没有一位佳人能与你相比",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Lord Byron",
+          "name_zh": "拜伦",
+          "role": "英语原诗"
+        },
+        {
+          "name": "Otto Gildemeister",
+          "name_zh": "奥托·吉尔德迈斯特",
+          "role": "德译"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-01",
+      "parent_key": "jugendzeit",
+      "sequence": 1,
+      "title_original": "An*",
+      "title_zh": "致某人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-02",
+      "parent_key": "jugendzeit",
+      "sequence": 2,
+      "title_original": "Wanderlied",
+      "title_zh": "漫游之歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "歌词取自旧歌本"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 15
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-03",
+      "parent_key": "jugendzeit",
+      "sequence": 3,
+      "title_original": "Traurige Wege",
+      "title_zh": "忧伤的路",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-04",
+      "parent_key": "jugendzeit",
+      "sequence": 4,
+      "title_original": "Nächtliche Wanderung",
+      "title_zh": "夜间漫游",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 31
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-05",
+      "parent_key": "jugendzeit",
+      "sequence": 5,
+      "title_original": "Das Kind am Brunnen",
+      "title_zh": "井边的孩子",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 34
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-06",
+      "parent_key": "jugendzeit",
+      "sequence": 6,
+      "title_original": "Über Nacht",
+      "title_zh": "一夜之间",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Julius Sturm",
+          "name_zh": "尤利乌斯·施图尔姆"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 35,
+          "page_end": 38
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-07",
+      "parent_key": "jugendzeit",
+      "sequence": 7,
+      "title_original": "Ich stand in dunkeln Träumen",
+      "title_zh": "我在昏暗的梦中伫立",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 39,
+          "page_end": 41
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-08",
+      "parent_key": "jugendzeit",
+      "sequence": 8,
+      "title_original": "Das ist ein Brausen und Heulen",
+      "title_zh": "狂风呼啸",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 42,
+          "page_end": 43
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-09",
+      "parent_key": "jugendzeit",
+      "sequence": 9,
+      "title_original": "Wo ich bin, mich rings umdunkelt",
+      "title_zh": "无论我在何处，黑暗环绕着我",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 44,
+          "page_end": 46
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-10",
+      "parent_key": "jugendzeit",
+      "sequence": 10,
+      "title_original": "Aus meinen großen Schmerzen",
+      "title_zh": "从我巨大的痛苦中",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 47,
+          "page_end": 50
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-11",
+      "parent_key": "jugendzeit",
+      "sequence": 11,
+      "title_original": "Es war ein alter König",
+      "title_zh": "从前有位老国王",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 51,
+          "page_end": 53
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-12",
+      "parent_key": "jugendzeit",
+      "sequence": 12,
+      "title_original": "Ernst ist der Frühling",
+      "title_zh": "严肃的春天",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "10686724-da11-503d-89bd-5f2871ca7a4d",
+          "role": "contained",
+          "page_start": 54,
+          "page_end": 57
+        }
+      ],
+      "collection_title": null,
+      "key": "jugendzeit-13",
+      "parent_key": "jugendzeit",
+      "sequence": 13,
+      "title_original": "Bescheidene Liebe",
+      "title_zh": "谦逊的爱",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Auch kleine Dinge können uns entzücken"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f2e154c8-7d1a-50f3-a4de-d5ba71742290",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 178,
+          "page_end": 179
+        },
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-01",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 1,
+      "title_original": "Auch kleine Dinge",
+      "title_zh": "哪怕是微小的事物",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · 升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "18f75e45-4c45-502f-8904-64266b35c5b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 174,
+          "page_end": 175
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-03",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 3,
+      "title_original": "Ihr seid die Allerschönste",
+      "title_zh": "您是最美的一位",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-04",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 4,
+      "title_original": "Gesegnet sei, durch den die Welt entstund",
+      "title_zh": "赞美那创造世界的主",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-07",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 7,
+      "title_original": "Der Mond hat eine schwere Klag' erhoben",
+      "title_zh": "月亮提出了沉重的控诉",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-08",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 8,
+      "title_original": "Nun lass uns Frieden schließen",
+      "title_zh": "让我们讲和吧",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-15",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 15,
+      "title_original": "Mein Liebster ist so klein",
+      "title_zh": "我的爱人那么小",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "bebfa22d-cb8e-525f-aee6-c6ea737524dc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 176,
+          "page_end": 177
+        },
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 25
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-17",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 17,
+      "title_original": "Und willst du deinen Liebsten sterben sehen",
+      "title_zh": "若你想见你的爱人死去",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 27
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-18",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 18,
+      "title_original": "Heb' auf dein blondes Haupt",
+      "title_zh": "抬起你金发的头",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 29
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-19",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 19,
+      "title_original": "Wir haben beide lange Zeit geschwiegen",
+      "title_zh": "我们俩沉默了许久",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 33
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-22",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 22,
+      "title_original": "Ein Ständchen Euch zu bringen",
+      "title_zh": "来为您献上一首小夜曲",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-23",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 23,
+      "title_original": "Was für ein Lied soll dir gesungen werden",
+      "title_zh": "该为你唱怎样的歌",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 4
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-24",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 24,
+      "title_original": "Ich esse nun mein Brot nicht trocken mehr",
+      "title_zh": "我的面包如今不再干吃",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "3ab9a4b2-3525-5200-91f4-96ee96989d39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 180,
+          "page_end": 181
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-25",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 25,
+      "title_original": "Mein Liebster hat zu Tische mich geladen",
+      "title_zh": "我的爱人请我赴宴",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 8
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-26",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 26,
+      "title_original": "Ich ließ mir sagen und mir ward erzählt",
+      "title_zh": "我听人说起",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 35
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 9,
+          "page_end": 10
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-27",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 27,
+      "title_original": "Schon streckt' ich aus im Bett die müden Glieder",
+      "title_zh": "我已在床上舒展疲惫的四肢",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 11,
+          "page_end": 12
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-28",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 28,
+      "title_original": "Du sagst mir, dass ich keine Fürstin sei",
+      "title_zh": "你说我不是侯爵夫人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 14
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-29",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 29,
+      "title_original": "Wohl kenn' ich Euren Stand",
+      "title_zh": "我深知您的身份",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 15,
+          "page_end": 16
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-30",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 30,
+      "title_original": "Lass sie nur gehn, die so die Stolze spielt",
+      "title_zh": "随她去吧，那故作高傲的女人",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 18
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-31",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 31,
+      "title_original": "Wie soll ich fröhlich sein",
+      "title_zh": "我怎能快乐欢笑",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 20
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-32",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 32,
+      "title_original": "Was soll der Zorn, mein Schatz",
+      "title_zh": "我的宝贝，你为何发怒",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 36,
+          "page_end": 37
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 22
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-33",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 33,
+      "title_original": "Sterb' ich, so hüllt in Blumen meine Glieder",
+      "title_zh": "若我死去，请用鲜花覆盖我的身体",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 38,
+          "page_end": 41
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 23,
+          "page_end": 25
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-34",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 34,
+      "title_original": "Und steht Ihr früh am Morgen auf vom Bette",
+      "title_zh": "当您清晨从床上起身",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 42,
+          "page_end": 45
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 28
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-35",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 35,
+      "title_original": "Benedeit die sel'ge Mutter",
+      "title_zh": "愿那有福的母亲受赞美",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "versions": [
+        {
+          "label": "低声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "79d258b9-ef1b-57df-9393-3ebc4d71ab8f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 184,
+          "page_end": 185
+        },
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 47
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 30
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-36",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 36,
+      "title_original": "Wenn du, mein Liebster, steigst zum Himmel auf",
+      "title_zh": "当你，我亲爱的，升入天堂",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "legacy",
+      "aliases": [
+        "Wie viele Zeit verlor ich, dich zu lieben"
+      ],
+      "versions": [
+        {
+          "label": "低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fdee4506-5e79-5364-b349-fa37f8cc63d5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "76e3fcca-4e7c-5ebb-99c4-809773036e64",
+          "role": "contained",
+          "page_start": 182,
+          "page_end": 183
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 31,
+          "page_end": 32
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-37",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 37,
+      "title_original": "Wie viele Zeit verlor ich",
+      "title_zh": "我虚度了多少光阴",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 33,
+          "page_end": 34
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-38",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 38,
+      "title_original": "Wenn du mich mit den Augen streifst und lachst",
+      "title_zh": "当你用目光掠过我，笑了",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 35,
+          "page_end": 36
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-39",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 39,
+      "title_original": "Gesegnet sei das Grün",
+      "title_zh": "赞美那绿色",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 37,
+          "page_end": 38
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-40",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 40,
+      "title_original": "O wär' dein Haus durchsichtig wie ein Glas",
+      "title_zh": "愿你的屋子透明如玻璃",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 39
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-41",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 41,
+      "title_original": "Heut' Nacht erhob ich mich um Mitternacht",
+      "title_zh": "今夜我在午夜起身",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 40
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-42",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 42,
+      "title_original": "Nicht länger kann ich singen",
+      "title_zh": "我再也唱不下去了",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 41,
+          "page_end": 42
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-43",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 43,
+      "title_original": "Schweig' einmal still",
+      "title_zh": "你给我安静一会儿",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 43,
+          "page_end": 45
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-44",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 44,
+      "title_original": "O wüsstest du, wie viel ich deinetwegen",
+      "title_zh": "你可知道我为你",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 48
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-45",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 45,
+      "title_original": "Verschling' der Abgrund meines Liebsten Hütte",
+      "title_zh": "愿深渊吞没我爱人的小屋",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    },
+    {
+      "catalog_number": null,
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e0c4698d-9f1e-57d0-b890-f6c98aec3e77",
+          "role": "contained",
+          "page_start": 48,
+          "page_end": 49
+        },
+        {
+          "public_id": "ba912596-42d6-50b9-ae82-9900dfb2b28e",
+          "role": "contained",
+          "page_start": 49,
+          "page_end": 50
+        }
+      ],
+      "collection_title": null,
+      "key": "italienisches-liederbuch-46",
+      "parent_key": "italienisches-liederbuch",
+      "sequence": 46,
+      "title_original": "Ich hab' in Penna einen Liebsten wohnen",
+      "title_zh": "我有个爱人住在彭纳",
+      "genre": "art-song",
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自意大利民歌"
+        }
+      ]
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1272",
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e4df111b-2b86-5e6d-8442-516b22ceefa9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1273",
+      "versions": [
+        {
+          "label": "低声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "032c759f-5740-5df5-80d3-853a832f3b05",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1271",
+      "versions": [
+        {
+          "label": "混声合唱与管弦乐版",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "edd8e2cf-e4c5-501c-9644-9eb559ffc34b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-1271",
+      "title_original": "Der Feuerreiter",
+      "parent_key": "moerike-lieder"
+    },
+    {
+      "id": "rep-1272",
+      "title_original": "Der Jäger",
+      "parent_key": "moerike-lieder"
+    },
+    {
+      "id": "rep-1273",
+      "title_original": "Er ist's",
+      "parent_key": "moerike-lieder"
+    }
+  ]
+}

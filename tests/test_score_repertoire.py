@@ -308,7 +308,6 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         for value in [c["name"] for c in fixture["composers"]] + [w["title_original"] for w in fixture["works"]]:
             self.assertNotIn(value, formal)
         self.assertNotIn("00000000-0000-4000-8000", formal)
-        self.assertNotIn("page_start", formal)
 
     def test_formal_contained_links_point_at_their_own_complete_set(self):
         sys.path.insert(0, str(ROOT / "tools"))
@@ -318,6 +317,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         for work in works.values():
             for score in work.get("scores", []):
                 if score.get("role") != "contained":
+                    continue
+                if "page_start" in score:  # read off the file: checked in the next test
                     continue
                 with self.subTest(work=work["id"], score=score["public_id"]):
                     parent = works[work["parent_id"]]
@@ -332,7 +333,39 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                         listed = {(n, rb.title_key(rb.track_title(t)[0]))
                                   for n, t in rb.contents(rows[score["public_id"]]["description"])}
                         self.assertIn((work["sequence"], rb.title_key(work["title_original"])), listed)
-                    self.assertNotIn("page_start", score)
+
+    def test_formal_page_ranges_fit_their_file_and_do_not_overlap(self):
+        # A part volume or an anthology may hold a song too, once its PDF pages have been read off the file.
+        rows = {r["public_id"]: r for r in json.loads((ROOT / "data.json").read_text(encoding="utf-8"))}
+        works = {w["id"]: w for w in json.loads((ROOT / "repertoire/data/works.json").read_text(encoding="utf-8"))["works"]}
+        versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
+        self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
+        plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
+        anthologies = {"76e3fcca-4e7c-5ebb-99c4-809773036e64"}  # Fifty Songs by Hugo Wolf, drawn from many sets
+        unlisted = {"213ee2f1-3ed0-595a-ba63-e809b96ece49", "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+                    "78bb6b21-0a0a-52d7-acf4-34252f2b1138"}  # descriptions without a full track list
+        held = {}
+        for work in works.values():
+            for score in work.get("scores", []):
+                if "page_start" not in score:
+                    continue
+                with self.subTest(work=work["id"], score=score["public_id"]):
+                    row = rows[score["public_id"]]
+                    self.assertEqual(score["role"], "contained")
+                    if score["public_id"] not in anthologies:
+                        self.assertIn(score["public_id"], {s["public_id"] for s in works[work["parent_id"]]["scores"]})
+                    if score["public_id"] not in unlisted:
+                        self.assertTrue(any(plain(t) in plain(row["description"]) for t in [work["title_original"], *work["aliases"]]))
+                    first, last = score["page_start"], score.get("page_end", score["page_start"])
+                    count = re.search(r"PDF共(\d+)页", row["description"])
+                    if count:
+                        self.assertLessEqual(last, int(count[1]))
+                    held.setdefault(score["public_id"], []).append((first, last))
+        self.assertGreaterEqual(len(held), 13)
+        for public_id, ranges in held.items():
+            ranges.sort()
+            with self.subTest(score=public_id):
+                self.assertTrue(all(a[1] < b[0] for a, b in zip(ranges, ranges[1:])), ranges)
 
 
 @unittest.skipUnless(shutil.which("node"), "requires Node.js")

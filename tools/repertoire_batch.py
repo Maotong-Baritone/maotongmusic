@@ -732,12 +732,18 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
             if link['public_id'] in taken and link['role'] != 'contained':
                 raise BatchError(f"{w['key']}：谱件 {link['public_id']} 已关联到其他作品")
         work_id = ids[w['key']]
+        parent_id = ids.get(w['parent_key']) if w['parent_key'] else None
+        if w.get('parent_id'):  # a song of a set the repertoire already has
+            home = next((x for x in data['works']['works'] if x['id'] == w['parent_id']), None)
+            if w['parent_key'] or home is None or home['composer_id'] != composer_ids[w.get('composer') if people else None]:
+                raise BatchError(f"{w['key']}：所属作品 {w['parent_id']} 不存在、作曲家不同，或与 parent_key 重复")
+            parent_id = home['id']
         works.append({
             'id': work_id, 'title_original': w['title_original'], 'title_zh': w['title_zh'],
             'title_zh_status': w['title_zh_status'] if w['title_zh'] else None, 'aliases': w['aliases'],
             'composer_id': composer_ids[w.get('composer') if people else None], 'text_authors': w['text_authors'],
             'composition_year_start': None, 'composition_year_end': None, 'catalog_number': w['catalog_number'],
-            'parent_id': ids.get(w['parent_key']) if w['parent_key'] else None, 'collection_title': w.get('collection_title'),
+            'parent_id': parent_id, 'collection_title': w.get('collection_title'),
             'sequence': w['sequence'], 'genre': w['genre'], 'period': w['period'], 'languages': w['languages'],
             'original_scoring': None, 'duration_minutes': None,
             'voices_designated': [], 'voices_recommended': [], 'difficulty': None, 'summary': None,
