@@ -1,0 +1,712 @@
+{
+  "batch_id": "batch-060-schubert-songs-5",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 218|D\\.\\ 222|D\\.\\ 239\\ No\\.\\ 6|D\\.\\ 262|D\\.\\ 271|D\\.\\ 272|D\\.\\ 273|D\\.\\ 274|D\\.\\ 301|D\\.\\ 302|D\\.\\ 303|D\\.\\ 305|D\\.\\ 306|D\\.\\ 307|D\\.\\ 308|D\\.\\ 320|D\\.\\ 329|D\\.\\ 342)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "andiegeliebte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Geliebte",
+      "title_zh": "致爱人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给爱人",
+        "致心上人"
+      ],
+      "catalog_number": "D. 303",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Ludwig Stoll",
+          "name_zh": "约瑟夫·路德维希·施托尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c8bb8847-1232-5766-afa4-870b32f3f154",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andiesonnekoniglichemorgensonne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Sonne (Königliche Morgensonne)",
+      "title_zh": "致太阳（庄严的朝阳）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致太阳",
+        "致朝阳"
+      ],
+      "catalog_number": "D. 272",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christoph August Tiedge",
+          "name_zh": "克里斯托夫·奥古斯特·蒂德格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "477df19c-bb01-5e97-9a07-524f7ccffdec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anmeinklavier",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An mein Klavier",
+      "title_zh": "致我的钢琴",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 342",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Friedrich Daniel Schubart",
+          "name_zh": "克里斯蒂安·弗里德里希·丹尼尔·舒巴特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38ae8d55-f2da-5ffb-927f-c5d85f655139",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derweiberfreund",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Weiberfreund",
+      "title_zh": "多情郎",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "多情的人",
+        "爱慕女子的人"
+      ],
+      "catalog_number": "D. 271",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Abraham Cowley",
+          "name_zh": "亚伯拉罕·考利",
+          "role": "英文原诗"
+        },
+        {
+          "name": "Josef Franz von Ratschky",
+          "name_zh": "约瑟夫·弗朗茨·冯·拉奇基",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7c08223e-2e39-5399-99de-1aa2cdbccad4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derzufriedene",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Zufriedene",
+      "title_zh": "知足的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "心满意足的人",
+        "知足者"
+      ],
+      "catalog_number": "D. 320",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Ludwig Reissig",
+          "name_zh": "克里斯蒂安·路德维希·赖西希"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "403b9055-695d-54a7-bf1d-b67abbad3374",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diedreisanger",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die drei Sänger",
+      "title_zh": "三位歌者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三个歌者",
+        "三位歌手"
+      ],
+      "catalog_number": "D. 329",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Friedrich Ludwig Bobrik",
+          "name_zh": "约翰·弗里德里希·路德维希·博布里克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b4ea55ec-e9f8-5573-ad1a-5cc359beb93d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diefrohlichkeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Fröhlichkeit",
+      "title_zh": "欢欣",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "欢乐",
+        "欢愉"
+      ],
+      "catalog_number": "D. 262",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Martin Joseph Prandstetter",
+          "name_zh": "马丁·约瑟夫·普兰德施泰特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "668133ee-877e-50d4-99fd-d0711f56fc1a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diemachtderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Macht der Liebe",
+      "title_zh": "爱的力量",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之力",
+        "爱情的力量"
+      ],
+      "catalog_number": "D. 308",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Nepomuk von Kalchberg",
+          "name_zh": "约翰·内波穆克·冯·卡尔希贝格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "27a9c9a4-a1d4-5841-bf63-012ff0d1a55a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesternenwelten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sternenwelten",
+      "title_zh": "星辰的世界",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "星辰世界",
+        "群星的世界"
+      ],
+      "catalog_number": "D. 307",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Urban Jarnik",
+          "name_zh": "乌尔班·亚尔尼克",
+          "role": "斯洛文尼亚文原诗"
+        },
+        {
+          "name": "Johann Georg Fellinger",
+          "name_zh": "约翰·格奥尔格·费林格",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "043e6d4f-a721-522a-b61d-7c730b1adc4a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grablied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Grablied",
+      "title_zh": "墓前之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "墓歌",
+        "悼歌"
+      ],
+      "catalog_number": "D. 218",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Kenner",
+          "name_zh": "约瑟夫·肯纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "72236b1f-1d13-5bb2-9b09-fd9b68eefec0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "labetrankderliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Labetrank der Liebe",
+      "title_zh": "爱情的甘露",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情的慰藉",
+        "爱的甘露"
+      ],
+      "catalog_number": "D. 302",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Ludwig Stoll",
+          "name_zh": "约瑟夫·路德维希·施托尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4580373-e922-5b8f-969d-3815ccb4db28",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lambertine",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lambertine",
+      "title_zh": "兰贝蒂娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "兰伯蒂娜"
+      ],
+      "catalog_number": "D. 301",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Alois Gleich",
+          "name_zh": "约瑟夫·阿洛伊斯·格莱希"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "400fa1bb-b590-53e6-bb5b-4d244f671298",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liebminna",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieb Minna",
+      "title_zh": "亲爱的明娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亲爱的米娜"
+      ],
+      "catalog_number": "D. 222",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Albert Stadler",
+          "name_zh": "阿尔贝特·施塔德勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "666a97be-44d7-5ecb-98bb-75708d74938a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lillaandiemorgenrote",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lilla an die Morgenröte",
+      "title_zh": "莉拉致朝霞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "莉拉咏朝霞",
+        "莉拉致曙光"
+      ],
+      "catalog_number": "D. 273",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b232a13-a5ca-5db6-93ee-9a8a3d9f3d8d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "meingrussandenmai",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mein Gruß an den Mai",
+      "title_zh": "我向五月问好",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我向五月致意",
+        "致五月的问候"
+      ],
+      "catalog_number": "D. 305",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Kumpf",
+          "name_zh": "约翰·戈特弗里德·孔普夫"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "589b157d-891f-5635-ad02-8e145eb3d10b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skolie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Skolie",
+      "title_zh": "宴饮歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "席间歌",
+        "饮宴之歌"
+      ],
+      "catalog_number": "D. 306",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Ludwig Ferdinand von Deinhardstein",
+          "name_zh": "约翰·路德维希·费迪南德·冯·戴因哈德施泰因"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c667b817-a63c-5306-9876-8a8072749830",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tischlerlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tischlerlied",
+      "title_zh": "木匠之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "木匠歌",
+        "木工之歌"
+      ],
+      "catalog_number": "D. 274",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klamer Eberhard Karl Schmidt",
+          "name_zh": "克拉默·埃伯哈德·卡尔·施密特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f76a6b9-4ca3-5bce-b5c7-a52ba8ba3a98",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d239no6",
+      "parent_key": null,
+      "sequence": 6,
+      "title_original": "Liebe schwärmt auf allen Wegen",
+      "title_zh": "爱情四处漫游",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "克劳迪娜的小咏叹调",
+        "爱情在四处游荡"
+      ],
+      "catalog_number": "D. 239 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a40bcde9-f5d1-5eb4-af9b-9d1429d74362",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Claudine von Villa Bella / 维拉贝拉的克劳迪娜, D. 239"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "batch_id": "batch-059-schubert-songs-4",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 5|D\\.\\ 10|D\\.\\ 23|D\\.\\ 59|D\\.\\ 104|D\\.\\ 122|D\\.\\ 134|D\\.\\ 141|D\\.\\ 148|D\\.\\ 152|D\\.\\ 153|D\\.\\ 155|D\\.\\ 176|D\\.\\ 177|D\\.\\ 182|D\\.\\ 183|D\\.\\ 209|D\\.\\ 211)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "adelwoldundemma",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Adelwold und Emma",
+      "title_zh": "阿德尔沃尔德与艾玛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "阿德尔沃尔德和艾玛"
+      ],
+      "catalog_number": "D. 211",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Anton Franz Bertrand",
+          "name_zh": "弗里德里希·安东·弗朗茨·贝特朗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36c44c3e-676b-5610-b1b0-bd6b220401d0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "alsichsieerrotensah",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Als ich sie erröten sah",
+      "title_zh": "当我看见她脸红",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "当她脸红时",
+        "当我看见她羞红了脸"
+      ],
+      "catalog_number": "D. 153",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Bernhard Ambros Ehrlich",
+          "name_zh": "伯恩哈德·安布罗斯·埃利希"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "692cbfaf-f27e-5063-a843-5dcb46b1c3f6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ammenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ammenlied",
+      "title_zh": "乳母之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乳母的歌",
+        "奶妈之歌"
+      ],
+      "catalog_number": "D. 122",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Michael Lubi",
+          "name_zh": "米夏埃尔·卢比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f92c523d-fc5d-5087-9ede-019196903b36",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "balladeeinfrauleinschautvomhohen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ballade (Ein Fräulein schaut vom hohen Turm)",
+      "title_zh": "叙事歌（少女从高塔眺望）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "少女从高塔眺望",
+        "高塔上的少女"
+      ],
+      "catalog_number": "D. 134",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Kenner",
+          "name_zh": "约瑟夫·肯纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c472832-e066-5e72-b05c-809ef0b8e8d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasbild",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Bild",
+      "title_zh": "心中的倩影",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "倩影",
+        "肖像"
+      ],
+      "catalog_number": "D. 155",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Anton Simon",
+          "name_zh": "安东·西蒙"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ae24a06d-3429-50b6-a4ba-62737183c709",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derliedler",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Liedler",
+      "title_zh": "游吟诗人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "吟游诗人",
+        "游吟歌者"
+      ],
+      "catalog_number": "D. 209",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josef Kenner",
+          "name_zh": "约瑟夫·肯纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "84c8e089-0353-5098-a7b8-d218aac0a736",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dermondabend",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Mondabend",
+      "title_zh": "月夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "月下之夜",
+        "有月亮的夜晚"
+      ],
+      "catalog_number": "D. 141",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Kumpf",
+          "name_zh": "约翰·戈特弗里德·孔普夫"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ea4c54e3-6f54-52f2-b562-e8154ef2ff48",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dervatermorder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Vatermörder",
+      "title_zh": "弑父者",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "杀父者"
+      ],
+      "catalog_number": "D. 10",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottlieb Konrad Pfeffel",
+          "name_zh": "戈特利布·康拉德·普费弗尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c179627c-83b9-5128-9478-4e62b44c67e2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diebefreiereuropasinparis",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Befreier Europas in Paris",
+      "title_zh": "欧洲的解放者在巴黎",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在巴黎的欧洲解放者"
+      ],
+      "catalog_number": "D. 104",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Christian Mikan",
+          "name_zh": "约翰·克里斯蒂安·米坎"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "255b579b-59e4-5f4b-b0ed-15d6916615b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieersteliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die erste Liebe",
+      "title_zh": "初恋",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "初次的爱",
+        "最初的爱"
+      ],
+      "catalog_number": "D. 182",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Fellinger",
+          "name_zh": "约翰·格奥尔格·费林格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c06e10ff-5436-5591-885d-c0c86892ce2e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diesterne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Sterne",
+      "title_zh": "星星",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "繁星",
+        "群星"
+      ],
+      "catalog_number": "D. 176",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Fellinger",
+          "name_zh": "约翰·格奥尔格·费林格"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec8d0065-16c5-55e2-8cab-edf5a0541023",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hagarsklage",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hagars Klage",
+      "title_zh": "夏甲的哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "哈加尔的哀歌",
+        "夏甲的悲叹"
+      ],
+      "catalog_number": "D. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Clemens August Schücking",
+          "name_zh": "克莱门斯·奥古斯特·许金"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fdad5273-804c-5e54-b230-f1dda1f0b20a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "klaglied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Klaglied",
+      "title_zh": "哀歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "悲歌"
+      ],
+      "catalog_number": "D. 23",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rochlitz",
+          "name_zh": "弗里德里希·罗赫利茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1df31651-f119-5f59-95ca-24da5c7efc45",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "minona",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Minona",
+      "title_zh": "米诺娜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "米诺纳"
+      ],
+      "catalog_number": "D. 152",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Anton Franz Bertrand",
+          "name_zh": "弗里德里希·安东·弗朗茨·贝特朗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f01f470b-a587-5783-93f5-7bf0aa29c3e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trinkliedd148",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trinklied",
+      "title_zh": "饮酒歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "劝酒歌",
+        "酒歌"
+      ],
+      "catalog_number": "D. 148",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ignaz Franz Castelli",
+          "name_zh": "伊格纳茨·弗朗茨·卡斯泰利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c29ec7f0-4858-559a-ab1d-c91d7f825add",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trinkliedd183",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trinklied",
+      "title_zh": "饮酒歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "劝酒歌",
+        "酒歌"
+      ],
+      "catalog_number": "D. 183",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Alois Zettler",
+          "name_zh": "阿洛伊斯·策特勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e2ac75d-b8da-5973-9e78-62d5ea8723ad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vergeblicheliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vergebliche Liebe",
+      "title_zh": "徒劳的爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "无望的爱",
+        "无果的爱情"
+      ],
+      "catalog_number": "D. 177",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Karl Bernard",
+          "name_zh": "约瑟夫·卡尔·伯纳德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "85ac6563-cc8b-57ef-8d33-f5e141f73e40",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "verklarung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Verklärung",
+      "title_zh": "灵魂升华",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "净化",
+        "升华"
+      ],
+      "catalog_number": "D. 59",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Alexander Pope",
+          "name_zh": "亚历山大·蒲柏",
+          "role": "英文原诗"
+        },
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2f9483b1-3281-595d-b8f9-8b55faba9090",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "batch_id": "batch-061-schubert-songs-6",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 381|D\\.\\ 382|D\\.\\ 432|D\\.\\ 450|D\\.\\ 454|D\\.\\ 455|D\\.\\ 456|D\\.\\ 458|D\\.\\ 467|D\\.\\ 475|D\\.\\ 482|D\\.\\ 483|D\\.\\ 509|D\\.\\ 514|D\\.\\ 515|D\\.\\ 518|D\\.\\ 519|D\\.\\ 520|D\\.\\ 521|D\\.\\ 522)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendlied",
+      "title_zh": "晚歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "傍晚之歌",
+        "晚曲"
+      ],
+      "catalog_number": "D. 382",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Christoph Heise",
+          "name_zh": "约翰·克里斯托夫·海泽"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ff46eeb9-b782-5330-a3c5-e57334be805e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abschied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abschied",
+      "title_zh": "告别",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "辞别"
+      ],
+      "catalog_number": "D. 475",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Mayrhofer",
+          "name_zh": "约翰·迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "232760ff-0c1c-5868-b294-3a4f0c7d9dc9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andentod",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Tod",
+      "title_zh": "致死神",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "献给死神",
+        "致死亡"
+      ],
+      "catalog_number": "D. 518",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Friedrich Daniel Schubart",
+          "name_zh": "克里斯蒂安·弗里德里希·丹尼尔·舒巴特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8cae4ad6-5572-5ca3-ad8e-37f83123d1a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ausdiegomanazaresilmerine",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Aus Diego Manazares. Ilmerine",
+      "title_zh": "《迭戈·马纳萨雷斯》选段（伊尔梅里娜）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伊尔梅里娜",
+        "迭戈·马纳萨雷斯选段"
+      ],
+      "catalog_number": "D. 458",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernestine von Krosigk",
+          "name_zh": "埃内斯蒂娜·冯·克罗西克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c1f0593-e950-544e-a126-896f043008b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasheimweh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Heimweh",
+      "title_zh": "乡愁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乡思",
+        "思乡"
+      ],
+      "catalog_number": "D. 456",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried Theodor Winkler",
+          "name_zh": "卡尔·戈特弗里德·特奥多尔·温克勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c3245d2c-7f6e-5cd9-885b-150ed84f63b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derflugderzeit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Flug der Zeit",
+      "title_zh": "时光飞逝",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "光阴流转",
+        "光阴飞逝"
+      ],
+      "catalog_number": "D. 515",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Lajos Széchényi",
+          "name_zh": "拉约什·塞切尼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3d36a648-d054-5a37-9e87-5a4393fd0e39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derleidende",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Leidende",
+      "title_zh": "受苦的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "受苦者",
+        "痛苦的人"
+      ],
+      "catalog_number": "D. 432",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详，旧题赫尔蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8abdcff5-7cb6-5ce3-ab33-70cac6d06ad3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dersangeramfelsen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Sänger am Felsen",
+      "title_zh": "岩边的歌者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "岩石旁的歌者",
+        "岩边的歌手"
+      ],
+      "catalog_number": "D. 482",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Caroline Pichler",
+          "name_zh": "卡罗琳·皮希勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "482cedd9-780b-51f5-858e-7c2aae37db51",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieabgebluhtelinde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die abgeblühte Linde",
+      "title_zh": "花谢的椴树",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "花已凋谢的椴树",
+        "花谢的菩提树"
+      ],
+      "catalog_number": "D. 514",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Lajos Széchényi",
+          "name_zh": "拉约什·塞切尼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9cd65649-64b6-5eaa-8136-277493970a21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieblumensprache",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Blumensprache",
+      "title_zh": "花语",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "花儿的语言",
+        "花的语言"
+      ],
+      "catalog_number": "D. 519",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Platner",
+          "name_zh": "爱德华·普拉特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a92e7e40-1891-5df0-ab09-d0b35e4d33ac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dieliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Liebe",
+      "title_zh": "爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱之歌",
+        "爱情"
+      ],
+      "catalog_number": "D. 522",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ignaz Felner",
+          "name_zh": "伊格纳茨·费尔纳",
+          "role": "方言原诗"
+        },
+        {
+          "name": "Gottlieb von Leon",
+          "name_zh": "戈特利布·冯·莱昂",
+          "role": "标准德语改写"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cefaae1a-89a4-5bd4-94ff-eb82621f3d09",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fernevondergrossenstadt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ferne von der großen Stadt",
+      "title_zh": "远离大城市",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "远离城市",
+        "远离大城"
+      ],
+      "catalog_number": "D. 483",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Caroline Pichler",
+          "name_zh": "卡罗琳·皮希勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dceae1f2-99db-5d1e-9fd7-2eeff636775e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fragmentausdemaeschylus",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fragment aus dem Aeschylus",
+      "title_zh": "埃斯库罗斯剧作片段",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "《复仇女神》选段",
+        "埃斯库罗斯片段"
+      ],
+      "catalog_number": "D. 450",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aeschylus",
+          "name_zh": "埃斯库罗斯",
+          "role": "希腊文原作"
+        },
+        {
+          "name": "August Lafontaine",
+          "name_zh": "奥古斯特·拉方丹",
+          "role": "德文译词，旧题迈尔霍费尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d18a2b14-f7d5-5087-80f1-a7718d5edbe9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "freudederkinderjahre",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Freude der Kinderjahre",
+      "title_zh": "童年的欢乐",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "儿时的欢乐",
+        "童年之乐"
+      ],
+      "catalog_number": "D. 455",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Köpken",
+          "name_zh": "弗里德里希·冯·克普肯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a9cb0f5-c5dd-51e4-97c1-bc4ed7ef4991",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frohsinn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Frohsinn",
+      "title_zh": "欢快",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "快乐",
+        "欢悦"
+      ],
+      "catalog_number": "D. 520",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ignaz Franz Castelli",
+          "name_zh": "伊格纳茨·弗朗茨·卡斯泰利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0992fd86-2f0f-51be-8ac6-2ef7a5a608b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grabliedaufeinensoldaten",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Grablied auf einen Soldaten",
+      "title_zh": "悼念一位士兵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "士兵墓前之歌",
+        "士兵的悼歌"
+      ],
+      "catalog_number": "D. 454",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Friedrich Daniel Schubart",
+          "name_zh": "克里斯蒂安·弗里德里希·丹尼尔·舒巴特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1ab28cb0-8250-56f5-8026-9d985fa4d3b7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jagdlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jagdlied",
+      "title_zh": "狩猎之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "狩猎歌",
+        "猎歌"
+      ],
+      "catalog_number": "D. 521",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Zacharias Werner",
+          "name_zh": "扎哈里亚斯·维尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f410bc1-4d16-51fd-958a-2a71b8673e30",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "leidendertrennung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Leiden der Trennung",
+      "title_zh": "离别之苦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "别离的痛苦",
+        "离别的苦楚"
+      ],
+      "catalog_number": "D. 509",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥",
+          "role": "意大利文原诗"
+        },
+        {
+          "name": "Heinrich Joseph von Collin",
+          "name_zh": "海因里希·约瑟夫·冯·科林",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7be6d2de-e43b-59d2-803e-19563ad6dcbe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "morgenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Morgenlied",
+      "title_zh": "晨歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "晨曲",
+        "清晨之歌"
+      ],
+      "catalog_number": "D. 381",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Christoph Heise",
+          "name_zh": "约翰·克里斯托夫·海泽"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e76945a0-4fbb-587c-8d57-00a76635b4ac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pflichtundliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pflicht und Liebe",
+      "title_zh": "责任与爱情",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "义务与爱",
+        "责任与爱"
+      ],
+      "catalog_number": "D. 467",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Wilhelm Gotter",
+          "name_zh": "弗里德里希·威廉·戈特尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8be436a0-c6d6-571c-a827-de1ac6e30b25",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

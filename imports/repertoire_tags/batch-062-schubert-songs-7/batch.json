@@ -1,0 +1,1016 @@
+{
+  "batch_id": "batch-062-schubert-songs-7",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 545|D\\.\\ 552|D\\.\\ 565|D\\.\\ 578|D\\.\\ 579|D\\.\\ 596|D\\.\\ 614|D\\.\\ 616|D\\.\\ 622|D\\.\\ 623|D\\.\\ 626|D\\.\\ 627|D\\.\\ 632|D\\.\\ 650|D\\.\\ 651|D\\.\\ 653|D\\.\\ 685|D\\.\\ 695|D\\.\\ 702|D\\.\\ 713|D\\.\\ 731|D\\.\\ 736|D\\.\\ 737|D\\.\\ 738|D\\.\\ 743|D\\.\\ 744)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "abendbilder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendbilder",
+      "title_zh": "暮景",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "傍晚图景",
+        "黄昏景色"
+      ],
+      "catalog_number": "D. 650",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Silbert",
+          "name_zh": "约翰·彼得·西尔贝特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9c8bc394-c6af-5584-b81c-869d5f1838b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abschiedvoneinemfreunde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abschied von einem Freunde",
+      "title_zh": "告别友人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "与友人告别",
+        "告别朋友"
+      ],
+      "catalog_number": "D. 578",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Schubert",
+          "name_zh": "弗朗茨·舒伯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac93301e-e124-56fb-8568-de6a8e799868",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andenmondineinerherbstnacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An den Mond in einer Herbstnacht",
+      "title_zh": "致秋夜的月亮",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "秋夜致月",
+        "致秋夜之月"
+      ],
+      "catalog_number": "D. 614",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aloys Schreiber",
+          "name_zh": "阿洛伊斯·施赖伯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36c1a6d4-eeab-5c31-bcb4-4fb7e389f61a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "andieleier",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An die Leier",
+      "title_zh": "致七弦琴",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "致里尔琴",
+        "致里拉琴",
+        "里拉琴颂"
+      ],
+      "catalog_number": "D. 737",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Bruchmann",
+          "name_zh": "弗朗茨·冯·布鲁赫曼",
+          "role": "据阿那克里翁体诗改写"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9d83861c-1c80-5078-b290-44f7360451a1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bertasliedindernacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Bertas Lied in der Nacht",
+      "title_zh": "贝尔塔的夜歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "贝尔塔夜歌",
+        "贝尔塔的夜晚之歌"
+      ],
+      "catalog_number": "D. 653",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Grillparzer",
+          "name_zh": "弗朗茨·格里尔帕策"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ab51596d-f343-5f27-b660-3fe98b6b1d24",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "blondelzumarien",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Blondel zu Marien",
+      "title_zh": "布隆德尔致玛丽",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "布隆德尔对玛丽说",
+        "布隆德尔给玛丽的歌"
+      ],
+      "catalog_number": "D. 626",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Josephine von Münk-Holzmeister",
+          "name_zh": "约瑟芬·冯·明克-霍尔茨迈斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9cef59ea-bfef-5373-bc87-ef3b7e06af6a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasabendroth",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Abendroth",
+      "title_zh": "晚霞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "暮霞"
+      ],
+      "catalog_number": "D. 627",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aloys Schreiber",
+          "name_zh": "阿洛伊斯·施赖伯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b9a87be-9db8-5cea-b859-9062aa608581",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasmarienbild",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Marienbild",
+      "title_zh": "圣母像",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "圣母玛利亚像",
+        "圣母画像"
+      ],
+      "catalog_number": "D. 623",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aloys Schreiber",
+          "name_zh": "阿洛伊斯·施赖伯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e163c48c-9109-5853-8ac5-3163034fa20b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derblumenbrief",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Blumenbrief",
+      "title_zh": "花信",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "以花寄信",
+        "鲜花信"
+      ],
+      "catalog_number": "D. 622",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aloys Schreiber",
+          "name_zh": "阿洛伊斯·施赖伯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1ad1f900-e6ee-56a5-9a28-877bdbb475ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derblumenschmerz",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Blumen Schmerz",
+      "title_zh": "花的痛苦",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "花之痛",
+        "花的哀伤"
+      ],
+      "catalog_number": "D. 731",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann von Majláth",
+          "name_zh": "约翰·冯·马伊拉特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11c038a3-185f-5cf1-82f8-b62c8db633bd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglingaufdemhugel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling auf dem Hügel",
+      "title_zh": "山丘上的少年",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "山丘上的青年",
+        "山岗上的少年"
+      ],
+      "catalog_number": "D. 702",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Hüttenbrenner",
+          "name_zh": "海因里希·许滕布伦纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "491e42e4-1383-54d6-8c9d-98d9671f25ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derjunglingunddertod",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jüngling und der Tod",
+      "title_zh": "少男与死神",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "少年与死神"
+      ],
+      "catalog_number": "D. 545",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Spaun",
+          "name_zh": "约瑟夫·冯·施保恩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "27cdb7d3-94ce-5627-8864-9125e811dd33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derknabeinderwiege",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Knabe in der Wiege",
+      "title_zh": "摇篮里的男孩",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "摇篮中的男孩",
+        "摇篮曲"
+      ],
+      "catalog_number": "D. 579",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Anton Ottenwalt",
+          "name_zh": "安东·奥滕瓦尔特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d8b73846-60d6-5447-ae40-3d563e1726a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derstrom",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Strom",
+      "title_zh": "奔流",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "水流",
+        "激流"
+      ],
+      "catalog_number": "D. 565",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a3103ebb-1e9d-5ccd-bd17-b9a5e6ae3398",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derungluckliche",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Unglückliche",
+      "title_zh": "不幸的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "不幸者",
+        "命运不济的人"
+      ],
+      "catalog_number": "D. 713",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Caroline Pichler",
+          "name_zh": "卡罗琳·皮希勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed7387f4-e573-544f-abad-e1754dae9ae0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grabliedfurdiemutter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Grablied für die Mutter",
+      "title_zh": "献给母亲的墓歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "悼念母亲",
+        "母亲墓前的歌"
+      ],
+      "catalog_number": "D. 616",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d0aff152-7332-58a1-9139-912a12b22f54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hanflingsliebeswerbung",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hänflings Liebeswerbung",
+      "title_zh": "朱顶雀的求偶",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "小朱顶雀的求偶",
+        "朱顶雀求爱"
+      ],
+      "catalog_number": "D. 552",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Friedrich Kind",
+          "name_zh": "约翰·弗里德里希·金德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "00676a69-2961-5f52-bec6-c7760514cdc4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "himmelsfunken",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Himmelsfunken",
+      "title_zh": "天国的火花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "上天的火花",
+        "来自天国的火花"
+      ],
+      "catalog_number": "D. 651",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Peter Silbert",
+          "name_zh": "约翰·彼得·西尔贝特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "153f1b93-7cc1-503c-af11-cafba61a5097",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ihrgrab",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ihr Grab",
+      "title_zh": "她的坟墓",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "她的墓",
+        "她的墓地"
+      ],
+      "catalog_number": "D. 736",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl August Engelhardt",
+          "name_zh": "卡尔·奥古斯特·恩格尔哈特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f127274-5a65-5df8-a778-0a2608a507d5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "imhaine",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Im Haine",
+      "title_zh": "在树林中",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在林中",
+        "林间"
+      ],
+      "catalog_number": "D. 738",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Bruchmann",
+          "name_zh": "弗朗茨·冯·布鲁赫曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8825c950-d417-5eb5-b7e2-01bf1dc15ab9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedeineskindes",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied eines Kindes",
+      "title_zh": "孩子之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "一个孩子的歌",
+        "孩童之歌"
+      ],
+      "catalog_number": "D. 596",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "词作者不详"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6ced0dfd-8eb9-53c3-beeb-15495f989ad4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "morgenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Morgenlied",
+      "title_zh": "晨歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "晨之歌",
+        "清晨之歌"
+      ],
+      "catalog_number": "D. 685",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Zacharias Werner",
+          "name_zh": "扎哈里亚斯·维尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed296339-73f0-5158-8dd7-363081d72abe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "namenstagslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Namenstagslied",
+      "title_zh": "命名日之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "名字日之歌",
+        "命名日歌曲"
+      ],
+      "catalog_number": "D. 695",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Albert Stadler",
+          "name_zh": "阿尔贝特·施塔德勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "921cb3e8-2dab-5c6e-8b9a-f2334517b4e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schwanengesang",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Schwanengesang",
+      "title_zh": "天鹅之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "天鹅之歌（单曲）",
+        "天鹅绝唱"
+      ],
+      "catalog_number": "D. 744",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Chrysostomus Senn",
+          "name_zh": "约翰·克里索斯托穆斯·森恩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f1ec805-392b-5061-972e-ab87d340ab7c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seligewelt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Selige Welt",
+      "title_zh": "幸福的世界",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "有福的世界",
+        "福佑世界"
+      ],
+      "catalog_number": "D. 743",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Chrysostomus Senn",
+          "name_zh": "约翰·克里索斯托穆斯·森恩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b5fdbdec-6af2-51be-b69b-0c3f0c2956b7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vommitleidenmaria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vom Mitleiden Mariä",
+      "title_zh": "圣母玛利亚的悲痛",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "圣母之悲",
+        "圣母玛利亚的哀痛"
+      ],
+      "catalog_number": "D. 632",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Spee von Langenfeld",
+          "name_zh": "弗里德里希·施佩·冯·朗根费尔德",
+          "role": "原诗"
+        },
+        {
+          "name": "Friedrich von Schlegel",
+          "name_zh": "弗里德里希·冯·施莱格尔",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c3e6cfbc-fd24-559c-9bf3-15ae3c05ebc2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1094 @@
+{
+  "batch_id": "batch-063-schubert-songs-8",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 746|D\\.\\ 749|D\\.\\ 770|D\\.\\ 785|D\\.\\ 822|D\\.\\ 829|D\\.\\ 830|D\\.\\ 831|D\\.\\ 833|D\\.\\ 842|D\\.\\ 851|D\\.\\ 857\\ No\\.\\ 1|D\\.\\ 857\\ No\\.\\ 2|D\\.\\ 867|D\\.\\ 888|D\\.\\ 890|D\\.\\ 906|D\\.\\ 907|D\\.\\ 919|D\\.\\ 923|D\\.\\ 927|D\\.\\ 931|D\\.\\ 932|D\\.\\ 937|D\\.\\ 945|D\\.\\ 955|D\\.\\ 990C)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d857",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zwei Szenen aus dem Schauspiel „Lacrimas“",
+      "title_zh": "戏剧《泪水》中的两场戏",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 857",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm von Schütz",
+          "name_zh": "威廉·冯·许茨"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "abschiedvondererde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abschied von der Erde",
+      "title_zh": "告别尘世",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "向大地告别",
+        "告别"
+      ],
+      "catalog_number": "D. 829",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Adolf von Pratobevera",
+          "name_zh": "阿道夫·冯·普拉托贝韦拉"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1cbf1a20-2762-57ae-be3b-554f4966db4f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amsee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Am See",
+      "title_zh": "在湖畔",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在湖边",
+        "湖畔"
+      ],
+      "catalog_number": "D. 746",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Bruchmann",
+          "name_zh": "弗朗茨·冯·布鲁赫曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "258bcaa9-78b4-5ae8-92fa-7863384cad8e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasecho",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Echo",
+      "title_zh": "回声",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "回音",
+        "山间回声"
+      ],
+      "catalog_number": "D. 990C",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ignaz Franz Castelli",
+          "name_zh": "伊格纳茨·弗朗茨·卡斯泰利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0e6a924-db7e-5309-982f-d3f273e7dfc8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dasheimweh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Heimweh",
+      "title_zh": "乡愁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乡思",
+        "思乡"
+      ],
+      "catalog_number": "D. 851",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Ladislaus Pyrker",
+          "name_zh": "约翰·拉迪斯劳斯·皮尔克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b97efd41-8584-506b-818b-8905734e2e03",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derblindeknabe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der blinde Knabe",
+      "title_zh": "盲童",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 833",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Colley Cibber",
+          "name_zh": "科利·西伯",
+          "role": "英文原诗"
+        },
+        {
+          "name": "Jakob Nikolaus Craigher de Jachelutta",
+          "name_zh": "雅各布·尼古劳斯·克赖格尔",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0e3e7c06-8545-547d-839a-32790035fe9e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derkreuzzug",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Kreuzzug",
+      "title_zh": "十字军东征",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "十字军远征"
+      ],
+      "catalog_number": "D. 932",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce4cb6cc-c117-5e7b-9bfa-449c4a326ded",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dervatermitdemkind",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Vater mit dem Kind",
+      "title_zh": "抱着孩子的父亲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "怀抱孩子的父亲",
+        "父亲与孩子"
+      ],
+      "catalog_number": "D. 906",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard von Bauernfeld",
+          "name_zh": "爱德华·冯·鲍恩费尔德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2636688-b160-56d4-bec0-0ec36f08a267",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derwallensteinerlanzknecht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Wallensteiner Lanzknecht",
+      "title_zh": "华伦斯坦的雇佣步兵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "华伦斯坦的士兵",
+        "瓦伦斯坦的佣兵"
+      ],
+      "catalog_number": "D. 931",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "41f1fd54-72cd-5f57-9523-3fe8bfaca313",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derzurnendebarde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der zürnende Barde",
+      "title_zh": "愤怒的吟游诗人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "愤怒的游吟诗人"
+      ],
+      "catalog_number": "D. 785",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz von Bruchmann",
+          "name_zh": "弗朗茨·冯·布鲁赫曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "78d29bc7-2c81-50f9-ba13-9309cf082c85",
+              "role": "standalone"
+            },
+            {
+              "public_id": "3f8db920-783f-55d4-aed0-4ca6cc208f09",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drangindieferne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drang in die Ferne",
+      "title_zh": "向往远方",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "渴望到遥远的地方",
+        "渴望远方"
+      ],
+      "catalog_number": "D. 770",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7994dacb-49b2-5d6a-9e64-7c3198bac416",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "einealtschottischeballade",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Eine altschottische Ballade",
+      "title_zh": "一首古老的苏格兰叙事歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "古苏格兰叙事歌",
+        "爱德华"
+      ],
+      "catalog_number": "D. 923",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "苏格兰民谣原词"
+        },
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eda4136e-0472-5f01-9b65-998e141284b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "epistelanherrnjosefvonspaunasses",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Epistel an Herrn Josef von Spaun, Assessor in Linz",
+      "title_zh": "致林茨评议官约瑟夫·冯·施保恩的信",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致施保恩的信",
+        "致约瑟夫·冯·施保恩"
+      ],
+      "catalog_number": "D. 749",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Matthäus von Collin",
+          "name_zh": "马特乌斯·冯·科林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4f94dca-a138-5072-a256-581573d781ee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fruhlingslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Frühlingslied",
+      "title_zh": "春之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春日之歌",
+        "春歌"
+      ],
+      "catalog_number": "D. 919",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aaron Pollak",
+          "name_zh": "阿龙·波拉克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d54aaa4b-e32b-50a1-95b6-612988b6e4eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gesangdernorna",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gesang der Norna",
+      "title_zh": "诺娜之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "D. 831",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗"
+        },
+        {
+          "name": "Samuel Heinrich Spiker",
+          "name_zh": "萨穆埃尔·海因里希·施皮克尔",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f6ed47cf-f6e4-53c4-85b6-f1900043ae93",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "glaubehoffnungundliebe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Glaube, Hoffnung und Liebe",
+      "title_zh": "信、望、爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "信仰、希望与爱",
+        "信望爱"
+      ],
+      "catalog_number": "D. 955",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christoph Kuffner",
+          "name_zh": "克里斯托夫·库夫纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fba52ec9-eb6e-5313-becf-c53b9352ed6c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "herbst",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Herbst",
+      "title_zh": "秋天",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "秋",
+        "秋日"
+      ],
+      "catalog_number": "D. 945",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Rellstab",
+          "name_zh": "路德维希·雷尔施塔布"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "87f1f95d-c1bd-5c1b-bafe-a23043b7d45f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hippolitslied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Hippolits Lied",
+      "title_zh": "伊波利特之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "希波吕托斯之歌"
+      ],
+      "catalog_number": "D. 890",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich von Gerstenbergk",
+          "name_zh": "格奥尔格·弗里德里希·冯·格斯滕贝格克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9edaf847-631c-5497-b2d8-cc3ad9a4c543",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lebensmut",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lebensmut",
+      "title_zh": "生活的勇气",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "生命的勇气",
+        "生活勇气"
+      ],
+      "catalog_number": "D. 937",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Rellstab",
+          "name_zh": "路德维希·雷尔施塔布"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "55351922-448e-5b76-a9e9-8c15135d3a81",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedderannelyle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied der Anne Lyle",
+      "title_zh": "安妮·莱尔之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安娜·莱尔之歌"
+      ],
+      "catalog_number": "D. 830",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Andrew MacDonald",
+          "name_zh": "安德鲁·麦克唐纳",
+          "role": "英文原诗"
+        },
+        {
+          "name": "Wilhelm Adolf Lindau",
+          "name_zh": "威廉·阿道夫·林道",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "87538013-b6d8-5845-b183-1a5ac0e6ad90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liedeineskriegers",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied eines Kriegers",
+      "title_zh": "战士之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "士兵之歌",
+        "战士的歌"
+      ],
+      "catalog_number": "D. 822",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Andreas Stähele",
+          "name_zh": "约翰·安德烈亚斯·施特赫勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "acf3dfbe-065f-543f-9efa-35dc82b7fa54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romanzedesrichardlowenherz",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Romanze des Richard Löwenherz",
+      "title_zh": "狮心王理查的叙事歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "狮心理查的歌",
+        "狮心理查的浪漫曲"
+      ],
+      "catalog_number": "D. 907",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Walter Scott",
+          "name_zh": "沃尔特·司各特",
+          "role": "英文原诗，《艾凡赫》"
+        },
+        {
+          "name": "Karl Ludwig Methusalem Müller",
+          "name_zh": "卡尔·路德维希·梅图萨勒姆·米勒",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b6e3e966-b484-5f24-b935-1e181c30e263",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "totengrabersheimweh",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Totengräbers Heimweh",
+      "title_zh": "掘墓人的思乡情",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "掘墓人的乡愁"
+      ],
+      "catalog_number": "D. 842",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Jakob Nikolaus Craigher de Jachelutta",
+          "name_zh": "雅各布·尼古劳斯·克赖格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "169f7d43-30f5-5194-99ac-65a13a39d11c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trinklied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trinklied",
+      "title_zh": "饮酒歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "安东尼与克莉奥佩特拉饮酒歌",
+        "酒歌"
+      ],
+      "catalog_number": "D. 888",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚",
+          "role": "英文原诗，《安东尼与克莉奥佩特拉》"
+        },
+        {
+          "name": "Ferdinand Mayerhofer von Grünbühel",
+          "name_zh": "费迪南德·迈尔霍费尔·冯·格林比尔",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "db7b08a8-2662-52da-98f2-04108cd03aeb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vormeinerwiege",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vor meiner Wiege",
+      "title_zh": "在我的摇篮前",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在我的摇篮旁",
+        "摇篮前"
+      ],
+      "catalog_number": "D. 927",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Gottfried von Leitner",
+          "name_zh": "卡尔·戈特弗里德·冯·莱特纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e4d3008-805d-583d-9a11-f7f642e0fc27",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wiegenlied",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Wiegenlied",
+      "title_zh": "摇篮曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "催眠曲"
+      ],
+      "catalog_number": "D. 867",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gabriel Seidl",
+          "name_zh": "约翰·加布里埃尔·赛德尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48b1675e-af17-5e20-8bcc-16868c6dbfb6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d857no1",
+      "parent_key": "d857",
+      "sequence": 1,
+      "title_original": "Lied der Delphine",
+      "title_zh": "黛尔菲娜之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "德尔菲娜之歌"
+      ],
+      "catalog_number": "D. 857 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm von Schütz",
+          "name_zh": "威廉·冯·许茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f06a3172-5b84-545b-86ab-c6c4efe7bd38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d857no2",
+      "parent_key": "d857",
+      "sequence": 2,
+      "title_original": "Lied des Florio",
+      "title_zh": "弗洛里奥之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "弗洛里欧之歌"
+      ],
+      "catalog_number": "D. 857 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm von Schütz",
+          "name_zh": "威廉·冯·许茨"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1e69f1c4-eb73-59c4-8aec-791813ed88a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

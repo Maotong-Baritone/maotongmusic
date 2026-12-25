@@ -1,0 +1,623 @@
+{
+  "batch_id": "batch-058-schubert-italian-petrarch",
+  "created": "2026-12-24",
+  "selection": {
+    "composer": "Franz Schubert",
+    "match": "(D\\.\\ 42A|D\\.\\ 76|D\\.\\ 78|D\\.\\ 510|D\\.\\ 528|D\\.\\ 628|D\\.\\ 629|D\\.\\ 630|D\\.\\ 688\\ No\\.\\ 1|D\\.\\ 688\\ No\\.\\ 2|D\\.\\ 688\\ No\\.\\ 3|D\\.\\ 688\\ No\\.\\ 4|D\\.\\ 902\\ No\\.\\ 1|D\\.\\ 902\\ No\\.\\ 2)(?![0-9A-Z])",
+    "period": [
+      "romantic"
+    ]
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0008",
+    "name": "Franz Schubert"
+  },
+  "skipped_already_linked": [],
+  "works": [
+    {
+      "key": "d688",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Canzonen",
+      "title_zh": "四首意大利语歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 688",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Jacopo Vittorelli",
+          "name_zh": "雅各布·维托雷利"
+        },
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "d902",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Gesänge für Baßstimme",
+      "title_zh": "男低音歌曲三首",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "D. 902",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "第三首词作者不详，旧题梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": []
+    },
+    {
+      "key": "lapastorellaalprato",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La pastorella al prato",
+      "title_zh": "草地上的牧羊女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "牧场上的小牧羊女",
+        "草原上的牧羊女"
+      ],
+      "catalog_number": "D. 528",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Goldoni",
+          "name_zh": "卡洛·哥尔多尼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4994dba-3526-5890-b22d-bcf2dd8a3b23",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "miseropargoletto",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Misero pargoletto",
+      "title_zh": "可怜的孩子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "可怜的小孩子"
+      ],
+      "catalog_number": "D. 42A",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "94453281-a66d-56d5-afb3-1b0caf284e45",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pensachequestoistante",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pensa, che questo istante",
+      "title_zh": "想想这一刻",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "想想此刻",
+        "请想想这一刻"
+      ],
+      "catalog_number": "D. 76",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "534467e2-3d00-5913-b553-68fe6abdbf38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sonettiapollolebetnochdeinholdve",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sonett I (Apollo, lebet noch dein hold Verlangen)",
+      "title_zh": "十四行诗（阿波罗，你还怀着那温柔的愿望吗）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "彼特拉克十四行诗",
+        "阿波罗，你还怀着那温柔的愿望吗"
+      ],
+      "catalog_number": "D. 628",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Petrarca",
+          "name_zh": "弗朗切斯科·彼特拉克",
+          "role": "意大利文原诗"
+        },
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "613bc29d-fda9-5331-b3bc-351b0c463852",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sonettiialleinnachdenklichwiegel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sonett II (Allein, nachdenklich, wie gelähmt vom Krampfe)",
+      "title_zh": "十四行诗（独自沉思）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "彼特拉克十四行诗",
+        "独自沉思"
+      ],
+      "catalog_number": "D. 629",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Petrarca",
+          "name_zh": "弗朗切斯科·彼特拉克",
+          "role": "意大利文原诗"
+        },
+        {
+          "name": "August Wilhelm Schlegel",
+          "name_zh": "奥古斯特·威廉·施莱格尔",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c9691ffd-1450-53a3-a2d0-326c516badf7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sonettiiinunmehrdahimmelerdeschw",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sonett III (Nunmehr, da Himmel, Erde schweigt)",
+      "title_zh": "十四行诗（此刻天地寂静）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "彼特拉克十四行诗",
+        "此刻天地寂静"
+      ],
+      "catalog_number": "D. 630",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Petrarca",
+          "name_zh": "弗朗切斯科·彼特拉克",
+          "role": "意大利文原诗"
+        },
+        {
+          "name": "Johann Diederich Gries",
+          "name_zh": "约翰·迪德里希·格里斯",
+          "role": "德文译词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26f60135-0e14-5f52-a677-447febdc20d8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sonfralonde",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Son fra l'onde",
+      "title_zh": "我在波涛中",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "我在浪涛中",
+        "我身在波涛中"
+      ],
+      "catalog_number": "D. 78",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "379070d6-056b-582e-aad8-c7d01002974e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vediquantoadoro",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vedi quanto adoro",
+      "title_zh": "你看我有多爱你",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "你看我多么爱你",
+        "你看我有多么爱你"
+      ],
+      "catalog_number": "D. 510",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aa60f3e0-697b-50f6-9e7a-f7c52b1614a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d688no1",
+      "parent_key": "d688",
+      "sequence": 1,
+      "title_original": "Non t’accostar all’urna",
+      "title_zh": "别靠近我的骨灰瓮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "不要靠近骨灰瓮",
+        "别走近我的骨灰瓮"
+      ],
+      "catalog_number": "D. 688 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Jacopo Vittorelli",
+          "name_zh": "雅各布·维托雷利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3d622bc3-4647-560f-aafc-f895e80ffa2e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d688no2",
+      "parent_key": "d688",
+      "sequence": 2,
+      "title_original": "Guarda, che bianca luna",
+      "title_zh": "看那皎洁的月亮",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "看那洁白的月亮",
+        "看，多么皎洁的月亮"
+      ],
+      "catalog_number": "D. 688 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Jacopo Vittorelli",
+          "name_zh": "雅各布·维托雷利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36452858-03b2-5bdd-83fe-64dd15594763",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d688no3",
+      "parent_key": "d688",
+      "sequence": 3,
+      "title_original": "Da quel sembiante appresi",
+      "title_zh": "见了那容颜，我才懂得",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "为爱叹息",
+        "我从那容颜领悟"
+      ],
+      "catalog_number": "D. 688 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a7eae0e8-ee63-5b2f-a0d5-b45aee5ce2f4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d688no4",
+      "parent_key": "d688",
+      "sequence": 4,
+      "title_original": "Mio ben, ricordati",
+      "title_zh": "亲爱的，请记得我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亲爱的，别忘了我",
+        "我亲爱的，请记住"
+      ],
+      "catalog_number": "D. 688 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6826be09-95a2-5c47-bc87-2a51449fa57c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d902no1",
+      "parent_key": "d902",
+      "sequence": 1,
+      "title_original": "L'incanto degli occhi",
+      "title_zh": "双眸的魔力",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "眼波的魅力",
+        "眼睛的魔力"
+      ],
+      "catalog_number": "D. 902 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a80173ec-2735-5546-b89e-fbc9b219299a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "d902no2",
+      "parent_key": "d902",
+      "sequence": 2,
+      "title_original": "Il traditor deluso",
+      "title_zh": "受骗的负心人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "受骗的背叛者",
+        "被愚弄的背叛者"
+      ],
+      "catalog_number": "D. 902 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "29c99205-2633-5981-a8b8-a6c9b0dd4f56",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
