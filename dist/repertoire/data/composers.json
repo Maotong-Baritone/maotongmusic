@@ -184,6 +184,9 @@
     {"id": "composer-0180", "name": "Craig Curry", "name_zh": "克雷格·柯里", "route_key": "craig-curry", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0181", "name": "André J. Thomas", "name_zh": "安德烈·托马斯", "route_key": "andre-j-thomas", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0182", "name": "Georges Bizet", "name_zh": "比才", "route_key": "georges-bizet", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0183", "name": "Jules Massenet", "name_zh": "马斯奈", "route_key": "jules-massenet", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0183", "name": "Jules Massenet", "name_zh": "马斯奈", "route_key": "jules-massenet", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0184", "name": "Adolf Jensen", "name_zh": "阿道夫·延森", "route_key": "adolf-jensen", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0185", "name": "Peter Cornelius", "name_zh": "彼得·科内利乌斯", "route_key": "peter-cornelius", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0186", "name": "Fanny Hensel", "name_zh": "范妮·亨塞尔", "route_key": "fanny-hensel", "birth_year": null, "birth_year_source": null}
   ]
 }
