@@ -35,10 +35,12 @@ const clone = value => JSON.parse(JSON.stringify(value));
 const ids = (index, search) => C.filterWorks(index, C.parseCriteria(search)).map(w => w.id);
 const F = C.buildIndex(fixture);
 const R = C.buildIndex(formal);
-// The six V0.1 works, indexed alone with all their available editions.
+// The six V0.1 works, indexed alone with their V0.1 editions.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
+// Editions a tag batch added to a sample later (the d minor Après un rêve) stay out of the V0.1 counts.
+const LATER = new Set(['rep-0003-v3']);
 const S = C.buildIndex({...formal, works: formal.works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}),
-    versions: formal.versions.filter(v => SAMPLE.has(v.work_id))});
+    versions: formal.versions.filter(v => SAMPLE.has(v.work_id) && !LATER.has(v.id))});
 """
 
 
@@ -334,6 +336,14 @@ assert.equal(C.yearLabel(F.works.get('fw-6')), '');
 assert.equal(C.pitchNumber('C4'), 60);
 assert.equal(C.pitchNumber('Bb3'), 58);
 assert.equal(C.pitchNumber('H4'), null);
+""")
+
+    def test_sample_with_a_later_edition(self):
+        self.node(r"""
+const reve = R.works.get('rep-0003');
+assert.deepEqual(reve.versions.map(v => v.key), ['F 调', '降 E 调', 'd 小调']);
+assert.equal(reve.scoreLinks.length, 3);
+assert.equal(R.works.get(reve.parent_id).title_original, 'Vingt mélodies, 1er recueil');
 """)
 
     def test_multi_version_deduplication(self):

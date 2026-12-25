@@ -29,9 +29,11 @@ const formalAll = {works: read('works').works, versions: read('versions').versio
     composers: read('composers').composers, tags: read('tags')};
 // The V0.2 acceptance table is written against the six V0.1 samples; tag batches are checked on formalAll.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
+// Editions a tag batch added to a sample later (the d minor Après un rêve) stay out of the V0.1 counts.
+const LATER = new Set(['rep-0003-v3']);
 // A sample later hung under a batch's cycle (rep-0005 under Songs of Travel) keeps its V0.1 shape here.
 const formal = {...formalAll, works: formalAll.works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}),
-    versions: formalAll.versions.filter(v => SAMPLE.has(v.work_id))};
+    versions: formalAll.versions.filter(v => SAMPLE.has(v.work_id) && !LATER.has(v.id))};
 const fixture = JSON.parse(fs.readFileSync('tests/fixtures/repertoire/collections.json', 'utf8'));
 const clone = value => JSON.parse(JSON.stringify(value));
 const rows = JSON.parse(fs.readFileSync('data.json', 'utf8'));
@@ -76,7 +78,9 @@ for (const file of ['js/composer-index.js','repertoire/repertoire-core.js','js/s
 const read = name => JSON.parse(fs.readFileSync('repertoire/data/' + name + '.json', 'utf8'));
 // Page cases count the six V0.1 samples only, as in the V0.2 acceptance table.
 const SAMPLE = new Set(['rep-0001', 'rep-0002', 'rep-0003', 'rep-0004', 'rep-0005', 'rep-0006']);
-context.formal = {works: read('works').works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}), versions: read('versions').versions.filter(v => SAMPLE.has(v.work_id)),
+// Editions a tag batch added to a sample later (the d minor Après un rêve) stay out of the V0.1 counts.
+const LATER = new Set(['rep-0003-v3']);
+context.formal = {works: read('works').works.filter(w => SAMPLE.has(w.id)).map(w => SAMPLE.has(w.parent_id) || !w.parent_id ? w : {...w, parent_id: null}), versions: read('versions').versions.filter(v => SAMPLE.has(v.work_id) && !LATER.has(v.id)),
   composers: read('composers').composers, tags: read('tags')};
 context.catalog = JSON.parse(fs.readFileSync('data.json','utf8'));
 function evaluate(source){return vm.runInContext(source,context);}

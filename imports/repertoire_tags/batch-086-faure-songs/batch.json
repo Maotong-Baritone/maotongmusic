@@ -1,0 +1,3000 @@
+{
+  "batch_id": "batch-086-faure-songs",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0003",
+    "name": "Gabriel Fauré",
+    "route_key": "gabriel-faure"
+  },
+  "works": [
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "Cinq mélodies de Venise",
+        "Cinq mélodies"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "cc93c63c-0fd1-5b97-bd72-46d23673651c",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 58",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op58",
+      "title_original": "Cinq mélodies « de Venise »",
+      "title_zh": "威尼斯歌曲五首",
+      "title_zh_status": "provisional",
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "美好的歌"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op61",
+      "title_original": "La bonne chanson",
+      "title_zh": "佳歌集",
+      "title_zh_status": "legacy",
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op95",
+      "title_original": "La chanson d'Ève",
+      "title_zh": "夏娃之歌",
+      "title_zh_status": "provisional",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op106",
+      "title_original": "Le jardin clos",
+      "title_zh": "幽闭的花园",
+      "title_zh_status": "provisional",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "幻想的地平线"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "dad1785e-09dc-5599-895c-edc7314a171e",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 118",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op118",
+      "title_original": "L'horizon chimérique",
+      "title_zh": "空想的水平线",
+      "title_zh_status": "legacy",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Jean de La Ville de Mirmont",
+          "name_zh": "让·德·拉维尔·德·米尔蒙"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "20 Mélodies, 1er recueil"
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "complete"
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": null,
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-vingt-melodies-1",
+      "title_original": "Vingt mélodies, 1er recueil",
+      "title_zh": "二十首歌曲：第一册",
+      "title_zh_status": "provisional",
+      "genre": "song-collection",
+      "period": "romantic",
+      "text_authors": []
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eec86074-6e28-5246-b896-6a88a450fdfb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cc93c63c-0fd1-5b97-bd72-46d23673651c",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 10
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 58 No. 2",
+      "parent_key": "faure-op58",
+      "sequence": 2,
+      "key": "faure-op58-02",
+      "title_original": "En sourdine",
+      "title_zh": "在暗中",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04dffb56-ffd4-5520-8a0e-e0625fc047c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cc93c63c-0fd1-5b97-bd72-46d23673651c",
+          "role": "contained",
+          "page_start": 11,
+          "page_end": 14
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 58 No. 3",
+      "parent_key": "faure-op58",
+      "sequence": 3,
+      "key": "faure-op58-03",
+      "title_original": "Green",
+      "title_zh": "绿",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "93a88a39-3ed2-52da-b399-1261425149a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cc93c63c-0fd1-5b97-bd72-46d23673651c",
+          "role": "contained",
+          "page_start": 15,
+          "page_end": 19
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 58 No. 4",
+      "parent_key": "faure-op58",
+      "sequence": 4,
+      "key": "faure-op58-04",
+      "title_original": "À Clymène",
+      "title_zh": "致克丽梅娜",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "91287b27-5004-51af-8ea1-d2c61a29173e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cc93c63c-0fd1-5b97-bd72-46d23673651c",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 24
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 58 No. 5",
+      "parent_key": "faure-op58",
+      "sequence": 5,
+      "key": "faure-op58-05",
+      "title_original": "C'est l'extase",
+      "title_zh": "憧憬",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fb32b6f0-ad16-5cc5-be4a-3fcd88fe8572",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 11
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 1",
+      "parent_key": "faure-op61",
+      "sequence": 1,
+      "key": "faure-op61-01",
+      "title_original": "Une Sainte en son auréole",
+      "title_zh": "一位在光环中的圣女",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce93ff09-27b0-5deb-91c7-b320003812cb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 2",
+      "parent_key": "faure-op61",
+      "sequence": 2,
+      "key": "faure-op61-02",
+      "title_original": "Puisque l'aube grandit",
+      "title_zh": "自黎明来临",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97a5710a-33d3-5e50-820c-4907313fcb12",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 3",
+      "parent_key": "faure-op61",
+      "sequence": 3,
+      "key": "faure-op61-03",
+      "title_original": "La lune blanche luit dans les bois",
+      "title_zh": "洁白的月亮在树林中闪烁",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e82b29f-b55b-5e77-8083-9997cfb54f01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 25
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 4",
+      "parent_key": "faure-op61",
+      "sequence": 4,
+      "key": "faure-op61-04",
+      "title_original": "J'allais par des chemins perfides",
+      "title_zh": "我走上了负心之路",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5cfdb816-f899-59f1-8c50-99cac1532a15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 29
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 5",
+      "parent_key": "faure-op61",
+      "sequence": 5,
+      "key": "faure-op61-05",
+      "title_original": "J'ai presque peur, en vérité",
+      "title_zh": "真的，我几乎害怕",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0db113b3-c9a0-55f0-8b77-e0cab8e8b807",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 34
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 6",
+      "parent_key": "faure-op61",
+      "sequence": 6,
+      "key": "faure-op61-06",
+      "title_original": "Avant que tu ne t'en ailles",
+      "title_zh": "在你消失之前",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e73435d0-c87d-567a-b57d-82a8f1cb85d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 35,
+          "page_end": 39
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 7",
+      "parent_key": "faure-op61",
+      "sequence": 7,
+      "key": "faure-op61-07",
+      "title_original": "Donc, ce sera par un clair jour d'été",
+      "title_zh": "这将是一个晴朗的夏天",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6c196f62-2bc5-5121-b26e-f14f608abf06",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 44
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 8",
+      "parent_key": "faure-op61",
+      "sequence": 8,
+      "key": "faure-op61-08",
+      "title_original": "N'est-ce pas ?",
+      "title_zh": "不是这样吗？",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5cb6b747-d5cd-556d-8fc7-4222cd1e3626",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f71cac65-54d3-5ee8-98b4-19a18dbfa4ce",
+          "role": "contained",
+          "page_start": 45,
+          "page_end": 51
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 61 No. 9",
+      "parent_key": "faure-op61",
+      "sequence": 9,
+      "key": "faure-op61-09",
+      "title_original": "L'hiver a cessé",
+      "title_zh": "冬季已过",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9681097-8a31-55a5-9d40-18388d5b31e2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 10
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 1",
+      "parent_key": "faure-op95",
+      "sequence": 1,
+      "key": "faure-op95-01",
+      "title_original": "Paradis",
+      "title_zh": "天堂",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1d85b20c-790d-5ce2-8abe-10a8bb86e409",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 11,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 2",
+      "parent_key": "faure-op95",
+      "sequence": 2,
+      "key": "faure-op95-02",
+      "title_original": "Prima verba",
+      "title_zh": "最初的话语",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7547704f-0628-5651-9800-a05afc72a3ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 16
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 3",
+      "parent_key": "faure-op95",
+      "sequence": 3,
+      "key": "faure-op95-03",
+      "title_original": "Roses ardentes",
+      "title_zh": "炽热的玫瑰",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f233fcf6-8188-54fb-a1ab-04a0d1232b38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 19
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 4",
+      "parent_key": "faure-op95",
+      "sequence": 4,
+      "key": "faure-op95-04",
+      "title_original": "Comme Dieu rayonne",
+      "title_zh": "上帝多么光辉",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "052f5312-4a88-54c1-9f41-b75c29a966be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 5",
+      "parent_key": "faure-op95",
+      "sequence": 5,
+      "key": "faure-op95-05",
+      "title_original": "L'aube blanche",
+      "title_zh": "洁白的黎明",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "50dd3d26-24b3-556b-bbc0-f333fb297f43",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 27
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 6",
+      "parent_key": "faure-op95",
+      "sequence": 6,
+      "key": "faure-op95-06",
+      "title_original": "Eau vivante",
+      "title_zh": "活水",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c4702109-b9d2-5e54-b11d-20b313a31a7a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 28,
+          "page_end": 33
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 7",
+      "parent_key": "faure-op95",
+      "sequence": 7,
+      "key": "faure-op95-07",
+      "title_original": "Veilles-tu, ma senteur de soleil",
+      "title_zh": "你醒着吗，我阳光的芬芳",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d1a5ac0-6adb-5017-b941-a636ad6cf3ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 37
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 8",
+      "parent_key": "faure-op95",
+      "sequence": 8,
+      "key": "faure-op95-08",
+      "title_original": "Dans un parfum de roses blanches",
+      "title_zh": "在白玫瑰的芬芳中",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "63ec1a03-6b84-55c6-aed1-a2ea1fe9fed1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 38,
+          "page_end": 41
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 9",
+      "parent_key": "faure-op95",
+      "sequence": 9,
+      "key": "faure-op95-09",
+      "title_original": "Crépuscule",
+      "title_zh": "黄昏",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9fa9bbe8-2a49-53ad-8200-6a6e3161189f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fa9320eb-9e7f-59d1-929c-ed23517df202",
+          "role": "contained",
+          "page_start": 42,
+          "page_end": 44
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 95 No. 10",
+      "parent_key": "faure-op95",
+      "sequence": 10,
+      "key": "faure-op95-10",
+      "title_original": "Ô mort, poussière d'étoiles",
+      "title_zh": "死亡啊，星辰的尘埃",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0e96f794-7cfe-5ee6-bfcc-d16521be9218",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 3
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 1",
+      "parent_key": "faure-op106",
+      "sequence": 1,
+      "key": "faure-op106-01",
+      "title_original": "Exaucement",
+      "title_zh": "如愿",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "29acc7d4-84ee-5004-9a36-cf0597548b33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 2",
+      "parent_key": "faure-op106",
+      "sequence": 2,
+      "key": "faure-op106-02",
+      "title_original": "Quand tu plonges tes yeux dans mes yeux",
+      "title_zh": "当你凝视我的眼睛",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "288188c2-658e-5bf5-9e8f-224945fe5d81",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 14
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 3",
+      "parent_key": "faure-op106",
+      "sequence": 3,
+      "key": "faure-op106-03",
+      "title_original": "La messagère",
+      "title_zh": "信使",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "812ec695-9382-5034-9a15-d6bc1f0fc258",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 15,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 4",
+      "parent_key": "faure-op106",
+      "sequence": 4,
+      "key": "faure-op106-04",
+      "title_original": "Je me poserai sur ton cœur",
+      "title_zh": "我将栖息在你心上",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53d8e261-8156-5bb2-a30a-495ecf07eb7a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 20
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 5",
+      "parent_key": "faure-op106",
+      "sequence": 5,
+      "key": "faure-op106-05",
+      "title_original": "Dans la nymphée",
+      "title_zh": "在宁芙的洞府中",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4047114-b54d-5e3c-b412-a111476f6a54",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 6",
+      "parent_key": "faure-op106",
+      "sequence": 6,
+      "key": "faure-op106-06",
+      "title_original": "Dans la pénombre",
+      "title_zh": "在幽暗中",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e24089fc-e821-517f-b169-8772188cc1d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 29
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 7",
+      "parent_key": "faure-op106",
+      "sequence": 7,
+      "key": "faure-op106-07",
+      "title_original": "Il m'est cher, Amour, le bandeau",
+      "title_zh": "爱神啊，我珍爱这蒙眼布",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6c9be60f-ec37-5a4d-8142-61ae9ef652b2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "59197a60-d844-5c5f-8f24-4d7bde24ddf6",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 31
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 106 No. 8",
+      "parent_key": "faure-op106",
+      "sequence": 8,
+      "key": "faure-op106-08",
+      "title_original": "Inscription sur le sable",
+      "title_zh": "沙上铭文",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Charles van Lerberghe",
+          "name_zh": "夏尔·范·莱尔贝格"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5bab1d38-13cf-5556-8cb6-5ac89566ab50",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad1785e-09dc-5599-895c-edc7314a171e",
+          "role": "contained",
+          "page_start": 11,
+          "page_end": 13
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 118 No. 1",
+      "parent_key": "faure-op118",
+      "sequence": 1,
+      "key": "faure-op118-01",
+      "title_original": "La mer est infinie",
+      "title_zh": "海洋无垠",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Jean de La Ville de Mirmont",
+          "name_zh": "让·德·拉维尔·德·米尔蒙"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d49a7da4-99b7-58db-91d5-d7bb56ecd9e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad1785e-09dc-5599-895c-edc7314a171e",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 17
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 118 No. 2",
+      "parent_key": "faure-op118",
+      "sequence": 2,
+      "key": "faure-op118-02",
+      "title_original": "Je me suis embarqué",
+      "title_zh": "我已登船",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Jean de La Ville de Mirmont",
+          "name_zh": "让·德·拉维尔·德·米尔蒙"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d398b107-457c-5e25-b5ba-1f2afea4a536",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad1785e-09dc-5599-895c-edc7314a171e",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 118 No. 3",
+      "parent_key": "faure-op118",
+      "sequence": 3,
+      "key": "faure-op118-03",
+      "title_original": "Diane, Séléné",
+      "title_zh": "狄安娜，塞勒涅",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Jean de La Ville de Mirmont",
+          "name_zh": "让·德·拉维尔·德·米尔蒙"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e4c618b-7c2f-5b7f-b67e-76e20d8819d8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "dad1785e-09dc-5599-895c-edc7314a171e",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 118 No. 4",
+      "parent_key": "faure-op118",
+      "sequence": 4,
+      "key": "faure-op118-04",
+      "title_original": "Vaisseaux, nous vous aurons aimés",
+      "title_zh": "船只啊，我们曾爱过你们",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "20th-early",
+      "text_authors": [
+        {
+          "name": "Jean de La Ville de Mirmont",
+          "name_zh": "让·德·拉维尔·德·米尔蒙"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce55b1d0-5c72-50a6-8a47-419d5ad62b84",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 6
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 1 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 1,
+      "key": "faure-vingt-melodies-1-01",
+      "title_original": "Le papillon et la fleur",
+      "title_zh": "蝴蝶与花",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d5ef3afb-b71d-5387-a473-21d7661065d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 11
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 1 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 2,
+      "key": "faure-vingt-melodies-1-02",
+      "title_original": "Mai",
+      "title_zh": "五月",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "23fe3efc-60a8-56c4-a84e-46b2992304b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 16
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 2 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 3,
+      "key": "faure-vingt-melodies-1-03",
+      "title_original": "Dans les ruines d'une abbaye",
+      "title_zh": "在修道院的废墟中",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f7a65429-a445-5c91-b542-499b28debabf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 20
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 2 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 4,
+      "key": "faure-vingt-melodies-1-04",
+      "title_original": "Les matelots",
+      "title_zh": "水手们",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53f20e11-7d82-5dcb-b059-fc1a9236019f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Choudens单行本 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "421b0486-87b2-5ab7-9e6d-14aa198c8ba0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 23
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 3 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 5,
+      "key": "faure-vingt-melodies-1-05",
+      "title_original": "Seule !",
+      "title_zh": "孤独！",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9404482c-a451-5bef-8121-611140790aea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 28
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 3 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 6,
+      "key": "faure-vingt-melodies-1-06",
+      "title_original": "Sérénade toscane",
+      "title_zh": "托斯卡纳小夜曲",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Romain Bussine",
+          "name_zh": "罗曼·比西纳",
+          "role": "据意大利托斯卡纳诗改写为法文"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "意大利原诗"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "Lamento"
+      ],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9cd93fe7-d742-501b-9013-25ec7f227783",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 33
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 4 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 7,
+      "key": "faure-vingt-melodies-1-07",
+      "title_original": "La chanson du pêcheur",
+      "title_zh": "渔夫之歌",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8e46b94c-3532-5a29-8cc2-72c42d6186ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 36
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 4 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 8,
+      "key": "faure-vingt-melodies-1-08",
+      "title_original": "Lydia",
+      "title_zh": "莉迪亚",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Charles-Marie-René Leconte de Lisle",
+          "name_zh": "勒孔特·德·李勒"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "62068090-30ae-5da9-aa23-139fb6374d6d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 37,
+          "page_end": 44
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 5 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 9,
+      "key": "faure-vingt-melodies-1-09",
+      "title_original": "Chant d'automne",
+      "title_zh": "秋之歌",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Charles Baudelaire",
+          "name_zh": "夏尔·波德莱尔"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0e51ca3-499c-5911-8560-9a8bc7fc9c71",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Hamelle单行本 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "63223edf-8965-5b61-8034-d78d494c519a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 45,
+          "page_end": 48
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 5 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 10,
+      "key": "faure-vingt-melodies-1-10",
+      "title_original": "Rêve d'amour",
+      "title_zh": "爱之梦",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "51d47715-d2f1-55df-9bd5-4b8cfdb0f431",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 49,
+          "page_end": 53
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 5 No. 3",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 11,
+      "key": "faure-vingt-melodies-1-11",
+      "title_original": "L'absent",
+      "title_zh": "离去的人",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "19fb5f6b-6c26-5064-9d30-86e8eb56aa57",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Choudens单行本 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "432fbd8f-b4a9-58c2-8a3c-4ca34b504cf2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 54,
+          "page_end": 57
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 6 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 12,
+      "key": "faure-vingt-melodies-1-12",
+      "title_original": "Aubade",
+      "title_zh": "晨歌",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Louis Pommey",
+          "name_zh": "路易·波梅"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d25ccfe8-c31a-5a6b-92db-a23f31f4474c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 58,
+          "page_end": 62
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 6 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 13,
+      "key": "faure-vingt-melodies-1-13",
+      "title_original": "Tristesse",
+      "title_zh": "忧伤",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e4a18e9f-d72d-53aa-a1ab-a877d7cc49b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 63,
+          "page_end": 68
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 6 No. 3",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 14,
+      "key": "faure-vingt-melodies-1-14",
+      "title_original": "Sylvie",
+      "title_zh": "西尔维",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Paul de Choudens",
+          "name_zh": "保罗·德·舒当斯"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eabda94b-8cae-5b1e-9bdd-2314b4408615",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 73,
+          "page_end": 79
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 7 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 16,
+      "key": "faure-vingt-melodies-1-16",
+      "title_original": "Hymne",
+      "title_zh": "颂歌",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Charles Baudelaire",
+          "name_zh": "夏尔·波德莱尔"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0e161c3-ca55-5d9b-95cd-d6f0f8b74a05",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 84,
+          "page_end": 87
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 8 No. 2",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 18,
+      "key": "faure-vingt-melodies-1-18",
+      "title_original": "La rançon",
+      "title_zh": "赎金",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Charles Baudelaire",
+          "name_zh": "夏尔·波德莱尔"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d4c21af6-0f93-515c-916d-1f9aea18c036",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Hamelle单行本 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9dbb6783-3e90-53b0-a99c-2027fab1e9c7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 88,
+          "page_end": 90
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 8 No. 3",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 19,
+      "key": "faure-vingt-melodies-1-19",
+      "title_original": "Ici-bas !",
+      "title_zh": "在这尘世！",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Sully Prudhomme",
+          "name_zh": "苏利·普吕多姆"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f1d0a70-347c-5019-9c94-6ebc1ad5e475",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ced0d192-8847-5d93-96ca-969e5e27ab87",
+          "role": "contained",
+          "page_start": 91,
+          "page_end": 95
+        }
+      ],
+      "collection_title": null,
+      "catalog_number": "Op. 43 No. 1",
+      "parent_key": "faure-vingt-melodies-1",
+      "sequence": 20,
+      "key": "faure-vingt-melodies-1-20",
+      "title_original": "Noël",
+      "title_zh": "圣诞",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Victor Wilder",
+          "name_zh": "维克多·维尔德"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "20f04187-2ec3-541f-a843-32c84aec6d0f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 18 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op18",
+      "title_original": "Le voyageur",
+      "title_zh": "旅人",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "098d8add-2e59-53ec-b128-4b0843c76264",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 18 No. 3",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-automne",
+      "title_original": "Automne",
+      "title_zh": "秋季",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "269e7023-3834-504d-bd2f-12ae661bf8b6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 39 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-fleur-jetee",
+      "title_original": "Fleur jetée",
+      "title_zh": "被抛掉的花",
+      "title_zh_status": "legacy",
+      "genre": "art-song",
+      "period": "romantic",
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [
+        "Ode anacréontique"
+      ],
+      "versions": [
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "030ba039-d8eb-5cda-a4d3-e8c46ca3bf60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 51 No. 4",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-la-rose",
+      "title_original": "La rose",
+      "title_zh": "玫瑰",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Charles-Marie-René Leconte de Lisle",
+          "name_zh": "勒孔特·德·李勒"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "05b0e564-e009-5edf-a050-255f28283dee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 76 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op76",
+      "title_original": "Arpège",
+      "title_zh": "琶音",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Albert Samain",
+          "name_zh": "阿尔贝·萨曼"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8185fead-17ac-5e37-a0de-e9a7e5268f7d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 83 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-soir",
+      "title_original": "Soir",
+      "title_zh": "傍晚",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Albert Samain",
+          "name_zh": "阿尔贝·萨曼"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "db1f38ed-8342-52bb-963b-e8d2880a248f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 85 No. 1",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op85-1",
+      "title_original": "Dans la forêt de septembre",
+      "title_zh": "在九月的森林里",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Catulle Mendès",
+          "name_zh": "卡蒂尔·孟戴斯"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ebf184c4-c31b-50b2-bb11-9c2e88c05f38",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 85 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op85-2",
+      "title_original": "La fleur qui va sur l'eau",
+      "title_zh": "漂在水上的花",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Catulle Mendès",
+          "name_zh": "卡蒂尔·孟戴斯"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3762069c-b917-5f7d-be17-042526a83078",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 85 No. 3",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op85-3",
+      "title_original": "Accompagnement",
+      "title_zh": "伴奏",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Albert Samain",
+          "name_zh": "阿尔贝·萨曼"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb05fe95-4de0-564f-81f8-535e9f3ed18f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 87 No. 1",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-op87-1",
+      "title_original": "Le plus doux chemin",
+      "title_zh": "最温柔的路",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fr"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 E 大调 · 女中音、男中音与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45e9fbbf-bc32-569d-9fd8-b2eb42f4ae16",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 72",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-pleurs-dor",
+      "title_original": "Pleurs d'or",
+      "title_zh": "金色的泪",
+      "title_zh_status": "provisional",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "text_authors": [
+        {
+          "name": "Albert Samain",
+          "name_zh": "阿尔贝·萨曼"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "la"
+      ],
+      "aliases": [],
+      "versions": [
+        {
+          "label": "降 A 大调 · 独唱与管风琴或钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fdf57ed9-8b45-5f7e-92ef-ad4061962ac3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [],
+      "collection_title": null,
+      "catalog_number": "Op. 67 No. 2",
+      "parent_key": null,
+      "sequence": null,
+      "key": "faure-ave-maria",
+      "title_original": "Ave Maria",
+      "title_zh": "圣母颂",
+      "title_zh_status": "provisional",
+      "genre": "sacred-song",
+      "period": "late-romantic",
+      "text_authors": []
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1244",
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "82d3b256-a5b6-5ec8-9630-c8bc878a3299",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0003",
+      "versions": [
+        {
+          "label": "Hamelle曲集版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d359c23d-1b37-50b5-8978-fc4a71de31c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-1244",
+      "title_original": "Mandoline",
+      "parent_key": "faure-op58"
+    },
+    {
+      "id": "rep-0003",
+      "title_original": "Après un rêve",
+      "parent_key": "faure-vingt-melodies-1"
+    },
+    {
+      "id": "rep-1245",
+      "title_original": "Au bord de l’eau",
+      "parent_key": "faure-vingt-melodies-1"
+    }
+  ]
+}
