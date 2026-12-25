@@ -694,7 +694,7 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
             chosen.insert(0, (w, [], []))
             keys.add(w['key'])
             notes.append(f"{w['key']}：所属套曲尚未确认标签，先建立作品、不加标签")
-    if not chosen:
+    if not chosen and (batch['works'] or not batch.get('add_versions')):  # a batch may only add scores to works already there
         raise BatchError('review.csv 里没有确认的作品')
 
     composers = data['composers']['composers']
@@ -778,13 +778,14 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
             raise BatchError(f"{a['id']} 不存在或已有所属作品，不能挂接")
         target['parent_id'] = ids[a['parent_key']]
         notes.append(f"已有作品 {a['id']}（{target['title_original']}）挂到 {target['parent_id']} 之下，其余字段不变")
-    notes.insert(0, f"本次导入 {len(chosen)} 首作品（{', '.join(ids.values())}），未确认 {len(batch['works']) - len(chosen)} 首")
+    notes.insert(0, f"本次导入 {len(chosen)} 首作品（{', '.join(ids.values())}），未确认 {len(batch['works']) - len(chosen)} 首" if chosen
+                 else f"本次不新增作品，只给 {len(batch['add_versions'])} 首已有作品补谱件版本")
     return data, notes
 
 
 NODE_CHECK = r"""
 const fs = require('fs'), path = require('path');
-const [dataDir, catalogPath, root, batchId] = process.argv.slice(2);
+const [dataDir, catalogPath, root, batchId, ...extended] = process.argv.slice(2);
 globalThis.window = globalThis;
 require(path.join(root, 'js', 'composer-index.js'));
 const Core = require(path.join(root, 'repertoire', 'repertoire-core.js'));
@@ -796,18 +797,18 @@ const people = window.ComposerIndex.build(rows);
 const index = Core.buildIndex(data, {catalog: Core.makeCatalog(rows, raw => people.idsFor(raw))});
 const links = [];
 for (const w of index.works.values()) {
-  if (batchId && w.batch_id !== batchId) continue;
+  if (batchId && w.batch_id !== batchId && !extended.includes(w.id)) continue;
   for (const s of w.scoreLinks) links.push({work: w.id, public_id: s.public_id, role: s.role, status: s.status});
 }
 process.stdout.write(JSON.stringify({errors, links}));
 """
 
 
-def check_with_core(data_dir: Path, catalog: Path, batch_id: str | None) -> dict:
+def check_with_core(data_dir: Path, catalog: Path, batch_id: str | None, extended: list[str] = ()) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         script = Path(tmp) / 'check.js'
         script.write_text(NODE_CHECK, encoding='utf-8')
-        done = subprocess.run(['node', str(script), str(data_dir), str(catalog), str(ROOT), batch_id or ''],
+        done = subprocess.run(['node', str(script), str(data_dir), str(catalog), str(ROOT), batch_id or '', *extended],
                               capture_output=True, text=True, encoding='utf-8')
     if done.returncode:
         raise BatchError('校验脚本出错：' + done.stderr.strip()[-800:])
@@ -889,11 +890,12 @@ def run_import(args) -> dict:
     before = load_data(data_dir)
     after, notes = plan_import(batch_dir, before, args.assume_yes)
     files = render_files(data_dir, before, after)
-    batch_id = read_json(batch_dir / 'batch.json')['batch_id']
+    batch = read_json(batch_dir / 'batch.json')
+    extended = [x['work_id'] for x in batch.get('add_versions', [])]
     with tempfile.TemporaryDirectory() as tmp:
         for name, text in files.items():
             write_text(Path(tmp) / f'{name}.json', text)
-        result = check_with_core(Path(tmp), catalog, batch_id)
+        result = check_with_core(Path(tmp), catalog, batch['batch_id'], extended)
     bad = [link for link in result['links'] if link['status'] != 'available']
     for line in notes:
         print(line)

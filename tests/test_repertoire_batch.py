@@ -482,7 +482,15 @@ class BatchToolTest(unittest.TestCase):
         write({'batch_id': 'batch-more', 'composer': batch['composers'][0], 'works': [],
                'add_versions': [{'work_id': works[0]['id'], 'versions': [{**version(9), 'label': '低声部版', 'voices': ['low']}]}]})
         data = rb.load_data(first)
-        with self.assertRaises(rb.BatchError):  # a batch still needs a confirmed work of its own
+        after, notes = rb.plan_import(self.batch, data, True)  # a batch may only add scores to works already there
+        self.assertEqual(after['works'], data['works'])
+        self.assertEqual(after['versions']['versions'][-1]['id'], works[0]['id'] + '-v2')
+        self.assertIn('不新增作品', notes[0])
+        code, out = run('--data-dir', str(first), '--catalog', str(self.catalog), 'import', '--batch', str(self.batch))
+        self.assertEqual(code, 0, out)  # the scores it adds are checked too
+        self.assertIn('谱件关联 2 条，可用 2 条', out)
+        write({'batch_id': 'batch-more', 'composer': batch['composers'][0], 'works': [], 'add_versions': []})
+        with self.assertRaises(rb.BatchError):  # nothing at all is still refused
             rb.plan_import(self.batch, data, True)
         write({**batch, 'batch_id': 'batch-more', 'works': [{**batch['works'][0], 'key': 'anders', 'title_original': 'Neu', 'versions': []}],
                'add_versions': [{'work_id': works[0]['id'], 'versions': [{**version(9), 'label': '低声部版', 'voices': ['low']}]}]})

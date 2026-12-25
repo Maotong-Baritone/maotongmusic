@@ -1,0 +1,1318 @@
+{
+  "batch_id": "batch-087-wolf-singles",
+  "composer": {
+    "status": "existing",
+    "id": "composer-0025",
+    "name": "Hugo Wolf",
+    "route_key": "hugo-wolf"
+  },
+  "works": [],
+  "add_versions": [
+    {
+      "work_id": "rep-1864",
+      "versions": [
+        {
+          "label": "D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eebf6b97-fff3-564d-8706-1af6469abf4f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1865",
+      "versions": [
+        {
+          "label": "A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6cf3a30b-6b48-55bb-a07a-188c88eec4a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1866",
+      "versions": [
+        {
+          "label": "a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bbb47f9d-8d91-5799-b587-03e55db5c4dc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1867",
+      "versions": [
+        {
+          "label": "A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52bdeed0-a54a-5a95-a01f-5dd5c2c2212d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1868",
+      "versions": [
+        {
+          "label": "d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4190c270-ab55-5106-b678-d8c4df21ba72",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1869",
+      "versions": [
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "311d73e0-3856-578e-bb36-cd5560f28366",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1870",
+      "versions": [
+        {
+          "label": "D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53045fbc-8f3d-5a85-adc7-da3b00cf9c8d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1871",
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53f8de82-ef46-5744-8b47-b7d074cf24a0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1872",
+      "versions": [
+        {
+          "label": "a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "61b2ca3f-de8e-5c69-a8a4-38472f354ef8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1873",
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "26315f9b-8c46-523a-bde2-caa58eb7e997",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1874",
+      "versions": [
+        {
+          "label": "降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "434c344f-d250-5c6e-b55c-95340f0392da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1875",
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "79df4531-9b30-5a38-9367-1f18455006bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1876",
+      "versions": [
+        {
+          "label": "低音谱号 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5723f673-2c86-5585-9dab-d008fa7cbbcd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1877",
+      "versions": [
+        {
+          "label": "低音谱号 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5864986d-80c9-5691-bf8d-6169568b192d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1878",
+      "versions": [
+        {
+          "label": "低音谱号 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b23861b-1a42-5cc0-9fce-f20bf072ac21",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1879",
+      "versions": [
+        {
+          "label": "g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d9cadde6-ea5f-5486-855f-1623251bcaee",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1880",
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "34be7cc8-b8da-5fdd-a5ea-cd4607b0db1c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1881",
+      "versions": [
+        {
+          "label": "降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0ff00486-e84c-5079-b7a4-bc655a5be55e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1882",
+      "versions": [
+        {
+          "label": "低音谱号 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e921fd2-5224-5c78-ab2a-ecd439a67d64",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1883",
+      "versions": [
+        {
+          "label": "低音谱号 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "90a78fbe-e3f9-514c-ae9e-2ad69276fa46",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1884",
+      "versions": [
+        {
+          "label": "低音谱号 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ef124003-f4be-5ab5-aa53-c771f030733d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1885",
+      "versions": [
+        {
+          "label": "C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b74c6a05-3ba6-5bfa-b9f5-564fc020a59e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1886",
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5446569d-4b4f-51a3-8704-2e5f89b005bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1887",
+      "versions": [
+        {
+          "label": "德英歌词 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5090ff41-20fa-579c-bb31-e007d1ec6d17",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1888",
+      "versions": [
+        {
+          "label": "F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3aa252e0-5759-50ef-808c-4313c8579c0f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1889",
+      "versions": [
+        {
+          "label": "a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5d7a12f9-b760-5e1d-90a3-7423a7c7ed40",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1890",
+      "versions": [
+        {
+          "label": "升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9d234b38-1051-52af-86d7-13295e68442a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1891",
+      "versions": [
+        {
+          "label": "B 大调 · 独唱与钢琴",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f7d8d37-49e3-5053-9006-cafc0d428279",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1892",
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "d9669a73-f9ea-50a2-9803-2dd62382f5ff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1893",
+      "versions": [
+        {
+          "label": "低声部版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "66836f9a-ed6d-5faa-8c8a-5b390caa6266",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1894",
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "18454199-4f72-503c-a340-46d3f3d55643",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1895",
+      "versions": [
+        {
+          "label": "低声部版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5926f2b2-35af-5ae9-9414-7522c93bcf06",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1896",
+      "versions": [
+        {
+          "label": "低声部版 · 升 c 小调 · 独唱与钢琴",
+          "key": "升 c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c4c8c3d1-72e8-5e36-b494-31b8c78bf383",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1897",
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "94a29bb3-5b93-5ca2-bdfb-3d88d6c0c391",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1898",
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e89694b5-f079-5b9b-9d4d-c2a79eb60a30",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1899",
+      "versions": [
+        {
+          "label": "低声部版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "dc6c3ae2-3d31-503d-bf1f-47ffbb783014",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1900",
+      "versions": [
+        {
+          "label": "低声部版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a714bcba-8aaa-5122-beee-028ef4a8363e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1901",
+      "versions": [
+        {
+          "label": "低声部版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "385da761-8d5a-5d8d-b6e5-1675845943b1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1902",
+      "versions": [
+        {
+          "label": "低声部版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "570e58bc-5020-58fc-9b2a-d5f6cae427f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1903",
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0203453c-a3a3-5dd8-9252-1ca24c92a24f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1904",
+      "versions": [
+        {
+          "label": "低声部版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "114e24ee-d2ad-5fa5-897b-4267e7cebc58",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1905",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6731e877-4752-5d5f-bad7-5b48ecf7c3b3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1907",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "826b09c5-b9f0-5b72-a819-6cd8902fa6fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1908",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a6f9fbd8-b77b-549f-9e6d-116da5cb9350",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1909",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "0591dec9-6ae9-5f2b-a686-52b049156214",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1910",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5104431d-bfe9-5fec-b37b-f3bad9d52ce5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1911",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "589e6481-3a8e-53fb-bf45-99191baeb58d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1912",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "073787fc-0df4-5173-aefa-20203e57b19a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1913",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "33b8e3aa-4421-5f19-b364-f37d9fa06b41",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1914",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "09c775d4-6de9-5d17-b67a-12b4c653f98c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1915",
+      "versions": [
+        {
+          "label": "原调 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f6bd5014-0b0a-5bbc-9d96-7b0625ae813b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1916",
+      "versions": [
+        {
+          "label": "原调 · 降 e 小调 · 独唱与钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "03bb68b1-f45f-50eb-9666-8db6e169b5a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1917",
+      "versions": [
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb2836ca-0228-561b-881f-e73ee00becc7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1918",
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b3618245-bc81-5810-aa02-4f594531d7d8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1919",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e1f3f4a6-a6a9-5bda-adf0-69028796717f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0af2a177-8195-53ad-aead-d7b58bfc1bbe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1920",
+      "versions": [
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14f96671-e7ee-5b4d-a64c-c621bc18d183",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1921",
+      "versions": [
+        {
+          "label": "原调 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7728583f-5648-5701-9aa7-309c7beb68bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1922",
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cc2be60d-c8ee-51c6-9bd2-5a1e83a65f7d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1923",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "635f62a5-f7af-5d33-8453-04d36d3a9ce7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1924",
+      "versions": [
+        {
+          "label": "原调 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f9d9ee1b-1299-5092-90f8-431c56844984",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1925",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "560cffb0-50ab-59db-ad9b-0f670c0f68e5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fec4925f-7792-57e2-8993-d7f5bdf0fa8d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1926",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f57016c4-51f4-5c17-8218-cb6f6710cf01",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0619d6ca-ebe7-5ed6-8b7e-8f4fd2a9ebe0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1927",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "29a413a7-3c61-50b1-8bb7-3da3e29a1956",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f24b2a55-4778-5e4c-b987-ae88bb23c746",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1928",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b349b0c2-84e5-52a9-8b01-5bde8c99e68f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · 降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14911e33-b519-5e5e-8a04-d4ae24755422",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1929",
+      "versions": [
+        {
+          "label": "原调 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a49ca861-1ea7-5092-8a46-db115718f471",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1930",
+      "versions": [
+        {
+          "label": "原调 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88611f91-58b8-5e78-a2e8-e36afb04481e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1931",
+      "versions": [
+        {
+          "label": "原调 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e86366b3-05d2-550e-82b2-2e1f41d84261",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1932",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e160834b-1c01-5474-854a-aa543c40e062",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1933",
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b18eb558-ef8e-5696-b40e-d8728fb39377",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1934",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "efb9470e-e7c0-5e36-871c-58fd288dc623",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1935",
+      "versions": [
+        {
+          "label": "原调 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e0c636c-34ec-5426-a4ff-d0a562a74bba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1936",
+      "versions": [
+        {
+          "label": "原调 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "886e61bb-605e-5cb3-bbf7-60210c2a6ecc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1937",
+      "versions": [
+        {
+          "label": "原调 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "77eff179-5f9d-5376-acf7-baca2fbe83b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1938",
+      "versions": [
+        {
+          "label": "Peters低声部选曲 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "f71c5606-bda8-5bd7-bf9b-11962ce7008a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "原调 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c7341d4e-3a02-5da9-b2ce-c34680aef6cf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
