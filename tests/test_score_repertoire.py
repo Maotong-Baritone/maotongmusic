@@ -486,8 +486,9 @@ class ScoreLibraryAssetsTest(unittest.TestCase):
         self.assertIn("js/score-repertoire.js", scripts)
         self.assertNotIn("repertoire/repertoire.js", scripts)
         self.assertLess(scripts.index("js/score-repertoire.js"), scripts.index("js/app.js"))
-        for asset in ("css/style.css", "js/app.js", "js/score-repertoire.js", "repertoire/repertoire-core.js"):
+        for asset in ("css/style.css", "js/app.js", "js/score-repertoire.js"):
             self.assertRegex(html, re.escape(asset) + r"\?v=20261218-work-tags")
+        self.assertRegex(html, re.escape("repertoire/repertoire-core.js") + r"\?v=20261224-work-tags")
         self.assertIn('id="scoreTagFilter"', html)
         self.assertNotRegex(html, r'<details class="score-tag-filter[^"]*"[^>]*\bopen\b')
         self.assertIn('id="mRepertoire"', html)

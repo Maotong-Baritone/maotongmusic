@@ -11,6 +11,7 @@
         de: '德语', it: '意大利语', fr: '法语', en: '英语', ru: '俄语', es: '西班牙语', la: '拉丁语',
         zh: '汉语', cs: '捷克语', pl: '波兰语', pt: '葡萄牙语', ca: '加泰罗尼亚语', hu: '匈牙利语',
         no: '挪威语', sv: '瑞典语', da: '丹麦语', fi: '芬兰语', nl: '荷兰语', ja: '日语', he: '希伯来语',
+        ko: '韩语',
     };
     const VOICES = {
         soprano: '女高音', 'mezzo-soprano': '女中音', contralto: '女低音', countertenor: '假声男高音',
@@ -376,10 +377,10 @@
     // Legacy singles often have no bilingual_title. Match their title before the
     // translation or version suffix, never just another song by the same composer.
     function sameSingle(work, row) {
-        const title = row.bilingual_title?.original_title || row.title.split(/[/（(]/, 1)[0].replace(/,\s*(?:Op|K|KV|D)\.?\s*\d.*$/i, '');
+        const title = row.bilingual_title?.original_title || row.title.split(/[/（(]/, 1)[0].replace(/,\s*(?:Op|K|KV|D|WWV)\.?\s*\d.*$/i, '');
         if (!work.titleKeys.includes(normalize(title))) return false;
         const number = row.bilingual_title?.catalog_number ||
-            row.title.match(/\b(?:Op|KV?|D)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b/i)?.[0];
+            row.title.match(/\b(?:Op|KV?|D|WWV)\.?\s*\d+[a-z]?(?:\s*No\.?\s*\d+)?\b/i)?.[0];
         const key = value => normalize(value).replace(/^kv(?=\d)/, 'k');
         return !number || !work.catalog_number || key(number) === key(work.catalog_number);
     }
@@ -414,10 +415,13 @@
                 if (!row || !row.title) entry.status = 'missing';
                 else {
                     const people = new Set(catalog.composerIdsFor(row.composer));
+                    // A joint or collective credit (「生茂、唐诃」, 「佚名（民歌）」) stands in the composer table as one
+                    // entry under its whole name; the site's composer index splits it up or names nobody.
+                    const whole = routeKey(String(row.composer || '').split('/')[0]) === composerKey;
                     const collection = entry.role === 'contained' || entry.role === 'complete';
-                    if (!composerKey || !people.has(composerKey)) entry.status = 'mismatch';
+                    if (!composerKey || !(whole || people.has(composerKey))) entry.status = 'mismatch';
                     else if (entry.role === 'standalone' && !sameSingle(work, row)) entry.status = 'mismatch';
-                    else if (collection && (people.size !== 1 || !sameCollection(work, row))) entry.status = 'mismatch';
+                    else if (collection && ((people.size !== 1 && !whole) || !sameCollection(work, row))) entry.status = 'mismatch';
                     else { entry.status = 'available'; entry.row = row; }
                 }
             }

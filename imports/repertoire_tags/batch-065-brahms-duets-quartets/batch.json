@@ -1,0 +1,633 @@
+{
+  "batch_id": "batch-065-brahms-duets-quartets",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "勃拉姆斯二重唱、四重唱及其他"
+  },
+  "composer": {
+    "status": "existing",
+    "id": "composer-0012",
+    "name": "Johannes Brahms",
+    "route_key": "johannes-brahms"
+  },
+  "works": [
+    {
+      "key": "op28",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Duette",
+      "title_zh": "四首二重唱",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 28",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "古德语民歌"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "26d54326-0b4b-478b-90df-63ea98be9f11",
+          "role": "complete"
+        },
+        {
+          "public_id": "af9d630a-0eb3-423d-9cec-c017da7cd36d",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "op28no2",
+      "parent_key": "op28",
+      "sequence": 2,
+      "title_original": "Vor der Tür",
+      "title_zh": "门前",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 28 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "古德语民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "26d54326-0b4b-478b-90df-63ea98be9f11",
+          "role": "contained"
+        },
+        {
+          "public_id": "af9d630a-0eb3-423d-9cec-c017da7cd36d",
+          "role": "contained"
+        }
+      ],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f713f40d-61de-4447-89f0-ac3410273ecb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vierquartette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Quartette",
+      "title_zh": "四首声乐四重唱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "4 Quartets"
+      ],
+      "catalog_number": "Op. 92",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默"
+        },
+        {
+          "name": "Hermann Allmers",
+          "name_zh": "赫尔曼·阿尔默斯"
+        },
+        {
+          "name": "Friedrich Hebbel",
+          "name_zh": "弗里德里希·黑贝尔"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "915f7c42-6746-46a4-a28b-3ee42a7168f8",
+          "role": "complete"
+        },
+        {
+          "public_id": "f29e9129-0564-473c-89c8-7baf8b7121df",
+          "role": "complete"
+        }
+      ],
+      "versions": [
+        {
+          "label": "四重唱分谱（女高音、女低音、男高音、男低音各一份）",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "05df57b7-55dc-4edd-a912-efce92c53c75",
+              "role": "standalone"
+            },
+            {
+              "public_id": "86d95bb9-c64a-4148-bbce-d581304cc495",
+              "role": "standalone"
+            },
+            {
+              "public_id": "51f476bf-2758-42bb-9876-b94a73302852",
+              "role": "standalone"
+            },
+            {
+              "public_id": "8b09513e-28df-4418-bacc-33bc9db5fe90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "albumblattfurclaraschumann",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Albumblatt für Clara Schumann",
+      "title_zh": "致克拉拉·舒曼的纪念册页",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johannes Brahms",
+          "name_zh": "约翰内斯·勃拉姆斯",
+          "role": "题词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 大调",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "efcb1020-2c0a-4ba2-88a5-e4edac067424",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "balladenundromanzen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Balladen und Romanzen",
+      "title_zh": "叙事曲与浪漫曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 75",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "译自苏格兰民谣"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "民歌"
+        },
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "译自捷克民歌"
+        },
+        {
+          "name": "Willibald Alexis",
+          "name_zh": "维利巴尔德·亚历克西斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b148bdd3-39b2-4142-98be-e24d1b2456e6",
+          "role": "complete"
+        },
+        {
+          "public_id": "2f687bb7-c592-4015-940a-d404f0da9638",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "dreiduette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Duette",
+      "title_zh": "三首二重唱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三首声乐二重唱"
+      ],
+      "catalog_number": "Op. 20",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "译自英国民谣"
+        },
+        {
+          "name": "Wilhelm Müller",
+          "name_zh": "威廉·米勒",
+          "role": "译自民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "959b4872-5398-4027-a687-cd009991a6f9",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "dreiquartetteop31",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Quartette",
+      "title_zh": "三首声乐四重唱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "三首四重唱"
+      ],
+      "catalog_number": "Op. 31",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "译自摩拉维亚与捷克民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "743bd2f7-0de6-4df2-967e-6f206f9444db",
+          "role": "complete"
+        },
+        {
+          "public_id": "124ce0b9-5b70-4d6f-87e1-b68cfbd6c8fa",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "dreiquartetteop64",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Drei Quartette",
+      "title_zh": "三首声乐四重唱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "三首四重唱"
+      ],
+      "catalog_number": "Op. 64",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "C. O. Sternau",
+          "name_zh": "斯特瑙"
+        },
+        {
+          "name": "Friedrich von Schiller",
+          "name_zh": "弗里德里希·冯·席勒"
+        },
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默",
+          "role": "译自土耳其民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "a712a921-52c7-4b2b-8240-15d4dfe87e6e",
+          "role": "complete"
+        },
+        {
+          "public_id": "795faf14-268b-43ac-9fbb-5c1d552a1a46",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "funfduette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fünf Duette",
+      "title_zh": "五首二重唱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "五首声乐二重唱"
+      ],
+      "catalog_number": "Op. 66",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klaus Groth",
+          "name_zh": "克劳斯·格罗特"
+        },
+        {
+          "name": "Hermann Hölty",
+          "name_zh": "赫尔曼·赫尔蒂"
+        },
+        {
+          "name": "Karl Candidus",
+          "name_zh": "卡尔·坎迪杜斯"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "af20a877-16b5-4b7f-9361-f14be6d8df03",
+          "role": "complete"
+        },
+        {
+          "public_id": "cfcd81a9-0bf6-468a-9d37-d512185a498e",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "liebesliederwalzer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Liebeslieder-Walzer",
+      "title_zh": "爱之歌圆舞曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "爱情圆舞曲"
+      ],
+      "catalog_number": "Op. 52",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默",
+          "role": "译自俄罗斯、波兰、匈牙利民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "274e20d7-1a8e-4ed4-ae43-f315a85d8125",
+          "role": "excerpt"
+        },
+        {
+          "public_id": "52fb2d44-6aa3-4697-be82-986a305fba6f",
+          "role": "excerpt"
+        },
+        {
+          "public_id": "6c79ff9d-5e78-4c99-852a-75b31f22d22a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "collection_title": "Liebeslieder-Walzer, Op. 52"
+    },
+    {
+      "key": "neueliebeslieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Neue Liebeslieder",
+      "title_zh": "新爱之歌圆舞曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "新情歌圆舞曲",
+        "新爱之歌"
+      ],
+      "catalog_number": "Op. 65",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Friedrich Daumer",
+          "name_zh": "格奥尔格·弗里德里希·道默",
+          "role": "译自多国民歌"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7a5b0248-dc5e-406d-a35d-6be8c9a5adc2",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "sechsquartette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Quartette",
+      "title_zh": "六首声乐四重唱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "六首四重唱"
+      ],
+      "catalog_number": "Op. 112",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Kugler",
+          "name_zh": "弗朗茨·库格勒"
+        },
+        {
+          "name": "Hugo Conrat",
+          "name_zh": "胡戈·康拉特",
+          "role": "译自匈牙利民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "651492de-4fab-4be7-9a38-7af77986563e",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "vierduette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Duette",
+      "title_zh": "四首二重唱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "四首声乐二重唱"
+      ],
+      "catalog_number": "Op. 61",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        },
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Josef Wenzig",
+          "name_zh": "约瑟夫·文齐希",
+          "role": "译自捷克民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "aae0abf3-c992-486c-bc51-506694ab48bb",
+          "role": "complete"
+        },
+        {
+          "public_id": "baa363ef-ba3d-452c-8792-a5272b10eba1",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "zigeunerlieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zigeunerlieder",
+      "title_zh": "吉普赛之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 103",
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hugo Conrat",
+          "name_zh": "胡戈·康拉特",
+          "role": "译自匈牙利民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ea411834-75fd-4e98-941f-c5ec3ec35b26",
+          "role": "complete"
+        },
+        {
+          "public_id": "918e003e-e55d-4f34-82a9-90c5143ac2ec",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-0620",
+      "versions": [
+        {
+          "label": "Luckhardt 初版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4dfc6b7c-2a83-4d1d-b072-a616c619614a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

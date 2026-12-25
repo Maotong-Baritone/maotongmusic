@@ -1,0 +1,1732 @@
+{
+  "batch_id": "batch-069-english-american-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "英美歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "Aaron Copland",
+      "name_zh": "阿隆·科普兰",
+      "route_key": "aaron-copland"
+    },
+    {
+      "status": "new",
+      "name": "Amy Beach",
+      "name_zh": "艾米·比奇",
+      "route_key": "amy-beach"
+    },
+    {
+      "status": "new",
+      "name": "Benjamin Britten",
+      "name_zh": "布里顿",
+      "route_key": "benjamin-britten"
+    },
+    {
+      "status": "new",
+      "name": "Charles Ives",
+      "name_zh": "查尔斯·艾夫斯",
+      "route_key": "charles-ives"
+    },
+    {
+      "status": "new",
+      "name": "Florence Price",
+      "name_zh": "弗洛伦斯·普赖斯",
+      "route_key": "florence-price"
+    },
+    {
+      "status": "new",
+      "name": "Gerald Finzi",
+      "name_zh": "杰拉尔德·芬齐",
+      "route_key": "gerald-finzi"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0005",
+      "name": "Ralph Vaughan Williams",
+      "route_key": "ralph-vaughan-williams"
+    },
+    {
+      "status": "new",
+      "name": "Jonathan Dove",
+      "name_zh": "乔纳森·多夫",
+      "route_key": "jonathan-dove"
+    },
+    {
+      "status": "new",
+      "name": "Leonard Bernstein",
+      "name_zh": "伦纳德·伯恩斯坦",
+      "route_key": "leonard-bernstein"
+    },
+    {
+      "status": "new",
+      "name": "Lori Laitman",
+      "name_zh": "洛里·莱特曼",
+      "route_key": "lori-laitman"
+    },
+    {
+      "status": "new",
+      "name": "Ned Rorem",
+      "name_zh": "内德·罗雷姆",
+      "route_key": "ned-rorem"
+    },
+    {
+      "status": "new",
+      "name": "Paul Bowles",
+      "name_zh": "保罗·鲍尔斯",
+      "route_key": "paul-bowles"
+    },
+    {
+      "status": "new",
+      "name": "Roger Quilter",
+      "name_zh": "罗杰·奎尔特",
+      "route_key": "roger-quilter"
+    },
+    {
+      "status": "new",
+      "name": "Samuel Barber",
+      "name_zh": "塞缪尔·巴伯",
+      "route_key": "samuel-barber"
+    },
+    {
+      "status": "new",
+      "name": "Stephen Foster",
+      "name_zh": "斯蒂芬·福斯特",
+      "route_key": "stephen-foster"
+    },
+    {
+      "status": "new",
+      "name": "William Bolcom",
+      "name_zh": "威廉·博尔科姆",
+      "route_key": "william-bolcom"
+    }
+  ],
+  "works": [
+    {
+      "key": "dearmarchcomein",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dear March, come in!",
+      "title_zh": "亲爱的三月，请进！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Emily Dickinson",
+          "name_zh": "艾米莉·狄金森"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e20c4f04-19b5-58d7-b14e-915640b5efcc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Twelve Poems of Emily Dickinson",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "goingtoheaven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Going to Heaven!",
+      "title_zh": "上天堂去！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Emily Dickinson",
+          "name_zh": "艾米莉·狄金森"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "85d6b220-8bf0-5b59-9650-cd4384c8d91b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Twelve Poems of Emily Dickinson",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "longtimeago",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Long time ago",
+      "title_zh": "很久以前",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "George Pope Morris",
+          "name_zh": "乔治·波普·莫里斯",
+          "role": "改写"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2ed46c9-5b6c-5fd1-a20b-1110b33bb0d9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Old American Songs",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "simplegifts",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Simple gifts",
+      "title_zh": "简单的恩赐",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "简单的礼物"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Brackett",
+          "name_zh": "约瑟夫·布拉克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf54f13b-daba-54fb-b475-5eff3945b797",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Old American Songs",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "whydotheyshutmeoutofheaven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Why do they shut me out of Heaven?",
+      "title_zh": "他们为何把我关在天堂门外？",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Emily Dickinson",
+          "name_zh": "艾米莉·狄金森"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bb447dea-30b0-522d-962e-2ead6918e54f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Twelve Poems of Emily Dickinson",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "zionswalls",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Zion’s walls",
+      "title_zh": "锡安的城墙",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "美国复兴集会歌曲"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "51516836-b055-5f9a-b8a7-ed53a7b071f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Old American Songs",
+      "composer": "aaron-copland"
+    },
+    {
+      "key": "isendmyheartuptothee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "I send my heart up to thee",
+      "title_zh": "我将心儿献给你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Browning",
+          "name_zh": "罗伯特·勃朗宁"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d7581fbd-2837-5ac2-8247-56ca22dad21f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "amy-beach"
+    },
+    {
+      "key": "op35",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Holy Sonnets of John Donne",
+      "title_zh": "约翰·多恩圣十四行诗",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 35",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "John Donne",
+          "name_zh": "约翰·多恩"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5998f398-6d13-5343-9984-803afdc281a4",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "op60",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nocturne",
+      "title_zh": "夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 60",
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Percy Bysshe Shelley",
+          "name_zh": "珀西·比希·雪莱"
+        },
+        {
+          "name": "Alfred Tennyson",
+          "name_zh": "阿尔弗雷德·丁尼生"
+        },
+        {
+          "name": "Samuel Taylor Coleridge",
+          "name_zh": "塞缪尔·泰勒·柯勒律治"
+        },
+        {
+          "name": "Thomas Middleton",
+          "name_zh": "托马斯·米德尔顿"
+        },
+        {
+          "name": "William Wordsworth",
+          "name_zh": "威廉·华兹华斯"
+        },
+        {
+          "name": "Wilfred Owen",
+          "name_zh": "威尔弗雷德·欧文"
+        },
+        {
+          "name": "John Keats",
+          "name_zh": "约翰·济慈"
+        },
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "19149538-d842-526a-9788-e190c04c491d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "op58",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Songs from the Chinese",
+      "title_zh": "中国诗歌六首",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 58",
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《诗经》"
+        },
+        {
+          "name": "Emperor Wu of Han",
+          "name_zh": "汉武帝"
+        },
+        {
+          "name": "Bai Juyi",
+          "name_zh": "白居易"
+        },
+        {
+          "name": "Lu You",
+          "name_zh": "陆游"
+        },
+        {
+          "name": "Arthur Waley",
+          "name_zh": "阿瑟·韦利",
+          "role": "英译"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "3afee776-e63f-580e-aff4-171319ed5f0f",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "thelastroseofsummer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The last rose of summer",
+      "title_zh": "夏日最后的玫瑰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Moore",
+          "name_zh": "托马斯·穆尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f783598-d4dc-55fd-ac8a-6fbc516062a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "benjamin-britten"
+    },
+    {
+      "key": "memories",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Memories",
+      "title_zh": "回忆",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Ives",
+          "name_zh": "查尔斯·艾夫斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3843d586-5f8f-56a3-af96-b5e31de18091",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "charles-ives"
+    },
+    {
+      "key": "thethingsourfathersloved",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The things our fathers loved",
+      "title_zh": "父辈所爱的事物",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Ives",
+          "name_zh": "查尔斯·艾夫斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "968df9b4-bb1c-5959-99ea-e87009bf5807",
+              "role": "standalone"
+            },
+            {
+              "public_id": "6e80c6f3-5a3d-5274-a0d9-1d86798a906d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "charles-ives"
+    },
+    {
+      "key": "anaprilday",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An April day",
+      "title_zh": "四月的一天",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Seamon Cotter Jr.",
+          "name_zh": "小约瑟夫·西蒙·科特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7083eb93-9a7c-552f-a2dc-7de9adf2b8ec",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "florence-price"
+    },
+    {
+      "key": "thegloryofthedaywasinherface",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The glory of the day was in her face",
+      "title_zh": "白昼的荣光映在她脸上",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "James Weldon Johnson",
+          "name_zh": "詹姆斯·韦尔登·约翰逊"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cd692d61-6391-5ae6-b216-3e1a5d78476f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "florence-price"
+    },
+    {
+      "key": "op19b",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "I said to Love",
+      "title_zh": "我对爱说",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 19b",
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "6e2a4167-d7de-5810-b05a-910a28c7c27b",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "ayoungmansexhortation",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "A Young Man's Exhortation",
+      "title_zh": "一个青年的劝诫",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "ayoungmansexhortationayoungmanse",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 1,
+      "title_original": "A young man's exhortation",
+      "title_zh": "一个青年的劝诫",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "budmouthdears",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 2,
+      "title_original": "Budmouth Dears",
+      "title_zh": "巴德茅斯的姑娘们",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "ditty",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 3,
+      "title_original": "Ditty",
+      "title_zh": "小曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "hertemple",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 4,
+      "title_original": "Her temple",
+      "title_zh": "她的殿堂",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "thecometatyellham",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 5,
+      "title_original": "The Comet at Yell'ham",
+      "title_zh": "耶勒姆山上的彗星",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "shorteningdays",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 6,
+      "title_original": "Shortening days",
+      "title_zh": "白昼渐短",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "thesigh",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 7,
+      "title_original": "The sigh",
+      "title_zh": "叹息",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "formerbeauties",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 8,
+      "title_original": "Former beauties",
+      "title_zh": "昔日美人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "transformations",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 9,
+      "title_original": "Transformations",
+      "title_zh": "化形",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "thedancecontinued",
+      "parent_key": "ayoungmansexhortation",
+      "sequence": 10,
+      "title_original": "The dance continued",
+      "title_zh": "舞蹈继续",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Thomas Hardy",
+          "name_zh": "托马斯·哈代"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e2d6a4bb-f5cd-5543-8d5a-36aa77b65bde",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "op18",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Let us garlands bring",
+      "title_zh": "让我们献上花环",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 18",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "comeawaycomeawaydeath",
+      "parent_key": "op18",
+      "sequence": 1,
+      "title_original": "Come away, come away, death",
+      "title_zh": "过来吧，过来吧，死亡",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "whoissilvia",
+      "parent_key": "op18",
+      "sequence": 2,
+      "title_original": "Who is Silvia?",
+      "title_zh": "谁是西尔维亚？",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "fearnomoretheheatothesun",
+      "parent_key": "op18",
+      "sequence": 3,
+      "title_original": "Fear no more the heat o' the sun",
+      "title_zh": "不再畏惧烈日的酷热",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "omistressmine",
+      "parent_key": "op18",
+      "sequence": 4,
+      "title_original": "O Mistress Mine",
+      "title_zh": "哦，我的爱人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "geraldfinziitwasaloverandhislass",
+      "parent_key": "op18",
+      "sequence": 5,
+      "title_original": "It was a lover and his lass",
+      "title_zh": "从前有一个爱人和他的少女",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "af9bf291-0a96-54b4-af79-741ead910acb",
+          "role": "contained"
+        }
+      ],
+      "composer": "gerald-finzi"
+    },
+    {
+      "key": "ralphvaughanitwasaloverandhislass",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "It was a lover and his lass",
+      "title_zh": "情人和他的姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21250e9c-1d7b-5830-a029-4f69d88018e6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ralph-vaughan-williams"
+    },
+    {
+      "key": "threetennysonsongs",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Three Tennyson Songs",
+      "title_zh": "三首丁尼生歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Alfred Tennyson",
+          "name_zh": "阿尔弗雷德·丁尼生"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d3fe95db-40c0-5d50-bea8-62c4db40cf08",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "jonathan-dove"
+    },
+    {
+      "key": "ihatemusic",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "I hate music!",
+      "title_zh": "我讨厌音乐！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Leonard Bernstein",
+          "name_zh": "伦纳德·伯恩斯坦"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "88b209db-2cff-51cf-81cd-cb81af1d6cb5",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "leonard-bernstein"
+    },
+    {
+      "key": "fourdickinsonsongs",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Four Dickinson Songs",
+      "title_zh": "四首狄金森歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Emily Dickinson",
+          "name_zh": "艾米莉·狄金森"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "44220d6c-7e72-5241-a323-37aceb327cf6",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "lori-laitman"
+    },
+    {
+      "key": "echo",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Echo",
+      "title_zh": "回声",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Christina Rossetti",
+          "name_zh": "克里斯蒂娜·罗塞蒂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "男低音版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "bass"
+          ],
+          "scores": [
+            {
+              "public_id": "485ed313-323b-53be-a01a-b2ac2d7b7a5a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "lori-laitman"
+    },
+    {
+      "key": "lookdownfairmoon",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Look down, fair moon",
+      "title_zh": "俯视吧，美丽的月亮",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Walt Whitman",
+          "name_zh": "沃尔特·惠特曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b6729dd5-b352-54dc-b677-d1e19c8bae3a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ned-rorem"
+    },
+    {
+      "key": "thatshadowmylikeness",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "That shadow, my likeness",
+      "title_zh": "那个影子，我的肖像",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Walt Whitman",
+          "name_zh": "沃尔特·惠特曼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ab639cff-a5b0-5534-a5d5-534f35700d39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Whitman Cantata",
+      "composer": "ned-rorem"
+    },
+    {
+      "key": "bluemountainballads",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Blue Mountain Ballads",
+      "title_zh": "蓝山歌谣",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Tennessee Williams",
+          "name_zh": "田纳西·威廉斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "fbcec5bd-0904-58e5-9e6b-cab6fbe37f4d",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "paul-bowles"
+    },
+    {
+      "key": "op6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Three Shakespeare Songs",
+      "title_zh": "三首莎士比亚歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "3 Shakespeare Songs"
+      ],
+      "catalog_number": "Op. 6",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1b7e8e2b-b6c1-45eb-ae0e-654fd0277b8e",
+          "role": "complete"
+        },
+        {
+          "public_id": "3aaa5809-1031-5f08-a107-d84a7dcddb7e",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "roger-quilter"
+    },
+    {
+      "key": "op22",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Three Pastoral Songs",
+      "title_zh": "三首田园歌曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 22",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Campbell",
+          "name_zh": "约瑟夫·坎贝尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "be1d97cc-ff80-5117-bd38-8182757cb6de",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "roger-quilter"
+    },
+    {
+      "key": "iwillgowithmyfatheraploughing",
+      "parent_key": "op22",
+      "sequence": null,
+      "title_original": "I will go with my father a-ploughing",
+      "title_zh": "我要跟父亲去犁田",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph Campbell",
+          "name_zh": "约瑟夫·坎贝尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ea8a6953-60e3-5e9f-97bb-76b13f65e212",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "roger-quilter"
+    },
+    {
+      "key": "op13no3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sure on this shining night",
+      "title_zh": "在这闪耀的夜晚",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 13 No. 3",
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "James Agee",
+          "name_zh": "詹姆斯·艾吉"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5f45425f-870f-57d2-96d8-2dd728fc1784",
+              "role": "standalone"
+            },
+            {
+              "public_id": "f3d60850-7221-5c84-879f-e395eb942ef4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "samuel-barber"
+    },
+    {
+      "key": "op29no8",
+      "parent_key": null,
+      "sequence": 8,
+      "title_original": "The monk and his cat",
+      "title_zh": "修士和他的猫",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 29 No. 8",
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "中世纪爱尔兰诗"
+        },
+        {
+          "name": "W. H. Auden",
+          "name_zh": "W. H. 奥登",
+          "role": "英译"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "710b06c3-ce24-533e-9d22-cec5ddb31fa7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Hermit Songs",
+      "composer": "samuel-barber"
+    },
+    {
+      "key": "beautifuldreamer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Beautiful dreamer",
+      "title_zh": "美丽的梦中人",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "美丽梦中人"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Stephen Foster",
+          "name_zh": "斯蒂芬·福斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aaa68306-9167-5776-9d95-2a57422d2dc5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "stephen-foster"
+    },
+    {
+      "key": "amor",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amor",
+      "title_zh": "爱神",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "爱情"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Arnold Weinstein",
+          "name_zh": "阿诺德·温斯坦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "71490448-39af-558f-9fea-d6a09269bdc9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Cabaret Songs",
+      "composer": "william-bolcom"
+    }
+  ]
+}

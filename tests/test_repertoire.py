@@ -120,10 +120,10 @@ const either = ids(index, 'tags=' + pastoral.id + ',tag-flowers&tag_mode=any');
 assert.deepEqual(new Set(either), new Set([...ids(index, 'tags=' + pastoral.id), ...ids(index, 'tags=tag-flowers')]));
 assert.equal(either.filter(id => SAMPLE.has(id)).length, 3);
 assert.deepEqual(inSample(ids(index, 'tags=tag-late-romanticism')), ['rep-0004']);
-assert.deepEqual(ids(index, 'tags=tag-post-wagnerianism'), []);
+assert.deepEqual(ids(index, 'tags=tag-post-wagnerianism'), ['rep-1255']);
 assert.ok(index.tags.has('tag-post-wagnerianism'));
 const choices = C.facetOptions(index).tags.flatMap(g => g.tags.map(t => t.value));
-assert.ok(choices.includes(pastoral.id) && !choices.includes('tag-post-wagnerianism'));
+assert.ok(choices.includes(pastoral.id) && choices.includes('tag-post-wagnerianism'));
 assert.equal(choices.length, new Set(choices).size);
 assert.deepEqual(inSample(ids(R, 'tags=' + pastoral.id)), ['rep-0005']);
 const bad = clone(formal);
@@ -193,7 +193,7 @@ assert.deepEqual(tagged('tag-sonnet'), ['rep-0266','rep-0268']);
 assert.deepEqual(tagged('tag-strophic-writing'), [...books[0].children.slice(13), ...books[1].children.slice(19)].map(w => w.id));
 assert(tagged('tag-martial-metaphor').includes('rep-0232'));
 assert(!tagged('tag-war').includes('rep-0232'));
-assert.deepEqual(ids(R, 'tags=tag-sonnet,tag-faith'), ['rep-0268']);
+assert.deepEqual(ids(R, 'tags=tag-sonnet,tag-faith'), ['rep-0268', 'rep-1346']);
 """)
 
     def test_dichterliebe_batch(self):
@@ -283,7 +283,7 @@ assert.ok([...R.works.values()].every(w => w.tagLinks.length));
 assert.deepEqual(ids(S, 'q=flowers').sort(), ['rep-0002','rep-0006']);
 assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
 // Goethe: Das Veilchen, plus Schumann's Wilhelm Meister set and its nine songs.
-assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096'].sort());
+assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096', 'rep-1220', 'rep-1222', 'rep-1226', 'rep-1230', 'rep-1232', 'rep-1268', 'rep-1275', 'rep-1389'].sort());
 assert.deepEqual(ids(R, 'q=Op.+14+No.+1'), ['rep-0424']);
 assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
 assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
@@ -484,14 +484,16 @@ class RepertoireDataTest(unittest.TestCase):
     def test_sample_rows_keep_site_titles_and_languages(self):
         rows = {row["public_id"]: row for row in self.catalogue if row.get("public_id")}
         works = {w["id"]: w for w in self.data["works"]}
-        names = {"it": "意大利语", "de": "德语", "fr": "法语", "ru": "俄语", "en": "英语", "zh": "汉语"}
+        names = {"it": "意大利语", "de": "德语", "fr": "法语", "ru": "俄语", "en": "英语", "zh": "汉语",
+                 "cs": "捷克语", "la": "拉丁语", "ko": "韩语"}
         for version in self.data["versions"]:
             work = works[version["work_id"]]
             for score in version["scores"]:
                 row = rows[score["public_id"]]
                 with self.subTest(score=score["public_id"]):
-                    self.assertEqual(row["language"], names[work["languages"][0]])
-                    self.assertIn(work["title_original"], row["title"])
+                    if work["languages"]:  # 无词歌唱不填语言
+                        self.assertEqual(row["language"], names[work["languages"][0]])
+                    self.assertTrue(any(t in row["title"] for t in [work["title_original"], *work["aliases"]]), row["title"])
                     self.assertIn(work["title_zh"], row["title"])
                     if version.get("key"):
                         self.assertEqual(row["tonality"].replace("调", ""), version["key"].replace(" ", "").replace("调", ""))

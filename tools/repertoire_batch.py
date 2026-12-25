@@ -34,6 +34,7 @@ LANG_CODES = {
     '德语': 'de', '意大利语': 'it', '法语': 'fr', '英语': 'en', '俄语': 'ru', '西班牙语': 'es', '拉丁语': 'la',
     '汉语': 'zh', '捷克语': 'cs', '波兰语': 'pl', '葡萄牙语': 'pt', '加泰罗尼亚语': 'ca', '匈牙利语': 'hu',
     '挪威语': 'no', '瑞典语': 'sv', '丹麦语': 'da', '芬兰语': 'fi', '荷兰语': 'nl', '日语': 'ja', '希伯来语': 'he',
+    '韩语': 'ko',
 }
 VOICES = {'高声部': 'high', '中声部': 'medium', '低声部': 'low', '女高音': 'soprano', '女中音': 'mezzo-soprano',
           '女低音': 'contralto', '男高音': 'tenor', '男中音': 'baritone', '男低音': 'bass'}
@@ -604,6 +605,7 @@ def sheet(args) -> None:
         raise BatchError('suggestions.json 有不在本批的作品编号：' + '、'.join(sorted(set(by_key) - {w['key'] for w in batch['works']})))
     show = lambda items: '、'.join(known[n.strip().lower()]['name_zh'] for n in items)
     rows, usage = [], {}
+    credits = {c['route_key']: c['name'] for c in batch.get('composers') or []}
     for w in batch['works']:
         s = dict(by_key.get(w['key']) or {})
         if s:  # shared style tags go on every work the session tagged, never on one it left blank
@@ -619,7 +621,7 @@ def sheet(args) -> None:
                      '谱件': f'{count} 份' if count else f'收在整套谱里（{within} 份）' if within else '乐谱库暂无整套谱',
                      '建议核心标签': show(s.get('core', [])),
                      '建议次要标签': show(s.get('secondary', [])), '依据': s.get('reason', ''),
-                     '改后核心标签': '', '改后次要标签': '', '备注': ''})
+                     '改后核心标签': '', '改后次要标签': '', '备注': credits.get(w.get('composer'), '')})
     write_csv(batch_dir / 'review.csv', REVIEW_FIELDS, rows)
     write_csv(batch_dir / 'new_tags.csv', NEW_TAG_FIELDS, [{
         '确认': '', '中文名': t['name_zh'], '英文名': t['name_en'], '分类': t['category'], '别名': '、'.join(t.get('aliases') or []),
@@ -696,18 +698,28 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
         raise BatchError('review.csv 里没有确认的作品')
 
     composers = data['composers']['composers']
-    composer = batch['composer']
-    if composer['status'] == 'existing':
-        composer_id = composer['id']
-    else:
+
+    def composer_id_for(composer: dict) -> str:
+        if composer['status'] == 'existing':
+            return composer['id']
         match = next((c for c in composers if route_key(c['name']) == composer['route_key']), None)
         if match:
-            composer_id = match['id']
-        else:
-            composer_id = f"composer-{max(int(c['id'].split('-')[1]) for c in composers) + 1:04d}"
-            composers.append({'id': composer_id, 'name': composer['name'], **({'name_zh': composer['name_zh']} if composer.get('name_zh') else {}),
-                              'route_key': composer['route_key'], 'birth_year': None, 'birth_year_source': None})
-            notes.append(f"新增作曲家：{composer['name']}（{composer_id}），出生年份待补依据")
+            return match['id']
+        composer_id = f"composer-{max(int(c['id'].split('-')[1]) for c in composers) + 1:04d}"
+        composers.append({'id': composer_id, 'name': composer['name'], **({'name_zh': composer['name_zh']} if composer.get('name_zh') else {}),
+                          'route_key': composer['route_key'], 'birth_year': None, 'birth_year_source': None})
+        notes.append(f"新增作曲家：{composer['name']}（{composer_id}），出生年份待补依据")
+        return composer_id
+
+    # A batch has one 「composer」, or a list 「composers」 whose route_key each work names in its own 「composer」.
+    people = {c['route_key']: c for c in batch.get('composers') or []}
+    composer_ids = {}
+    for w, _, _ in chosen:
+        credit = w.get('composer') if people else None
+        if people and credit not in people:
+            raise BatchError(f"{w['key']}：作曲家「{credit}」不在本批的 composers 里")
+        if credit not in composer_ids:
+            composer_ids[credit] = composer_id_for(people[credit] if people else batch['composer'])
 
     works, versions = data['works']['works'], data['versions']['versions']
     next_no = max(int(w['id'].split('-')[1]) for w in works) + 1
@@ -723,7 +735,7 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
         works.append({
             'id': work_id, 'title_original': w['title_original'], 'title_zh': w['title_zh'],
             'title_zh_status': w['title_zh_status'] if w['title_zh'] else None, 'aliases': w['aliases'],
-            'composer_id': composer_id, 'text_authors': w['text_authors'],
+            'composer_id': composer_ids[w.get('composer') if people else None], 'text_authors': w['text_authors'],
             'composition_year_start': None, 'composition_year_end': None, 'catalog_number': w['catalog_number'],
             'parent_id': ids.get(w['parent_key']) if w['parent_key'] else None, 'collection_title': w.get('collection_title'),
             'sequence': w['sequence'], 'genre': w['genre'], 'period': w['period'], 'languages': w['languages'],
@@ -738,6 +750,19 @@ def plan_import(batch_dir: Path, data: dict, assume_yes: bool) -> tuple[dict, li
             versions.append({'id': f'{work_id}-v{i}', 'work_id': work_id, 'label': v['label'], 'key': v['key'],
                              'range_low': None, 'range_high': None, 'tessitura_low': None, 'tessitura_high': None,
                              'voices': v['voices'], 'difficulty': None, 'assessments': [], 'scores': v['scores']})
+    for extra in batch.get('add_versions', []):  # more scores of a work the repertoire already has
+        target = next((w for w in works if w['id'] == extra['work_id']), None)
+        if target is None:
+            raise BatchError(f"{extra['work_id']} 不存在，不能补谱件版本")
+        for v in extra['versions']:
+            for link in v['scores']:
+                if link['public_id'] in taken:
+                    raise BatchError(f"{extra['work_id']}：谱件 {link['public_id']} 已关联到其他作品")
+            number = 1 + max([int(x['id'].rsplit('-v', 1)[1]) for x in versions if x['work_id'] == extra['work_id']], default=0)
+            versions.append({'id': f"{extra['work_id']}-v{number}", 'work_id': extra['work_id'], 'label': v['label'], 'key': v['key'],
+                             'range_low': None, 'range_high': None, 'tessitura_low': None, 'tessitura_high': None,
+                             'voices': v['voices'], 'difficulty': None, 'assessments': [], 'scores': v['scores']})
+        notes.append(f"已有作品 {extra['work_id']}（{target['title_original']}）补 {len(extra['versions'])} 个谱件版本，其余字段不变")
     for a in batch.get('attach', []):
         if a['parent_key'] not in ids:
             notes.append(f"{a['id']}：所属套曲 {a['parent_key']} 本次未导入，暂不挂接")

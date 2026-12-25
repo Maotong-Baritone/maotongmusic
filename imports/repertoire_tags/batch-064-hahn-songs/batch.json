@@ -1,0 +1,1814 @@
+{
+  "batch_id": "batch-064-hahn-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "哈恩歌曲"
+  },
+  "composer": {
+    "status": "new",
+    "name": "Reynaldo Hahn",
+    "name_zh": "哈恩",
+    "route_key": "reynaldo-hahn"
+  },
+  "works": [
+    {
+      "key": "fivelittlesongs",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Five Little Songs",
+      "title_zh": "五首小歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "五首小曲"
+      ],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Louis Stevenson",
+          "name_zh": "罗伯特·路易斯·史蒂文森"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "bb357e38-4398-4b05-8217-f97d7116629c",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "lesfeuillesblessees",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les feuilles blessées",
+      "title_zh": "受伤的叶子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "伤叶"
+      ],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Moréas",
+          "name_zh": "让·莫雷亚斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ec201eb0-cfba-4aeb-abae-574c4a21bbda",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "achloris",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "À Chloris",
+      "title_zh": "致克洛莉丝",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "致克罗莉丝"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théophile de Viau",
+          "name_zh": "泰奥菲尔·德·维奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 大调",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4d078cb-e77f-4e8d-ba51-4971a5645355",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "E 大调",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8873999a-c3f1-48d2-b7a5-10e6e4cda144",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 大调",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c2bea41-ae76-45df-a5aa-dcc98aab3df0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agnusdei",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Agnus Dei",
+      "title_zh": "天主羔羊",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "羔羊颂"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "拉丁文弥撒经文"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降E",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "761a4c83-2706-4a3b-a98a-209a5148ae1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anosmortsignores",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "À nos morts ignorés",
+      "title_zh": "献给我们无名的死者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "致无名死者"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Louis Hennevé",
+          "name_zh": "路易·埃内韦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 大调",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "306824e8-766e-4e2d-b241-65d3ff5a46f5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aphidyle",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "À Phidylé",
+      "title_zh": "致菲迪莱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles-Marie-René Leconte de Lisle",
+          "name_zh": "勒孔特·德·李勒"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 大调",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5c9e9d2f-0acf-413d-897b-c87b349e7bfb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Études latines / 拉丁习作"
+    },
+    {
+      "key": "chansonauborddelafontaine",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Chanson au bord de la fontaine",
+      "title_zh": "泉边之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "泉边的歌"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Maurice Magre",
+          "name_zh": "莫里斯·马格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "56c9d3b7-e8f9-4830-9428-344123205446",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chansonsgrises",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Chansons grises",
+      "title_zh": "灰色之歌",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "灰色香颂"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "00ebe7f8-613e-4f4e-a5f1-5665ba0b2d6d",
+          "role": "complete"
+        },
+        {
+          "public_id": "5d592dd2-63a5-43fa-999a-9460140b4619",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "cimetieredecampagne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Cimetière de campagne",
+      "title_zh": "乡间墓园",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "乡村墓地"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriel Vicaire",
+          "name_zh": "加布里埃尔·维凯尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "532f2cfe-4811-4cdb-87f7-119bf1d657ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "danslanuit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dans la nuit",
+      "title_zh": "夜色中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Moréas",
+          "name_zh": "让·莫雷亚斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "12956cdb-ff55-4033-84ae-48434438ae90",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derniervœu",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dernier vœu",
+      "title_zh": "最后的愿望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "最后的心愿"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théodore de Banville",
+          "name_zh": "泰奥多尔·德·邦维尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce66f800-6c06-4ce0-95f3-2520a63a2e2a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duneprison",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "D’une prison…",
+      "title_zh": "狱中",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "至狱中"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "92180270-d430-46fe-bb0e-0a06081703a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fetesgalantes",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fêtes galantes",
+      "title_zh": "优雅庆典",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 大调",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b67ecbd6-2b1a-4e06-9a96-cb8fd67ab9ac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fleurfanee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fleur fanée",
+      "title_zh": "凋谢的花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "枯萎的花"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Léon Dierx",
+          "name_zh": "莱昂·迪尔克斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "332c99e8-9ad4-4325-a651-79de80892e75",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fumee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fumée",
+      "title_zh": "烟",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Moréas",
+          "name_zh": "让·莫雷亚斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e183ed53-b473-4533-a547-9121d0f665e4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "infidelite",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Infidélité",
+      "title_zh": "不忠",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38151442-0db4-4836-8676-8e69f7b96599",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jaicachedanslaroseenpleurs",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "J’ai caché dans la rose en pleurs",
+      "title_zh": "我把泪水藏进含泪的玫瑰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "泪藏玫瑰"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04c4682c-c9ad-4c74-ae7f-996017c4c003",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lachereblessure",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La chère blessure",
+      "title_zh": "珍爱的伤痕",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "亲爱的伤痕"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Augustine-Malvina Blanchecotte",
+          "name_zh": "奥古斯丁-玛尔维娜·布朗什科特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c2d99ec2-4a9d-42fe-b9a1-f5fd7f6007b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ladelaissee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La délaissée",
+      "title_zh": "被遗弃的女子",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "被遗忘的女子"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Augustine-Malvina Blanchecotte",
+          "name_zh": "奥古斯丁-玛尔维娜·布朗什科特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8ab4997b-679e-44cd-a36f-d63909420efb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ladoucepaix",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La douce paix",
+      "title_zh": "温柔的安宁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "宁静"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Léon Guillot de Saix",
+          "name_zh": "莱昂·吉约·德·塞"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c394b673-a63b-4dc5-8314-a720365798b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lanuit",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La nuit",
+      "title_zh": "夜",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "夜晚"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théodore de Banville",
+          "name_zh": "泰奥多尔·德·邦维尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ab0bc389-f904-4bfb-9d8b-e7f154d49bef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lemarchanddemarrons",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le Marchand de marrons",
+      "title_zh": "卖栗子的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "栗子小贩"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Collin",
+          "name_zh": "保罗·科兰"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11af9b7f-5b9e-4b06-a306-f6987c1813f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lenamouree",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L’Énamourée",
+      "title_zh": "迷恋",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théodore de Banville",
+          "name_zh": "泰奥多尔·德·邦维尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "73a018e9-27bc-4c75-abc2-d905db7c4c97",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "leplusbeaupresent",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le plus beau présent",
+      "title_zh": "最美的礼物",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Maurice Magre",
+          "name_zh": "莫里斯·马格尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1c100685-febd-47d7-bf22-2749bd4ab901",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "leprintemps",
+      "parent_key": "rondels",
+      "sequence": null,
+      "title_original": "Le printemps",
+      "title_zh": "春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "春日"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théodore de Banville",
+          "name_zh": "泰奥多尔·德·邦维尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f3e6ddc-e86c-474c-bec4-fd5b4bf8b0ba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lerossignoldeslilas",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le Rossignol des lilas",
+      "title_zh": "紫丁香的夜莺",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "紫丁香中的夜莺"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Léopold Dauphin",
+          "name_zh": "莱奥波德·多芬"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8513a219-9a7d-45e8-a3ca-67cbedaec235",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lescygnes",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les Cygnes",
+      "title_zh": "天鹅",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Armand Renaud",
+          "name_zh": "阿尔芒·勒诺"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "974252b4-2a2b-490f-bfc1-bab649de571f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lesfontaines",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les Fontaines",
+      "title_zh": "喷泉",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Henri de Régnier",
+          "name_zh": "亨利·德·雷尼耶"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "273020cb-de06-44c1-9abb-1f852906a6dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lesouvenirdavoirchante",
+      "parent_key": "rondels",
+      "sequence": null,
+      "title_original": "Le souvenir d’avoir chanté",
+      "title_zh": "歌唱的回忆",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Catulle Mendès",
+          "name_zh": "卡蒂尔·孟戴斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b5d13749-c806-4e3d-ab9c-811f336af2bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lincredule",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L’Incrédule",
+      "title_zh": "不肯相信的人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "A 大调",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "09455d32-49c8-4cc6-a24c-a23ff000faea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lovewithoutwings",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Love Without Wings",
+      "title_zh": "无翼之爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "没有翅膀的爱"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "20th-early",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Mary Robinson",
+          "name_zh": "玛丽·罗宾逊"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e2c0babb-58f7-413d-97c5-1846cc7c9940",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "mai",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mai",
+      "title_zh": "五月",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "François Coppée",
+          "name_zh": "弗朗索瓦·科佩"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 G 大调 · 独唱与钢琴",
+          "key": "降 G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7950f858-3852-413f-aa1d-0a51d2b803a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "majeunesse",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ma jeunesse",
+      "title_zh": "我的青春",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Hélène Vacaresco",
+          "name_zh": "埃莱娜·瓦卡雷斯科"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "272b1e39-8721-463b-b4e3-cad4f9547bc1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "naguereautempsdeseglantines",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Naguère, au temps des églantines…",
+      "title_zh": "从前，野蔷薇盛开时",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "野蔷薇盛开时"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Catulle Mendès",
+          "name_zh": "卡蒂尔·孟戴斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0b9a8586-0c8d-4113-b87c-006d50857057",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nocturne",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nocturne",
+      "title_zh": "夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Lahor",
+          "name_zh": "让·拉奥尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "43d8338f-3663-45eb-8a8a-e1b81f2954f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "offrande",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Offrande",
+      "title_zh": "献礼",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36375e11-b695-4d23-9c94-ada08c699675",
+              "role": "standalone"
+            },
+            {
+              "public_id": "bc122e23-a4d9-4cb6-9219-27f5ede38785",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "paysage",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Paysage",
+      "title_zh": "风景",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "André Theuriet",
+          "name_zh": "安德烈·特里耶"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3fb4f652-2fd9-41d2-b6fa-a51f4438cc16",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "857823a3-1750-42b4-bb4a-e52e54d1dd5f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "puisquejaimismalevre",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Puisque j’ai mis ma lèvre…",
+      "title_zh": "既然我的唇曾碰过你的杯沿",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "caa91414-67e0-42d7-921a-32956e9e952e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a44e5271-57cc-4b03-8604-7078fda0ead0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Le ruban dénoué / 解开的丝带"
+    },
+    {
+      "key": "quandjefusprisaupavillon",
+      "parent_key": "rondels",
+      "sequence": null,
+      "title_original": "Quand je fus pris au pavillon",
+      "title_zh": "当我被困在帐中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles d'Orléans",
+          "name_zh": "奥尔良的夏尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "升 F 大调 · 独唱与钢琴",
+          "key": "升 F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1ea4215-acb6-4ebe-87bb-53fef1cd26f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quandlanuitnestpasetoilee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Quand la nuit n’est pas étoilée",
+      "title_zh": "当夜晚没有星星",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "96211661-55ab-4192-a4e2-be27b68759d1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reverie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rêverie",
+      "title_zh": "遐想",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9da8387c-c778-46c3-b9e2-21bd3259ef9c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rondels",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rondels",
+      "title_zh": "回旋诗歌曲集",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "十二首回旋诗",
+        "回旋诗"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles d'Orléans",
+          "name_zh": "奥尔良的夏尔"
+        },
+        {
+          "name": "Théodore de Banville",
+          "name_zh": "泰奥多尔·德·邦维尔"
+        },
+        {
+          "name": "Catulle Mendès",
+          "name_zh": "卡蒂尔·孟戴斯"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0cee2118-3014-446a-b0ed-2d4e727e7338",
+          "role": "complete"
+        },
+        {
+          "public_id": "412a41ac-00de-44d6-b95c-31bae7823e56",
+          "role": "complete"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "key": "seraphine",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Séraphine",
+      "title_zh": "塞拉菲娜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "法译者未署"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b923c918-f39a-4a3a-a903-8a0eb7a4c512",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seule",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Seule",
+      "title_zh": "独自一人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "独处"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "85e98850-bef2-4a6b-b821-26c1b6a4adfe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "simesversavaientdesailes",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Si mes vers avaient des ailes",
+      "title_zh": "假如我的诗有翅膀",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 大调",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "214d4e78-0466-4e4e-bf0c-0dac47a64644",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "surleau",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sur l’eau",
+      "title_zh": "水上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "在水上"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Sully Prudhomme",
+          "name_zh": "苏利·普吕多姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c00a5d59-8658-4d0b-a8a0-6a016f7a94e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "theone",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Théone",
+      "title_zh": "泰奥娜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Moréas",
+          "name_zh": "让·莫雷亚斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "25c48106-1b08-42f5-949e-7508a7cc3bf7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "troisjoursdevendange",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Trois jours de vendange",
+      "title_zh": "葡萄采收的三个日子",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Alphonse Daudet",
+          "name_zh": "阿尔丰斯·都德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "03a02abd-d539-43fb-9eea-6a773be68bf7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vocaliseetudesouvenirdeconstanti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vocalise-étude « Souvenir de Constantinople »",
+      "title_zh": "练声曲《君士坦丁堡的回忆》",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "君士坦丁堡的回忆"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "低声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "8b8bfd5d-91ea-47cf-bf9b-646615a6a287",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

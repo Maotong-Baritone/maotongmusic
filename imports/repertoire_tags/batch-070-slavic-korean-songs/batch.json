@@ -1,0 +1,421 @@
+{
+  "batch_id": "batch-070-slavic-korean-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "俄罗斯、捷克与韩国歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "name_zh": "柴可夫斯基",
+      "route_key": "pyotr-ilyich-tchaikovsky"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0004",
+      "name": "Sergei Rachmaninoff",
+      "route_key": "sergei-rachmaninoff"
+    },
+    {
+      "status": "new",
+      "name": "Nikolai Rimsky-Korsakov",
+      "name_zh": "里姆斯基-科萨科夫",
+      "route_key": "nikolai-rimsky-korsakov"
+    },
+    {
+      "status": "new",
+      "name": "Vítězslava Kaprálová",
+      "name_zh": "维捷斯拉娃·卡普拉洛娃",
+      "route_key": "vitezslava-kapralova"
+    },
+    {
+      "status": "new",
+      "name": "Bohuslav Martinů",
+      "name_zh": "博胡斯拉夫·马尔蒂努",
+      "route_key": "bohuslav-martinu"
+    },
+    {
+      "status": "new",
+      "name": "Hak-joon Yoon",
+      "name_zh": "윤학준",
+      "route_key": "hak-joon-yoon"
+    }
+  ],
+  "works": [
+    {
+      "key": "op38no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Серенада Дон Жуана",
+      "title_zh": "唐璜小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 38 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name": "Aleksey Konstantinovich Tolstoy",
+          "name_zh": "阿·康·托尔斯泰"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "948a80d9-dbe8-5c19-9c0f-04b1f73530be",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d6d95873-ae3c-55dc-9cb8-796765e128ef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pyotr-ilyich-tchaikovsky"
+    },
+    {
+      "key": "op47no5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Благословляю вас, леса",
+      "title_zh": "祝福你，森林",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 47 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name": "Aleksey Konstantinovich Tolstoy",
+          "name_zh": "阿·康·托尔斯泰"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f7c931c-ada3-5655-a0ae-715628db6e8d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pyotr-ilyich-tchaikovsky"
+    },
+    {
+      "key": "op6no6",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Нет, только тот, кто знал",
+      "title_zh": "唯独他明白",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 6 No. 6",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name": "Lev Mey",
+          "name_zh": "列夫·梅",
+          "role": "俄译"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "034eeba5-24de-5c10-9a2e-717d810f4172",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pyotr-ilyich-tchaikovsky"
+    },
+    {
+      "key": "op34no14",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vocalise",
+      "title_zh": "练声曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 34 No. 14",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "64115964-12d9-51ed-8fc6-e4df05eebc8a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "sergei-rachmaninoff"
+    },
+    {
+      "key": "op4no4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Тихо вечер догорает",
+      "title_zh": "消失在寂静的夜晚",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 4 No. 4",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name": "Afanasy Fet",
+          "name_zh": "阿法纳西·费特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a96683d0-85af-5b2d-8c8c-6e8ee4f8a152",
+              "role": "standalone"
+            },
+            {
+              "public_id": "4f4daf92-b727-56af-a45e-2335f9181ddf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "nikolai-rimsky-korsakov"
+    },
+    {
+      "key": "ruce",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ruce",
+      "title_zh": "手",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "cs"
+      ],
+      "text_authors": [
+        {
+          "name": "Jaroslav Seifert",
+          "name_zh": "雅罗斯拉夫·塞弗尔特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c103f653-f4ee-5fca-8e7e-7b3561945679",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Navždy!",
+      "composer": "vitezslava-kapralova"
+    },
+    {
+      "key": "touha",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Touha",
+      "title_zh": "渴望",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "cs"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "摩拉维亚民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16192cd5-b5f5-5f85-8fe6-b383b744ac31",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "bohuslav-martinu"
+    },
+    {
+      "key": "vysokaveza",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vysoká věža",
+      "title_zh": "高塔",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "cs"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "摩拉维亚民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0deb1641-eb3e-5862-bf11-ec1f03b1140d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "bohuslav-martinu"
+    },
+    {
+      "key": "마중",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "마중",
+      "title_zh": "迎接",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "ko"
+      ],
+      "text_authors": [
+        {
+          "name": "허림",
+          "name_zh": "许林"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e65532e-7f69-50c5-90f4-551c89363e5d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "81030193-4afa-5007-96c2-7bcd969b06d0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b1d5133d-67e8-5f77-93d3-70a4c14b45e9",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 G 调 · 独唱与钢琴",
+          "key": "降 G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "de071021-fdfb-5daf-a55c-854346becfc0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hak-joon-yoon"
+    }
+  ]
+}

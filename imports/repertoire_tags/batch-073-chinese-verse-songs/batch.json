@@ -1,0 +1,1358 @@
+{
+  "batch_id": "batch-073-chinese-verse-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "古诗词歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "佚名（古曲）",
+      "name_zh": null,
+      "route_key": "佚名-古曲"
+    },
+    {
+      "status": "new",
+      "name": "刘欢",
+      "name_zh": null,
+      "route_key": "刘欢"
+    },
+    {
+      "status": "new",
+      "name": "刘青",
+      "name_zh": null,
+      "route_key": "刘青"
+    },
+    {
+      "status": "new",
+      "name": "周易",
+      "name_zh": null,
+      "route_key": "周易"
+    },
+    {
+      "status": "new",
+      "name": "敖昌群",
+      "name_zh": null,
+      "route_key": "敖昌群"
+    },
+    {
+      "status": "new",
+      "name": "李杰",
+      "name_zh": null,
+      "route_key": "李杰"
+    },
+    {
+      "status": "new",
+      "name": "李砚",
+      "name_zh": null,
+      "route_key": "李砚"
+    },
+    {
+      "status": "new",
+      "name": "王龙",
+      "name_zh": null,
+      "route_key": "王龙"
+    },
+    {
+      "status": "new",
+      "name": "苏越",
+      "name_zh": null,
+      "route_key": "苏越"
+    },
+    {
+      "status": "new",
+      "name": "解本康",
+      "name_zh": null,
+      "route_key": "解本康"
+    },
+    {
+      "status": "new",
+      "name": "谷建芬",
+      "name_zh": null,
+      "route_key": "谷建芬"
+    },
+    {
+      "status": "new",
+      "name": "赵季平",
+      "name_zh": null,
+      "route_key": "赵季平"
+    },
+    {
+      "status": "new",
+      "name": "赵思慈",
+      "name_zh": null,
+      "route_key": "赵思慈"
+    },
+    {
+      "status": "new",
+      "name": "邓垚",
+      "name_zh": null,
+      "route_key": "邓垚"
+    },
+    {
+      "status": "new",
+      "name": "高为杰",
+      "name_zh": null,
+      "route_key": "高为杰"
+    },
+    {
+      "status": "new",
+      "name": "刘洲",
+      "name_zh": null,
+      "route_key": "刘洲"
+    },
+    {
+      "status": "new",
+      "name": "中央乐团（集体创作）",
+      "name_zh": null,
+      "route_key": "中央乐团-集体创作"
+    },
+    {
+      "status": "new",
+      "name": "生茂、唐诃",
+      "name_zh": null,
+      "route_key": "生茂-唐诃"
+    }
+  ],
+  "works": [
+    {
+      "key": "满江红",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "满江红",
+      "title_zh": "满江红",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "岳飞"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7080d252-869b-5155-b53b-d29af1d398c8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "佚名-古曲"
+    },
+    {
+      "key": "渔翁道情",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "渔翁道情",
+      "title_zh": "渔翁道情",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "郑燮"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88e72cf6-a202-581d-861f-98d19ce1d130",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "佚名-古曲"
+    },
+    {
+      "key": "阳关三叠",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "阳关三叠",
+      "title_zh": "阳关三叠",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "王维"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "后人增补歌词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "632e5eca-d207-525a-9012-9c7fcdfce652",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "佚名-古曲"
+    },
+    {
+      "key": "菩萨蛮",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "菩萨蛮",
+      "title_zh": "菩萨蛮",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "温庭筠"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9c916a3-9479-512f-bf3a-4a1e1728faed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "刘欢"
+    },
+    {
+      "key": "越人歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "越人歌",
+      "title_zh": "越人歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "先秦歌谣"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b5926383-5b26-5c80-acbf-22a5109732cd",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f51d1c54-44a1-5c4f-8152-0543b75801e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "刘青"
+    },
+    {
+      "key": "钗头凤",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "钗头凤",
+      "title_zh": "钗头凤",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "陆游"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1d3953c-ee5d-5f9a-a04c-45c9eaa8371d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "58b62516-32fc-5e02-a242-62a555f7fab7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5003f44f-2730-57fe-8286-b99a1da7f070",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "周易"
+    },
+    {
+      "key": "江城子乙卯正月二十日夜记梦",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "江城子·乙卯正月二十日夜记梦",
+      "title_zh": "江城子·乙卯正月二十日夜记梦",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "苏轼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "B 调 · 独唱与钢琴",
+          "key": "B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6a51ad22-ce2d-5e0c-8494-868fb98ece62",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "984d19dc-29cc-57b2-8af4-5eb2ee3c22f1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aec907dd-342a-54e5-b924-cf2f514fb2c1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ee061867-2dc8-5e2a-94b9-65a66e4053bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "敖昌群"
+    },
+    {
+      "key": "敖昌群青玉案元夕",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "青玉案·元夕",
+      "title_zh": "青玉案·元夕",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "辛弃疾"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "75b0471e-d436-58a0-9756-98c555d1bc3c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "17f75b49-2d78-5ae7-a96f-570a5c2a4131",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "敖昌群"
+    },
+    {
+      "key": "竹枝词",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "竹枝词",
+      "title_zh": "竹枝词",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "刘禹锡"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d81fc82d-6160-556a-a6b9-b295e80ac769",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "李杰"
+    },
+    {
+      "key": "凤求凰",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "凤求凰",
+      "title_zh": "凤求凰",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "司马相如"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "48b3c90d-bd18-5d90-82aa-18ce240d0db8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "李砚"
+    },
+    {
+      "key": "白头吟",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "白头吟",
+      "title_zh": "白头吟",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "卓文君"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd1e9a7a-8815-5087-af67-1a74632bfa1b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b7a7d118-0260-52ff-9217-6bbd6b073ed8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "李砚"
+    },
+    {
+      "key": "蝶恋花",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "蝶恋花",
+      "title_zh": "蝶恋花",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "晏殊"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "964c5c93-9ffe-51ba-a6f3-aaed61b81d04",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "李砚"
+    },
+    {
+      "key": "李砚青玉案元夕",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "青玉案·元夕",
+      "title_zh": "青玉案·元夕",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "辛弃疾"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "A 调 · 独唱与钢琴",
+          "key": "A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ee26345f-a759-58c2-91b7-313b712eff8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "李砚"
+    },
+    {
+      "key": "山之高",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "山之高",
+      "title_zh": "山之高",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "张玉娘"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4abe1315-5f57-5200-8ccc-26fb47d88c5e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "王龙"
+    },
+    {
+      "key": "春花秋月何时了",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "春花秋月何时了",
+      "title_zh": "春花秋月何时了",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李煜"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c72c03f3-1120-57ac-bdb2-93bdb73eb205",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "王龙"
+    },
+    {
+      "key": "锦瑟",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "锦瑟",
+      "title_zh": "锦瑟",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李商隐"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5542da49-ceec-5fd8-88cc-42efbcbd063a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5903f76a-80fd-503e-9a18-0ea62f9c317f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16d23375-0bc3-5738-a3ae-9dfe08bedd5b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "184d3b66-dcc1-50f0-9eb5-3462b03a88e3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6e73c7e1-d280-53b2-a7c2-fa66d7296f0d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "王龙"
+    },
+    {
+      "key": "月满西楼",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "月满西楼",
+      "title_zh": "月满西楼",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李清照"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f20938d-e696-534f-9b87-9ac0eccfc6c0",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3e11656a-f5d1-56ab-87fe-c5c9bfb764f2",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "82451ef6-5c9d-5ebb-8bd3-564d170f5292",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "苏越"
+    },
+    {
+      "key": "夜雨",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "夜雨",
+      "title_zh": "夜雨",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "白居易"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ca03ea8e-51cb-53f0-997a-3911e128503f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "解本康"
+    },
+    {
+      "key": "七步诗",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "七步诗",
+      "title_zh": "七步诗",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "曹植"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f02e0a4-37a7-5319-b0b5-8f5d51378271",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "谷建芬"
+    },
+    {
+      "key": "关雎",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "关雎",
+      "title_zh": "关雎",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "唱词选自《诗经》"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5476f7a7-86ff-5b6b-9643-c9be34fe053c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "130e5f17-4914-5421-9169-de476da5afe1",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c9e7d548-0b5c-52e5-9598-3203bd7fba55",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "诗经",
+      "composer": "赵季平"
+    },
+    {
+      "key": "幽兰操",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "幽兰操",
+      "title_zh": "幽兰操",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "韩愈",
+          "role": "原诗"
+        },
+        {
+          "name_zh": "赵季平",
+          "role": "改编"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f34dafc-691f-5ad4-9533-8c9de4db2165",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "de1095d2-d3c4-57ee-82df-f58e90c58470",
+              "role": "standalone"
+            },
+            {
+              "public_id": "9ad082af-aed2-5577-bc51-263396378972",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "赵季平"
+    },
+    {
+      "key": "静夜思",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "静夜思",
+      "title_zh": "静夜思",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李白"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0d1dc641-ab78-55ab-8655-9e3804b7e4e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "赵季平"
+    },
+    {
+      "key": "秋风词",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "秋风词",
+      "title_zh": "秋风词",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李白"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1dee1ac0-6eb5-5cc5-8250-b9b56065073e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "赵思慈"
+    },
+    {
+      "key": "残花",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "残花",
+      "title_zh": "残花",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李清照",
+          "role": "据谱面署名，出处待核"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3a807534-33bd-5f3b-98be-63f3430de74c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "邓垚"
+    },
+    {
+      "key": "采桑子春",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "采桑子·春",
+      "title_zh": "采桑子·春",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "侯觉非"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6f6ed869-3b1e-5d8f-b78b-c6ee5d06c592",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "邓垚"
+    },
+    {
+      "key": "元曲小唱三首",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "元曲小唱三首",
+      "title_zh": "元曲小唱三首",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "徐再思"
+        },
+        {
+          "name_zh": "贯云石"
+        },
+        {
+          "name_zh": "马致远"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f7fc8a6b-468b-5159-a7a7-aadc48c4980a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "高为杰"
+    },
+    {
+      "key": "敕勒歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "敕勒歌",
+      "title_zh": "敕勒歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "contemporary",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "北朝乐府民歌"
+        },
+        {
+          "name_zh": "薛保勤",
+          "role": "编词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7ec412b2-034e-50f3-9a25-061c47ae5e40",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降A→A调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a5e3cb0b-f169-5043-be67-ce052ed144d0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "刘洲"
+    },
+    {
+      "key": "中央乐团集体创作沁园春雪",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "沁园春·雪",
+      "title_zh": "沁园春·雪",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "毛泽东"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e338e78b-6052-5260-91ab-6e73759207ff",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "中央乐团-集体创作"
+    },
+    {
+      "key": "生茂唐诃沁园春雪",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "沁园春雪",
+      "title_zh": "沁园春雪",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "毛泽东"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a50f31bd-0e3d-5e13-b877-3206de154bb1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "生茂-唐诃"
+    }
+  ]
+}

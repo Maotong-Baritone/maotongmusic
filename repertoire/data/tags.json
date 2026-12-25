@@ -125,6 +125,13 @@
     {"id": "tag-lake", "category": "nature", "name_zh": "湖泊", "name_en": "Lake", "parent_id": null, "aliases": ["湖", "湖水", "湖上"], "definition": "以湖水、湖上泛舟或湖畔为重要场景或意象。"},
     {"id": "tag-childhood", "category": "theme", "name_zh": "童年", "name_en": "Childhood", "parent_id": null, "aliases": ["儿时", "童年回忆"], "definition": "回忆童年，或渴望回到儿时。以孩童本人为叙述者或人物的另标「孩童」。"},
     {"id": "tag-hope", "category": "emotion", "name_zh": "希望", "name_en": "Hope", "parent_id": null, "aliases": ["期盼", "憧憬"], "definition": "以期盼更好的日子、相信将来为主要内容。明知虚幻、终会落空的景象另标「幻象」。"},
-    {"id": "tag-lullaby", "category": "theme", "name_zh": "摇篮曲", "name_en": "Lullaby", "parent_id": null, "aliases": ["催眠曲", "安眠曲"], "definition": "哄人入睡的歌，或以摇篮曲口吻写成的歌。只提到睡眠、梦境而并非哄睡的不标。"}
+    {"id": "tag-lullaby", "category": "theme", "name_zh": "摇篮曲", "name_en": "Lullaby", "parent_id": null, "aliases": ["催眠曲", "安眠曲"], "definition": "哄人入睡的歌，或以摇篮曲口吻写成的歌。只提到睡眠、梦境而并非哄睡的不标。"},
+    {"id": "tag-homeland", "category": "theme", "name_zh": "家国", "name_en": "Homeland and nation", "parent_id": null, "aliases": ["爱国", "故国"], "definition": "以爱国之情、故土山河或民族命运为重要内容。只写个人思乡的另标「异乡」。"},
+    {"id": "tag-wordless-singing", "category": "vocal-technique", "name_zh": "无词歌唱", "name_en": "Wordless singing", "parent_id": null, "aliases": ["练声曲", "Vocalise"], "definition": "没有歌词，用元音或拟声演唱。"},
+    {"id": "tag-canzone-napoletana", "category": "musical-features", "name_zh": "那不勒斯歌曲", "name_en": "Neapolitan song", "parent_id": null, "aliases": ["拿波里歌曲", "拿波里民歌"], "definition": "以那不勒斯方言诗歌和当地歌曲传统为基础的歌曲，包括传统民歌和 19 世纪末以来的作者歌曲。"},
+    {"id": "tag-italian-art-song", "category": "musical-features", "name_zh": "意大利艺术歌曲", "name_en": "Italian art song", "parent_id": null, "aliases": ["浪漫曲（意大利）", "Romanza", "da", "camera"], "definition": "19 世纪至 20 世纪初以意大利语诗歌写成、由钢琴伴奏的室内独唱歌曲传统。"},
+    {"id": "tag-classical-chinese-verse", "category": "literary-features", "name_zh": "古典诗词", "name_en": "Classical Chinese verse", "parent_id": null, "aliases": ["古诗词", "古诗词歌曲", "旧体诗词"], "definition": "歌词是中国古代诗、词、曲，或后人按旧体格律写成的诗词；外文译本入歌的也可标注。"},
+    {"id": "tag-american-art-song", "category": "musical-features", "name_zh": "美国艺术歌曲", "name_en": "American art song", "parent_id": null, "aliases": ["美国歌曲"], "definition": "美国作曲家以英语诗歌或本国民间曲调写成、由钢琴伴奏的独唱歌曲传统。"},
+    {"id": "tag-russian-romance", "category": "musical-features", "name_zh": "俄罗斯浪漫曲", "name_en": "Russian romance", "parent_id": null, "aliases": ["俄国艺术歌曲", "Романс"], "definition": "以俄语诗歌与钢琴伴奏结合的独唱歌曲传统，重视抒情旋律。"}
   ]
 }

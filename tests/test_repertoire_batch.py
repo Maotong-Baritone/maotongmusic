@@ -446,6 +446,61 @@ class BatchToolTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn('编造的标签', out)
 
+    def test_a_batch_may_hold_several_composers_and_add_versions(self):
+        rows = json.loads(self.catalog.read_text(encoding='utf-8'))
+        rows += [{'public_id': U(8), 'title': '合写的歌', 'work': '', 'category': '艺术歌曲', 'voice_types': '独唱、钢琴',
+                  'tonality': '', 'language': '汉语', 'composer': '某甲、某乙', 'description': ''},
+                 {'public_id': U(9), 'title': 'Anderes Lied, Op. 30（低声部版）', 'work': '', 'category': '艺术歌曲',
+                  'voice_types': '低声部、钢琴', 'tonality': '', 'language': '德语', 'composer': 'Clara Beispiel/克拉拉', 'description': ''}]
+        self.catalog.write_text(json.dumps(rows, ensure_ascii=False), encoding='utf-8')
+        song = {'parent_key': None, 'sequence': None, 'title_zh': None, 'title_zh_status': None, 'aliases': [], 'catalog_number': None,
+                'genre': 'art-song', 'period': None, 'text_authors': [], 'scores': []}
+        version = lambda n: {'label': '谱件', 'key': None, 'voices': [], 'scores': [{'public_id': U(n), 'role': 'standalone'}]}
+        batch = {'batch_id': 'batch-test', 'composers': [
+                     {'status': 'new', 'name': 'Clara Beispiel', 'name_zh': '克拉拉', 'route_key': 'clara-beispiel'},
+                     {'status': 'new', 'name': '某甲、某乙', 'name_zh': None, 'route_key': rb.route_key('某甲、某乙')}],
+                 'works': [{**song, 'key': 'anders', 'composer': 'clara-beispiel', 'title_original': 'Anderes Lied', 'languages': ['de'],
+                            'versions': [version(5)]},
+                           {**song, 'key': 'hexie', 'composer': rb.route_key('某甲、某乙'), 'title_original': '合写的歌', 'languages': ['zh'],
+                            'versions': [version(8)]}]}
+        self.batch.mkdir(exist_ok=True)
+        path = self.batch / 'batch.json'
+        write = lambda value: path.write_text(json.dumps(value, ensure_ascii=False), encoding='utf-8')
+        write(batch)
+        tagged = {'works': {k: {'core': ['爱情'], 'secondary': [], 'reason': '表白。'} for k in ('anders', 'hexie')}}
+        (self.batch / 'suggestions.json').write_text(json.dumps(tagged, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'sheet', '--batch', str(self.batch))
+        self.assertEqual(code, 0, out)
+        self.assertEqual([r['备注'] for r in rb.read_csv(self.batch / 'review.csv')], ['Clara Beispiel', '某甲、某乙'])
+        first = self.tmp / 'first'
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes', '--out', str(first))
+        self.assertEqual(code, 0, out)  # the joint credit is one entry and its score is accepted
+        works = json.loads((first / 'works.json').read_text(encoding='utf-8'))['works'][-2:]
+        names = {c['id']: c['name'] for c in json.loads((first / 'composers.json').read_text(encoding='utf-8'))['composers']}
+        self.assertEqual([names[w['composer_id']] for w in works], ['Clara Beispiel', '某甲、某乙'])
+
+        write({'batch_id': 'batch-more', 'composer': batch['composers'][0], 'works': [],
+               'add_versions': [{'work_id': works[0]['id'], 'versions': [{**version(9), 'label': '低声部版', 'voices': ['low']}]}]})
+        data = rb.load_data(first)
+        with self.assertRaises(rb.BatchError):  # a batch still needs a confirmed work of its own
+            rb.plan_import(self.batch, data, True)
+        write({**batch, 'batch_id': 'batch-more', 'works': [{**batch['works'][0], 'key': 'anders', 'title_original': 'Neu', 'versions': []}],
+               'add_versions': [{'work_id': works[0]['id'], 'versions': [{**version(9), 'label': '低声部版', 'voices': ['low']}]}]})
+        after, notes = rb.plan_import(self.batch, data, True)
+        self.assertEqual(after['works']['works'][:len(data['works']['works'])], data['works']['works'])
+        self.assertEqual(after['versions']['versions'][-1]['id'], works[0]['id'] + '-v2')
+        self.assertTrue(any('补 1 个谱件版本' in n for n in notes))
+
+    def test_a_work_must_name_one_of_the_batch_composers(self):
+        self.sheets()
+        path = self.batch / 'batch.json'
+        batch = json.loads(path.read_text(encoding='utf-8'))
+        batch['composers'] = [batch.pop('composer')]
+        path.write_text(json.dumps(batch, ensure_ascii=False), encoding='utf-8')
+        code, out = run(*self.base, 'import', '--batch', str(self.batch), '--assume-yes')
+        self.assertEqual(code, 1)
+        self.assertIn('不在本批的 composers 里', out)
+
     def test_preview_flag_cannot_write_formal_data(self):
         with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             rb.main([*self.base, 'import', '--batch', str(self.batch), '--write', '--assume-yes'])

@@ -1,0 +1,785 @@
+{
+  "batch_id": "batch-072-luo-zhongrong",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "罗忠镕歌曲"
+  },
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0006",
+      "name": "罗忠镕",
+      "route_key": "罗忠镕"
+    },
+    {
+      "status": "new",
+      "name": "姜夔",
+      "name_zh": "罗忠镕（配伴奏）",
+      "route_key": "姜夔"
+    }
+  ],
+  "works": [
+    {
+      "key": "秋之歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "秋之歌",
+      "title_zh": "秋之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "杜牧"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "634f5a3a-c514-5275-af6d-a7d414499ee3",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "卖儿谣",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "卖儿谣",
+      "title_zh": "卖儿谣",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "廖晓帆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c9b49e2-4aea-544f-bf8d-32aeb56952be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "卖花声题岳阳楼",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "卖花声·题岳阳楼",
+      "title_zh": "卖花声·题岳阳楼",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "张舜民"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f909b21d-8868-5bec-9bd0-63c921ef05c3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "囚歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "囚歌",
+      "title_zh": "囚歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "叶挺"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0541093-8681-53a2-aa16-c9947ae14589",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "夜歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "夜歌",
+      "title_zh": "夜歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "梁上泉"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b4b7a63-cbea-5070-b9f2-12c4e886deba",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "嫦娥",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "嫦娥",
+      "title_zh": "嫦娥",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李商隐"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "021ae7df-aa0d-5869-9153-3a10e5d6ebf2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "峨眉山月歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "峨眉山月歌",
+      "title_zh": "峨眉山月歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "李白"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dd206ce1-d37c-5770-bf4a-b4f3e59906a6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "忆秦娥娄山关",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "忆秦娥·娄山关",
+      "title_zh": "忆秦娥·娄山关",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "毛泽东"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5c0a2833-689d-4a64-9c7e-835fe9fd1d5e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13b6896d-8889-59e9-baee-148e18760c5d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "摸鱼儿",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "摸鱼儿",
+      "title_zh": "摸鱼儿",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "辛弃疾"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b865a64d-bc3c-5022-896b-21aecedbdfcb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "旅次朔方",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "旅次朔方",
+      "title_zh": "旅次朔方",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "刘皂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9675dd30-58a5-5fbe-afb0-a844b871f92f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "春雨",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "春雨",
+      "title_zh": "春雨",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "忆明珠"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b21853bd-54d1-588c-b7d5-c52630f92385",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "江南春",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "江南春",
+      "title_zh": "江南春",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "杜牧"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d26273df-2316-5320-b233-dc6bdccf3718",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "浪淘沙",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "浪淘沙",
+      "title_zh": "浪淘沙",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "白居易"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "82ca8e4e-7fe9-59c8-b946-27c31462d2b9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "渔家傲秋思",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "渔家傲·秋思",
+      "title_zh": "渔家傲·秋思",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "范仲淹"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fe19024b-e07a-5552-b86d-51248141eeb7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9bfc05c6-9313-5b5a-ab7d-aade3a44d974",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "64b8904f-f629-5f26-92d4-494bef023d43",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "牵牛花",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "牵牛花",
+      "title_zh": "牵牛花",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "华铃"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abdedde3-6229-5cab-8290-dec33e5a7724",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "鹧鸪天",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "鹧鸪天",
+      "title_zh": "鹧鸪天",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "晏几道"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4749576-f66c-576f-afb4-48133bdf191d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "黄昏",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "黄昏",
+      "title_zh": "黄昏",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "舒婷"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e7ea5d7-85d9-5755-800c-7560de770698",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "山行",
+      "parent_key": "秋之歌",
+      "sequence": 1,
+      "title_original": "山行",
+      "title_zh": "山行",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "杜牧"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "db021bc1-ad67-538b-8d38-e3b9d07263dd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "南陵道中",
+      "parent_key": "秋之歌",
+      "sequence": 2,
+      "title_original": "南陵道中",
+      "title_zh": "南陵道中",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "杜牧"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e190b7ae-2688-5cad-bbf1-1bb808923f99",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "寄扬州韩绰判官",
+      "parent_key": "秋之歌",
+      "sequence": 3,
+      "title_original": "寄扬州韩绰判官",
+      "title_zh": "寄扬州韩绰判官",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-late",
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "杜牧"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c6cefe3-09ae-50fe-be39-76d69dd885be",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "罗忠镕"
+    },
+    {
+      "key": "杏花天影",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "杏花天影",
+      "title_zh": "杏花天影",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "姜夔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ba919cf8-8f72-5ad6-955c-538fef0fa8ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "姜夔"
+    }
+  ]
+}

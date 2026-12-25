@@ -1,0 +1,1416 @@
+{
+  "batch_id": "batch-067-german-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "德奥歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "Carl Loewe",
+      "name_zh": "卡尔·勒韦",
+      "route_key": "carl-loewe"
+    },
+    {
+      "status": "new",
+      "name": "Hugo Wolf",
+      "name_zh": "沃尔夫",
+      "route_key": "hugo-wolf"
+    },
+    {
+      "status": "new",
+      "name": "Gustav Mahler",
+      "name_zh": "马勒",
+      "route_key": "gustav-mahler"
+    },
+    {
+      "status": "new",
+      "name": "Arnold Schönberg",
+      "name_zh": "勋伯格",
+      "route_key": "arnold-schonberg"
+    },
+    {
+      "status": "new",
+      "name": "Clara Schumann",
+      "name_zh": "克拉拉·舒曼",
+      "route_key": "clara-schumann"
+    },
+    {
+      "status": "new",
+      "name": "Joseph Marx",
+      "name_zh": "约瑟夫·马克思",
+      "route_key": "joseph-marx"
+    },
+    {
+      "status": "new",
+      "name": "Ludwig van Beethoven",
+      "name_zh": "贝多芬",
+      "route_key": "ludwig-van-beethoven"
+    },
+    {
+      "status": "new",
+      "name": "Richard Strauss",
+      "name_zh": "理查·施特劳斯",
+      "route_key": "richard-strauss"
+    },
+    {
+      "status": "new",
+      "name": "Richard Wagner",
+      "name_zh": "瓦格纳",
+      "route_key": "richard-wagner"
+    },
+    {
+      "status": "new",
+      "name": "Robert Franz",
+      "name_zh": "罗伯特·弗兰茨",
+      "route_key": "robert-franz"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0007",
+      "name": "Robert Schumann",
+      "route_key": "robert-schumann"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "route_key": "wolfgang-amadeus-mozart"
+    }
+  ],
+  "works": [
+    {
+      "key": "op2no2",
+      "parent_key": null,
+      "sequence": 2,
+      "title_original": "Herr Oluf",
+      "title_zh": "奥卢夫骑士",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 2 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottfried Herder",
+          "name_zh": "约翰·戈特弗里德·赫尔德",
+          "role": "译自丹麦民谣"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "e 小调",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d9672eb7-2c7e-51aa-92bd-b448581d038d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "3 Balladen, Op.2",
+      "composer": "carl-loewe"
+    },
+    {
+      "key": "goethelieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Goethe-Lieder",
+      "title_zh": "歌德诗歌曲集",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "213ee2f1-3ed0-595a-ba63-e809b96ece49",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "spanischesliederbuchweltlichelie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Spanisches Liederbuch：Weltliche Lieder",
+      "title_zh": "西班牙歌曲集：世俗歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙诗歌"
+        },
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙诗歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "473902fc-cf6a-5a0c-9ee6-049c81eafb2a",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "spanischesliederbuchgeistlicheli",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Spanisches Liederbuch：Geistliche Lieder",
+      "title_zh": "西班牙歌曲集：宗教歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔",
+          "role": "译自西班牙诗歌"
+        },
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙诗歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "78bb6b21-0a0a-52d7-acf4-34252f2b1138",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "derfeuerreiter",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Feuerreiter",
+      "title_zh": "火焰骑士",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "g 小调",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0bec500f-c00e-52f2-8afd-27371411d8e8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Mörike-Lieder",
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "derjager",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Jäger",
+      "title_zh": "猎人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f0dcbf4-ed22-51b1-a639-92f950b30a70",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "erists",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Er ist's",
+      "title_zh": "春之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Eduard Mörike",
+          "name_zh": "爱德华·默里克"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "23b64311-23c5-5ef9-b115-55fd8081397d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "indemschattenmeinerlocken",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In dem Schatten meiner Locken",
+      "title_zh": "在我的发影下",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "在我的发髻下"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Heyse",
+          "name_zh": "保罗·海泽",
+          "role": "译自西班牙佚名诗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bd53c2f9-d184-5864-836d-6e3a293593c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "mignonii",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mignon II",
+      "title_zh": "迷娘之二",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "唯有知道渴望的人",
+        "迷娘二"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bdd6ff75-8083-5b21-9f9f-1564247b1cf7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hugo-wolf"
+    },
+    {
+      "key": "ruckertlieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Rückert-Lieder",
+      "title_zh": "吕克特之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "acf13f30-adc7-5d0b-9415-6939bddec97e",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "desknabenwunderhorn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des Knaben Wunderhorn",
+      "title_zh": "少年魔角之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "5c641ac6-1f6f-5088-a549-221232a241e2",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "liedereinesfahrendengesellen",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lieder eines fahrenden Gesellen",
+      "title_zh": "流浪者之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gustav Mahler",
+          "name_zh": "古斯塔夫·马勒"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "ceac2ba7-9e20-5e2e-b87f-9bffe1eff3c1",
+          "role": "complete"
+        },
+        {
+          "public_id": "99fdb191-dc18-5065-98d7-390d26fe7c35",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "kindertotenlieder",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Kindertotenlieder",
+      "title_zh": "亡儿之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "cb5d79fc-a17c-58a0-bf98-2120c3eef79c",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "werhatdiesliedleinerdacht",
+      "parent_key": "desknabenwunderhorn",
+      "sequence": null,
+      "title_original": "Wer hat dies Liedlein erdacht?",
+      "title_zh": "是谁写了这首小歌？",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "谁想出了这首小歌？"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "《少年魔角》民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9dfcf543-8eb9-5b61-86d4-bdb360f482fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "ichbinderweltabhandengekommen",
+      "parent_key": "ruckertlieder",
+      "sequence": null,
+      "title_original": "Ich bin der Welt abhanden gekommen",
+      "title_zh": "世界同我失了联系",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "世界遗弃了我"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "58c34d7f-651e-542b-8e87-b020d1be8a8e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gustav-mahler"
+    },
+    {
+      "key": "op21",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pierrot lunaire",
+      "title_zh": "月迷彼埃罗",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "月光下的彼埃罗",
+        "月光下的皮埃罗"
+      ],
+      "catalog_number": "Op. 21",
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Albert Giraud",
+          "name_zh": "阿尔贝·吉罗"
+        },
+        {
+          "name": "Otto Erich Hartleben",
+          "name_zh": "奥托·埃里希·哈特勒本",
+          "role": "德译"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f5336241-877e-5d7b-bf1d-39ea78669079",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "arnold-schonberg"
+    },
+    {
+      "key": "lorelei",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lorelei",
+      "title_zh": "罗蕾莱",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b9c8a4aa-8fc9-573d-8fe5-7865eb2e6c25",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "clara-schumann"
+    },
+    {
+      "key": "op13no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich stand in dunklen Träumen",
+      "title_zh": "我站在黑暗的梦中",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "我伫立在黑暗的梦境里"
+      ],
+      "catalog_number": "Op. 13 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e2903e89-27fe-5ca6-b6a8-9c0ff8ffe0f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "clara-schumann"
+    },
+    {
+      "key": "op13no2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sie liebten sich beide",
+      "title_zh": "他们曾彼此相爱",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "他们曾相爱"
+      ],
+      "catalog_number": "Op. 13 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ed9d32e3-655d-55ca-9476-559298b49045",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "clara-schumann"
+    },
+    {
+      "key": "seligenacht",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Selige Nacht",
+      "title_zh": "幸福之夜",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Erich Hartleben",
+          "name_zh": "奥托·埃里希·哈特勒本"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "312bedaa-0f5e-5218-ac91-b9805d003f3f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "joseph-marx"
+    },
+    {
+      "key": "adelaide",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Adelaide",
+      "title_zh": "阿德莱德",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 46",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "84201304-8819-577e-893e-d51b60cd3ff9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "ichliebedich",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich liebe dich",
+      "title_zh": "我爱你",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "WoO 123",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Karl Friedrich Wilhelm Herrosee",
+          "name_zh": "卡尔·弗里德里希·威廉·赫罗泽"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "07961242-2a12-5f20-a900-0c5ea91d2d2c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "inquestatombaoscura",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In questa tomba oscura",
+      "title_zh": "幽暗的坟墓",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "WoO 133",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Giuseppe Carpani",
+          "name_zh": "朱塞佩·卡尔帕尼"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e085ec40-c003-5528-a639-876b3f683907",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ludwig-van-beethoven"
+    },
+    {
+      "key": "op10no2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nichts",
+      "title_zh": "什么也没有",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5a5e233-bf49-5e67-b563-f8abb74aff31",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-strauss"
+    },
+    {
+      "key": "op39no2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Junghexenlied",
+      "title_zh": "小女巫之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 39 No. 2",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Otto Julius Bierbaum",
+          "name_zh": "奥托·尤利乌斯·比尔鲍姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30929938-607f-5493-9396-2563bf5602b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-strauss"
+    },
+    {
+      "key": "op10no3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Nacht",
+      "title_zh": "夜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 3",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "068e5c8c-4199-575e-ba4e-870a7d7c9b53",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-strauss"
+    },
+    {
+      "key": "op27no4",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Morgen!",
+      "title_zh": "明天",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 27 No. 4",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "John Henry Mackay",
+          "name_zh": "约翰·亨利·麦凯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "284c9c13-401a-517d-ac63-98e6ec4da5a8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-strauss"
+    },
+    {
+      "key": "op10no8",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Allerseelen",
+      "title_zh": "万灵节",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 10 No. 8",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Hermann von Gilm",
+          "name_zh": "赫尔曼·冯·吉尔姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "93b50df9-06b1-5477-9d92-10c790a907d2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-strauss"
+    },
+    {
+      "key": "diebeidengrenadierewwv60",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die beiden Grenadiere",
+      "title_zh": "两个禁卫军",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "两个掷弹兵",
+        "Les deux grenadiers"
+      ],
+      "catalog_number": "WWV 60",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bf56919c-f900-54e1-bd35-e549947f1e01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "richard-wagner"
+    },
+    {
+      "key": "op25no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Lotosblume",
+      "title_zh": "莲花",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 25 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d0cfb774-f143-5341-b486-9ddfe26711e5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "robert-franz"
+    },
+    {
+      "key": "op13no3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ein Friedhof",
+      "title_zh": "墓地",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 13 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Max Waldau",
+          "name_zh": "马克斯·瓦尔道"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30291561-4367-5069-bad3-d74d91b10b96",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "robert-franz"
+    },
+    {
+      "key": "op5no5",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mädchen mit dem roten Mündchen",
+      "title_zh": "红唇姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 5 No. 5",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0966ddf9-9b82-5fda-8be3-04884f77e5e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "robert-franz"
+    },
+    {
+      "key": "rswanhm2no7",
+      "parent_key": null,
+      "sequence": 7,
+      "title_original": "An Anna (II)",
+      "title_zh": "致安娜（其二）",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RSW:Anh:M2 No. 7",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "1323297f-c04d-5f5b-8929-23c72f892d12",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
+      "composer": "robert-schumann"
+    },
+    {
+      "key": "rswanhm2no8",
+      "parent_key": null,
+      "sequence": 8,
+      "title_original": "Im Herbste",
+      "title_zh": "在秋天",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RSW:Anh:M2 No. 8",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Justinus Kerner",
+          "name_zh": "尤斯提努斯·凯尔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "cab933a2-1fb6-54c4-8c5f-b2b04af00b1b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
+      "composer": "robert-schumann"
+    },
+    {
+      "key": "rswanhm2no9",
+      "parent_key": null,
+      "sequence": 9,
+      "title_original": "Hirtenknabe",
+      "title_zh": "牧童",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "RSW:Anh:M2 No. 9",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Robert Schumann",
+          "name_zh": "罗伯特·舒曼",
+          "role": "笔名 Ekert"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "高声部版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "high"
+          ],
+          "scores": [
+            {
+              "public_id": "a42b28c6-aa2a-5502-943d-449d14ea4a84",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "11 Songs / 十一首少年歌曲, RSW:Anh:M2",
+      "composer": "robert-schumann"
+    },
+    {
+      "key": "anchloe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "An Chloë",
+      "title_zh": "致克罗埃",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "K. 524",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Georg Jacobi",
+          "name_zh": "约翰·格奥尔格·雅各比"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2736be16-9361-5168-b0b6-d9951d797961",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "wolfgang-amadeus-mozart"
+    },
+    {
+      "key": "derzauberer",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Zauberer",
+      "title_zh": "魔术师",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "K. 472",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Felix Weiße",
+          "name_zh": "克里斯蒂安·费利克斯·魏瑟"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f626f534-d284-593d-8398-8de9889ad46f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "wolfgang-amadeus-mozart"
+    }
+  ]
+}

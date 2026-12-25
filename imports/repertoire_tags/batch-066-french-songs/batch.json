@@ -1,0 +1,1303 @@
+{
+  "batch_id": "batch-066-french-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "法国歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "Charles Gounod",
+      "name_zh": "古诺",
+      "route_key": "charles-gounod"
+    },
+    {
+      "status": "new",
+      "name": "Claude Debussy",
+      "name_zh": "德彪西",
+      "route_key": "claude-debussy"
+    },
+    {
+      "status": "new",
+      "name": "Francis Poulenc",
+      "name_zh": "弗朗西斯·普朗克",
+      "route_key": "francis-poulenc"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0003",
+      "name": "Gabriel Fauré",
+      "route_key": "gabriel-faure"
+    },
+    {
+      "status": "new",
+      "name": "Hector Berlioz",
+      "name_zh": "柏辽兹",
+      "route_key": "hector-berlioz"
+    },
+    {
+      "status": "new",
+      "name": "Henri Duparc",
+      "name_zh": "杜帕克",
+      "route_key": "henri-duparc"
+    },
+    {
+      "status": "new",
+      "name": "Jean-Paul-Égide Martini",
+      "name_zh": "让-保罗-埃吉德·马尔蒂尼",
+      "route_key": "jean-paul-egide-martini"
+    },
+    {
+      "status": "new",
+      "name": "Lili Boulanger",
+      "name_zh": "莉莉·布朗热",
+      "route_key": "lili-boulanger"
+    },
+    {
+      "status": "new",
+      "name": "Nadia Boulanger",
+      "name_zh": "娜迪亚·布朗热",
+      "route_key": "nadia-boulanger"
+    },
+    {
+      "status": "new",
+      "name": "Pauline Viardot",
+      "name_zh": "波琳娜·维亚尔多",
+      "route_key": "pauline-viardot"
+    },
+    {
+      "status": "new",
+      "name": "Saint-Saëns",
+      "name_zh": "圣桑",
+      "route_key": "saint-saens"
+    }
+  ],
+  "works": [
+    {
+      "key": "labsent",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L’Absent",
+      "title_zh": "缺席的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "缺席者"
+      ],
+      "catalog_number": "CG 327",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Charles Gounod",
+          "name_zh": "夏尔·古诺"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5110f7c6-06fc-5cc6-8e1c-6f55fc931680",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "charles-gounod"
+    },
+    {
+      "key": "serenade",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sérénade",
+      "title_zh": "小夜曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "CG 437",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "03989a08-6d7d-5b6a-adb7-63886a899303",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "charles-gounod"
+    },
+    {
+      "key": "vienslesgazonssontverts",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Viens! les gazons sont verts",
+      "title_zh": "来吧！草地已青翠",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Gil Vicente",
+          "name_zh": "吉尔·维森特"
+        },
+        {
+          "name": "Jules Barbier",
+          "name_zh": "朱尔·巴比耶",
+          "role": "法译"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c52f7c24-69df-5b49-8080-b469dc6b0f9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "charles-gounod"
+    },
+    {
+      "key": "ariettesoubliees",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ariettes oubliées",
+      "title_zh": "被遗忘的小咏叹调",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "08cfae54-1716-57c7-9b98-c51c83e0040b",
+          "role": "complete"
+        },
+        {
+          "public_id": "e23032fd-b4e0-5585-aca5-f3ec8c4059fa",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "claude-debussy"
+    },
+    {
+      "key": "beausoir",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Beau soir",
+      "title_zh": "美好的黄昏",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Bourget",
+          "name_zh": "保罗·布尔热"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "08e6bf23-a625-51e2-ad95-672312e04dca",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "claude-debussy"
+    },
+    {
+      "key": "clairdelune",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Clair de lune",
+      "title_zh": "月光",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e0b1aa1a-02e5-56a9-8b00-582cde4bad42",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "claude-debussy"
+    },
+    {
+      "key": "laflutedepan",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La flûte de Pan",
+      "title_zh": "潘神之笛",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Pierre Louÿs",
+          "name_zh": "皮埃尔·路易斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f143056-72f8-5554-bcf5-0378fb973cc7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Trois chansons de Bilitis",
+      "composer": "claude-debussy"
+    },
+    {
+      "key": "banalites",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Banalités",
+      "title_zh": "平凡事",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Guillaume Apollinaire",
+          "name_zh": "纪尧姆·阿波利奈尔"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "92ff1c95-d5b2-5780-a367-a0d612b6c2e9",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "francis-poulenc"
+    },
+    {
+      "key": "lescheminsdelamour",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les chemins de l’amour",
+      "title_zh": "爱的小径",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Anouilh",
+          "name_zh": "让·阿努伊"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4ff7c5ba-0573-5833-b5fc-03d7e86e5b17",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francis-poulenc"
+    },
+    {
+      "key": "chansondamour",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Chanson d’amour",
+      "title_zh": "爱之歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "db3fd72d-4955-58d2-857b-593dd7e61a64",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f3d17a68-179d-5f5a-939a-36e2e073cd44",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "op58no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mandoline",
+      "title_zh": "曼陀林",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 58 No. 1",
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "abf471b5-6778-5b46-ae3a-4a07bacbad95",
+              "role": "standalone"
+            },
+            {
+              "public_id": "d573011d-f5f7-5e6f-98bb-e61684e81ca1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "op8no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Au bord de l’eau",
+      "title_zh": "水边",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 8 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Sully Prudhomme",
+          "name_zh": "苏利·普吕多姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ac395385-801e-54ed-b166-5c9464ca8c04",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "69a1f7ec-2e08-567a-98c5-e58e5e61119e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "op46no2",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Clair de lune",
+      "title_zh": "月光",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 46 No. 2",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Paul Verlaine",
+          "name_zh": "保罗·魏尔伦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb9f296b-7cc4-51b3-91ca-7255778f037c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "op23no3",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le secret",
+      "title_zh": "秘密",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "Op. 23 No. 3",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Armand Silvestre",
+          "name_zh": "阿尔芒·西尔维斯特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b945e9db-60bf-582d-99bf-4f946c4571cb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gabriel-faure"
+    },
+    {
+      "key": "lesnuitsdete",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les nuits d’été",
+      "title_zh": "夏夜",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "0d384376-36fa-56ab-ac11-269f5e442fd3",
+          "role": "complete"
+        }
+      ],
+      "versions": [],
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "canonlibrealaquinte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Canon libre à la quinte",
+      "title_zh": "自由五度卡农",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "M. H. Brugnière",
+          "name_zh": "布吕尼埃"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "女高音版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "df3e7538-2d57-5874-bdbe-71d9bc41ba73",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "lamortdophelie",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La mort d’Ophélie",
+      "title_zh": "奥菲莉娅之死",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernest Legouvé",
+          "name_zh": "埃内斯特·勒古韦",
+          "role": "据莎士比亚"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1a839ec0-4571-56e5-a27d-0acc954fb2fe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Tristia, Op.18",
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "lemontagnardexile",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le montagnard exilé",
+      "title_zh": "流亡的山民",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Albert Du Boys",
+          "name_zh": "阿尔贝·迪布瓦"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "女高音版",
+          "key": null,
+          "voices": [
+            "soprano"
+          ],
+          "scores": [
+            {
+              "public_id": "32dc8a8d-fd41-557c-822e-d105c790c35d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "pleurepauvrecolette",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Pleure, pauvre Colette",
+      "title_zh": "哭吧，可怜的科莱特",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Émile Deschamps",
+          "name_zh": "埃米尔·德尚"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6bde1565-72aa-5272-b43d-8f29518d89e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "villanelle",
+      "parent_key": "lesnuitsdete",
+      "sequence": null,
+      "title_original": "Villanelle",
+      "title_zh": "牧歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Théophile Gautier",
+          "name_zh": "泰奥菲尔·戈蒂耶"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "53cdb52c-b336-5c66-ac9a-ec6602a3286a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "hector-berlioz"
+    },
+    {
+      "key": "chansontriste",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Chanson triste",
+      "title_zh": "悲歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Lahor",
+          "name_zh": "让·拉奥尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9737ceba-a1bb-574e-b31a-a379191a35bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "henri-duparc"
+    },
+    {
+      "key": "extase",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Extase",
+      "title_zh": "迷醉",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean Lahor",
+          "name_zh": "让·拉奥尔"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "16230f78-62d5-51b3-a1a2-8750cf6da6ef",
+              "role": "standalone"
+            },
+            {
+              "public_id": "f973a2ca-aabc-5a0d-8c2f-7891600989eb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "henri-duparc"
+    },
+    {
+      "key": "soupir",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Soupir",
+      "title_zh": "叹息",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Sully Prudhomme",
+          "name_zh": "苏利·普吕多姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ef90942e-0d25-5fc6-a279-2101ac32ae5a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "henri-duparc"
+    },
+    {
+      "key": "plaisirdamour",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Plaisir d’amour",
+      "title_zh": "爱情的喜悦",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Jean-Pierre Claris de Florian",
+          "name_zh": "让-皮埃尔·克拉里斯·德·弗洛里昂"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aa205cb1-dbe0-5bec-9893-01f1233e643c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "jean-paul-egide-martini"
+    },
+    {
+      "key": "elleetaitdescendueaubasdelaprair",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Elle était descendue au bas de la prairie",
+      "title_zh": "她走到了草地的低处",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Francis Jammes",
+          "name_zh": "弗朗西斯·雅姆"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "96b76cda-633b-578d-a48d-67dde8ec1493",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "collection_title": "Clairières dans le ciel",
+      "composer": "lili-boulanger"
+    },
+    {
+      "key": "lecouteau",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le couteau",
+      "title_zh": "刀",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Camille Mauclair",
+          "name_zh": "卡米耶·莫克莱"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13553aef-8b01-518b-aa95-4018e60eca30",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "nadia-boulanger"
+    },
+    {
+      "key": "fleurdessechee",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Fleur desséchée",
+      "title_zh": "干枯的花",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "VWV 1018",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Alexander Pushkin",
+          "name_zh": "亚历山大·普希金"
+        },
+        {
+          "name": "Louis Pomey",
+          "name_zh": "路易·波梅",
+          "role": "法译"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e8e1f3dd-ac79-5a66-9e59-d8c70d9e733b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pauline-viardot"
+    },
+    {
+      "key": "lachansondeloic",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La Chanson de Loïc",
+      "title_zh": "洛伊克之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "VWV 1085",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Auguste Brizeux",
+          "name_zh": "奥古斯特·布里泽"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4a11150d-ac52-5978-8030-f9042aa091d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pauline-viardot"
+    },
+    {
+      "key": "lesfillesdecadix",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les Filles de Cadix",
+      "title_zh": "卡迪斯的女孩们",
+      "title_zh_status": "legacy",
+      "aliases": [
+        "卡蒂斯姑娘"
+      ],
+      "catalog_number": "VWV 1135",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Alfred de Musset",
+          "name_zh": "阿尔弗雷德·德·缪塞"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3f1258cd-0e10-571c-aca8-9c4e793144a5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pauline-viardot"
+    },
+    {
+      "key": "madrid",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Madrid",
+      "title_zh": "马德里",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": "VWV 1136",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Alfred de Musset",
+          "name_zh": "阿尔弗雷德·德·缪塞"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "713533df-6be8-5880-8920-bf40ed2f2833",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pauline-viardot"
+    },
+    {
+      "key": "dansemacabre",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Danse macabre",
+      "title_zh": "骷髅之舞",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Henri Cazalis",
+          "name_zh": "亨利·卡扎利斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f9f1096b-b7e0-5ee3-ac35-7febd2614c63",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "saint-saens"
+    },
+    {
+      "key": "sivousnavezrienamedire",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Si vous n’avez rien à me dire",
+      "title_zh": "如果你无话对我说",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Victor Hugo",
+          "name_zh": "维克多·雨果"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d8affc2c-5b0d-5e38-a554-7f2ac6ff89cf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "saint-saens"
+    },
+    {
+      "key": "op26no1",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La Brise",
+      "title_zh": "微风",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 26 No. 1",
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Armand Renaud",
+          "name_zh": "阿尔芒·勒诺"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "女低音版 · 独唱与钢琴",
+          "key": null,
+          "voices": [
+            "contralto"
+          ],
+          "scores": [
+            {
+              "public_id": "9c3687fb-3b6c-50a8-96eb-04f239179df6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "saint-saens"
+    }
+  ]
+}

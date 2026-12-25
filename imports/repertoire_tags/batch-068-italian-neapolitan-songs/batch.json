@@ -1,0 +1,1492 @@
+{
+  "batch_id": "batch-068-italian-neapolitan-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "意大利与那不勒斯歌曲"
+  },
+  "composers": [
+    {
+      "status": "new",
+      "name": "Gaetano Donizetti",
+      "name_zh": "多尼采蒂",
+      "route_key": "gaetano-donizetti"
+    },
+    {
+      "status": "new",
+      "name": "Gioachino Rossini",
+      "name_zh": "罗西尼",
+      "route_key": "gioachino-rossini"
+    },
+    {
+      "status": "new",
+      "name": "Vincenzo Bellini",
+      "name_zh": "贝利尼",
+      "route_key": "vincenzo-bellini"
+    },
+    {
+      "status": "new",
+      "name": "Georg Friedrich Händel",
+      "name_zh": "亨德尔",
+      "route_key": "georg-friedrich-handel"
+    },
+    {
+      "status": "new",
+      "name": "Francesco Paolo Tosti",
+      "name_zh": "托斯蒂",
+      "route_key": "francesco-paolo-tosti"
+    },
+    {
+      "status": "new",
+      "name": "Giuseppe Verdi",
+      "name_zh": "威尔第",
+      "route_key": "giuseppe-verdi"
+    },
+    {
+      "status": "new",
+      "name": "Stefano Donaudy",
+      "name_zh": "斯泰法诺·多瑙迪",
+      "route_key": "stefano-donaudy"
+    },
+    {
+      "status": "new",
+      "name": "Eduardo di Capua",
+      "name_zh": "爱德华多·迪·卡普阿",
+      "route_key": "eduardo-di-capua"
+    },
+    {
+      "status": "new",
+      "name": "Ernesto de Curtis",
+      "name_zh": "埃内斯托·德·库尔蒂斯",
+      "route_key": "ernesto-de-curtis"
+    },
+    {
+      "status": "new",
+      "name": "Luigi Denza",
+      "name_zh": "路易吉·登扎",
+      "route_key": "luigi-denza"
+    },
+    {
+      "status": "new",
+      "name": "Rodolfo Falvo",
+      "name_zh": "鲁道夫·法尔沃",
+      "route_key": "rodolfo-falvo"
+    },
+    {
+      "status": "new",
+      "name": "Ruggero Leoncavallo",
+      "name_zh": "莱昂卡瓦洛",
+      "route_key": "ruggero-leoncavallo"
+    },
+    {
+      "status": "new",
+      "name": "Stanislao Gastaldon",
+      "name_zh": "斯塔尼斯劳·加斯塔尔多尼",
+      "route_key": "stanislao-gastaldon"
+    },
+    {
+      "status": "new",
+      "name": "Pietro Labriola",
+      "name_zh": "彼得罗·拉布里奥拉",
+      "route_key": "pietro-labriola"
+    },
+    {
+      "status": "new",
+      "name": "Arturo Buzzi-Peccia",
+      "name_zh": "阿图罗·布齐-佩恰",
+      "route_key": "arturo-buzzi-peccia"
+    },
+    {
+      "status": "new",
+      "name": "Carlo Innocenzi",
+      "name_zh": "卡洛·因诺琴齐",
+      "route_key": "carlo-innocenzi"
+    },
+    {
+      "status": "new",
+      "name": "Cesare Andrea Bixio",
+      "name_zh": "切萨雷·安德烈亚·比克西奥",
+      "route_key": "cesare-andrea-bixio"
+    },
+    {
+      "status": "new",
+      "name": "Tommaso Giordani",
+      "name_zh": "托马索·乔尔达尼",
+      "route_key": "tommaso-giordani"
+    },
+    {
+      "status": "new",
+      "name": "Salvatore Cardillo",
+      "name_zh": "萨尔瓦托雷·卡尔迪洛",
+      "route_key": "salvatore-cardillo"
+    },
+    {
+      "status": "new",
+      "name": "Frédéric Chopin",
+      "name_zh": "肖邦",
+      "route_key": "frederic-chopin"
+    }
+  ],
+  "works": [
+    {
+      "key": "amoreemorte",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Amore e morte",
+      "title_zh": "爱情与死亡",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Giovanni Luigi Redaelli",
+          "name_zh": "乔瓦尼·路易吉·雷达埃利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降A→F调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "01a789c0-42f8-530d-b636-35f6b035276a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gaetano-donizetti"
+    },
+    {
+      "key": "eternoamoreefe",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Eterno amore e fè",
+      "title_zh": "永恒的爱情与忠贞",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b8fc8247-9ab6-5b9c-9994-31983b820637",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gaetano-donizetti"
+    },
+    {
+      "key": "mevogliofanacasa",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Me voglio fa’ ’na casa",
+      "title_zh": "我要建一座王宫",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "那不勒斯民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0b6c0ef-5137-5ea7-9585-8b8d1b0fc937",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gaetano-donizetti"
+    },
+    {
+      "key": "ladanza",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La danza",
+      "title_zh": "塔兰泰拉舞曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "A 调 · 独唱与钢琴",
+          "key": "A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c5d1344-3682-5697-aead-8f0cacd7f44d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gioachino-rossini"
+    },
+    {
+      "key": "lapromessa",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La promessa",
+      "title_zh": "诺言",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1e21121b-7956-5793-8e05-c282c9b6df9e",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cbf71758-d038-55db-bec0-b6a79c4e17a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gioachino-rossini"
+    },
+    {
+      "key": "duettobuffodiduegatti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Duetto buffo di due gatti",
+      "title_zh": "猫之二重唱",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c9a9b0c0-d933-5003-965b-210f42e0aefe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "gioachino-rossini"
+    },
+    {
+      "key": "malinconianinfagentile",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Malinconia, ninfa gentile",
+      "title_zh": "忧郁，温雅的女神",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Ippolito Pindemonte",
+          "name_zh": "伊波利托·平代蒙特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fdd762ae-7322-5710-adfd-0bf6c8ce3687",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "vincenzo-bellini"
+    },
+    {
+      "key": "vagalunacheinargenti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vaga luna, che inargenti",
+      "title_zh": "游移的月亮",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b8319951-7ec6-5741-9e7a-1221422c010c",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "24702518-75c9-555e-9ac7-e92f6f8e005e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "vincenzo-bellini"
+    },
+    {
+      "key": "nodivoinonvofidarmi",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "No, di voi non vo’ fidarmi",
+      "title_zh": "不，我不愿相信你们",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 189",
+      "genre": "art-song",
+      "period": "baroque",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c75ae79-dbfa-5f7e-96fa-415527e41e61",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "quelfiorcheallalbaride",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Quel fior che all’alba ride",
+      "title_zh": "那朵在晨曦中微笑的花",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "HWV 192",
+      "genre": "art-song",
+      "period": "baroque",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "谱件",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2198d4a7-2c1e-5c2f-92a0-b218060b8700",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "georg-friedrich-handel"
+    },
+    {
+      "key": "aprile",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Aprile",
+      "title_zh": "四月",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Rocco Emanuele Pagliara",
+          "name_zh": "罗科·埃马努埃莱·帕利亚拉"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8eb54147-80af-5dad-a95c-1b77ed415b62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "emortopulcinella",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "È morto Pulcinella!",
+      "title_zh": "滑稽演员死了",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Ferdinando Fontana",
+          "name_zh": "费迪南多·丰塔纳"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7567f4dd-e2fb-54f3-821d-bce6f84a6b41",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "ideale",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ideale",
+      "title_zh": "理想佳人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carmelo Errico",
+          "name_zh": "卡尔梅洛·埃里科"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1bdac0af-6592-56cc-8f81-1d5d5ed971f3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "lalbaseparadallalucelombra",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L’alba separa dalla luce l’ombra",
+      "title_zh": "黎明破晓",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele D'Annunzio",
+          "name_zh": "加布里埃莱·邓南遮"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eb321334-6f6e-55f8-b269-1961cb692041",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "58b95c0e-1033-57d0-b7e4-4a2809b57239",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "lultimacanzone",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L’ultima canzone",
+      "title_zh": "最后的歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Cimmino",
+          "name_zh": "弗朗切斯科·奇米诺"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "14e1cca1-6d61-5e1d-a666-858c109be521",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "marechiare",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Marechiare",
+      "title_zh": "玛莱卡莱",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Salvatore Di Giacomo",
+          "name_zh": "萨尔瓦托雷·迪·贾科莫"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "59925d19-a731-518e-9360-32fad672100b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88c4a536-12e9-5d42-838f-d522833c54d0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "nontamopiu",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Non t’amo più",
+      "title_zh": "我不再爱你",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carmelo Errico",
+          "name_zh": "卡尔梅洛·埃里科"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "166aac52-8ea4-5f57-84bb-8abcc5237584",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "francescopaotristezza",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tristezza",
+      "title_zh": "忧伤",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Riccardo Mazzola",
+          "name_zh": "里卡多·马佐拉"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 A 调 · 独唱与钢琴",
+          "key": "降 A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d057e4e3-3ba8-54ad-a437-d44feb8dcfc5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "francesco-paolo-tosti"
+    },
+    {
+      "key": "brindisi",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Brindisi",
+      "title_zh": "干杯",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Andrea Maffei",
+          "name_zh": "安德烈亚·马费伊"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fb53fe49-5bc4-5ef3-9381-40314033d21b",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52d5a971-8e4c-5a8d-a716-98b30086351e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "nontaccostareallurna",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Non t’accostare all’urna",
+      "title_zh": "不要靠近骨灰坛",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Jacopo Vittorelli",
+          "name_zh": "雅各布·维托雷利"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b1e4adb-4f88-5fe5-bf89-e18bd7e97e75",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b3414d06-06ea-55cf-9f4b-afa512933b35",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "giuseppe-verdi"
+    },
+    {
+      "key": "odelmioamatoben",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O del mio amato ben",
+      "title_zh": "我心爱的意中人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 B 调 · 独唱与钢琴",
+          "key": "降 B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ca0fb949-b4d2-51e0-afb9-e1388d1fe771",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "stefano-donaudy"
+    },
+    {
+      "key": "osolemio",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "’O sole mio",
+      "title_zh": "我的太阳",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Giovanni Capurro",
+          "name_zh": "乔瓦尼·卡普罗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c6ea0d53-d9fa-5774-8219-c0463125436a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "eduardo-di-capua"
+    },
+    {
+      "key": "tivogliotantobene",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ti voglio tanto bene",
+      "title_zh": "我多么爱你",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a2e79dd-ade8-5731-9ca5-7f8223f9888e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ernesto-de-curtis"
+    },
+    {
+      "key": "tornaasurriento",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Torna a Surriento",
+      "title_zh": "重归苏莲托",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Giambattista De Curtis",
+          "name_zh": "詹巴蒂斯塔·德·库尔蒂斯"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21f38065-a2d5-5e1d-8927-974db8dc72fb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ernesto-de-curtis"
+    },
+    {
+      "key": "occhidifata",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Occhi di fata",
+      "title_zh": "仙女的眼睛",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Tremacoldo",
+          "name_zh": "特雷马科尔多"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3c345fcc-8b18-5a5f-b79a-5a5caeb9cfa9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "luigi-denza"
+    },
+    {
+      "key": "dicitencellovuje",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dicitencello vuje",
+      "title_zh": "请你告诉她",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Enzo Fusco",
+          "name_zh": "恩佐·富斯科"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9bf3b387-9da3-571f-b8bb-7d6ba0cbc0d3",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1e9813ce-9798-597c-90f2-f1f3974720e5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "de859475-71da-5b72-8309-6986cbdf3fc9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "rodolfo-falvo"
+    },
+    {
+      "key": "mattinata",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mattinata",
+      "title_zh": "黎明",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Ruggero Leoncavallo",
+          "name_zh": "鲁杰罗·莱昂卡瓦洛"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "C 调 · 独唱与钢琴",
+          "key": "C 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "beb1e690-5be3-5586-a6d6-067dec54b84a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "ruggero-leoncavallo"
+    },
+    {
+      "key": "musicaproibita",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Musica proibita",
+      "title_zh": "被禁止的音乐",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Stanislao Gastaldon",
+          "name_zh": "斯塔尼斯劳·加斯塔尔东"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "063c869a-556f-5bde-8c32-c5c6c02868af",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "E→A调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5ebcce6c-9f27-5d7e-a429-79c205a8245d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ded2860-8d18-5674-b8f1-b5a426ee1200",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "stanislao-gastaldon"
+    },
+    {
+      "key": "ilprimoamore",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Il primo amore",
+      "title_zh": "初恋",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Ernesto Del Preite",
+          "name_zh": "埃内斯托·德尔·普雷特"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c7e02c3-76dd-5fe8-9f07-b2648897e98f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "pietro-labriola"
+    },
+    {
+      "key": "lolita",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lolita",
+      "title_zh": "洛丽塔",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D→B调 · 独唱与钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "25178870-dab8-5356-8921-26db90a6d228",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "arturo-buzzi-peccia"
+    },
+    {
+      "key": "addiosognidigloria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Addio, sogni di gloria",
+      "title_zh": "再见，荣耀之梦",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Marcella Rivi",
+          "name_zh": "马尔切拉·里维"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f86b1421-5dcf-5570-bc1d-89754ffbbd44",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "carlo-innocenzi"
+    },
+    {
+      "key": "parlamidamoremariu",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Parlami d’amore, Mariù",
+      "title_zh": "告诉我，玛丽犹",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Ennio Neri",
+          "name_zh": "恩尼奥·内里"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "138a7891-cd90-50f4-8f29-0cad6e13865e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "cesare-andrea-bixio"
+    },
+    {
+      "key": "caromioben",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Caro mio ben",
+      "title_zh": "我亲爱的",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 D 调 · 独唱与钢琴",
+          "key": "降 D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7ad059d6-5c34-5cf6-ab0a-474eb642e2d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "tommaso-giordani"
+    },
+    {
+      "key": "corengrato",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Core ’ngrato",
+      "title_zh": "负心人",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Riccardo Cordiferro",
+          "name_zh": "里卡尔多·科尔迪费罗"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "40970d9c-18f7-58b5-8914-8f154a2f603a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4d4c2ef3-a6f9-57fa-b71a-6389a0f1719e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "salvatore-cardillo"
+    },
+    {
+      "key": "fredericchoptristezza",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tristezza",
+      "title_zh": "忧伤",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "df9d35df-c31b-5fb1-9e50-82ed481ad0ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "composer": "frederic-chopin"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "batch_id": "batch-075-folk-songs",
+  "created": "2026-12-24",
+  "selection": {
+    "source": "乐谱库「艺术歌曲」「声乐套曲」中尚未关联曲目库的谱件",
+    "group": "民歌"
+  },
+  "composer": {
+    "status": "new",
+    "name": "佚名（民歌）",
+    "name_zh": null,
+    "route_key": "佚名-民歌"
+  },
+  "works": [
+    {
+      "key": "эиухнем",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Эй, ухнем",
+      "title_zh": "伏尔加船夫曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "俄罗斯民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "E 调 · 独唱与钢琴",
+          "key": "E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a6d824ce-be2f-5b0b-a0bc-6c54ebd55486",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "可爱的一朵玫瑰花",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "可爱的一朵玫瑰花",
+      "title_zh": "可爱的一朵玫瑰花",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "哈萨克族民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a933357c-da59-50a6-8a5d-407f9bc2a5ac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "嘎达梅林",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "嘎达梅林",
+      "title_zh": "嘎达梅林",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "内蒙古民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "663c1988-a345-5cdb-936d-c5096a0891de",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "在银色的月光下",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "在银色的月光下",
+      "title_zh": "在银色的月光下",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "塔塔尔族民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7826efce-ae5c-57d7-b79d-f96168914b69",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "小河淌水",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "小河淌水",
+      "title_zh": "小河淌水",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "云南弥渡民歌"
+        },
+        {
+          "name_zh": "尹宜公",
+          "role": "整理填词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0255663b-2a8a-5d3e-aeeb-6c431e9d75bc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "想亲亲",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "想亲亲",
+      "title_zh": "想亲亲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "山西民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "D 调 · 独唱与钢琴",
+          "key": "D 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c0269a75-d3ec-54df-bdbb-a69c59104096",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "新康定情歌",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "新康定情歌",
+      "title_zh": "新康定情歌",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "四川民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "B 调 · 独唱与钢琴",
+          "key": "B 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b89b3e91-144d-566f-8d4f-0b13d4afbb9a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "桃花红杏花白",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "桃花红杏花白",
+      "title_zh": "桃花红杏花白",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "山西民歌"
+        },
+        {
+          "name_zh": "刘麟",
+          "role": "编词"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "G 调 · 独唱与钢琴",
+          "key": "G 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b712d1f1-1d1f-53c1-940c-76eed5ae7a7d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "槐花几时开",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "槐花几时开",
+      "title_zh": "槐花几时开",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "四川民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "F 调 · 独唱与钢琴",
+          "key": "F 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "454536cf-db52-54af-a4f0-a091f8a64c6f",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "降 E 调 · 独唱与钢琴",
+          "key": "降 E 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1899ca9b-b8e6-5f28-b0cf-2a3241c3eb9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "青春舞曲",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "青春舞曲",
+      "title_zh": "青春舞曲",
+      "title_zh_status": "legacy",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": null,
+      "languages": [
+        "zh"
+      ],
+      "text_authors": [
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "新疆民歌"
+        }
+      ],
+      "scores": [],
+      "versions": [
+        {
+          "label": "A 调 · 独唱与钢琴",
+          "key": "A 调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bff36d8a-39ee-5b11-937c-7dd8bfaa0481",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
