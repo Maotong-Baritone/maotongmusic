@@ -139,7 +139,7 @@ assert.equal(new URL(context.composerUrlFor('gioachino-rossini')).searchParams.h
         self.run_js(r"""
 const collection={id:-1,public_id:'00000000-0000-4000-8000-000000000001',title:'Three-composer collection fixture',
  composer:'Giaochino Rossini、Domenico Gaetano Donizetti/多尼采蒂、Vincenzo Bellini/贝里尼',
- category:'乐谱书/曲集',voice_types:'声乐、钢琴',language:'意大利语',filename:'fixture.pdf',date:'2026-10-29'};
+ category:'乐谱书/曲集',voice_types:'声乐、钢琴',language:'意大利语',filename:'fixture.pdf',date:'2099-01-01'};
 catalog.push(collection);evaluate('initComposerDirectory(musicData)');
 for(const name of ['罗西尼','多尼采蒂','贝利尼']){
  context.navigateToComposer(context.exactComposer(name).id);

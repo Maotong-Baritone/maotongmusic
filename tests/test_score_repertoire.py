@@ -102,12 +102,12 @@ class ScoreReverseIndexTest(unittest.TestCase):
 
     def test_formal_relations_and_acceptance_table(self):
         self.js(r"""
-assert.equal(L.scoreCount, 10);
+assert.equal(L.scoreCount, 11);
 assert.equal(L.workCount, 6);
 const french = rows.filter(r => r.language === '法语');
 const cases = [
-  [['tag-flowers'], 'all', null, 2], [['tag-longing'], 'all', null, 3],
-  [['tag-flowers', 'tag-longing'], 'all', null, 1], [['tag-flowers', 'tag-longing'], 'any', null, 4],
+  [['tag-flowers'], 'all', null, 3], [['tag-longing'], 'all', null, 3],
+  [['tag-flowers', 'tag-longing'], 'all', null, 1], [['tag-flowers', 'tag-longing'], 'any', null, 5],
   [['tag-longing'], 'all', french, 2], [['tag-emergence-english-pastoralism', 'tag-walking'], 'all', null, 1],
   [['tag-late-romanticism'], 'all', null, 1], [['tag-post-wagnerianism'], 'all', null, 0]];
 for (const [tags, mode, items, n] of cases) assert.equal(run(tags, mode, items).items.length, n, tags.join('+') + ' ' + mode);
@@ -124,7 +124,7 @@ assert.equal(styles.category.name_zh, '音乐风格与流派');
 // Unknown tag IDs never match, in either mode.
 assert.equal(run(['tag-nope'], 'any').items.length, 0);
 assert.equal(run(['tag-nope', 'tag-flowers'], 'all').items.length, 0);
-assert.equal(run(['tag-nope', 'tag-flowers'], 'any').items.length, 2);
+assert.equal(run(['tag-nope', 'tag-flowers'], 'any').items.length, 3);
 """)
 
     def test_two_keys_share_one_set_of_tags(self):
@@ -145,14 +145,14 @@ assert.notEqual(SR.linksFor(L2, F1)[0].version.id, SR.linksFor(L2, E1)[0].versio
 // Scores without a relation are untouched.
 const unlinked = rows.find(r => !SR.linksFor(L, r.public_id).length);
 assert.deepEqual(SR.linksFor(L, unlinked.public_id), []);
-assert.equal(L.byScore.size, 10);
+assert.equal(L.byScore.size, 11);
 """)
 
     def test_tag_counts_are_distinct_scores_and_search_covers_names(self):
         self.js(r"""
 const counts = Object.fromEntries(SR.tagOptions(L).flatMap(g => g.tags.map(t => [t.id, t.count])));
 assert.equal(counts['tag-longing'], 3);
-assert.equal(counts['tag-flowers'], 2);
+assert.equal(counts['tag-flowers'], 3);
 assert.equal(counts['tag-dream'], 2);
 const pastoral = SR.tagOptions(L).flatMap(g => g.tags.map(t => [t, g.category])).find(([t]) => t.id === 'tag-emergence-english-pastoralism');
 for (const q of ['英国田园乐派', 'English Pastoralism', 'english pastoral', '音乐风格']) assert(SR.tagMatchesQuery(pastoral[0], pastoral[1], q), q);
@@ -345,7 +345,9 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"e6b13fb9-61e7-5214-8e71-b3b435a4935e",  # Le promenoir des deux amants: No. 1 also belongs to Trois chansons de France
+        anthologies = {"d99c92a9-7882-51fc-9b50-a2f894c100d6",  # Litolff album of 32 songs under Mozart's name
+                       "e80cfe51-ed52-581e-bb44-8096d4ccd426",  # first volume of the old Scottish songs arranged by Haydn
+                       "e6b13fb9-61e7-5214-8e71-b3b435a4935e",  # Le promenoir des deux amants: No. 1 also belongs to Trois chansons de France
                        "76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
                        "795e3b46-dcda-5c83-8ce0-bd938038db89",  # Duparc's thirteen Mélodies, no set of the composer's own
                        "f25554c6-3a36-5126-a532-37ee46b55476",  # Grieg's sixty selected songs, drawn from many sets
@@ -365,6 +367,7 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
                   "ec74046a-851b-5097-be8c-88413a303fb1",
+                  "d99c92a9-7882-51fc-9b50-a2f894c100d6",  # so do several songs of the Litolff Mozart album
                   "6cc1aeee-f814-505d-be13-07b75b01d5fe",
                   "122c7ec1-d145-5d5e-99c4-4c099583961a",
                   "8d48bad6-74b9-5ef5-9021-1f8ca2dc37cb",
@@ -424,7 +427,7 @@ evaluate('applyFilters()');
 assert.equal(count(), total);
 ready();
 evaluate(`filters.tags=['tag-flowers','tag-longing'];filters.tagMode='any';applyFilters()`);
-assert.equal(count(), 4);
+assert.equal(count(), 5);
 assert.match(location.href, /tags=tag-flowers%2Ctag-longing&tag_mode=any/);
 assert.equal(element('recentSection').style.display, 'none');
 evaluate(`document.getElementById('languageSelect').value='法语';applyFilters()`);
@@ -434,7 +437,7 @@ assert.equal(count(), 1);
 assert.match(element('activeFiltersList').innerHTML, /作品标签：花卉/);
 assert.match(element('activeFiltersList').innerHTML, /data-filter-key="tag:tag-longing"/);
 evaluate(`removeActiveFilter('tag:tag-longing')`);
-assert.equal(count(), 2);
+assert.equal(count(), 3);
 assert.doesNotMatch(location.href, /tag-longing|tag_mode/);
 evaluate(`filters.favoritesOnly=true;applyFilters()`);
 assert.equal(count(), 0);

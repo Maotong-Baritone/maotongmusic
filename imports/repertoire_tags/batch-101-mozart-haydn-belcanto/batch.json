@@ -1,0 +1,6071 @@
+{
+  "batch_id": "batch-101-mozart-haydn-belcanto",
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0040",
+      "name": "Stefano Donaudy",
+      "route_key": "stefano-donaudy"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0002",
+      "name": "Wolfgang Amadeus Mozart",
+      "route_key": "wolfgang-amadeus-mozart"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0146",
+      "name": "Franz Joseph Haydn",
+      "route_key": "franz-joseph-haydn"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0035",
+      "name": "Gioachino Rossini",
+      "route_key": "gioachino-rossini"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0034",
+      "name": "Gaetano Donizetti",
+      "route_key": "gaetano-donizetti"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0036",
+      "name": "Vincenzo Bellini",
+      "route_key": "vincenzo-bellini"
+    }
+  ],
+  "works": [
+    {
+      "key": "l2",
+      "composer": "stefano-donaudy",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "36 Arie di stile antico",
+      "title_zh": "36首古风咏叹调",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三十六首古风咏叹调",
+        "36 Arias in Antique Style"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l3",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 1,
+      "title_original": "Se tra l'erba",
+      "title_zh": "若在草丛间",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a6a2e2fc-8679-56b2-9df8-93e6b3d78035",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "l4",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 2,
+      "title_original": "Perchè dolce, caro bene",
+      "title_zh": "为何，温柔的爱人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0d8a298-3138-59fc-9a8e-5beb598e71f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l5",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 3,
+      "title_original": "Quelle labbra non son rose",
+      "title_zh": "那双唇不是玫瑰",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cd5e0f07-e2ab-547b-9933-6941ac60e701",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "l6",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 4,
+      "title_original": "Se vuoi ch'io mora",
+      "title_zh": "你若要我死去",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Se vuoi ch'io mora, Amor, morrò"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97bc9a1f-5c61-54e5-87ac-ab9702f9030c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "l7",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 5,
+      "title_original": "Amor s'apprende",
+      "title_zh": "爱情占据心间",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 二重唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "995bfff7-d932-53d2-9b3b-0e8fcbf0df93",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 18
+        }
+      ]
+    },
+    {
+      "key": "l8",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 6,
+      "title_original": "Perduta ho la speranza",
+      "title_zh": "我已失去希望",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8f05b100-b116-5f10-97e3-9102641e784f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 20
+        }
+      ]
+    },
+    {
+      "key": "l9",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 7,
+      "title_original": "Ah, mai non cessate",
+      "title_zh": "啊，切莫停歇",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c4aed75-45ba-5b9f-aa5a-10b4eb815a50",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "l10",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 8,
+      "title_original": "Date abbiento al mio dolore",
+      "title_zh": "请抚慰我的痛苦",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "490380c8-0e0a-54ef-b227-ac394ec03234",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 26
+        }
+      ]
+    },
+    {
+      "key": "l11",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 9,
+      "title_original": "Sento nel core",
+      "title_zh": "我心中感到",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · c 小调 · 独唱与钢琴",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e0720418-db03-552e-aa69-6fa8827d8089",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 27,
+          "page_end": 28
+        }
+      ]
+    },
+    {
+      "key": "l12",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 10,
+      "title_original": "Spirate pur, spirate",
+      "title_zh": "吹吧，轻轻地吹吧",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30fa77e6-d331-59e5-a4f4-5c0d023ea54a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 33
+        }
+      ]
+    },
+    {
+      "key": "l13",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 11,
+      "title_original": "Come l'allodoletta",
+      "title_zh": "如同小云雀",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8b286181-d1cd-5f1f-8c43-4ce786ecc8d4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 36
+        }
+      ]
+    },
+    {
+      "key": "l14",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 12,
+      "title_original": "E Filli m'ha detto",
+      "title_zh": "菲莉对我说",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0002d0a7-8187-5489-abb9-e57070d62c02",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 37,
+          "page_end": 40
+        }
+      ]
+    },
+    {
+      "key": "l15",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 13,
+      "title_original": "Freschi luoghi, prati aulenti",
+      "title_zh": "清凉之地，芬芳草原",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5f316b71-1402-50f9-9a12-b8e0d94a69a0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 41,
+          "page_end": 44
+        }
+      ]
+    },
+    {
+      "key": "l16",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 14,
+      "title_original": "Vaghissima sembianza",
+      "title_zh": "无比优美的容貌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e6a0d79f-4bfe-5558-af4e-2162d18f6dfb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 45,
+          "page_end": 47
+        }
+      ]
+    },
+    {
+      "key": "l17",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 15,
+      "title_original": "Ognun ripicchia e nicchia",
+      "title_zh": "人人都在嘀咕",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11624741-d153-5501-a341-209a322be9af",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 48,
+          "page_end": 51
+        }
+      ]
+    },
+    {
+      "key": "l18",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 16,
+      "title_original": "Vorrei poterti odiare",
+      "title_zh": "我多想恨你",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6bf93ce9-038e-594d-80fe-ff9b1747987e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 52,
+          "page_end": 53
+        }
+      ]
+    },
+    {
+      "key": "l19",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 17,
+      "title_original": "Sorge il sol! Che fai tu?",
+      "title_zh": "太阳升起！你在做什么？",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sorge il sol"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4a520213-539e-5156-8cd2-c7f8633839d2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 54,
+          "page_end": 56
+        }
+      ]
+    },
+    {
+      "key": "l21",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 19,
+      "title_original": "Quand'il tuo diavol nacque",
+      "title_zh": "当你的小魔鬼出生时",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "40d0f031-7e39-5fa9-a279-c1e893c9470e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 61,
+          "page_end": 63
+        }
+      ]
+    },
+    {
+      "key": "l22",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 20,
+      "title_original": "No, non mi guardate",
+      "title_zh": "不，别这样看我",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "37ac06cd-d1b5-5396-bea4-748e1c62df4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 64,
+          "page_end": 66
+        }
+      ]
+    },
+    {
+      "key": "l23",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 21,
+      "title_original": "Or che le rèdole",
+      "title_zh": "如今小径又绿",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7d3eac98-488b-5e55-8e6e-1a7d607f5c5c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 67,
+          "page_end": 70
+        }
+      ]
+    },
+    {
+      "key": "l24",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 22,
+      "title_original": "Quando ti rivedrò",
+      "title_zh": "何时再见到你",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Quando ti rivedrò?"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d75f7879-fa50-5fd1-86eb-a25ecf676716",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 71,
+          "page_end": 73
+        }
+      ]
+    },
+    {
+      "key": "l25",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 23,
+      "title_original": "Amor mi fa cantare",
+      "title_zh": "爱情令我歌唱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45612508-68a0-58f9-b10b-4f46aa3c05a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 74,
+          "page_end": 77
+        }
+      ]
+    },
+    {
+      "key": "l26",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 24,
+      "title_original": "Madonna Renzuola",
+      "title_zh": "伦佐拉女士",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "25238f74-a3e5-52c4-9bfa-ddf721a4c7a9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 78,
+          "page_end": 80
+        }
+      ]
+    },
+    {
+      "key": "l27",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 25,
+      "title_original": "Se volete un servidore",
+      "title_zh": "你若需要一名仆人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f07af025-8590-587e-9332-0e8c4550fdd3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 81,
+          "page_end": 84
+        }
+      ]
+    },
+    {
+      "key": "l28",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 26,
+      "title_original": "Venuto è l'Aprile",
+      "title_zh": "四月来临",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "45784efa-5409-5949-a915-ece378add497",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 85,
+          "page_end": 88
+        }
+      ]
+    },
+    {
+      "key": "l29",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 27,
+      "title_original": "Amorosi miei giorni",
+      "title_zh": "我的爱恋时光",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "51154da5-f918-59b0-91fa-4ca546b0f483",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 89,
+          "page_end": 92
+        }
+      ]
+    },
+    {
+      "key": "l30",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 28,
+      "title_original": "Ah, che odor di buono",
+      "title_zh": "啊，多么好闻的香气",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "98aa1621-f773-5711-a6b3-e69d8e56bc63",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 93,
+          "page_end": 96
+        }
+      ]
+    },
+    {
+      "key": "l31",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 29,
+      "title_original": "Cuor mio, cuor mio non vedi",
+      "title_zh": "我的心，你难道看不见",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "83569b18-eb8d-5650-b051-1ddfaa50f908",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 97,
+          "page_end": 100
+        }
+      ]
+    },
+    {
+      "key": "l32",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 30,
+      "title_original": "O bei nidi d'amore",
+      "title_zh": "哦，美丽的爱巢",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 D 大调 · 独唱与钢琴",
+          "key": "降 D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c95ee2b-4155-554b-8ed9-489d91be88fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 101,
+          "page_end": 104
+        }
+      ]
+    },
+    {
+      "key": "l33",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 31,
+      "title_original": "Amor mi tiene in pugno",
+      "title_zh": "爱神把我攥在手中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0c2e1075-71f3-5fb5-9242-f620c371e89d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 105,
+          "page_end": 108
+        }
+      ]
+    },
+    {
+      "key": "l34",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 32,
+      "title_original": "Tregua non ho",
+      "title_zh": "我不得安宁",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "04ac6db7-e39e-5078-bd3f-4bfda143b760",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 109,
+          "page_end": 112
+        }
+      ]
+    },
+    {
+      "key": "l35",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 33,
+      "title_original": "Certo un po' di cielo colse",
+      "title_zh": "定是采来一片天空",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0a8b02a-6cf9-50ae-a008-8c85ae4aad06",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 113,
+          "page_end": 116
+        }
+      ]
+    },
+    {
+      "key": "l36",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 34,
+      "title_original": "Dormendo stai",
+      "title_zh": "你仍在沉睡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "78bc6863-8a7b-555e-bf0d-9900d3cc16f1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 117,
+          "page_end": 120
+        }
+      ]
+    },
+    {
+      "key": "l37",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 35,
+      "title_original": "Luoghi sereni e cari",
+      "title_zh": "宁静可爱的地方",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "053ebfe9-ee96-57ba-973e-bed76d092ea6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 121,
+          "page_end": 124
+        }
+      ]
+    },
+    {
+      "key": "l38",
+      "composer": "stefano-donaudy",
+      "parent_key": "l2",
+      "sequence": 36,
+      "title_original": "Tempo è alfin di muover guerra",
+      "title_zh": "终于到了开战之时",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "20th-early",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Alberto Donaudy",
+          "name_zh": "阿尔贝托·多瑙迪"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cbcf2093-9f36-57e6-8e39-e40e58f58076",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "653be5a9-152e-55ea-9202-515616d4859d",
+          "role": "contained",
+          "page_start": 125,
+          "page_end": 128
+        }
+      ]
+    },
+    {
+      "key": "l41",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dans un bois solitaire",
+      "title_zh": "孤寂的林中",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Dans un bois",
+        "Einsam ging ich",
+        "Einsam ging ich jüngst im Haine"
+      ],
+      "catalog_number": "K. 308 (295b)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Antoine Houdar de la Motte",
+          "name_zh": "安托万·乌达尔·德·拉莫特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a5bf9cdd-2f34-552c-b441-0873feaa87cc",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Litolff低声部版 · F 大调 · 低声部与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "575a6dbd-c5b2-5086-8c54-2d3cd53914f9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 29,
+          "page_end": 30
+        }
+      ]
+    },
+    {
+      "key": "l44",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Zufriedenheit",
+      "title_zh": "满足",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wie sanft, wie ruhig fühl' ich hier"
+      ],
+      "catalog_number": "K. 473",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Felix Weiße",
+          "name_zh": "克里斯蒂安·费利克斯·魏瑟"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "93beffc2-9887-5de8-b6e0-4b16d601c6ce",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 4
+        }
+      ]
+    },
+    {
+      "key": "l45",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die betrogene Welt",
+      "title_zh": "受骗的世人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die betrogne Welt",
+        "受骗的世界"
+      ],
+      "catalog_number": "K. 474",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Felix Weiße",
+          "name_zh": "克里斯蒂安·费利克斯·魏瑟"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 E 大调 · 低声部与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "e5cb7c72-2be9-5d58-ba51-ac430685f616",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 5
+        }
+      ]
+    },
+    {
+      "key": "l47",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Lied der Trennung",
+      "title_zh": "离别之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Trennung und Wiedervereinigung"
+      ],
+      "catalog_number": "K. 519",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Klamer Eberhard Karl Schmidt",
+          "name_zh": "克拉默·埃伯哈德·卡尔·施密特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · d 小调 · 低声部与钢琴",
+          "key": "d 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "27474f82-97cd-529c-97f8-ae75497366a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l48",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Abendempfindung",
+      "title_zh": "黄昏的感怀",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Abendempfindung an Laura",
+        "黄昏情思"
+      ],
+      "catalog_number": "K. 523",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · D 大调 · 低声部与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "61cd42a5-923d-52e7-9c09-875debea6e62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 12
+        }
+      ]
+    },
+    {
+      "key": "l49",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Als Luise die Briefe ihres ungetreuen Liebhabers verbrannte",
+      "title_zh": "当露易丝焚烧负心情人的书信时",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Unglückliche Liebe"
+      ],
+      "catalog_number": "K. 520",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gabriele von Baumberg",
+          "name_zh": "加布里埃莱·冯·鲍姆贝格"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · c 小调 · 低声部与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "896aa566-8150-5877-aa77-806659d56d5e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 13
+        }
+      ]
+    },
+    {
+      "key": "l51",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Alte",
+      "title_zh": "老妇人",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 517",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Hagedorn",
+          "name_zh": "弗里德里希·冯·哈格多恩"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · e 小调 · 低声部与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6702d958-776f-574d-91e5-28606e3b292f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 16
+        }
+      ]
+    },
+    {
+      "key": "l52",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Oiseaux, si tous les ans",
+      "title_zh": "鸟儿，你们年年迁徙",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wohl tauscht, ihr Vögelein",
+        "Dans un bois"
+      ],
+      "catalog_number": "K. 307",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · A 大调 · 低声部与钢琴",
+          "key": "A 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "43f17f4a-2f9b-5388-9590-d7d26defe191",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 17
+        }
+      ]
+    },
+    {
+      "key": "l53",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich möchte wohl der Kaiser sein",
+      "title_zh": "我真想当皇帝",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Meine Wünsche",
+        "Ein deutsches Kriegslied"
+      ],
+      "catalog_number": "K. 539",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wilhelm Ludwig Gleim",
+          "name_zh": "约翰·威廉·路德维希·格莱姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "6ab90b8d-377c-50b6-a84b-9145850edb33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 18
+        }
+      ]
+    },
+    {
+      "key": "l54",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die ihr des unermesslichen Weltalls Schöpfer ehrt",
+      "title_zh": "你们崇敬无限宇宙的造物主",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Eine kleine deutsche Kantate",
+        "Cantate",
+        "小德语康塔塔"
+      ],
+      "catalog_number": "K. 619",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Franz Heinrich Ziegenhagen",
+          "name_zh": "弗朗茨·海因里希·齐根哈根"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "365dd5d7-a58e-5df2-97ef-5f958a9fb0e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "l55",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Männer suchen stets zu naschen",
+      "title_zh": "男人总想偷尝",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Warnung",
+        "警告"
+      ],
+      "catalog_number": "K. 433",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · D 大调 · 低声部与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "a846f6a1-240c-53d6-b2b5-b79192e97a14",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 24,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "l56",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sehnsucht nach dem Frühlinge",
+      "title_zh": "渴望春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Komm, lieber Mai",
+        "来吧，亲爱的五月"
+      ],
+      "catalog_number": "K. 596",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Adolph Overbeck",
+          "name_zh": "克里斯蒂安·阿道夫·奥弗贝克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · D 大调 · 低声部与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "eaf47465-c20d-5d87-9e93-ff58d88dd4e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 26
+        }
+      ]
+    },
+    {
+      "key": "l57",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der Frühling",
+      "title_zh": "春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Im Frühlingsanfang",
+        "Im Frühlingsanfange",
+        "Erwacht zum neuen Leben"
+      ],
+      "catalog_number": "K. 597",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christoph Christian Sturm",
+          "name_zh": "克里斯托夫·克里斯蒂安·施图尔姆"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · C 大调 · 低声部与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b2100b17-7d92-5c4b-a985-88cf9ea0edef",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 27
+        }
+      ]
+    },
+    {
+      "key": "l58",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Kinderspiel",
+      "title_zh": "儿童游戏",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 598",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Adolph Overbeck",
+          "name_zh": "克里斯蒂安·阿道夫·奥弗贝克"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c4c367c6-5dd2-582b-8801-97d15a2c9b4d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 28
+        }
+      ]
+    },
+    {
+      "key": "l60",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Un moto di gioia",
+      "title_zh": "欢乐的悸动",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Un moto di gioia mi sento",
+        "Schon klopfet mein liebender Busen"
+      ],
+      "catalog_number": "K. 579",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · E 大调 · 低声部与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "9db37eeb-6751-5cb5-a5b3-1d91e60cd385",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 31,
+          "page_end": 32
+        }
+      ]
+    },
+    {
+      "key": "l62",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Verdankt sei es dem Glanz der Großen",
+      "title_zh": "感谢权贵的光辉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mich locket nicht der Schall der Ehre",
+        "Mich locket nicht"
+      ],
+      "catalog_number": "K. 392 (340a)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 E 大调 · 低声部与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "79855f50-80d3-5289-a215-3b62c9884b3d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 34
+        }
+      ]
+    },
+    {
+      "key": "l63",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Verschweigung",
+      "title_zh": "守口如瓶",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sobald Damötas Chloen sieht"
+      ],
+      "catalog_number": "K. 518",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Christian Felix Weiße",
+          "name_zh": "克里斯蒂安·费利克斯·魏瑟"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 E 大调 · 低声部与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "b7581079-266a-509d-a78a-89b8e6abb6a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 34,
+          "page_end": 35
+        }
+      ]
+    },
+    {
+      "key": "l64",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sei du mein Trost",
+      "title_zh": "你是我的安慰",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "An die Einsamkeit",
+        "致孤独"
+      ],
+      "catalog_number": "K. 391 (340b)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7b421403-f78e-5662-a6c7-2a00c8e6a28e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 35
+        }
+      ]
+    },
+    {
+      "key": "l65",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Des kleinen Friedrichs Geburtstag",
+      "title_zh": "小弗里德里希的生日",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Arete",
+        "Es war einmal, ihr Leute"
+      ],
+      "catalog_number": "K. 529",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 E 大调 · 低声部与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "86274616-a78b-5a17-95fe-0a4f577be867",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 36
+        }
+      ]
+    },
+    {
+      "key": "l66",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Traumbild",
+      "title_zh": "梦中的形象",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wo bist du, Bild"
+      ],
+      "catalog_number": "K. 530",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · C 大调 · 低声部与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "30dc0bca-ed31-5faa-93d4-9943c5d489ed",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 37
+        }
+      ]
+    },
+    {
+      "key": "l67",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ich würd' auf meinem Pfad",
+      "title_zh": "我本会在我的路上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "An die Hoffnung",
+        "致希望"
+      ],
+      "catalog_number": "K. 390 (340c)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · c 小调 · 低声部与钢琴",
+          "key": "c 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "7195cb2b-7718-59b3-aaf8-633caea21a19",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 38
+        }
+      ]
+    },
+    {
+      "key": "l68",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die kleine Spinnerin",
+      "title_zh": "纺纱小姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 531",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 B 大调 · 低声部与钢琴",
+          "key": "降 B 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "461ee4cb-ed87-5e97-bf97-0a9cec46e4f5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 38,
+          "page_end": 39
+        }
+      ]
+    },
+    {
+      "key": "l69",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die Zufriedenheit",
+      "title_zh": "知足",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Was frag' ich viel nach Geld und Gut"
+      ],
+      "catalog_number": "K. 349 (367a)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Martin Miller",
+          "name_zh": "约翰·马丁·米勒"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · F 大调 · 低声部与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "39bf2435-16a3-5305-b62b-79a5d893a1de",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 39
+        }
+      ]
+    },
+    {
+      "key": "l70",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied zur Gesellenreise",
+      "title_zh": "晋阶之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Gesellenreise",
+        "Lebensreise",
+        "人生旅程"
+      ],
+      "catalog_number": "K. 468",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · G 大调 · 低声部与钢琴",
+          "key": "G 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "27d778eb-129c-5726-bedd-b7402062f85a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 40
+        }
+      ]
+    },
+    {
+      "key": "l71",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lied der Freiheit",
+      "title_zh": "自由之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wer unter eines Mädchens Hand"
+      ],
+      "catalog_number": "K. 506",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Aloys Blumauer",
+          "name_zh": "阿洛伊斯·布卢毛尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · D 大调 · 低声部与钢琴",
+          "key": "D 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "2558b75a-de23-525e-95c2-96a36419050d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 41
+        }
+      ]
+    },
+    {
+      "key": "l74",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Io ti lascio, o cara, addio",
+      "title_zh": "我离开你，亲爱的，再见",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Abschiedslied",
+        "Lassen muss ich dich, Geliebte",
+        "离别之歌"
+      ],
+      "catalog_number": "K. 621a (Anh. 245)",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Litolff低声部版 · F 大调 · 低声部与钢琴",
+          "key": "F 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "fbba18dd-30d7-52f6-8cae-961b0384df4e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "d99c92a9-7882-51fc-9b50-a2f894c100d6",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 47
+        }
+      ]
+    },
+    {
+      "key": "l76",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Bandel",
+      "title_zh": "丝带三重唱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Liebes Mandel, wo is's Bandel",
+        "Das Bandel",
+        "小丝带"
+      ],
+      "catalog_number": "K. 441",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wolfgang Amadeus Mozart",
+          "name_zh": "莫扎特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集 · G 大调 · 三重唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f29b5b05-aaa5-54f3-9a24-e12567ba2cc6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l77",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in C",
+      "title_zh": "加冕弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Krönungsmesse",
+        "Coronation Mass",
+        "Mass in C"
+      ],
+      "catalog_number": "K. 317",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "478fb08e-91b5-5fcb-9098-2373a290d63a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l78",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in F",
+      "title_zh": "F大调短弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Kleine Credo-Messe",
+        "小信经弥撒",
+        "Mass No. 3 in F"
+      ],
+      "catalog_number": "K. 192 (186f)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · F 大调 · 独唱、混声合唱、管风琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4508ca76-8d22-5fec-aba8-99c2cc91b020",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l79",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in C",
+      "title_zh": "麻雀弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Spatzenmesse",
+        "Mass No. 5 in C",
+        "C大调短弥撒"
+      ],
+      "catalog_number": "K. 220 (196b)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "eaff2fff-b84a-5a48-a90d-8ba63d02135f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l80",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in C",
+      "title_zh": "信经弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Credo-Messe",
+        "Große Credo-Messe",
+        "Mass No. 2 in C"
+      ],
+      "catalog_number": "K. 257",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "deb2beaa-8830-53d4-b377-50613b7fc64c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l81",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in C",
+      "title_zh": "C大调弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Piccolomini-Messe",
+        "Mass No. 4 in C",
+        "皮科洛米尼弥撒"
+      ],
+      "catalog_number": "K. 258",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c626660-eb13-5423-bb03-351383bb863f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l82",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in C",
+      "title_zh": "管风琴独奏弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Orgelsolomesse",
+        "Mass No. 11 in C"
+      ],
+      "catalog_number": "K. 259",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "edcadc06-f9cc-5f67-9ae0-ff7e26f4471b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l84",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in G",
+      "title_zh": "G大调短弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 49 (47d)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · G 大调 · 独唱、混声合唱、弦乐与管风琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "790caac9-6acc-53ee-9456-da80aa1615fa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l85",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa brevis in d",
+      "title_zh": "d小调短弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "K. 65 (61a)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · d 小调 · 独唱、混声合唱、弦乐与管风琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6c7b8c48-50a0-573c-b3ad-9b421669095a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l86",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dominicusmesse",
+      "title_zh": "多米尼库斯弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Dominicus-Messe",
+        "Missa in C"
+      ],
+      "catalog_number": "K. 66",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · C 大调 · 独唱、混声合唱、管弦乐",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2b5f86c8-09de-5b2e-ae29-3563dcc52941",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l87",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa solemnis",
+      "title_zh": "孤儿院弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Waisenhausmesse",
+        "Missa solemnis in c"
+      ],
+      "catalog_number": "K. 139 (47a)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · c 小调 · 独唱、混声合唱、管弦乐",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6164a438-b969-5f76-bd36-2413b69c0215",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l88",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa in honorem SSmae Trinitatis",
+      "title_zh": "三位一体弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Trinitatismesse",
+        "Missa in honorem Sanctissimae Trinitatis"
+      ],
+      "catalog_number": "K. 167",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · C 大调 · 混声合唱、管弦乐",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0351c049-9b78-54a1-8f8a-29c6b4d354a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l89",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa longa",
+      "title_zh": "长弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Missa in C"
+      ],
+      "catalog_number": "K. 262 (246a)",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · C 大调 · 独唱、混声合唱、管弦乐",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "bbc4e33a-a2ec-5a77-845e-0ad52eaccada",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l90",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Benedictus sit Deus",
+      "title_zh": "愿上帝受赞美",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Offertorium"
+      ],
+      "catalog_number": "K. 117 (66a)",
+      "genre": "motet",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · C 大调 · 女高音独唱、混声合唱、管弦乐",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f5e96575-32dd-5145-9780-34acd3f81d57",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l91",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Alma Dei creatoris",
+      "title_zh": "造物主的慈母",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Offertorium de Beata Maria Virgine"
+      ],
+      "catalog_number": "K. 277 (272a)",
+      "genre": "motet",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · F 大调 · 独唱、混声合唱、弦乐与管风琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1b0ac79-7440-5a2f-9a4c-08044a765895",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l92",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Grabmusik",
+      "title_zh": "墓前音乐",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Passionskantate"
+      ],
+      "catalog_number": "K. 42 (35a)",
+      "genre": "cantata",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · 女高音、男低音、混声合唱、管弦乐",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9286a1eb-9090-556b-bca9-9a1d501a73ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l93",
+      "composer": "wolfgang-amadeus-mozart",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Betulia liberata",
+      "title_zh": "被解放的贝图利亚",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La Betulia liberata"
+      ],
+      "catalog_number": "K. 118 (74c)",
+      "genre": "oratorio",
+      "period": "classical",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · d 小调 · 独唱、混声合唱、管弦乐",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "464aeb46-5f7b-5de9-9197-493e24c4bb98",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l111",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "VI Original Canzonettas",
+      "title_zh": "六首英语坎佐内塔",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Six Original Canzonettas",
+        "6 Original Canzonettas"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l112",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 1,
+      "title_original": "The Mermaid's Song",
+      "title_zh": "美人鱼之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Le Sirene"
+      ],
+      "catalog_number": "Hob. XXVIa:25",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "66a9fd33-ab02-5472-9021-7a0e18d7b31d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "l113",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 2,
+      "title_original": "Recollection",
+      "title_zh": "回忆",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La Memoria"
+      ],
+      "catalog_number": "Hob. XXVIa:26",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ec321d0e-f6c7-5e66-a1cb-193bbd725fc6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "l114",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 3,
+      "title_original": "A Pastoral Song",
+      "title_zh": "牧歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Pastorale",
+        "My mother bids me bind my hair"
+      ],
+      "catalog_number": "Hob. XXVIa:27",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "353908e9-7651-5bed-9939-8723b077f473",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 17
+        }
+      ]
+    },
+    {
+      "key": "l115",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 4,
+      "title_original": "Despair",
+      "title_zh": "绝望",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La Disperazione"
+      ],
+      "catalog_number": "Hob. XXVIa:28",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · E 大调 · 独唱与钢琴",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d7f4c952-44a4-5726-909c-c49151d3d4a9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "l116",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 5,
+      "title_original": "Pleasing Pain",
+      "title_zh": "甜蜜的痛苦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "L'Allegro"
+      ],
+      "catalog_number": "Hob. XXVIa:29",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e4b78980-6334-52df-be3a-338da52cee01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 25
+        }
+      ]
+    },
+    {
+      "key": "l117",
+      "composer": "franz-joseph-haydn",
+      "parent_key": "l111",
+      "sequence": 6,
+      "title_original": "Fidelity",
+      "title_zh": "忠贞",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La Costanza"
+      ],
+      "catalog_number": "Hob. XXVIa:30",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "Anne Hunter",
+          "name_zh": "安妮·亨特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "伦敦旧版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2452060f-ba18-541b-b0f8-0b260a624e1e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "877593d4-5623-57c6-a7ff-af2f87c3f849",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 31
+        }
+      ]
+    },
+    {
+      "key": "l119",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "She never told her love",
+      "title_zh": "她从未诉说她的爱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Hob. XXVIa:34",
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [
+        {
+          "name": "William Shakespeare",
+          "name_zh": "威廉·莎士比亚"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Schirmer版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6c6a107f-1fe6-5b58-9a30-1ed45dfe9889",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l121",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Duncan Gray",
+      "title_zh": "邓肯·格雷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Cynthia, sey so lieb als schön",
+        "Cynthia, be as kind as fair"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "94415502-0f56-5e43-b3c8-cc064a11e7db",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 3
+        }
+      ]
+    },
+    {
+      "key": "l122",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Margaret's Ghost",
+      "title_zh": "玛格丽特的幽灵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Margretens Geist",
+        "William and Margaret"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "921650d1-d4fe-5db8-a634-5bee610e21ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ]
+    },
+    {
+      "key": "l123",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Mary's Dream",
+      "title_zh": "玛丽的梦",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mädchen Traum"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 升 f 小调 · 独唱与钢琴",
+          "key": "升 f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f091bff0-e3cd-5f53-98e5-6bf5d825df81",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "l124",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O! say, bonny lass",
+      "title_zh": "说吧，美丽的姑娘",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sag an, feines Liebchen"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "afa74151-7823-5439-9e91-13e9bcfaf234",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l125",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Shepherd Adonis",
+      "title_zh": "牧人阿多尼斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der Schäfer Adonis"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "10a50c1a-fa3d-5253-b1dd-f06c0c6cda3d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 11
+        }
+      ]
+    },
+    {
+      "key": "l126",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Shepherds, I have lost my love",
+      "title_zh": "牧人们，我失去了爱人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hirten! fort ist Liebchen mein",
+        "The Banks of Banna"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b3561be9-1d51-55b8-8db9-b1b4d3d7bf5d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "l127",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dainty Davy",
+      "title_zh": "可爱的戴维",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mit Weine treibt die Sorgen aus"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dad0c020-a864-5eec-8c97-27efb7083190",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ]
+    },
+    {
+      "key": "l128",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Gard'ner wi' his Paidle",
+      "title_zh": "带着铲子的园丁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der Gärtner"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "15af4c1e-25c8-58dd-bd98-f7afe95c7aad",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 17
+        }
+      ]
+    },
+    {
+      "key": "l129",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Soger Laddie",
+      "title_zh": "年轻的士兵",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Im Krieg ist mein Junge",
+        "The Soldier Laddie"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dc2d9d46-2c1a-5837-9f8e-7f4472746653",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "l130",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The Maid's Complaint",
+      "title_zh": "少女的怨诉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mädchens Klage"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · b 小调 · 独唱与钢琴",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a766886e-b388-501d-99b1-02ab9122e811",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 21
+        }
+      ]
+    },
+    {
+      "key": "l131",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "The White Cockade",
+      "title_zh": "白色帽徽",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Helm und Wehr"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a9e685d2-ee41-5f91-9c01-b01037fbb618",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 22,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "l132",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "By the stream so cool and clear",
+      "title_zh": "在清凉的溪边",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "An dem See so kühl und hell"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a1eefeb-9a29-52dc-a905-4243eb5fb3a3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e80cfe51-ed52-581e-bb44-8096d4ccd426",
+          "role": "contained",
+          "page_start": 24
+        }
+      ]
+    },
+    {
+      "key": "l135",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Will ye go to Flanders",
+      "title_zh": "你可愿去佛兰德斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Magst nach Flandern gehn"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b2bf1202-5d57-5306-8a2a-a0759a56fc8c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l136",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "I love my love in secret",
+      "title_zh": "我悄悄爱着我的爱人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Lieb' ich doch den Liebsten heimlich"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5120b9af-e9db-51dd-ae25-727bdae35ab4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l137",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "I dream'd I lay",
+      "title_zh": "我梦见自己躺在花间",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Traum"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "698d4415-8a14-5ea1-a210-0f926e8e90fc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l138",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Her absence will not alter me",
+      "title_zh": "她的离去不会改变我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Nicht Ferne ändert meinen Sinn"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b0909a1b-2f46-537a-9ec5-c966c44d1999",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l139",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Willy's rare, and Willy's fair",
+      "title_zh": "威利难得，威利英俊",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Willm ist lieb"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d75afc4b-9c2b-5525-af11-f4c7044b0865",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l140",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "To daunton me",
+      "title_zh": "想要吓倒我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wenn Sylvia von hinnen geht"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · d 小调 · 独唱与钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c09bf0bf-c289-574f-8e4d-f189e1623390",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l141",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jenny was fair and unkind",
+      "title_zh": "珍妮美丽却无情",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Hannchen, lieb Hannchen mich nimmer erhört"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 降 E 大调 · 独唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6a21bcb4-77f6-540e-8047-26a69ced2b47",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l142",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O! saw ye my father",
+      "title_zh": "你可曾见到我父亲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O sahst meinen Vater"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · D 大调 · 独唱与钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dd2e28fd-504a-5acc-8524-fc9e55d497f8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l143",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Raving winds around her blowing",
+      "title_zh": "狂风在她四周呼啸",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Vom Gebrüll des Sturms"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "classical",
+      "languages": [
+        "en"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "077b2c86-4f95-5a16-a739-c5a42ae39839",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l146",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Missa Sancti Nicolai",
+      "title_zh": "尼古拉弥撒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Nikolaimesse",
+        "Missa Sancti Nicolai",
+        "Mass No. 7 in G",
+        "六拍子弥撒"
+      ],
+      "catalog_number": "Hob. XXII:6",
+      "genre": "mass",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson声乐谱 · G 大调 · 独唱、混声合唱、管风琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c52b40dd-9c2f-5e18-91ef-a915883c8e2f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l148",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Die sieben letzten Worte unseres Erlösers am Kreuze",
+      "title_zh": "救世主在十字架上的最后七言",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die sieben letzten Worte",
+        "The Seven Words of Christ",
+        "临终七言"
+      ],
+      "catalog_number": "Hob. XX:2",
+      "genre": "oratorio",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "H. W. Gray声乐谱 · 独唱、混声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "edb940f6-cdd9-5c97-a719-d719f551921d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l149",
+      "composer": "franz-joseph-haydn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Insanae et vanae curae",
+      "title_zh": "虚妄的忧虑",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Des Staubes eitle Sorgen"
+      ],
+      "catalog_number": "Hob. XXI:1/13c",
+      "genre": "motet",
+      "period": "classical",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf总谱 · d 小调 · 混声合唱、管弦乐",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3d0474c3-df9e-5542-9179-64e20b374a9c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l151",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Les soirées musicales",
+      "title_zh": "音乐晚会",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Soirées musicales",
+        "Serate musicali"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        },
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l153",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 2,
+      "title_original": "Il rimprovero",
+      "title_zh": "责备",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mi lagnerò tacendo"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7f26b8f4-699b-5234-ac4c-af067df03112",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l154",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 3,
+      "title_original": "La partenza",
+      "title_zh": "离别",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0589a4e7-8073-554d-a079-c26f7c118cf3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 12
+        }
+      ]
+    },
+    {
+      "key": "l155",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 4,
+      "title_original": "L'orgia",
+      "title_zh": "狂欢",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · 降 B 大调 · 独唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1cb2c461-9288-5817-8990-dc518585405b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 16
+        }
+      ]
+    },
+    {
+      "key": "l156",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 5,
+      "title_original": "L'invito",
+      "title_zh": "邀请",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Bolero"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1aad8989-62db-5dfc-a93e-51f3f704fbe1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "l157",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 6,
+      "title_original": "La pastorella dell'Alpi",
+      "title_zh": "阿尔卑斯山的牧羊女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Tirolese"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · C 大调 · 独唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7ffb7753-6742-58a9-9e67-79b7b9d20d37",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 22
+        }
+      ]
+    },
+    {
+      "key": "l158",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 7,
+      "title_original": "La gita in gondola",
+      "title_zh": "泛舟贡多拉",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "96a3b0ea-8556-5b0d-b977-023a660d4c9d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 23,
+          "page_end": 26
+        }
+      ]
+    },
+    {
+      "key": "l160",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 9,
+      "title_original": "La regata veneziana",
+      "title_zh": "威尼斯赛舟",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · C 大调 · 二重唱与钢琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "50658a1d-a164-5c90-ada9-f469825eaf39",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 33,
+          "page_end": 38
+        }
+      ]
+    },
+    {
+      "key": "l161",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 10,
+      "title_original": "La pesca",
+      "title_zh": "垂钓",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Pietro Metastasio",
+          "name_zh": "彼得罗·梅塔斯塔西奥"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · 降 A 大调 · 二重唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "112145bf-6abb-592d-a3ab-015f5e371c6d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 39,
+          "page_end": 42
+        }
+      ]
+    },
+    {
+      "key": "l162",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 11,
+      "title_original": "La serenata",
+      "title_zh": "小夜曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · 降 B 大调 · 二重唱与钢琴",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1211deb1-7d3d-55cf-8692-63a2d5a3ff7c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 43,
+          "page_end": 47
+        }
+      ]
+    },
+    {
+      "key": "l163",
+      "composer": "gioachino-rossini",
+      "parent_key": "l151",
+      "sequence": 12,
+      "title_original": "Li marinari",
+      "title_zh": "水手们",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "I marinai"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Carlo Pepoli",
+          "name_zh": "卡洛·佩波利"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "三语对照版 · g 小调 · 二重唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4b0a5c25-0efc-592d-b254-c20de47afbbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "c8ef24e5-37ee-5677-a7ce-b2e2edfa34b4",
+          "role": "contained",
+          "page_start": 48,
+          "page_end": 56
+        }
+      ]
+    },
+    {
+      "key": "l165",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La regata veneziana",
+      "title_zh": "威尼斯赛舟，三首威尼斯方言坎佐内塔",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "song-cycle",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Maria Piave",
+          "name_zh": "弗朗切斯科·马里亚·皮亚韦"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "df558234-da5f-5e8b-a9bb-9f65ec6e8446",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l166",
+      "composer": "gioachino-rossini",
+      "parent_key": "l165",
+      "sequence": 1,
+      "title_original": "Anzoleta avanti la regata",
+      "title_zh": "安佐莱塔在赛舟之前",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Maria Piave",
+          "name_zh": "弗朗切斯科·马里亚·皮亚韦"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "edb9c78d-c1e3-5d8a-b20d-32929d5bc7c6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "df558234-da5f-5e8b-a9bb-9f65ec6e8446",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l167",
+      "composer": "gioachino-rossini",
+      "parent_key": "l165",
+      "sequence": 2,
+      "title_original": "Anzoleta co passa la regata",
+      "title_zh": "安佐莱塔在赛舟经过时",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Maria Piave",
+          "name_zh": "弗朗切斯科·马里亚·皮亚韦"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "95da5ac5-2aa7-59ba-9d5c-6d4d8518b3ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "df558234-da5f-5e8b-a9bb-9f65ec6e8446",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "l168",
+      "composer": "gioachino-rossini",
+      "parent_key": "l165",
+      "sequence": 3,
+      "title_original": "Anzoleta dopo la regata",
+      "title_zh": "安佐莱塔在赛舟之后",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Francesco Maria Piave",
+          "name_zh": "弗朗切斯科·马里亚·皮亚韦"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ricordi版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0194daa-a9a8-5fe0-b0e6-a30ad234c18f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "df558234-da5f-5e8b-a9bb-9f65ec6e8446",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 32
+        }
+      ]
+    },
+    {
+      "key": "l170",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Addio all'Italia",
+      "title_zh": "告别意大利",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Adieux à l'Italie",
+        "Der Abschied von Italien"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Schott版 · F 大调 · 二重唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8d938b38-bead-5625-80b0-c381309a0e24",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l171",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ridiamo, cantiamo",
+      "title_zh": "让我们欢笑，让我们歌唱",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pacini版 · A 大调 · 四重唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "436db4a8-7c4b-5ce4-82f9-84fc5cdfb560",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l172",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "In giorno sì bello",
+      "title_zh": "在如此美丽的日子里",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In giorno si bello"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pacini版 · 降 E 大调 · 三重唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c1331c0-3755-57d8-86dc-4972c1026d67",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l173",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Dall'oriente l'astro del giorno",
+      "title_zh": "太阳从东方升起",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pacini版 · A 大调 · 四重唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "47d85776-f91d-586c-8772-5a977736d689",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l174",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O salutaris hostia",
+      "title_zh": "哦，救赎的祭品",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O salutaris",
+        "Hear our prayer"
+      ],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Balmer & Weber版 · f 小调 · 混声四重唱、管风琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "080b190e-246e-5200-8862-27e778bfd07b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l175",
+      "composer": "gioachino-rossini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "La carità",
+      "title_zh": "仁爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "La charité",
+        "Charity"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "S. T. Gordon版 · 降 E 大调 · 女高音独唱、女声三部合唱、钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2e84069d-296d-521b-a415-111f07452fb2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l177",
+      "composer": "gaetano-donizetti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Soirées d'automne à l'Infrascata",
+      "title_zh": "因弗拉斯卡塔的秋日晚会",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Soirées d'automne"
+      ],
+      "catalog_number": null,
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Leopoldo Tarantini",
+          "name_zh": "莱奥波尔多·塔兰蒂尼"
+        },
+        {
+          "name": "Giovanni Luigi Redaelli",
+          "name_zh": "乔瓦尼·路易吉·雷达埃利"
+        },
+        {
+          "name_zh": "佚名",
+          "anonymous": true,
+          "role": "那不勒斯民歌"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "f6a0c9a7-fd6d-5f4f-a180-f10e0d35a083",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l178",
+      "composer": "gaetano-donizetti",
+      "parent_key": "l177",
+      "sequence": 1,
+      "title_original": "La lontananza",
+      "title_zh": "远离",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Or ch'io sono a te rapita"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Girard版 · e 小调 · 独唱与钢琴",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "97a64b98-a9b7-500c-966c-8a2d1cba336f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f6a0c9a7-fd6d-5f4f-a180-f10e0d35a083",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 4
+        }
+      ]
+    },
+    {
+      "key": "l179",
+      "composer": "gaetano-donizetti",
+      "parent_key": "l177",
+      "sequence": 2,
+      "title_original": "L'amante spagnuolo",
+      "title_zh": "西班牙情人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Corri destrier, deh celere"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Leopoldo Tarantini",
+          "name_zh": "莱奥波尔多·塔兰蒂尼"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Girard版 · G 大调 · 独唱与钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e00515c2-bddc-5a5c-9231-2a9ef5b9f158",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f6a0c9a7-fd6d-5f4f-a180-f10e0d35a083",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "l182",
+      "composer": "gaetano-donizetti",
+      "parent_key": "l177",
+      "sequence": 5,
+      "title_original": "Il fiore",
+      "title_zh": "花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Qui dove mercè negasti"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Girard版 · F 大调 · 二重唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b642a177-753a-54ef-bd28-fc9f384b5cb9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f6a0c9a7-fd6d-5f4f-a180-f10e0d35a083",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 22
+        }
+      ]
+    },
+    {
+      "key": "l183",
+      "composer": "gaetano-donizetti",
+      "parent_key": "l177",
+      "sequence": 6,
+      "title_original": "L'incostanza d'Irene",
+      "title_zh": "伊雷内的善变",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Saria più fida Irene"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Girard版 · 降 E 大调 · 二重唱与钢琴",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a4042ca0-e62d-542c-9433-0dee13191cb7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "f6a0c9a7-fd6d-5f4f-a180-f10e0d35a083",
+          "role": "contained",
+          "page_start": 23,
+          "page_end": 27
+        }
+      ]
+    },
+    {
+      "key": "l185",
+      "composer": "gaetano-donizetti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "L'amor funesto",
+      "title_zh": "不幸的爱情",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Unglückliche Liebe",
+        "L'amor funesto"
+      ],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Thiemer版 · E 大调 · 女低音与钢琴",
+          "key": "E 大调",
+          "voices": [
+            "contralto"
+          ],
+          "scores": [
+            {
+              "public_id": "5832eef3-136c-5515-b0e4-7fff1b544ffc",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l186",
+      "composer": "gaetano-donizetti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Le départ du volontaire",
+      "title_zh": "志愿兵出征",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Napoléon Crevel de Charlemagne",
+          "name_zh": "拿破仑·克勒韦尔·德·夏勒马涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "维默吉他伴奏版 · A 大调 · 二重唱、吉他",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b55efafb-7043-58b5-ba05-6c18d040eb84",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l187",
+      "composer": "gaetano-donizetti",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ecce panis angelorum",
+      "title_zh": "看，天使的食粮",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "motet",
+      "period": "romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Peters版 · G 大调 · 二重唱、管风琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e5c91189-e4dc-5817-9306-1986d643b678",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    }
+  ],
+  "add_versions": [
+    {
+      "work_id": "rep-1324",
+      "versions": [
+        {
+          "label": "Ricordi版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a0d5d591-cd26-5580-8edf-205d8ada8ae4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1303",
+      "versions": [
+        {
+          "label": "Litolff低声部版 · e 小调 · 低声部与钢琴",
+          "key": "e 小调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "72eb0a93-fed3-5e49-95a6-39774e0b1f95",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-0002",
+      "versions": [
+        {
+          "label": "Litolff低声部版 · 降 E 大调 · 低声部与钢琴",
+          "key": "降 E 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "5a18db9d-62a5-597d-b913-665bb4043448",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1302",
+      "versions": [
+        {
+          "label": "Litolff低声部版 · C 大调 · 低声部与钢琴",
+          "key": "C 大调",
+          "voices": [
+            "low"
+          ],
+          "scores": [
+            {
+              "public_id": "c400042f-d640-5856-a73c-74f7c339fdea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1600",
+      "versions": [
+        {
+          "label": "Novello声乐谱 · C 大调 · 独唱、混声合唱、管风琴",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3ce4c25f-38e4-5fec-83c2-21f5c4200fe3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1572",
+      "versions": [
+        {
+          "label": "Novello声乐谱 · d 小调 · 独唱、混声合唱、管风琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "88a27b6e-9f03-55e1-8ceb-39c8c3f3ed15",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1721",
+      "versions": [
+        {
+          "label": "Novello声乐谱 · g 小调 · 独唱、混声合唱、钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "08e3a562-2f0d-582c-a740-1b66eec3f798",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1308",
+      "versions": [
+        {
+          "label": "三语对照版 · 降 A 大调 · 独唱与钢琴",
+          "key": "降 A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0dfc8910-dd61-5797-9b00-8f3673817cb0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1307",
+      "versions": [
+        {
+          "label": "三语对照版 · a 小调 · 独唱与钢琴",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06cb53e7-6fca-59c2-adca-c0180566aedf",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1304",
+      "versions": [
+        {
+          "label": "Girard版 · f 小调 · 独唱与钢琴",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "22bbc9a4-0851-5c4d-9359-43606667b9b8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1306",
+      "versions": [
+        {
+          "label": "Girard版 · F 大调 · 独唱与钢琴",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6049cd35-fb33-56c2-982c-6635d5ae5050",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "rep-1311",
+      "versions": [
+        {
+          "label": "Gould版 · A 大调 · 独唱与钢琴",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6653d7b0-0fa0-5c67-8d60-104ea0d73049",
+              "role": "standalone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attach": [
+    {
+      "id": "rep-1324",
+      "title_original": "O del mio amato ben",
+      "parent_key": "l2"
+    },
+    {
+      "id": "rep-1308",
+      "title_original": "La promessa",
+      "parent_key": "l151"
+    },
+    {
+      "id": "rep-1307",
+      "title_original": "La danza",
+      "parent_key": "l151"
+    },
+    {
+      "id": "rep-1304",
+      "title_original": "Amore e morte",
+      "parent_key": "l177"
+    },
+    {
+      "id": "rep-1306",
+      "title_original": "Me voglio fa’ ’na casa",
+      "parent_key": "l177"
+    }
+  ]
+}
