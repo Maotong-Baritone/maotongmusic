@@ -23985,7 +23985,7 @@
       "review_status": "pending", "batch_id": "batch-077-masses"
     },
     {
-      "id": "rep-1599", "title_original": "Great Mass in c minor", "title_zh": "c小调大弥撒", "title_zh_status": "provisional", "aliases": [],
+      "id": "rep-1599", "title_original": "Great Mass in c minor", "title_zh": "c小调大弥撒", "title_zh_status": "provisional", "aliases": ["Große Messe in c-Moll"],
       "composer_id": "composer-0002",
       "text_authors": [],
       "composition_year_start": null, "composition_year_end": null, "catalog_number": "K. 427 (417a)",
@@ -24540,7 +24540,7 @@
       "review_status": "pending", "batch_id": "batch-079-oratorios"
     },
     {
-      "id": "rep-1636", "title_original": "Elijah", "title_zh": "以利亚", "title_zh_status": "legacy", "aliases": [],
+      "id": "rep-1636", "title_original": "Elijah", "title_zh": "以利亚", "title_zh_status": "legacy", "aliases": ["Elias"],
       "composer_id": "composer-0161",
       "text_authors": [{"name": "Julius Schubring", "name_zh": "尤利乌斯·舒布林"}],
       "composition_year_start": null, "composition_year_end": null, "catalog_number": "Op. 70",
