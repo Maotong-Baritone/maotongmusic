@@ -866,6 +866,21 @@ function composerRunOnScore(document, token, weights) {
     return best;
 }
 
+let composerNameWords = { source: null, words: new Set() };
+function getComposerNameWords() {
+    if (composerNameWords.source !== musicData) {
+        const names = [...new Set(musicData.map(item => item.composer))].flatMap(name => normalizeSearch(composerSearchText(name)).split(' '));
+        composerNameWords = { source: musicData, words: new Set(names.filter(word => /^\p{Script=Han}{2,}$/u.test(word))) };
+    }
+    return composerNameWords.words;
+}
+
+// “巴赫”本身是一位作曲家，名字里碰巧含这两个字的奥芬巴赫不算；不成名字的片段照旧。
+function composerNameMatches(document, text) {
+    if (!document.fields[2].includes(text)) return false;
+    return !getComposerNameWords().has(text) || document.words[2].some(word => word.startsWith(text));
+}
+
 const SEARCH_WEIGHTS = [80, 60, 50, 30, 8, 55, 10, 10, 55]; // 与 searchDocumentFor 的 fields 一一对应
 const NOTES_FIELD = 4;
 
@@ -899,7 +914,8 @@ function searchScore(item, query, loose = false) {
     for (const token of compiled.tokens) {
         let tokenScore = 0;
         document.fields.forEach((field, index) => {
-            const exact = /\d/.test(token) ? document.words[index].includes(token) : field.includes(token);
+            const exact = /\d/.test(token) ? document.words[index].includes(token)
+                : index === 2 ? composerNameMatches(document, token) : field.includes(token);
             if (exact) tokenScore = Math.max(tokenScore, weights[index]);
         });
         if (!tokenScore && document.pinyin.has(token)) tokenScore = weights[2];
@@ -937,7 +953,7 @@ function searchScore(item, query, loose = false) {
         const phraseBonuses = [400, 250, 200, 80, 20, 160, 0, 0, 160];
         document.fields.forEach((field, index) => {
             if (field === compiled.text) score += phraseBonuses[index] * 2;
-            else if (field.includes(compiled.text)) score += phraseBonuses[index];
+            else if (index === 2 ? composerNameMatches(document, compiled.text) : field.includes(compiled.text)) score += phraseBonuses[index];
         });
     }
     return score;
@@ -1300,7 +1316,8 @@ function applyFilters() {
 
         return (filters.category === 'all' || item.category === filters.category) && 
                (filters.language === 'all' || item.language === filters.language) && 
-               (filters.composerId ? composerIdsFor(item.composer).includes(filters.composerId) : (filters.composer === '' || composerKeywords.includes(searchComposer))) &&
+               (filters.composerId ? composerIdsFor(item.composer).includes(filters.composerId) : (filters.composer === '' || (composerKeywords.includes(searchComposer) &&
+                   (!getComposerNameWords().has(searchComposer) || composerNameMatches(searchDocumentFor(item), searchComposer))))) &&
                matchesVoiceType(item.voice_types, filters.voice);
     });
 

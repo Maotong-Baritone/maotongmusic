@@ -88,6 +88,24 @@ typed('魔笛');assert.match(element('listTitle').innerText,/的搜索结果/);
         result = subprocess.run(['node', '-e', code], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
 
+    def test_a_composer_name_inside_a_longer_name_is_another_person(self):
+        code = PRELUDE + r"""
+vm.runInContext(fs.readFileSync('js/search-aliases.js','utf8'),context);
+const rows=['Johann Sebastian Bach/巴赫','Jacques Offenbach/奥芬巴赫','Giuseppe Verdi/威尔第','Claudio Monteverdi/蒙特威尔第','Johann Strauss II/小约翰·施特劳斯','罗忠镕']
+ .map((composer,index)=>({id:index+1,title:'x',composer,category:'艺术歌曲',filename:'fixture.pdf'}));
+rows.push({...rows[1],id:7,title:'巴赫主题'});
+context.rows=rows;evaluate('musicData=rows;initComposerDirectory(musicData);');
+const find=text=>JSON.parse(evaluate(`JSON.stringify([...searchCatalog(${JSON.stringify(text)}).scores.keys()].map(item=>item.id))`));
+assert.deepEqual(find('巴赫'),[1,7],'a title may still name him');assert.deepEqual(find('巴哈'),[1]);
+assert.deepEqual(find('奥芬巴赫'),[2,7]);assert.deepEqual(find('威尔第'),[3]);assert.deepEqual(find('蒙特威尔第'),[4]);
+assert.deepEqual(find('施特劳斯'),[5]);assert.deepEqual(find('约翰施特劳斯'),[5]);
+assert.deepEqual(find('忠镕'),[6],'part of a name still works');assert.deepEqual(find('芬巴赫'),[2,7]);
+element('composerInput').value='巴哈';context.applyFilters();assert.equal(element('filteredCount').innerText,'1 份乐谱资料');
+element('composerInput').value='芬巴';context.applyFilters();assert.equal(element('filteredCount').innerText,'2 份乐谱资料');
+"""
+        result = subprocess.run(['node', '-e', code], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
+
 
 if __name__ == '__main__':
     unittest.main()
