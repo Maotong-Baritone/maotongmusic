@@ -152,7 +152,7 @@ function composerDisplayName(raw) {
 }
 
 function composerSearchText(composer) {
-    return [composer, ...composerIdsFor(composer).map(id => composerDirectory.get(id).searchText)].join(' ');
+    return [composer, ...composerIdsFor(composer).map(id => composerDirectory.get(id).searchText), window.SearchAliases?.composerNames?.(composer) || ''].join(' ');
 }
 
 function composerUrlFor(id) {
@@ -319,6 +319,12 @@ window.addEventListener('load', () => {
         if (tag) { addTagFilter(tag.dataset.scoreTag); return; }
         const chip = event.target.closest('button[data-filter-key]');
         if (chip) { removeActiveFilter(chip.dataset.filterKey); return; }
+        const suggested = event.target.closest('button[data-suggested-search]');
+        if (suggested) {
+            document.getElementById('searchInput').value = suggested.dataset.suggestedSearch;
+            performSearch();
+            return;
+        }
         const more = event.target.closest('button[data-open-score]');
         if (more) openDetail(more.dataset.openScore);
     });
@@ -816,13 +822,19 @@ function compileSearchQuery(query) {
     return { references, text, tokens: text.split(' ').filter(Boolean) };
 }
 
+// “德语”与“德文”、“汉语”与“中文”都能找到。
+function languageSearchText(language) {
+    const name = String(language || '');
+    return [name, name.replace(/语/g, '文'), /汉语/.test(name) ? '中文' : ''].join(' ');
+}
+
 let commonNamesFor;
 function searchDocumentFor(item) {
     if (searchDocuments.has(item)) return searchDocuments.get(item);
     if (!commonNamesFor) commonNamesFor = window.SearchAliases?.create(normalizeSearch) || (() => '');
     const titleMetadata = item.bilingual_title || {};
     const titleAliases = [titleMetadata.source_title, ...(titleMetadata.aliases_original || []), ...(titleMetadata.aliases_zh || []), commonNamesFor(item)].filter(Boolean).join(' ');
-    const fields = [item.title, item.work, composerSearchText(item.composer), normalizeVoiceType(item.voice_types), item.search_text ?? item.description, titleAliases]
+    const fields = [item.title, item.work, composerSearchText(item.composer), normalizeVoiceType(item.voice_types), item.search_text ?? item.description, titleAliases, languageSearchText(item.language), item.category, window.SearchAliases?.workNames?.(item)]
         .map(value => normalizeSearch(normalizeVoiceType(String(value || '').replace(/https?:\/\/[^\s；;，。<>]+/g, ''))));
     const document = {
         fields,
@@ -854,14 +866,35 @@ function composerRunOnScore(document, token, weights) {
     return best;
 }
 
-function searchScore(item, query) {
+const SEARCH_WEIGHTS = [80, 60, 50, 30, 8, 55, 10, 10, 55]; // 与 searchDocumentFor 的 fields 一一对应
+const NOTES_FIELD = 4;
+
+// 只在全站没有正常结果时使用：把连写的词切成同一份乐谱上都有的几段，或按拼音找作品名。
+function looseTokenScore(document, token) {
+    const names = document.fields.filter((field, index) => index !== NOTES_FIELD);
+    if (/^[a-z]{4,}$/.test(token)) {
+        if (!document.chineseNames) document.chineseNames = names.flatMap(field => field.split(/[^\p{Script=Han}]+/u)).filter(name => name.length > 1);
+        return document.chineseNames.some(name => window.SearchAliases?.pinyinStarts?.(name, token)) ? 40 : 0;
+    }
+    if (token.length < 4 || token.length > 24 || !/^\p{Script=Han}+$/u.test(token)) return 0;
+    const reachable = [true];
+    for (let end = 1; end <= token.length; end++) {
+        reachable[end] = token[end - 1] === '的' && reachable[end - 1];
+        for (let start = 0; !reachable[end] && start <= end - 2; start++) {
+            reachable[end] = reachable[start] && names.some(field => field.includes(token.slice(start, end)));
+        }
+    }
+    return reachable[token.length] ? 40 : 0;
+}
+
+function searchScore(item, query, loose = false) {
     const compiled = typeof query === 'string' ? compileSearchQuery(query) : query;
     if (!compiled.tokens.length && !compiled.references.length) return 0;
     const document = searchDocumentFor(item);
     // 作品号只从标题及所属作品读取，页码、来源编号和出版说明不能命中。
     if (!compiled.references.every(reference => document.references.has(reference.key))) return 0;
     if (!compiled.tokens.length) return 600;
-    const weights = [80, 60, 50, 30, 8, 55];
+    const weights = SEARCH_WEIGHTS;
     let score = compiled.references.length ? 600 : 0;
     for (const token of compiled.tokens) {
         let tokenScore = 0;
@@ -871,6 +904,7 @@ function searchScore(item, query) {
         });
         if (!tokenScore && document.pinyin.has(token)) tokenScore = weights[2];
         if (!tokenScore) tokenScore = composerRunOnScore(document, token, weights);
+        if (!tokenScore && loose) tokenScore = looseTokenScore(document, token);
         if (!tokenScore && token.length >= 5 && !/\d/.test(token)) {
             document.words.forEach((words, index) => {
                 if (words.some(word => withinOneEdit(token, word))) tokenScore = Math.max(tokenScore, weights[index] / 4);
@@ -880,9 +914,11 @@ function searchScore(item, query) {
             // 保留省音与连写检索，例如 Dagl'immortali / Dagli immortali。
             const joined = compiled.text.replace(/ /g, '');
             if (document.pinyin.has(joined)) return score + weights[2];
+            if (loose && joined !== token && looseTokenScore(document, joined)) return score + 40;
             const index = document.compact.findIndex(field => field.includes(joined));
             if (joined.length >= 5 && !/\d/.test(joined) && index >= 0) return score + weights[index];
-            if (joined.length >= 8 && !/\d/.test(joined)) {
+            // 放宽那一遍不必重做：全站正常查找已经试过。
+            if (!loose && joined.length >= 8 && !/\d/.test(joined)) {
                 for (let fieldIndex = 0; fieldIndex < 2; fieldIndex++) {
                     const field = document.compact[fieldIndex];
                     for (let start = 0; start < field.length; start++) {
@@ -898,7 +934,7 @@ function searchScore(item, query) {
         score += tokenScore;
     }
     if (!/\d/.test(compiled.text)) {
-        const phraseBonuses = [400, 250, 200, 80, 20, 160];
+        const phraseBonuses = [400, 250, 200, 80, 20, 160, 0, 0, 160];
         document.fields.forEach((field, index) => {
             if (field === compiled.text) score += phraseBonuses[index] * 2;
             else if (field.includes(compiled.text)) score += phraseBonuses[index];
@@ -908,6 +944,79 @@ function searchScore(item, query) {
 }
 
 function matchesSearch(item, query) { return searchScore(item, query) > 0; }
+
+// 先按正常规则查整个目录，一份都没有时才放宽。outcome 为 'exact'、'near' 或 'none'，不受其他筛选影响。
+let lastSearch = { outcome: 'exact' };
+function searchCatalog(text) {
+    if (lastSearch.text === text && lastSearch.source === musicData && lastSearch.documents === searchDocuments) return lastSearch;
+    const query = compileSearchQuery(text);
+    const scoresFor = loose => {
+        const scores = new Map();
+        musicData.forEach(item => {
+            const score = searchScore(item, query, loose);
+            if (score > 0) scores.set(item, score);
+        });
+        return scores;
+    };
+    let scores = scoresFor(false);
+    let outcome = 'exact';
+    if (!scores.size) {
+        scores = scoresFor(true);
+        outcome = scores.size ? 'near' : 'none';
+    }
+    lastSearch = { text, source: musicData, documents: searchDocuments, scores, outcome };
+    return lastSearch;
+}
+
+// 目录里出现过的中文人名、作品名和曲名，及其份数。
+let searchVocabulary = { source: null, words: new Map() };
+function getSearchVocabulary() {
+    if (searchVocabulary.source === musicData) return searchVocabulary.words;
+    const words = new Map();
+    for (const item of musicData) {
+        const document = searchDocumentFor(item);
+        const shown = [...document.words[0], ...document.words[1], ...normalizeSearch(item.composer).split(' ')];
+        const own = new Set(shown.filter(word => word.length >= 2 && word.length <= 12 && /^\p{Script=Han}+$/u.test(word)));
+        own.forEach(word => words.set(word, (words.get(word) || 0) + 1));
+    }
+    searchVocabulary = { source: musicData, words };
+    return words;
+}
+
+// 搜不到时，找读音相同或只差一个字的名字；每个建议都确实能搜到乐谱。
+function suggestSearches(query) {
+    const closest = token => {
+        const found = [];
+        getSearchVocabulary().forEach((count, word) => {
+            const sameSound = Boolean(window.SearchAliases?.soundsAlike?.(token, word));
+            const oneWrong = token.length >= 3 && withinOneEdit(token, word) && (token.length >= 4 || word.length === token.length);
+            // “费加洛”读音与“费加罗的婚礼”开头相同。
+            const sameStart = token.length >= 3 && word.length > token.length && Boolean(window.SearchAliases?.soundsAlike?.(token, word.slice(0, token.length)));
+            if (sameSound || oneWrong || sameStart) found.push({ word, count, sameSound, whole: sameSound || oneWrong });
+        });
+        const whole = found.filter(entry => entry.whole);
+        return (whole.length ? whole : found).sort((a, b) => b.sameSound - a.sameSound || b.count - a.count).slice(0, 3).map(entry => entry.word);
+    };
+    const options = query.tokens.map(token => {
+        if (!/^\p{Script=Han}{2,12}$/u.test(token)) return [token];
+        const alone = compileSearchQuery(token);
+        if (musicData.some(item => searchScore(item, alone) > 0)) return [token];
+        const words = closest(token);
+        return words.length ? words : [token];
+    });
+    const changed = options.reduce((lists, words) => lists.flatMap(list => words.map(word => [...list, word])), [[]]).slice(0, 9);
+    const original = query.tokens.join(' ');
+    return changed.map(list => list.join(' ')).filter(text => text !== original)
+        .map(text => [...query.references.map(reference => reference.text.trim()), text].join(' '))
+        .filter(text => { const compiled = compileSearchQuery(text); return musicData.some(item => searchScore(item, compiled) > 0); }).slice(0, 3);
+}
+
+function renderSearchSuggestions() {
+    if (lastSearch.outcome !== 'none') return '';
+    const suggestions = suggestSearches(compileSearchQuery(filters.search));
+    if (!suggestions.length) return '';
+    return `<p class="mb-2">您是不是想找：</p><div class="d-flex justify-content-center flex-wrap gap-2 mb-4">${suggestions.map(text => `<button type="button" class="btn btn-warning rounded-pill px-4 fw-bold" data-suggested-search="${escapeHtml(text)}">${escapeHtml(text)}</button>`).join('')}</div>`;
+}
 
 function renderTranslationBadge(item) {
     return item.bilingual_title?.translation_status === 'provisional'
@@ -1083,7 +1192,7 @@ function updateListTitle() {
     } else if (filters.favoritesOnly) {
         listTitle.innerText = '❤️ 我的收藏';
     } else if (filters.search) {
-        listTitle.innerText = `🔍 “${filters.search}” 的搜索结果`;
+        listTitle.innerText = lastSearch.outcome === 'near' ? `🔍 “${filters.search}” 的相近结果` : `🔍 “${filters.search}” 的搜索结果`;
     } else if (filters.composerId) {
         listTitle.innerText = `👤 ${composerDirectory.get(filters.composerId)?.name || filters.composer} 的作品`;
     } else if (filters.category !== 'all') {
@@ -1170,7 +1279,7 @@ function applyFilters() {
     if ([filters.composer, filters.language, filters.voice, sortType].some((value, index) => value !== previousInputs[index])) currentPage = 1;
     
     let result = filters.submissionsOnly ? musicData.filter(item => scoreSubmitterName(item)) : musicData;
-    const relevance = new Map();
+    let relevance = new Map();
     
     // 0. 收藏夹过滤
     if (filters.favoritesOnly) {
@@ -1179,12 +1288,8 @@ function applyFilters() {
 
     // 搜索规则随网站发布，不依赖外部组件是否加载成功。
     if (filters.search) {
-        const query = compileSearchQuery(filters.search);
-        result = result.filter(item => {
-            const score = searchScore(item, query);
-            relevance.set(item, score);
-            return score > 0;
-        });
+        relevance = searchCatalog(filters.search).scores;
+        result = result.filter(item => relevance.has(item));
     }
 
     // 2. 应用其他过滤器 (精确匹配)
@@ -1259,6 +1364,7 @@ function renderPaginationTable(data) {
             noResult.innerHTML = `
                 <div class="fs-1 mb-3">🧐</div>
                 <h4 class="font-serif mb-3">${activeFilters.length > 0 ? `当前筛选下没有找到“${escapeHtml(searchVal)}”` : (filters.submissionsOnly ? '用户投稿中暂无相关乐谱' : '本地暂无相关乐谱')}</h4>
+                ${renderSearchSuggestions()}
                 ${activeFilters.length > 0 ? `
                     <div class="no-result-filter-alert">
                         <p class="fw-bold mb-2">搜索仍受到以下 ${activeFilters.length} 个条件限制：</p>

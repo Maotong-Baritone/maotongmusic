@@ -52,6 +52,42 @@ assert.equal(simplify('聲樂 Lied 后'),'声乐 Lied 后');assert.equal(simplif
         result = subprocess.run(['node', '-e', code], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
 
+    def test_rules_for_the_whole_catalogue(self):
+        code = PRELUDE + r"""
+vm.runInContext(fs.readFileSync('js/search-aliases.js','utf8'),context);
+const rows=[
+ {id:1,title:'Der Hölle Rache/地狱的复仇',work:'Die Zauberflöte, K. 620/魔笛',composer:'Wolfgang Amadeus Mozart/莫扎特',language:'德语',category:'歌剧咏叹调'},
+ {id:2,title:'Voi che sapete/你们可知道',work:'Le nozze di Figaro, K. 492/费加罗的婚礼',composer:'Wolfgang Amadeus Mozart/莫扎特',language:'意大利语',category:'歌剧咏叹调'},
+ {id:3,title:'Gute Nacht/晚安',work:'Winterreise/冬之旅',composer:'Franz Schubert/舒伯特',language:'德语',category:'艺术歌曲'},
+ {id:4,title:'Clair de lune/月光',composer:'Claude Debussy/德彪西',language:'法语',category:'艺术歌曲'},
+ {id:5,title:'思乡',composer:'黄自',language:'汉语',category:'艺术歌曲',search_text:'钢琴伴奏，附德语译文'}
+].map(row=>({...row,filename:'fixture.pdf'}));
+context.rows=rows;evaluate('musicData=rows;initComposerDirectory(musicData);');
+const search=text=>JSON.parse(evaluate(`JSON.stringify((()=>{const found=searchCatalog(${JSON.stringify(text)});return [found.outcome,[...found.scores.keys()].map(item=>item.id)]})())`));
+const suggest=text=>{search(text);return JSON.parse(evaluate(`JSON.stringify(suggestSearches(compileSearchQuery(${JSON.stringify(text)})))`));};
+assert.deepEqual(search('莫扎特 德语'),['exact',[1]]);assert.deepEqual(search('莫扎特 意大利文'),['exact',[2]]);
+assert.deepEqual(search('莫扎特歌剧咏叹调'),['exact',[1,2]]);assert.deepEqual(search('中文'),['exact',[5]]);
+assert.deepEqual(search('魔笛 地狱'),['exact',[1]]);assert.deepEqual(search('魔笛地狱'),['near',[1]],'work and aria written together');
+assert.deepEqual(search('modi'),['near',[1]]);assert.deepEqual(search('dongzhilv'),['near',[3]]);assert.deepEqual(search('dong zhi lu'),['near',[3]]);
+assert.deepEqual(search('shubote dongzhilü'),['near',[3]]);
+assert.deepEqual(search('dongzh'),['none',[]],'half a syllable is not a name');
+assert.deepEqual(search('魔笛月光'),['none',[]],'pieces must belong to one score');
+assert.deepEqual(suggest('德彪希'),['德彪西']);assert.deepEqual(suggest('舒伯特 冬之侣'),['舒伯特 冬之旅']);
+assert.deepEqual(suggest('莫扎特 费加洛'),['莫扎特 费加罗的婚礼']);assert.deepEqual(suggest('周杰伦'),[]);
+const typed=text=>{element('searchInput').value=text;context.performSearch();};
+typed('德彪希');assert.match(element('noResult').innerHTML,/您是不是想找/);assert.match(element('noResult').innerHTML,/data-suggested-search="德彪西"/);
+for(const [text,ids] of [['德布西',[4]],['德布西月光',[4]],['费加罗',[2]]]) assert.deepEqual(search(text),['exact',ids],text);
+const other=(row,text)=>{context.other={title:'x',...row};return evaluate(`musicData=[other];initComposerDirectory(musicData);matchesSearch(other,${JSON.stringify(text)})`);};
+assert(other({composer:'Jules Massenet/马斯奈'},'马斯内'));assert(other({composer:'Charles-Marie Widor'},'维多尔'));
+assert(other({composer:'J.S. Bach/巴赫'},'巴哈'));assert(!other({composer:'Johann Christian Bach'},'巴哈'));
+assert(other({work:'Don Giovanni, K. 527/唐璜'},'唐乔万尼'));assert(other({work:'Un ballo in maschera/假面舞会'},'化装舞会'));
+evaluate('musicData=rows;initComposerDirectory(musicData);');
+typed('魔笛地狱');assert.match(element('listTitle').innerText,/相近结果/);assert.equal(element('filteredCount').innerText,'1 份乐谱资料');
+typed('魔笛');assert.match(element('listTitle').innerText,/的搜索结果/);
+"""
+        result = subprocess.run(['node', '-e', code], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        self.assertEqual(result.returncode, 0, result.stderr or result.stdout)
+
 
 if __name__ == '__main__':
     unittest.main()

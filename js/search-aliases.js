@@ -221,6 +221,31 @@
         '丁ding 三san 东dong 中zhong 为wei 主zhu 乌wu 乐yue 乔qiao 云yun 亚ya 亢kang 亨heng 什shi 任ren 伊yi 伦lun 伯bo 伴ban 体ti 佚yi 作zuo 佩pei 保bao 健jian 儒ru 元yuan 光guang 克ke 兰lan 关guan 兵bing 兹zi 内nei 军jun 农nong 冠guan 冼xian 凯kai 切qie 刘liu 创chuang 利li 别bie 力li 加jia 努nu 劳lao 劼jie 勃bo 勇yong 勋xun 勒le 华hua 卓zhuo 南nan 博bo 卡ka 卫wei 印yin 历li 友you 发fa 古gu 可ke 吉ji 名ming 吕lv 吴wu 周zhou 咏yong 哈ha 唐tang 喜xi 嘎ga 因yin 圣sheng 在zai 坦tan 垚yao 埃ai 基ji 塔ta 塞sai 士shi 声sheng 夏xia 夔kui 多duo 大da 夫fu 奇qi 奈nai 奎kui 契qi 奥ao 妮ni 姆mu 姜jiang 威wei 娃wa 娅ya 娜na 孝xiao 孟meng 季ji 安an 宏hong 宝bao 家jia 小xiao 尔er 尼ni 居ju 山shan 峡xia 左zuo 巴ba 布bu 帅shuai 帆fan 帕pa 幡fan 平ping 庆qing 库ku 庞pang 庵an 康kang 廉lian 建jian 弓gong 弗fu 张zhang 当dang 彪biao 彼bi 律lv 徐xu 得de 德de 心xin 忠zhong 思si 恩en 恰qia 惠hui 慈ci 戈ge 成cheng 戚qi 才cai 扎zha 托tuo 拉la 振zhen 捷jie 敖ao 文wen 斯si 施shi 旭xu 昂ang 昌chang 易yi 星xing 晃huang 晓xiao 普pu 曲qu 曹cao 曼man 朗lang 木mu 本ben 朱zhu 李li 村cun 杜du 杰jie 松song 林lin 枫feng 柏bo 查cha 柴chai 科ke 秦qin 格ge 栾luan 桑sang 梅mei 棣di 森sen 楠nan 樊fan 欢huan 歌ge 武wu 殿dian 比bi 民min 永yong 汀ting 汪wang 沃wo 沛pei 治zhi 泉quan 法fa 波bo 泰tai 洛luo 洪hong 洲zhou 海hai 涅nie 温wen 滕teng 烈lie 热re 熙xi 爱ai 特te 玉yu 王wang 玛ma 珀po 珂ke 理li 琦qi 琳lin 琴qin 琼qiong 瑙nao 瑞rui 瑟se 瓦wa 生sheng 田tian 登deng 皆jie 皮pi 石shi 砚yan 祖zu 福fu 秋qiu 竹zhu 第di 米mi 索suo 约yue 纳na 维wei 绿lv 罗luo 美mei 群qun 翁weng 翕xi 翰han 耀yao 耳er 耶ye 聪cong 肖xiao 胡hu 自zi 舒shu 良liang 艾ai 芬fen 苏su 英ying 茂mao 范fan 茨ci 荣rong 莉li 莫mo 莱lai 萨sa 蒂di 蒙meng 西xi 解xie 詹zhan 让rang 许xu 诃he 诚cheng 诺nuo 谢xie 谷gu 贝bei 贺he 赖lai 赛sai 赫he 赵zhao 超chao 越yue 路lu 践jian 辛xin 辽liao 达da 进jin 迪di 道dao 邓deng 邦bang 郑zheng 郭guo 采cai 里li 金jin 鑫xin 镇zhen 镕rong 门men 阿a 陆lu 陈chen 陶tao 隆long 雄xiong 雪xue 雷lei 霍huo 青qing 韦wei 顿dun 颂song 额e 饶rao 高gao 马ma 魏wei 鲁lu 鲍bao 鹤he 黄huang 黎li 齐qi 龙long 核he 雨yu 孔kong 图tu 宾bin 冯feng 江jiang 何he 宋song 沈shen 蒋jiang 谭tan 彭peng 余yu 叶ye 方fang 尚shang 丹dan 朴piao'
     ).split(' ').map(entry => [entry[0], entry.slice(1)]));
 
+    // Every reading of each simplified character, for titles and works: syllable followed by its characters.
+    const READINGS = new Map();
+    ('a啊锕阿 ai哀哎唉嗳埃嫒挨暧爱瑷癌皑矮碍艾蔼隘霭 an俺安岸庵按暗案氨胺谙铵鞍鹌黯 ang昂盎肮 ao傲凹奥媪懊敖澳熬翱螯袄遨骜鳌 ba八叭吧坝巴扒把拔捌爸疤笆罢耙芭跋钯霸靶 bai佰拜摆柏白百稗败 ban伴办半扮扳拌搬斑板版班瓣绊般钣颁 bang傍帮梆棒榜磅绑膀蚌谤邦镑 bao保包堡宝报抱暴爆胞苞薄褒豹雹饱鲍鸨龅 bei倍北卑呗备悲惫杯焙狈碑背被贝辈钡鹎 ben奔本笨苯贲锛 beng崩泵甭绷蹦迸 bi匕哔壁币庇弊彼必敝比毕毖毙滗痹碧笔筚箅臂荜蓖蔽跸逼避鄙铋闭陛鼻 bian便卞变扁笾缏编苄蝙贬辨辩辫边遍鞭 biao彪标膘表镖镳飑飙骠鳔 bie别憋瘪鳖 bin傧宾彬摈斌槟殡滨濒缤膑镔髌鬓 bing丙兵冰并柄炳病禀秉饼 bo伯剥勃博卜帛拨搏播泊波渤玻箔脖膊舶菠薄钵钹铂饽驳鹁 bu不卜哺埠布怖捕步簿补部钸 ca擦 cai彩才材猜睬菜蔡裁财踩采 can参惨惭掺残灿璨蚕餐骖黪 cang仓伧沧舱苍藏 cao操曹槽糙艹草 ce侧册厕恻测策 ceng层曾蹭 cha叉察岔差插搽查碴茬茶诧锸 chai侪差拆柴虿豺钗 chan产冁婵忏搀禅缠蒇蝉觇谄谗铲镡阐颤馋骣 chang伥倡偿厂唱场嫦尝常怅敞昌猖畅肠苌长阊鲳 chao吵嘲巢抄朝潮炒超钞 che彻扯掣撤澈砗车 chen尘忱晨榇沉碜臣衬谌谶趁辰郴陈龀 cheng乘呈城惩成承撑枨柽橙澄秤称程蛏诚逞铖骋 chi侈吃尺弛持敕斥池炽痴翅耻赤迟饬驰鸱齿 chong充冲宠崇憧虫重铳 chou丑仇俦帱惆愁抽畴瞅稠筹绸臭踌酬雠 chu储出刍初厨处搐楚橱滁畜矗础绌触蹰躇锄除雏 chuai揣 chuan串传喘川椽穿船钏 chuang创幢床怆疮窗闯 chui吹垂捶椎炊锤 chun唇春椿淳纯蠢醇鹑 chuo戳绰辍龊 ci伺刺慈次此瓷疵磁茨词赐辞雌鹚 cong丛从匆囱枞聪苁葱骢 cou凑辏 cu促簇粗醋 cuan撺窜篡蹿 cui催崔悴摧淬璀瘁粹翠脆 cun存寸村 cuo挫措搓撮磋锉错鹾 da哒嗒大打搭瘩答达鞑 dai代傣呆带待怠戴歹殆绐袋贷逮骀黛 dan丹但单弹惮担掸旦殚氮淡瘅箪耽胆蛋诞赕郸 dang党当挡档砀荡裆谠铛 dao倒刀到导岛悼捣焘盗祷稻蹈道 de得德的 deng凳灯登瞪等蹬邓镫 di低嘀地堤嫡帝底弟抵敌棣涤滴狄的笛第籴缔翟蒂觌诋谛迪递镝 dian佃典垫奠巅店惦掂殿淀滇点玷电甸癫碘钿靛颠 diao凋刁叼吊掉碉调钓铫雕鲷 die叠爹碟蝶谍跌迭鲽 ding丁叮定盯订钉铤锭顶鼎 diu丢铥 dong东侗冬冻动岽恫懂栋洞董鸫 dou兜抖斗痘窦豆逗都陡 du堵妒度杜椟毒渎渡牍犊独督睹笃肚读赌镀黩 duan断椴段短端簖缎锻 dui兑堆对怼镦队 dun吨囤墩敦炖盹盾趸蹲遁钝顿 duo剁哆垛堕多夺惰掇朵缍舵跺躲铎 e俄厄垩娥峨恶扼莪蛾讹谔轭遏鄂锇锷阏颚额饿鳄鹅鹗 ei诶 en恩 er二儿尔洱而耳贰迩铒饵鲕鸸 fa乏伐发法珐筏罚阀 fan凡反帆幡梵樊泛烦犯番矾繁翻范藩贩返钒饭 fang仿坊妨房放方纺肪芳访钫防鲂 fei匪吠啡妃废扉沸痱绯肥肺菲诽费镄非飞鲱 fen份偾分吩坟奋忿愤氛汾焚粉粪纷芬酚 feng丰冯凤奉封峰枫沣烽疯缝蜂讽逢锋风 fo佛 fou否 fu付伏佛俘俯傅凫副咐复夫妇孵富幅府弗扶抚拂敷斧服氟浮涪父甫福符绂绋缚肤腐腑腹芙蝠袱覆讣负赋赙赴辅辐釜阜附驸鲋鳆麸 ga嘎噶钆 gai丐改概溉盖该赅钙 gan尴干感擀敢杆柑橄甘秆竿绀肝赣赶 gang冈刚岗戆杠港纲缸肛钢 gao告搞槁皋睾稿篙糕缟羔膏诰锆镐高 ge个割各咯哥戈搁格歌疙纥胳葛铬镉阁隔革鸽 gei给 gen亘根跟 geng埂庚更梗绠羹耕耿赓鲠 gong供公共功宫工巩弓恭拱攻汞贡躬龚 gou勾垢够构沟狗篝缑苟觏诟购钩 gu估古咕固姑孤故毂沽箍股菇蛊诂谷辜钴锢雇顾骨鸪鹄鹘鼓 gua刮剐寡挂瓜褂诖鸹 guai乖怪拐掴 guan关冠官惯掼棺灌管罐观贯馆鳏鹳 guang光广犷逛 gui傀刽刿匦圭妫归柜桂桧瑰癸硅规诡贵跪轨闺鬼鲑鳜龟 gun棍滚绲衮辊鲧 guo呙国埚帼果椁蝈裹过郭锅 ha哈蛤铪 hai亥嗨孩害氦海还骇骸 han函含喊寒悍憨憾捍撼旱汉汗涵焊罕翰邯酣阚韩顸颔 hang夯杭绗航行颃 hao号嗥嚎壕好毫浩灏耗蚝豪貉郝颢 he何合呵和喝嗬核河涸盒禾荷菏褐诃贺赫阂阖颌鹤 hei嘿黑 hen很恨狠痕 heng亨哼恒横衡 hong哄宏弘洪烘红荭虹讧轰闳鸿黉 hou侯候厚后吼喉猴鲎 hu乎互呼唬壶弧忽惚户护沪浒湖狐琥瑚糊胡葫虎蝴鹕 hua划化华哗桦滑猾画花话铧骅 huai坏徊怀槐淮 huan唤奂宦幻患换桓欢涣焕环痪缓缳豢还锾鲩 huang凰幌恍惶慌晃煌璜皇磺簧荒蝗谎鳇黄 hui会卉哕回徽恢悔惠慧挥晖晦毁汇浍灰烩珲秽绘缋荟蛔讳诙诲贿辉隳 hun婚昏浑混荤诨阍馄魂 huo伙嚯惑或活火祸获豁货钬镬霍 ji伎冀几击剂即及叽吉哜圾基妓姬嫉季寂寄己忌急悸技挤既机极棘汲济激玑畸疾矶祭积稽箕籍级纪继绩缉羁肌脊荠蓟藉虮觊计讥记诘跻辑迹际集霁饥骥髻鲚鲫鸡齑 jia价佳假加嘉夹嫁家架枷浃甲稼茄荚蛱贾迦郏钾铗镓颊驾 jian件俭健兼减剑剪坚奸尖建戋戬拣捡柬检歼涧渐溅煎监睑硷碱笕笺简箭缄缣肩舰艰茧荐见谏贱践鉴键间鞯饯鲣鹣 jiang僵匠奖姜将强桨江浆疆绛缰蒋讲酱降 jiao交侥剿叫娇峤挢搅教校椒浇焦狡皎矫礁窖绞缴胶脚蕉觉角轿较郊酵铰饺骄鲛鹪 jie介借劫劼姐届戒截捷接揭杰桀洁界疖疥皆睫秸竭结节芥藉街解讦诫阶颉鲒 jin仅今劲卺尽巾斤晋津浸烬矜禁筋紧缙荩襟觐谨赆近进金锦靳馑 jing井京兢净刭境弪径惊憬敬景晶泾痉睛竞竟粳精经胫茎荆警迳镜靓靖静颈鲸 jiong炯窘 jiu久九厩咎就揪救旧柩灸玖疚究纠臼舅酒阄韭鸠鹫 ju举俱具剧句咀局居屦巨惧拒拘据桔榉沮炬狙疽矩窭聚菊讵距踞钜锔锯雎鞠飓驹龃 juan倦卷娟捐眷绢锩镌隽鹃 jue倔决嚼抉掘撅攫爵珏绝觉角诀谲 jun俊军君均峻浚皲竣菌郡钧骏 ka卡咖喀 kai凯剀垲开忾恺慨揩楷铠锴 kan刊勘坎堪槛看瞰砍龛 kang亢康慷扛抗炕糠钪闶 kao拷烤考铐靠 ke克刻可咳坷壳客恪柯棵渴珂磕科缂苛课轲钶锞颏颗骒 ken啃垦恳肯龈 keng吭坑铿 kong孔恐控空 kou口叩寇扣抠 ku哭喾库枯窟苦裤酷骷 kua垮夸挎胯跨 kuai侩哙块快狯筷脍郐 kuan宽款髋 kuang况匡圹旷框狂眶矿筐纩诓诳贶邝 kui亏匮夔奎岿愦愧溃盔窥篑聩葵蒉馈魁 kun困坤捆昆锟阃鲲 kuo廓扩括阔 la剌啦喇垃拉腊落蜡辣 lai崃徕来涞濑癞睐籁莱赉赖铼 lan兰婪岚懒拦揽斓栏榄滥澜烂篮缆蓝褴览谰镧阑 lang廊朗榔浪狼琅郎锒阆 lao佬劳唠姥崂捞涝潦烙牢痨老酪铑铹 le乐了仂勒肋鳓 lei儡勒垒擂泪磊类累缧蕾诔镭雷 leng冷棱楞 li丽例俐俪傈利力励历厉厘吏呖哩坜李枥栎栗梨沥漓犁狸理璃疠痢砺砾礼离立篱粒粝缡苈荔莅莉蓠蛎跞轹逦郦里锂隶雳骊鲡鲤鳢鹂黎 lia俩 lian奁帘廉怜恋敛殓涟潋炼琏练联脸莲蔹裢裣连链镰鲢 liang两亮凉晾梁粮粱良谅辆量魉 liao了僚嘹寥廖撂撩料燎疗缭聊辽钌镣鹩 lie冽列劣烈猎裂 lin临凛吝廪拎林檩淋琳磷蔺赁躏辚邻霖鳞 ling令伶凌另岭棂灵玲绫羚聆菱铃陵零领鲮龄 liu六刘柳榴流浏溜琉留瘤硫绺镏馏骝鹨 long咙垄拢栊泷珑砻窿笼聋胧茏陇隆龙 lou偻喽娄嵝搂楼漏瘘篓耧蒌蝼镂陋露髅 lu卢卤噜垆庐录戮掳撸栌橹氇泸渌潞炉碌禄绿胪舻芦虏赂路轳辂辘陆露颅鲁鲈鸬鹭鹿麓 luan乱卵娈孪峦挛栾滦脔銮鸾 lun仑伦囵抡沦纶论轮 luo啰椤泺洛猡箩络罗脶荦萝落螺裸逻锣镙骆骡 lv侣吕屡履律旅榈氯滤率绿缕虑褛铝闾驴 lve掠略锊 ma吗唛嘛妈嬷杩玛码蚂马骂麻 mai买劢卖埋脉迈麦 man埋幔慢曼满漫瞒缦蔓蛮谩镘颟馒鳗 mang忙氓盲芒茫莽 mao冒卯帽毛猫矛茂茅貌贸铆锚 me么 mei妹媒媚寐嵋昧枚梅每没煤玫眉美莓酶镁霉魅 men们懑扪焖钔门闷 meng孟朦梦檬猛盟萌蒙蜢锰 mi咪密幂弥泌猕眯祢秘米糜芈蜜觅谜谧迷醚靡 mian免冕勉娩棉渑眠绵缅腼面 miao妙庙描渺瞄秒缈苗藐 mie灭蔑 min悯抿敏民皿缗闵闽黾 ming冥名命明螟铭鸣 miu谬 mo墨寞抹摩摸摹末模殁没沫漠磨膜茉莫蓦蘑谟镆陌馍魔默 mou哞某牟眸缪谋 mu亩募墓姆幕慕拇暮木母牡牧目睦穆钼 n嗯 na呐哪娜拿纳那钠 nai乃奈奶氖耐 nan南楠男难 nang囊 nao恼挠淖瑙脑蛲铙闹 ne呢讷 nei内馁 nen嫩 neng能 ni你倪匿妮尼拟昵泥溺腻逆铌霓鲵 nian年念拈捻撵碾蔫辇辗鲶 niang娘酿 niao尿茑袅鸟 nie啮嗫孽捏涅聂蘖蹑镊镍陧颞 nin您 ning凝咛宁拧柠泞狞聍 niu扭牛纽钮 nong侬农哝弄浓脓 nu努奴怒驽 nuan暖 nuo傩懦挪糯诺 nv女钕 nve疟虐 o哦喔噢 ou偶呕怄欧殴沤瓯藕讴鸥 pa啪帕怕爬琶趴 pai徘拍排派湃牌 pan判叛拚攀潘畔盘盼磐蹒 pang乓庞旁耪胖 pao刨咆抛泡炮疱袍跑 pei佩呸培沛胚裴赔辔配陪 pen喷盆 peng彭抨捧朋棚澎烹砰硼碰篷膨蓬鹏 pi僻劈匹啤坯屁批披毗琵疲痞皮砒纰罴脾譬辟铍霹 pian偏片篇翩谝骈骗 piao朴漂瓢票缥飘骠 pie撇瞥 pin品嫔拼聘贫频颦 ping乒凭坪屏平瓶苹萍评 po坡婆泊泼珀破粕迫钋颇魄 pou剖 pu仆圃埔扑普曝朴浦瀑脯莆菩葡蒲谱铺镤镨 qi七乞企其凄启器奇契妻岂崎弃憩戚旗期柒栖桤棋欺歧气汽沏泣漆琦琪畦砌碛祁祈绮脐蕲蛴讫起迄颀骐骑鳍齐 qia恰掐洽 qian仟佥倩前千堑嵌悭扦椠欠歉浅潜牵签缱茜虔谦谴迁遣钎钤钱钳铅骞黔 qiang呛墙嫱强戗抢枪樯炝羌羟腔蔷襁跄锖锵镪 qiao乔侨俏峭巧悄憔撬敲桥橇瞧硗窍缲翘荞诮谯跷锹鞘 qie且切怯惬窃箧锲 qin亲侵勤寝揿擒沁琴禽秦芹钦锓 qing倾卿庆情擎晴氢氰清请轻青顷鲭 qiong琼穷穹筇茕 qiu丘囚巯求泅球秋赇邱酋鳅 qu区去取娶屈岖曲渠蛆觑诎趋趣躯阒驱鸲龋 quan全券劝圈拳权泉犬痊绻蜷诠辁醛铨颧鬈 que却悫榷炔瘸确缺阕阙雀鹊 qun群裙 ran冉染然燃 rang嚷壤攘瓤让 rao娆扰桡绕荛饶 re惹热 ren人仁任刃壬妊忍纫认轫韧饪 reng仍扔 ri日 rong冗容嵘戎溶熔绒茸荣蓉蝾融镕 rou揉柔肉 ru乳儒入如孺汝缛茹蠕褥辱铷 ruan软阮 rui瑞蕊锐 run润闰 ruo弱若 sa撒洒萨飒 sai塞腮赛鳃 san三伞叁散毵糁 sang丧嗓桑颡 sao嫂扫搔缫骚 se啬涩瑟穑色铯 sen森 seng僧 sha傻刹厦啥杀沙煞砂纱莎铩鲨 shai晒筛酾 shan删善姗山扇擅杉汕煽珊缮膳苫衫讪赡钐闪陕骟鳝 shang上伤商垧墒尚晌殇裳觞赏 shao勺哨少捎梢烧稍绍芍邵韶 she厍奢射慑摄涉滠畲社舌舍蛇设赊赦 shei谁 shen什伸呻娠婶审慎沈深渖渗甚申砷神绅肾诜谂身 sheng剩升圣声牲生甥盛省笙绳胜 shi世事仕似使侍势匙十史嗜噬埘士失始实室尸屎市师式弑恃拭拾施时是柿氏湿狮矢石示莳虱蚀视誓识试诗谥贳轼适逝释铈食饰驶鲥 shou兽受售守寿手授收狩瘦绶首 shu书叔墅孰属庶恕戍抒摅数暑曙术束枢树梳殊淑漱熟疏竖纾署舒蔬薯蜀赎输述黍鼠 shua刷耍 shuai帅摔率甩蟀衰 shuan拴栓闩 shuang双爽霜 shui水睡税谁 shun吮瞬舜顺 shuo朔烁硕说铄 si丝似厮司嗣嘶四寺巳思撕斯死私缌肆蛳锶饲驷鸶 song宋怂松耸讼诵送颂 sou嗽搜擞艘薮锼飕馊 su俗僳塑宿溯稣粟素肃苏诉谡速酥 suan算蒜酸 sui岁碎祟穗绥虽谇遂隋随隧髓 sun孙损狲笋荪隼 suo唆唢所梭琐睃索缩蓑锁 ta他塌塔她它挞榻獭踏蹋铊闼鳎 tai台太态抬汰泰胎苔酞钛鲐 tan叹坍坛坦弹探摊昙檀毯滩潭炭痰瘫碳袒谈谭贪钽锬 tang倘傥唐堂塘搪棠汤淌烫糖膛趟躺铴镗饧 tao套掏桃涛淘滔绦萄讨逃陶韬 te忒特铽 teng滕疼腾藤誊 ti体倜剃剔啼嚏屉惕提替梯涕绨缇荑踢蹄锑题鹈 tian填天恬添甜田腆舔阗 tiao挑条眺粜调跳迢鲦龆 tie帖贴铁 ting亭停厅听庭廷挺汀烃艇霆 tong同彤恸捅桐桶痛瞳童筒统通酮铜 tou偷头投透钭 tu兔凸吐图土屠徒涂秃突途钍 tuan团抟湍 tui推腿蜕褪退颓 tun吞屯臀豚饨 tuo唾妥托拓拖椭箨脱陀驮驼鸵鼍 wa哇娃娲挖洼瓦腽蛙袜 wai外歪 wan万丸婉完宛弯惋挽晚湾烷玩皖碗纨绾腕蔓蜿豌顽 wang亡妄往忘惘旺望枉汪王网辋 wei为伟伪位偎卫危味唯喂围委威尉尾巍帏微惟慰未桅沩涠渭潍炜玮畏纬维胃苇萎蔚薇诿谓违闱韦韪魏鲔 wen吻文温瘟稳紊纹蚊问闻阌 weng嗡瓮翁 wo卧我挝握斡沃涡窝莴蜗龌 wu乌五伍侮务勿午吴吾呒呜圬坞妩屋巫庑怃悟戊捂无晤梧武毋污物舞芜诬误邬钨雾骛鹉鹜 xi习吸喜嘻夕媳嬉希席徙息悉惜戏昔晰曦析檄汐洗溪烯熄熙牺犀玺矽硒稀系细翕膝蜥蟋袭西觋铣锡阋隙饩 xia下侠匣吓夏峡暇狭瑕瞎硖虾辖遐霞 xian仙先冼县咸娴嫌宪岘弦掀显涎猃献现痫祆籼纤线羡腺舷苋莶藓蚬衔贤跹锨闲限险陷馅鲜鹇 xiang乡享像厢向响巷想橡湘相祥箱缃翔芗襄详象镶降项飨饷香骧 xiao哓哮啸嚣孝宵小效晓枭校消淆潇硝笑筱箫绡肖萧销霄骁 xie些亵写协卸屑懈挟携撷斜械楔歇泄泻绁缬胁蝎蟹谐谢邪鞋 xin信心忻新欣芯薪衅辛鑫锌馨 xing兴刑型姓幸形性惺星杏猩腥荥行邢醒陉 xiong兄凶匈汹熊胸雄 xiu休修嗅朽秀绣羞臭袖锈馐鸺 xu勖叙吁嘘墟婿序徐恤戌旭絮绪续蓄虚许诩酗需须顼 xuan喧宣悬旋玄癣眩绚萱谖轩选铉镟 xue削学泶穴薛血谑雪靴鳕 xun勋埙寻巡循旬殉汛浔熏荨训讯询迅逊醺驯鲟 ya丫亚压呀哑垭娅崖押桠氩涯牙芽蚜衙讶轧雅鸦鸭 yan严俨兖厌厣咽唁堰奄宴岩延彦恹掩檐沿淹演炎烟焉焰燕盐眼研砚筵腌艳蜒衍言谚谳赝酽闫阉阎雁颜餍验魇鼹 yang仰佯养央扬杨样殃氧洋漾炀疡痒秧羊阳鸯 yao咬垚夭妖姚尧摇瑶窑耀肴腰舀药要谣轺遥邀钥鳐鹞 ye业也冶叶咽噎夜掖晔曳椰液烨爷耶腋谒邺野靥页 yi一义乙亦亿以仪伊佚依倚医呓壹夷姨宜屹峄已异彝役忆怿意抑揖易椅毅沂溢疑疫瘗益矣移绎缢翌翳翼肄胰臆舣艺蚁蜴衣裔议译诒诣谊贻轶迤逸遗邑钇铱镒镱颐饴驿 yin印吟因垠姻寅尹引殷淫瘾茵荫铟银阴隐音饮 ying嘤婴应影撄映樱滢潆璎瘿盈硬缨罂英茔荧莹莺萤营萦蓥蝇赢迎颍颖鹦鹰 yo哟唷 yong佣勇咏庸恿慵拥永泳涌用痈臃蛹踊镛雍 you优佑又友右尤幼幽忧悠有油游犹由莸诱邮酉釉铀铕鱿鼬 yu与予于伛余俞俣喻域妪娱宇寓屿峪嵛御愈愉愚榆欤欲浴淤渔渝狱玉盂禹纡羽育舆芋蓣虞裕觎誉语谀谕豫迂逾遇郁钰阈隅雨预饫驭鱼鹆鹬龉 yuan元冤原员园圆垣怨愿援橼渊源猿缘苑袁辕远院鸢鸳鼋 yue乐岳悦曰月粤约越跃钺阅龠 yun云允匀孕恽愠晕殒氲纭耘芸蕴运郓郧酝陨韫韵 za匝咋杂砸 zai仔再哉在宰栽灾载 zan咱攒暂瓒赞趱錾 zang脏葬藏赃驵 zao凿噪早枣澡灶燥皂糟藻蚤躁造遭 ze仄则啧帻择泽箦责赜 zei贼 zen怎谮 zeng增憎曾缯赠 zha乍喳扎柞栅楂榨渣炸眨蚱诈铡闸 zhai债宅寨摘斋窄 zhan占展崭战斩栈毡沾湛盏瞻站粘绽蘸詹谵 zhang丈仗帐张彰掌杖樟涨漳瘴章胀账长障 zhao兆召找招昭朝沼照爪着罩肇诏赵钊 zhe哲折浙着者蔗蛰褶谪辄辙这遮锗鹧 zhen侦帧振斟枕桢榛浈珍甄疹真砧祯箴缜臻诊贞赈轸针镇阵震鸩 zheng争峥征怔拯挣政整正狰症睁筝蒸证诤郑钲铮 zhi之侄值制只吱址峙帜志执指挚掷支旨智枝栀栉植止殖汁治滞炙痔直知秩稚窒絷纸织置职肢脂至致芝蜘觯质贽趾跖踬踯轵轾骘鸷 zhong中仲众忠盅种终肿衷重钟 zhou周咒宙州帚昼洲皱粥纣绉肘胄舟诌轴骤 zhu主伫住侏助嘱拄朱柱株槠注烛煮猪珠瞩祝竹筑苎蛀蛛诛诸贮逐铢铸驻 zhua抓 zhuai拽 zhuan专传啭撰砖篆赚转颛馔 zhuang壮妆庄撞桩状装 zhui坠缀缒赘追锥骓 zhun准谆 zhuo卓啄拙捉桌浊灼着茁诼酌镯 zi兹咨姊姿子字孜淄渍滋滓眦籽紫缁自谘赀资辎锱鲻龇 zong偬宗总棕纵综踪鬃 zou奏揍诹走邹驺鲰 zu卒族祖租组诅足镞阻 zuan攥纂缵躜钻 zui嘴最罪醉 zun尊遵鳟 zuo佐作做坐左座昨琢'
+    ).split(' ').forEach(entry => {
+        const syllable = entry.match(/^[a-z]+/)[0];
+        for (const character of entry.slice(syllable.length)) READINGS.set(character, [...(READINGS.get(character) || []), foldUmlaut(syllable)]);
+    });
+    // ü is typed as v or u: lv and lu are the same query.
+    function foldUmlaut(text) { return text.replace(/([ln])v/g, '$1u'); }
+
+    // Does the typed pinyin spell the beginning of this Chinese name, ending on a whole character?
+    function pinyinStarts(name, typed) {
+        const query = foldUmlaut(typed);
+        const follow = (index, used) => {
+            if (used === query.length) return index >= 2;
+            return (READINGS.get(name[index]) || []).some(reading => query.startsWith(reading, used) && follow(index + 1, used + reading.length));
+        };
+        return follow(0, 0);
+    }
+
+    function soundsAlike(a, b) {
+        return a.length === b.length && [...a].every((character, index) => character === b[index] ||
+            (READINGS.get(character) || []).some(reading => (READINGS.get(b[index]) || []).includes(reading)));
+    }
+
     const names = new Map();
     // Whole names and surnames only: 「bote」 must keep finding Der Bote, not every 舒伯特 song.
     function pinyinFor(text) {
@@ -228,7 +253,7 @@
         if (names.has(key)) return names.get(key);
         const result = new Set();
         for (const part of key.split(/[^\p{Script=Han}·\-\s]+/u)) {
-            const syllables = part.split(/[·\-\s]+/).map(piece => [...piece].map(char => PINYIN[char])).filter(list => list.length);
+            const syllables = part.split(/[·\-\s]+/).map(piece => [...piece].map(char => PINYIN[char] || READINGS.get(char)?.[0])).filter(list => list.length);
             if (!syllables.length || syllables.some(list => list.includes(undefined))) continue;
             for (const list of [...syllables, syllables.flat()]) {
                 if (list.length < 2) continue;
@@ -531,6 +556,156 @@ d729b69a 剧院之益与剧院之弊
     const TRADITIONAL_PATTERN = new RegExp(`[${TRADITIONAL}]`, 'g');
     const simplify = text => text.replace(TRADITIONAL_PATTERN, character => SIMPLER.get(character));
 
+    // Other names people search for, reviewed December 2026. A composer or work whose text contains the first value.
+    const COMPOSER_NAMES = [
+        ['Carl Loewe', '勒韦 勒威'],
+        ['Widor', '维多尔 魏多'],
+        ['Arensky', '阿连斯基'],
+        ['Benjamin Godard', '戈达尔'],
+        ['Adolf Jensen', '延森'],
+        ['Ippolitov-Ivanov', '伊波利托夫-伊凡诺夫'],
+        ['Peter Cornelius', '科内利乌斯'],
+        ['Delibes', '德利布'],
+        ['Pierné', '皮埃尔内'],
+        ['Fernández Caballero', '卡瓦列罗'],
+        ['Pessard', '佩萨尔'],
+        ['Chausson', '肖松'],
+        ['Halévy', '阿莱维'],
+        ['Gaztambide', '加斯坦比德'],
+        ['Butterworth', '巴特沃斯'],
+        ['Sacchini', '萨基尼'],
+        ['Cilea', '奇莱亚 契莱亚'],
+        ['Piccinni', '皮钦尼 皮契尼'],
+        ['Tomás Bretón', '布雷东'],
+        ['Glinka', '格林卡'],
+        ['Petrella', '佩特雷拉'],
+        ['Monsigny', '蒙西尼'],
+        ['Giménez', '希门尼斯'],
+        ['Pacini', '帕奇尼'],
+        ['Verstovsky', '维尔斯托夫斯基'],
+        ['Victor Massé', '马塞'],
+        ['Balfe', '巴尔夫'],
+        ['Borodin', '鲍罗丁'],
+        ['Erkel', '埃尔凯尔'],
+        ['Auber', '奥柏 奥贝尔'],
+        ['Dargomyzhsky', '达尔戈梅日斯基'],
+        ['Lecocq', '勒科克'],
+        ['Paliashvili', '帕利阿什维利'],
+        ['Berwald', '贝瓦尔德'],
+        ['Cherubini', '凯鲁比尼'],
+        ['Moniuszko', '莫纽什科'],
+        ['Samuel Barber', '塞缪尔·巴伯'],
+        ['Busoni', '布索尼'],
+        ['Charles Ives', '艾夫斯'],
+        ['Claude-Michel Schönberg', '克洛德-米歇尔·勋伯格'],
+        ['Ferdinando Paer', '帕埃尔'],
+        ['Gustave Charpentier', '夏庞蒂埃'],
+        ['Théodore Dubois', '杜布瓦'],
+        ['Vives i Roig', '比韦斯'],
+        ['Finzi', '芬齐'],
+        ['Félicien David', '费利西安·大卫'],
+        ['Otto Nicolai', '尼古拉'],
+        ["d'Albert", '达尔贝特'],
+        ['Händel', '韩德尔'],
+        ['Johannes Brahms', '布拉姆斯'],
+        ['Franz Schubert', '舒柏特'],
+        ['Offenbach', '奥芬巴哈'],
+        ['Felix Mendelssohn', '孟德尔颂 孟德尔松'],
+        ['Donizetti', '董尼采第 唐尼采蒂'],
+        ['Giuseppe Verdi', '威尔弟'],
+        ['Gluck', '葛路克'],
+        ['Massenet', '马斯涅 马思涅 马斯内'],
+        ['Tosti', '托斯提'],
+        ['Johann Sebastian Bach', '巴哈'],
+        ['Grieg', '葛利格'],
+        ['Gounod', '顾诺'],
+        ['Johann Strauss II', '约翰·史特劳斯'],
+        ['Fauré', '佛瑞 弗雷 福莱'],
+        ['Wagner', '华格纳'],
+        ['Richard Strauss', '理查·史特劳斯 理查德·施特劳斯'],
+        ['Vaughan Williams', '佛汉·威廉斯'],
+        ['Puccini', '浦契尼'],
+        ['Debussy', '德布西'],
+        ['Caccini', '卡奇尼'],
+        ['Berlioz', '白辽士'],
+        ['Leoncavallo', '雷昂卡发洛'],
+        ['Poulenc', '浦朗克'],
+        ['Umberto Giordano', '焦尔达诺'],
+        ['Smetana', '史麦塔纳'],
+        ['Britten', '布瑞顿 布列顿'],
+        ['Copland', '柯普兰'],
+        ['Pergolesi', '裴高雷西 佩戈莱西'],
+        ['Rimsky-Korsakov', '李姆斯基-高沙可夫'],
+        ['Vivaldi', '韦瓦第'],
+        ['Dvořák', '德弗札克 德沃扎克'],
+        ['Arnold Schönberg', '荀白克'],
+        ['Lehár', '雷哈尔'],
+        ['Gershwin', '盖希文'],
+        ['Chopin', '萧邦'],
+        ['J.S. Bach', '巴哈']
+    ];
+    const WORK_NAMES = [
+        ['Dichterliebe', '诗人的爱'],
+        ['Serse', '赛尔斯'],
+        ['Giulio Cesare', '朱利奥·凯撒 尤利乌斯·凯撒'],
+        ['Winterreise', '冬日之旅'],
+        ['Frauenliebe', '妇女的爱情与生活 女人的爱与生命'],
+        ['Die schöne Müllerin', '美丽的磨坊姑娘'],
+        ['Des Knaben Wunderhorn', '少年魔角 少年的魔法号角'],
+        ['Don Giovanni', '唐·乔万尼 唐·乔凡尼'],
+        ['Il barbiere di Siviglia', '塞尔维亚理发师 塞维亚理发师'],
+        ['Così fan tutte', '女人皆如此'],
+        ['Orfeo ed Euridice', '奥菲欧与优丽狄茜 奥尔甫斯与尤丽狄茜'],
+        ['Rigoletto', '利哥莱托'],
+        ['Il trovatore', '吟游诗人 游唱诗人'],
+        ['Lucia di Lammermoor', '拉莫美尔的露琪亚'],
+        ['Otello', '奥泰罗'],
+        ['La sonnambula', '梦游女郎'],
+        ['Un ballo in maschera', '化装舞会 化妆舞会'],
+        ['Andrea Chénier', '安德烈·舍尼埃'],
+        ['Hänsel und Gretel', '汉泽尔与格蕾太尔 韩塞尔与葛蕾特 糖果屋'],
+        ['Queen of Spades', '黑桃女王'],
+        ['Werther', '少年维特'],
+        ['fahrenden Gesellen', '旅人之歌 流浪少年之歌'],
+        ['La forza del destino', '命运的力量'],
+        ['Lohengrin', '罗安格林'],
+        ['Macbeth', '马克白'],
+        ['Manon Lescaut', '曼侬·莱斯科 曼侬·雷斯考'],
+        ['Messiah', '救世主'],
+        ['Tristan und Isolde', '崔斯坦与伊索德'],
+        ['Carmen', '嘉尔曼'],
+        ['Eugene Onegin', '尤金·奥涅金 欧根·奥涅金'],
+        ["L'italiana in Algeri", '阿尔及尔的意大利女郎'],
+        ['Tannhäuser', '汤豪舍'],
+        ['Adriana Lecouvreur', '阿德里安娜·莱科芙露尔'],
+        ['An die ferne Geliebte', '致远方恋人'],
+        ['Die Walküre', '瓦尔基里'],
+        ['Les pêcheurs de perles', '采珍珠的人'],
+        ['Pagliacci', '小丑'],
+        ['Prince Igor', '伊戈尔大公'],
+        ["L'elisir d'amore", '爱情灵药 爱的甘醇'],
+        ['La fille du régiment', '联队之花'],
+        ['Aida', '阿伊达'],
+        ['Cavalleria rusticana', '乡间骑士'],
+        ['La bohème', '绣花女'],
+        ['Nabucco', '拿布果 纳布果'],
+        ['Samson et Dalila', '霸王妖姬']
+    ];
+    // “唐·乔万尼” is also typed without the dot.
+    const spellings = list => list.split(' ').flatMap(name => /[·-]/.test(name) ? [name, name.replace(/[·-]/g, '')] : [name]).join('、');
+    const composerNamesCache = new Map();
+    function composerNames(composer) {
+        const key = String(composer || '');
+        if (!composerNamesCache.has(key)) {
+            composerNamesCache.set(key, COMPOSER_NAMES.filter(([name]) => key.includes(name)).map(([, others]) => spellings(others)).join('、'));
+        }
+        return composerNamesCache.get(key);
+    }
+    function workNames(item) {
+        const work = String(item.work || ''), title = String(item.title || '');
+        return WORK_NAMES.filter(([name]) => work.includes(name) || title.startsWith(name)).map(([, others]) => spellings(others)).join('、');
+    }
+
     function create(normalize) {
         const entries = TITLES.map(([title, aliases, composer]) => ({title: normalize(title), aliases, composer: composer && normalize(composer)}));
         return item => {
@@ -544,5 +719,5 @@ d729b69a 剧院之益与剧院之弊
         };
     }
 
-    root.SearchAliases = {create, pinyinFor, simplify, titles: TITLES};
+    root.SearchAliases = {create, composerNames, workNames, pinyinFor, pinyinStarts, soundsAlike, simplify, titles: TITLES};
 })(window);
