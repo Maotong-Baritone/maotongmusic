@@ -600,8 +600,9 @@ class ScoreLibraryAssetsTest(unittest.TestCase):
         self.assertLess(scripts.index("js/score-repertoire.js"), scripts.index("js/app.js"))
         for asset in ("css/style.css", "js/score-repertoire.js"):
             self.assertRegex(html, re.escape(asset) + r"\?v=20261218-work-tags")
-        for asset in ("js/app.js", "js/catalog-source.js"):
-            self.assertRegex(html, re.escape(asset) + r"\?v=20261225-fix")
+        self.assertRegex(html, re.escape("js/catalog-source.js") + r"\?v=20261225-fix")
+        for asset in ("js/app.js", "js/search-aliases.js"):
+            self.assertRegex(html, re.escape(asset) + r"\?v=20261226")
         self.assertLess(scripts.index("js/search-aliases.js"), scripts.index("js/app.js"))
         self.assertRegex(html, re.escape("repertoire/repertoire-core.js") + r"\?v=20261225-fix")
         self.assertIn('id="scoreTagFilter"', html)

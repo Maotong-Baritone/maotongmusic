@@ -98,7 +98,7 @@ assert.equal(location.href,before);
 
     def test_empty_and_unknown_routes(self):
         self.run_js(r'''
-evaluate('musicData=[]');context.navigateLibraryView('submissions');
+evaluate('musicData=[];catalogState="ready"');context.navigateLibraryView('submissions');
 assert.equal(element('filteredCount').innerText,'0 份乐谱资料');
 assert(element('noResult').innerHTML.includes('暂无已收录的用户投稿'));
 location.href='https://example.test/library/?view=unknown';

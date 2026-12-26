@@ -45,4 +45,35 @@ evaluate('musicData=[];changeLog=[];');
 (async()=>{await context.loadData();assert.deepEqual(calls,['site-config.json']);assert(element('recentList').innerHTML.includes('temporary live outage'));assert.equal(evaluate('musicData.length'),0);})().catch(e=>{console.error(e);process.exitCode=1;});
 """)
 
+    def test_search_before_the_list_arrives_waits_and_then_runs(self):
+        self.run_js(PRELUDE+r"""
+context.console={...console,error(){},warn(){}};
+context.fetch=async()=>({ok:true,json:async()=>({catalogSource:{manifestUrl:'https://scores.maotong.me/website/current.json'}})});
+const fixture=[{id:1,title:'Winterreise/冬之旅',composer:'Franz Schubert/舒伯特'},{id:2,title:'Aida/阿依达',composer:'Giuseppe Verdi/威尔第'}]
+ .map(item=>({...item,category:'艺术歌曲',filename:'fixture.pdf'}));
+let release,fail;
+context.WebsiteCatalog={load:()=>new Promise((resolve,reject)=>{release=()=>resolve({scores:fixture,logs:[]});fail=()=>reject(Error('offline'));})};
+const settle=()=>new Promise(resolve=>setTimeout(resolve,5));
+const search=text=>{element('searchInput').value=text;context.performSearch();};
+location.href='https://example.test/library/?composer=franz-schubert';
+evaluate('musicData=[];changeLog=[];');
+(async()=>{
+ let loading=context.loadData();await settle();
+ search('冬之旅');
+ assert.equal(element('filteredCount').innerText,'正在加载…');
+ assert.match(element('noResult').innerHTML,/正在加载乐谱目录/);assert.doesNotMatch(element('noResult').innerHTML,/暂无相关/);
+ assert.match(location.href,/composer=franz-schubert/,'a shared link survives a search made while waiting');
+ fail();await loading;
+ assert.equal(element('filteredCount').innerText,'未加载');
+ assert.match(element('noResult').innerHTML,/没有加载成功/);assert.match(element('noResult').innerHTML,/loadData\(\)/);
+ search('<b>冬之旅');assert.doesNotMatch(element('noResult').innerHTML,/暂无相关|<b>/);
+ search('冬之旅');
+ loading=context.loadData();await settle();assert.match(element('noResult').innerHTML,/正在加载乐谱目录/);
+ release();await loading;
+ assert.equal(element('searchInput').value,'冬之旅');assert.equal(evaluate('filters.search'),'冬之旅');
+ assert.equal(element('filteredCount').innerText,'1 份乐谱资料');assert.equal(element('noResult').style.display,'none');
+ search('不存在的作品');assert.match(element('noResult').innerHTML,/没有找到|暂无相关/);
+})().catch(e=>{console.error(e);process.exitCode=1;});
+""")
+
 if __name__=='__main__':unittest.main()

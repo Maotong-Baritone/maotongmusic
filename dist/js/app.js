@@ -4,6 +4,7 @@ let changeLog = [];
 let filters = { category: 'all', composer: '', composerId: '', language: 'all', voice: '', search: '', favoritesOnly: false, submissionsOnly: false, tags: [], tagMode: 'all' };
 let sortType = 'relevance';
 let searchDocuments = new WeakMap();
+let catalogState = 'loading'; // 'ready' once the list has arrived, 'failed' when it could not be read
 let currentPage = 1;
 const itemsPerPage = 15;
 let currentLyricsId = null;
@@ -202,7 +203,7 @@ function writeTagParams(url) {
     return url;
 }
 
-function restoreLibraryView(view) {
+function restoreLibraryView(view, chosen = {}) {
     clearNonSearchFilters();
     filters.submissionsOnly = new URL(window.location.href).searchParams.get('view') === 'submissions';
     filters.search = '';
@@ -221,6 +222,10 @@ function restoreLibraryView(view) {
             filters.composer = composer?.name || route;
         }
         Object.assign(filters, parseTagParams(window.location.search));
+    }
+    if (Object.keys(chosen).length) {
+        Object.assign(filters, chosen);
+        currentPage = 1;
     }
     syncTagPicker();
     document.getElementById('searchInput').value = filters.search;
@@ -394,8 +399,34 @@ window.showFavorites = function() {
     applyFilters();
 }
 
+// The list has not arrived, so an empty result says nothing about what the library holds.
+function isCatalogMissing() { return catalogState !== 'ready' && !musicData.length; }
+
+// What the visitor already asked for while the list was still on its way.
+function choicesMadeWhileWaiting() {
+    return Object.fromEntries(['search', 'category', 'composer', 'voice', 'favoritesOnly']
+        .filter(key => filters[key] && filters[key] !== 'all').map(key => [key, filters[key]]));
+}
+
+function renderCatalogMissing() {
+    const failed = catalogState === 'failed';
+    const wanted = filters.search ? `“${escapeHtml(filters.search)}”` : '';
+    document.getElementById('mainTableBody').innerHTML = '';
+    document.getElementById('mobileScoreList').innerHTML = '';
+    document.getElementById('paginationNav').style.display = 'none';
+    document.getElementById('filteredCount').innerText = failed ? '未加载' : '正在加载…';
+    const noResult = document.getElementById('noResult');
+    noResult.style.display = 'block';
+    noResult.innerHTML = failed
+        ? `<div class="fs-1 mb-3">📡</div><h4 class="font-serif">乐谱目录没有加载成功</h4><p>${wanted ? `所以还不能搜索${wanted}，这不代表没有收录。` : '可能是网络不稳定。'}</p><button type="button" class="btn btn-warning rounded-pill px-4 fw-bold" onclick="loadData()">${wanted ? '重新加载并搜索' : '重新加载'}</button>`
+        : `<div class="fs-1 mb-3">⏳</div><h4 class="font-serif">正在加载乐谱目录…</h4><p>${wanted ? `加载完成后会自动搜索${wanted}，无需再次输入。` : '加载完成后会自动显示结果。'}</p>`;
+}
+
 async function loadData() {
     const listSection = document.getElementById('recentList');
+    const retrying = catalogState === 'failed';
+    catalogState = 'loading';
+    if (retrying && isCatalogMissing()) renderCatalogMissing();
     listSection.innerHTML = '<div class="alert alert-light w-100 text-center font-serif">正在加载数据...</div>';
 
     try {
@@ -421,10 +452,14 @@ async function loadData() {
         // Requested after the list, so a slow connection reaches search first.
         const repertoireRequest = requestScoreRepertoire();
         initComposerDirectory(musicData);
+        catalogState = 'ready';
         migrateLegacyFavorites();
         initStatsAndDropdowns(); 
         renderRecent(); 
-        restoreLibraryView(window.history.state?.libraryView);
+        const searchBox = document.getElementById('searchInput');
+        const typing = searchBox === document.activeElement ? searchBox.value : '';
+        restoreLibraryView(window.history.state?.libraryView, choicesMadeWhileWaiting());
+        if (typing) searchBox.value = typing;
         applyFilters();
         openDetailFromUrl();
         connectScoreRepertoire(repertoireRequest);
@@ -435,6 +470,10 @@ async function loadData() {
         listSection.innerHTML = `<div class="alert alert-danger w-100 text-center">数据加载失败: ${escapeHtml(error.message)}<br><button type="button" class="btn btn-sm btn-outline-danger mt-2" onclick="loadData()">重新加载</button></div>`;
         document.querySelectorAll('.count-badge').forEach(badge => { badge.innerText = '–'; });
         document.getElementById('filteredCount').innerText = '未加载';
+        if (catalogState !== 'ready') {
+            catalogState = 'failed';
+            if (isCatalogMissing()) renderCatalogMissing();
+        }
     }
 }
 
@@ -706,7 +745,12 @@ function syncTagUrl() {
     if (url.href !== before || filters.tags.length || window.history.state?.libraryView) saveLibraryViewToHistory(url);
 }
 
-function normalizeStr(str) { if (!str) return ""; return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+// 繁体字按简体检索，只影响匹配，不改变显示。
+function normalizeStr(str) {
+    if (!str) return "";
+    const plain = str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    return window.SearchAliases?.simplify?.(plain) ?? plain;
+}
 // 折叠复制粘贴带来的空白、全角字符和标点，保留重音不敏感匹配。
 function normalizeSearch(value) {
     return normalizeStr(String(value || '').normalize('NFKC'))
@@ -791,6 +835,25 @@ function searchDocumentFor(item) {
     return document;
 }
 
+// 作曲家中文名与作品名连写，例如“舒伯特冬之旅”“舒伯特的冬之旅”“冬之旅舒伯特”。
+function composerRunOnScore(document, token, weights) {
+    if (token.length < 4 || /\d/.test(token)) return 0;
+    let best = 0;
+    for (const name of document.words[2]) {
+        if (name.length < 2 || !/^\p{Script=Han}+$/u.test(name)) continue;
+        const rests = [];
+        if (token.startsWith(name)) rests.push(token.slice(name.length).replace(/^的/, ''));
+        if (token.endsWith(name)) rests.push(token.slice(0, -name.length));
+        for (const rest of rests) {
+            if (rest.length < 2) continue;
+            document.fields.forEach((field, index) => {
+                if (index !== 2 && field.includes(rest)) best = Math.max(best, weights[index]);
+            });
+        }
+    }
+    return best;
+}
+
 function searchScore(item, query) {
     const compiled = typeof query === 'string' ? compileSearchQuery(query) : query;
     if (!compiled.tokens.length && !compiled.references.length) return 0;
@@ -807,6 +870,7 @@ function searchScore(item, query) {
             if (exact) tokenScore = Math.max(tokenScore, weights[index]);
         });
         if (!tokenScore && document.pinyin.has(token)) tokenScore = weights[2];
+        if (!tokenScore) tokenScore = composerRunOnScore(document, token, weights);
         if (!tokenScore && token.length >= 5 && !/\d/.test(token)) {
             document.words.forEach((words, index) => {
                 if (words.some(word => withinOneEdit(token, word))) tokenScore = Math.max(tokenScore, weights[index] / 4);
@@ -1081,6 +1145,13 @@ window.removeActiveFilter = function(key) {
 }
 
 function applyFilters() {
+    if (isCatalogMissing()) {
+        // Keep the choice and leave the address alone; loadData applies both when the list arrives.
+        filters.composer = document.getElementById('composerInput').value;
+        filters.voice = document.getElementById('voiceInput').value;
+        renderCatalogMissing();
+        return;
+    }
     const previousInputs = [filters.composer, filters.language, filters.voice, sortType];
     filters.composer = document.getElementById('composerInput').value; 
     const selectedComposer = exactComposer(filters.composer);
