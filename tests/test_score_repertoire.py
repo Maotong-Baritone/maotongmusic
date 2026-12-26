@@ -374,7 +374,19 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"673359e5-2ab8-5f4a-b8f6-7b3ae787691c",  # Requiem
+        shared = {"8a9fb63c-1213-559c-8973-fb5984c7e3df",  # Esther
+                  "817dd020-5f89-56a3-8d49-fbc6c65c1e31",  # Esther
+                  "25664d4e-efe1-52d3-968e-e32c003f0080",  # Jephtha
+                  "90fc4299-5d13-5ce9-9124-a4187c48c624",  # Joshua
+                  "bff5376c-7b5d-5d78-9ed9-150a978f62c1",  # Judas Maccabaeus
+                  "294e2ac8-9cac-54b5-a805-550025697379",  # Samson
+                  "7be47cc2-a8a2-51c6-8c17-072bcab37caa",  # Israel in Egypt
+                  "f7b77dfe-588e-53c3-aa9d-17ffae36441f",  # Joseph and His Brethren
+                  "5f471c3d-3a9b-5fc0-9ae4-8cd86c8b66a5",  # The Choice of Hercules
+                  "df07ee41-feac-5d67-a28c-f9416cfe5273",  # Alceste
+                  "dc71574a-687d-5eca-a7a2-b0a28d73ab32",  # La Lucrezia
+                  "7949df8b-dc3a-539a-8b35-df1ebbe627f5",  # Ode for St. Cecilia's Day
+                  "673359e5-2ab8-5f4a-b8f6-7b3ae787691c",  # Requiem
                   "9a7807e9-84ad-5119-aa0d-4a6f5f516693",  # Elias
                   "3bba1442-fd67-58fc-9bfe-495e9c95c467",  # Messe in C-Dur
                   "b25277e3-0cfe-5a79-82f3-7a12f180cd8a",  # Paulus
