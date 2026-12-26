@@ -18,7 +18,7 @@
     ]
   },
   "works": [
-    {"id": "cw-set", "title_original": "Gartenlieder", "title_zh": "花园歌集", "composer_id": "cc-1", "catalog_number": "Op. 3",
+    {"id": "cw-set", "title_original": "Gartenbilder", "title_zh": "花园歌集", "composer_id": "cc-1", "catalog_number": "Op. 3",
      "genre": "song-cycle", "languages": ["de"], "tags": [{"tag_id": "c-night", "weight": "secondary", "context": "虚构说明：整套的背景。"}],
      "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c1", "role": "complete"}]},
     {"id": "cw-a", "title_original": "Die Proberose", "title_zh": "甲", "composer_id": "cc-1", "catalog_number": "Op. 3 No. 1",
@@ -52,7 +52,7 @@
     {"id": "cv-c2", "work_id": "cw-c", "label": "低声版", "voices": [], "scores": [{"public_id": "00000000-0000-4000-8000-0000000000c3", "role": "standalone"}]}
   ],
   "catalog": [
-    {"public_id": "00000000-0000-4000-8000-0000000000c1", "title": "Gartenlieder, Op. 3", "composer": "Clara Beispiel", "language": "德语"},
+    {"public_id": "00000000-0000-4000-8000-0000000000c1", "title": "Gartenbilder, Op. 3", "composer": "Clara Beispiel", "language": "德语"},
     {"public_id": "00000000-0000-4000-8000-0000000000c2", "title": "Musternachtlied, Op. 5（高声版）", "composer": "Clara Beispiel", "language": "德语"},
     {"public_id": "00000000-0000-4000-8000-0000000000c3", "title": "Musternachtlied, Op. 5（低声版）", "composer": "Clara Beispiel", "language": "德语"},
     {"public_id": "00000000-0000-4000-8000-0000000000c4", "title": "Lieder, Op. 8", "composer": "Clara Beispiel", "language": "德语"},

@@ -1,0 +1,3498 @@
+{
+  "batch_id": "batch-104-part-songs-melodramas",
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0030",
+      "name": "Ludwig van Beethoven",
+      "route_key": "ludwig-van-beethoven"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0161",
+      "name": "Felix Mendelssohn",
+      "route_key": "felix-mendelssohn"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0186",
+      "name": "Fanny Hensel",
+      "route_key": "fanny-hensel"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0007",
+      "name": "Robert Schumann",
+      "route_key": "robert-schumann"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0147",
+      "name": "Franz Liszt",
+      "route_key": "franz-liszt"
+    },
+    {
+      "status": "existing",
+      "id": "composer-0205",
+      "name": "Engelbert Humperdinck",
+      "route_key": "engelbert-humperdinck"
+    }
+  ],
+  "works": [
+    {
+      "key": "c1",
+      "composer": "ludwig-van-beethoven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Bundeslied",
+      "title_zh": "同盟之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In allen guten Stunden"
+      ],
+      "catalog_number": "Op. 122",
+      "genre": "chorus",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Schott总谱 · 降 B 大调 · 二重唱、三声部合唱、管乐六重奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "52b48c21-0be7-52d0-941a-1bb867dcb95b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c2",
+      "composer": "ludwig-van-beethoven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Opferlied",
+      "title_zh": "祭献之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Flamme lodert"
+      ],
+      "catalog_number": "Op. 121b",
+      "genre": "chorus",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich von Matthisson",
+          "name_zh": "弗里德里希·冯·马蒂松"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Schott总谱 · E 大调 · 女高音独唱、混声合唱、管弦乐",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2a3680e0-a8cf-5baa-b788-736f2b0a4670",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c3",
+      "composer": "ludwig-van-beethoven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O welch ein Leben",
+      "title_zh": "啊，多么美好的生活",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WoO 91 No. 1",
+      "genre": "aria",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottlieb Stephanie",
+          "name_zh": "约翰·戈特利布·斯特法尼"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · F 大调 · 男高音独唱、管弦乐",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "30c4a296-e135-5e9d-a30c-93fc929dc8e6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c4",
+      "composer": "ludwig-van-beethoven",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Soll ein Schuh nicht drücken",
+      "title_zh": "鞋子若要不夹脚",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "WoO 91 No. 2",
+      "genre": "aria",
+      "period": "classical",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Gottlieb Stephanie",
+          "name_zh": "约翰·戈特利布·斯特法尼"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · 降 B 大调 · 女高音独唱、管弦乐",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "cb8336f9-fcb0-51b8-8351-780e35d666da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c5",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs vierstimmige Lieder im Freien zu singen",
+      "title_zh": "六首露天合唱歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 41",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        },
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        },
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        },
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "c6",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 1,
+      "title_original": "Im Walde",
+      "title_zh": "在林中",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ihr Vögel in den Zweigen schwank"
+      ],
+      "catalog_number": "Op. 41 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August von Platen",
+          "name_zh": "奥古斯特·冯·普拉滕"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "38781497-419f-5720-a5a6-992babef0e9d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b33586f1-90be-5b5e-a4c3-359c554832b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 4
+        }
+      ]
+    },
+    {
+      "key": "c7",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 2,
+      "title_original": "Entflieh mit mir",
+      "title_zh": "跟我逃走吧",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Entflieh mit mir und sei mein Weib"
+      ],
+      "catalog_number": "Op. 41 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c2562f7-2fda-5a2a-9c6d-1faae4b97e43",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9bbaf07f-f1e6-58d6-9444-3048df06058c",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 5
+        }
+      ]
+    },
+    {
+      "key": "c8",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 3,
+      "title_original": "Es fiel ein Reif",
+      "title_zh": "一场寒霜降下",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Es fiel ein Reif in der Frühlingsnacht"
+      ],
+      "catalog_number": "Op. 41 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · e 小调 · 混声四部合唱，无伴奏",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7010a5d3-ccbb-5110-ad25-cc46918a466a",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · e 小调 · 混声四部合唱，无伴奏",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06c45cfe-acee-5eda-9bec-a49603351cd6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "c9",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 4,
+      "title_original": "Auf ihrem Grab",
+      "title_zh": "在她的坟上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Auf ihrem Grab, da steht eine Linde"
+      ],
+      "catalog_number": "Op. 41 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ae8e759d-c246-5e0f-886d-09a38702e365",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "20e71f7e-d3a3-55a5-aa98-69ec3b056f33",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "c10",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 5,
+      "title_original": "Mailied",
+      "title_zh": "五月之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der Schnee zerrinnt"
+      ],
+      "catalog_number": "Op. 41 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Christoph Heinrich Hölty",
+          "name_zh": "路德维希·克里斯托夫·海因里希·赫尔蒂"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · 降 B 大调 · 混声四部合唱，无伴奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5f88fa8f-ea56-567b-ae76-239b1f332212",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · 降 B 大调 · 混声四部合唱，无伴奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5065575e-fb84-50e1-8329-fd24e98d9495",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "c11",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c5",
+      "sequence": 6,
+      "title_original": "Auf dem See",
+      "title_zh": "湖上",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Und frische Nahrung, neues Blut"
+      ],
+      "catalog_number": "Op. 41 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · C 大调 · 混声四部合唱，无伴奏",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f210319e-e5ba-51d5-aca4-99d5fc87cb40",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · C 大调 · 混声四部合唱，无伴奏",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9a1a97c7-740b-52cc-90d7-ba108d2b769b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "469b9849-c6f6-5962-9ab3-edf6602ebdaf",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 19
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 20
+        }
+      ]
+    },
+    {
+      "key": "c12",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs vierstimmige Lieder",
+      "title_zh": "六首四声部歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sechs vierstimmige Lieder, Op. 48"
+      ],
+      "catalog_number": "Op. 48",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        },
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        },
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "c13",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 1,
+      "title_original": "Frühlingsahnung",
+      "title_zh": "春的预感",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O sanfter, süßer Hauch"
+      ],
+      "catalog_number": "Op. 48 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3385e874-f7a7-585c-907b-8546bd5167e0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 23
+        }
+      ]
+    },
+    {
+      "key": "c14",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 2,
+      "title_original": "Die Primel",
+      "title_zh": "报春花",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Liebliche Blume"
+      ],
+      "catalog_number": "Op. 48 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "882e4ba7-211a-52fd-9cb9-3ea1dca5f2bb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 23,
+          "page_end": 24
+        }
+      ]
+    },
+    {
+      "key": "c15",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 3,
+      "title_original": "Frühlingsfeier",
+      "title_zh": "春的庆典",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Süßer, goldner Frühlingstag"
+      ],
+      "catalog_number": "Op. 48 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · E 大调 · 混声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e9389030-f1a6-5bcb-9f1e-417c681a0459",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 25,
+          "page_end": 26
+        }
+      ]
+    },
+    {
+      "key": "c16",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 4,
+      "title_original": "Lerchengesang",
+      "title_zh": "云雀之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 48 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · G 大调 · 混声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6da81cc3-d0bb-51c5-a46f-5f16f25d9295",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 27,
+          "page_end": 29
+        }
+      ]
+    },
+    {
+      "key": "c17",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 5,
+      "title_original": "Morgengebet",
+      "title_zh": "晨祷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O wunderbares, tiefes Schweigen"
+      ],
+      "catalog_number": "Op. 48 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · C 大调 · 混声四部合唱，无伴奏",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d9399853-a032-5c45-a600-fe39485ab757",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 30,
+          "page_end": 31
+        }
+      ]
+    },
+    {
+      "key": "c18",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c12",
+      "sequence": 6,
+      "title_original": "Herbstlied",
+      "title_zh": "秋之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Holder Lenz, du bist dahin"
+      ],
+      "catalog_number": "Op. 48 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · e 小调 · 混声四部合唱，无伴奏",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4e841e47-fc93-56f1-abbe-23c2bed0b7cd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 32,
+          "page_end": 38
+        }
+      ]
+    },
+    {
+      "key": "c19",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs Lieder für vierstimmigen Männerchor",
+      "title_zh": "六首男声合唱歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 50",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        },
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "c20",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 1,
+      "title_original": "Türkisches Schenkenlied",
+      "title_zh": "土耳其酒馆之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Setze mir nicht, du Grobian"
+      ],
+      "catalog_number": "Op. 50 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · 降 B 大调 · 男声四部合唱，无伴奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1bb2529b-321d-5783-a44a-45f825e082f5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · 降 B 大调 · 男声四部合唱，无伴奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9ad3db5b-558b-58e6-8e73-20a8d245085f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 3
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 90,
+          "page_end": 94
+        }
+      ]
+    },
+    {
+      "key": "c21",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 2,
+      "title_original": "Der Jäger Abschied",
+      "title_zh": "猎人的告别",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wer hat dich, du schöner Wald"
+      ],
+      "catalog_number": "Op. 50 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · 降 E 大调 · 男声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1402ad05-21b0-5cac-bb51-e643ea78837d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · 降 E 大调 · 男声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "918de1c6-2018-51c8-a6cd-0e1d3f42fa3b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 4
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 95,
+          "page_end": 96
+        }
+      ]
+    },
+    {
+      "key": "c22",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 3,
+      "title_original": "Sommerlied",
+      "title_zh": "夏之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wie Feld und Au so blinkend im Tau"
+      ],
+      "catalog_number": "Op. 50 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · G 大调 · 男声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "009f4d28-d2eb-5b23-b128-7afa8c5771b5",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · G 大调 · 男声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "74218d5b-c953-5e83-a05c-9255f36d4971",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 97,
+          "page_end": 100
+        }
+      ]
+    },
+    {
+      "key": "c23",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 4,
+      "title_original": "Wasserfahrt",
+      "title_zh": "水上之行",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Am fernen Horizonte"
+      ],
+      "catalog_number": "Op. 50 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · b 小调 · 男声四部合唱，无伴奏",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "522a4185-732c-5c45-8a2f-a0cd88aff2a4",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · b 小调 · 男声四部合唱，无伴奏",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "b1c612ab-b5b3-5d5d-b749-3dd702595383",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 101,
+          "page_end": 102
+        }
+      ]
+    },
+    {
+      "key": "c24",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 5,
+      "title_original": "Liebe und Wein",
+      "title_zh": "爱情与美酒",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Was quälte dir dein armes Herz"
+      ],
+      "catalog_number": "Op. 50 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · g 小调 · 男声四部合唱，无伴奏",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f6fa1ef7-09f7-56f7-ae66-6534d8e08c12",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · g 小调 · 男声四部合唱，无伴奏",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "46e04db2-f0fa-5bfe-8b8e-912809ef6f01",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 10
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 103,
+          "page_end": 108
+        }
+      ]
+    },
+    {
+      "key": "c25",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c19",
+      "sequence": 6,
+      "title_original": "Wanderlied",
+      "title_zh": "漫游之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Vom Grund bis zu den Gipfeln"
+      ],
+      "catalog_number": "Op. 50 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · D 大调 · 男声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "15966c67-259c-5897-8f03-48938f5456cb",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · D 大调 · 男声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e65d816f-44d6-5904-9f0d-94bd5929c318",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",
+          "role": "contained",
+          "page_start": 10,
+          "page_end": 13
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 109,
+          "page_end": 114
+        }
+      ]
+    },
+    {
+      "key": "c26",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs vierstimmige Lieder",
+      "title_zh": "六首四声部歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sechs vierstimmige Lieder, Op. 59"
+      ],
+      "catalog_number": "Op. 59",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        },
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        },
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "c27",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 1,
+      "title_original": "Im Grünen",
+      "title_zh": "在绿野中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 59 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "fd7b143c-99b0-5f65-b31e-cd0740de6a48",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 39,
+          "page_end": 40
+        }
+      ]
+    },
+    {
+      "key": "c28",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 2,
+      "title_original": "Frühzeitiger Frühling",
+      "title_zh": "早来的春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Tage der Wonne, kommt ihr so bald"
+      ],
+      "catalog_number": "Op. 59 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · G 大调 · 混声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "36ebdf5f-e941-51d5-8424-a3114cad0b68",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 40,
+          "page_end": 45
+        }
+      ]
+    },
+    {
+      "key": "c29",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 3,
+      "title_original": "Abschied vom Walde",
+      "title_zh": "告别森林",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O Täler weit, o Höhen",
+        "Abschied vom Wald"
+      ],
+      "catalog_number": "Op. 59 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · 降 E 大调 · 混声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7b8bef8f-e5d5-56c1-994f-59bdabf4edcb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 46,
+          "page_end": 47
+        }
+      ]
+    },
+    {
+      "key": "c30",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 4,
+      "title_original": "Die Nachtigall",
+      "title_zh": "夜莺",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Nachtigall, sie war entfernt"
+      ],
+      "catalog_number": "Op. 59 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Johann Wolfgang von Goethe",
+          "name_zh": "歌德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · f 小调 · 混声四部合唱，无伴奏",
+          "key": "f 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f3b01502-3127-58d2-809f-1d46c7f9d0e6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 47,
+          "page_end": 49
+        }
+      ]
+    },
+    {
+      "key": "c31",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 5,
+      "title_original": "Ruhetal",
+      "title_zh": "安息谷",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wann im letzten Abendstrahl",
+        "Ruhethal"
+      ],
+      "catalog_number": "Op. 59 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · D 大调 · 混声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "881f9e88-7c59-5cfe-85b0-1e84b5fbee53",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 49,
+          "page_end": 51
+        }
+      ]
+    },
+    {
+      "key": "c32",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c26",
+      "sequence": 6,
+      "title_original": "Jagdlied",
+      "title_zh": "狩猎之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Durch schwankende Wipfel"
+      ],
+      "catalog_number": "Op. 59 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · b 小调 · 混声四部合唱，无伴奏",
+          "key": "b 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e3a3f86d-0d7d-54b5-846e-f15e17a05ad5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 51,
+          "page_end": 56
+        }
+      ]
+    },
+    {
+      "key": "c33",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Lieder für vierstimmigen Männerchor",
+      "title_zh": "四首男声合唱歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Vier Lieder für vierstimmigen Männerchor, Op. 75"
+      ],
+      "catalog_number": "Op. 75",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "c34",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c33",
+      "sequence": 1,
+      "title_original": "Der frohe Wandersmann",
+      "title_zh": "快乐的漫游者",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wem Gott will rechte Gunst erweisen"
+      ],
+      "catalog_number": "Op. 75 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · E 大调 · 男声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8df1a4e5-2813-52d0-ad3d-f38412983cfe",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 115,
+          "page_end": 116
+        }
+      ]
+    },
+    {
+      "key": "c35",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c33",
+      "sequence": 2,
+      "title_original": "Abendständchen",
+      "title_zh": "黄昏小夜曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Schlafe, Liebchen, weil's auf Erden"
+      ],
+      "catalog_number": "Op. 75 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · 降 B 大调 · 男声四部合唱，无伴奏",
+          "key": "降 B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e4670f9b-90dc-56f5-a273-3288e3a141b0",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 117
+        }
+      ]
+    },
+    {
+      "key": "c36",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c33",
+      "sequence": 3,
+      "title_original": "Trinklied",
+      "title_zh": "饮酒歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 75 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · E 大调 · 男声四部合唱，无伴奏",
+          "key": "E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e1d4cd08-2efd-58bd-bce4-41d35f5fd48e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 118,
+          "page_end": 121
+        }
+      ]
+    },
+    {
+      "key": "c37",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c33",
+      "sequence": 4,
+      "title_original": "Abschiedstafel",
+      "title_zh": "告别宴席",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "So rückt denn in die Runde"
+      ],
+      "catalog_number": "Op. 75 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · D 大调 · 男声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "a18172a2-6f1b-560f-8269-6dfdbb60e0a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 122,
+          "page_end": 124
+        }
+      ]
+    },
+    {
+      "key": "c38",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier Lieder für vierstimmigen Männerchor",
+      "title_zh": "四首男声合唱歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 76",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        },
+        {
+          "name": "Georg Herwegh",
+          "name_zh": "格奥尔格·赫尔韦格"
+        },
+        {
+          "name": "Friedrich Stoltze",
+          "name_zh": "弗里德里希·施托尔策"
+        },
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "e7443679-5420-5d55-a649-94ebb8d4099e",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "c39",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c38",
+      "sequence": 1,
+      "title_original": "Das Lied vom braven Mann",
+      "title_zh": "好人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Gaben mir Rat und gute Lehren"
+      ],
+      "catalog_number": "Op. 76 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Heine",
+          "name_zh": "海因里希·海涅"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · G 大调 · 男声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "06b81850-d51f-5259-a532-605e39b4f22d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · G 大调 · 男声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6bc0f201-d67e-5a0e-a140-6e9fa421075d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e7443679-5420-5d55-a649-94ebb8d4099e",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 3
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 125,
+          "page_end": 128
+        }
+      ]
+    },
+    {
+      "key": "c40",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c38",
+      "sequence": 2,
+      "title_original": "Rheinweinlied",
+      "title_zh": "莱茵葡萄酒之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 76 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Georg Herwegh",
+          "name_zh": "格奥尔格·赫尔韦格"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · D 大调 · 男声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "76104f64-cb29-59c0-8f43-153f71acdf8d",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · D 大调 · 男声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8c233074-b0ac-561c-9968-b8eb1b03746a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e7443679-5420-5d55-a649-94ebb8d4099e",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 129,
+          "page_end": 130
+        }
+      ]
+    },
+    {
+      "key": "c41",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c38",
+      "sequence": 3,
+      "title_original": "Lied für die Deutschen in Lyon",
+      "title_zh": "献给里昂德国人的歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Was uns eint als deutsche Brüder"
+      ],
+      "catalog_number": "Op. 76 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Stoltze",
+          "name_zh": "弗里德里希·施托尔策"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · F 大调 · 男声四部合唱，无伴奏",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e376b5d5-962e-5745-b20f-82620b6ad4f7",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · F 大调 · 男声四部合唱，无伴奏",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "061142cf-e6cb-5af4-ac22-c47747c9c6db",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e7443679-5420-5d55-a649-94ebb8d4099e",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 131,
+          "page_end": 133
+        }
+      ]
+    },
+    {
+      "key": "c42",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c38",
+      "sequence": 4,
+      "title_original": "Comitat",
+      "title_zh": "送别之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Comitat (Nun zu guter Letzt)"
+      ],
+      "catalog_number": "Op. 76 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "August Heinrich Hoffmann von Fallersleben",
+          "name_zh": "霍夫曼·冯·法勒斯莱本"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf & Härtel版 · F 大调 · 男声四部合唱，无伴奏",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "17310b4d-7a34-5821-a3c6-5578d12653fe",
+              "role": "standalone"
+            }
+          ]
+        },
+        {
+          "label": "Ditson版 · F 大调 · 男声四部合唱，无伴奏",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1fc1757-1273-5ad1-bb7e-089229ae506e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "e7443679-5420-5d55-a649-94ebb8d4099e",
+          "role": "contained",
+          "page_start": 6
+        },
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 134,
+          "page_end": 136
+        }
+      ]
+    },
+    {
+      "key": "c43",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Sechs vierstimmige Lieder",
+      "title_zh": "六首四声部歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sechs vierstimmige Lieder, Op. 88"
+      ],
+      "catalog_number": "Op. 88",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        },
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        },
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "c44",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 1,
+      "title_original": "Neujahrslied",
+      "title_zh": "新年之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Mit der Freude zieht der Schmerz"
+      ],
+      "catalog_number": "Op. 88 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · 降 E 大调 · 混声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "7a2640b4-8edc-54e2-aaeb-c0fb3cc101c4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 57,
+          "page_end": 58
+        }
+      ]
+    },
+    {
+      "key": "c45",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 2,
+      "title_original": "Der Glückliche",
+      "title_zh": "幸福的人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Ich hab' ein Liebchen"
+      ],
+      "catalog_number": "Op. 88 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · G 大调 · 混声四部合唱，无伴奏",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d55ff227-a9c4-523c-8040-0a7f54539fab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 59,
+          "page_end": 63
+        }
+      ]
+    },
+    {
+      "key": "c46",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 3,
+      "title_original": "Hirtenlied",
+      "title_zh": "牧人之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O Winter, schlimmer Winter"
+      ],
+      "catalog_number": "Op. 88 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · g 小调 · 混声四部合唱，无伴奏",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "3eb7be8a-7468-511c-84f4-5365c517ec27",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 64,
+          "page_end": 67
+        }
+      ]
+    },
+    {
+      "key": "c47",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 4,
+      "title_original": "Die Waldvögelein",
+      "title_zh": "林中小鸟",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 88 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · F 大调 · 混声四部合唱，无伴奏",
+          "key": "F 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4c3f26cb-553b-5056-a90a-efe463fdab92",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 68,
+          "page_end": 70
+        }
+      ]
+    },
+    {
+      "key": "c48",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 5,
+      "title_original": "Deutschland",
+      "title_zh": "德意志",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Durch tiefe Nacht ein Brausen zieht"
+      ],
+      "catalog_number": "Op. 88 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · a 小调 · 混声四部合唱，无伴奏",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f2dcd601-dd28-5124-b150-faa7c3c1ffa1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 71,
+          "page_end": 72
+        }
+      ]
+    },
+    {
+      "key": "c49",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c43",
+      "sequence": 6,
+      "title_original": "Der wandernde Musikant",
+      "title_zh": "流浪的乐师",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Durch Feld und Buchenhallen"
+      ],
+      "catalog_number": "Op. 88 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · 降 E 大调 · 混声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dccd5908-a7a6-55d8-9d78-8951731982e9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 73,
+          "page_end": 76
+        }
+      ]
+    },
+    {
+      "key": "c50",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Vier vierstimmige Lieder",
+      "title_zh": "四首四声部歌曲",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Vier vierstimmige Lieder, Op. 100"
+      ],
+      "catalog_number": "Op. 100",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": []
+    },
+    {
+      "key": "c51",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c50",
+      "sequence": 1,
+      "title_original": "Andenken",
+      "title_zh": "怀念",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 100 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · D 大调 · 混声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "94cd3fdb-857a-5331-a80c-db3d78601b5d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 77,
+          "page_end": 80
+        }
+      ]
+    },
+    {
+      "key": "c52",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c50",
+      "sequence": 2,
+      "title_original": "Lob des Frühlings",
+      "title_zh": "赞美春天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Saatengrün, Veilchenduft"
+      ],
+      "catalog_number": "Op. 100 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "134c2f2e-d4da-5ec8-a3e4-8f7040902b0d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 81,
+          "page_end": 83
+        }
+      ]
+    },
+    {
+      "key": "c53",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c50",
+      "sequence": 3,
+      "title_original": "Frühlingslied",
+      "title_zh": "春之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Berg und Tal will ich durchstreifen"
+      ],
+      "catalog_number": "Op. 100 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · D 大调 · 混声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "d530a90e-53a4-5da3-bd9e-deb8cd642afa",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 84,
+          "page_end": 85
+        }
+      ]
+    },
+    {
+      "key": "c54",
+      "composer": "felix-mendelssohn",
+      "parent_key": "c50",
+      "sequence": 4,
+      "title_original": "Im Wald",
+      "title_zh": "在林中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 100 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · D 大调 · 混声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "8a59ebaa-434e-5888-9a82-0bdb4b9a1d87",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 86,
+          "page_end": 89
+        }
+      ]
+    },
+    {
+      "key": "c55",
+      "composer": "felix-mendelssohn",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ersatz für Unbestand",
+      "title_zh": "无常的慰藉",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Lieblich mundet der Becher Wein"
+      ],
+      "catalog_number": null,
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Ditson版 · c 小调 · 男声四部合唱，无伴奏",
+          "key": "c 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aaf5fc61-35ce-5fe1-be18-3b24e0d510ae",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "456110c5-abdb-5bf0-a86d-0b4735476f9f",
+          "role": "contained",
+          "page_start": 137,
+          "page_end": 142
+        }
+      ]
+    },
+    {
+      "key": "c56",
+      "composer": "fanny-hensel",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gartenlieder",
+      "title_zh": "花园之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        },
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        },
+        {
+          "name": "Wilhelm Hensel",
+          "name_zh": "威廉·亨塞尔"
+        },
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "c57",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 1,
+      "title_original": "Hörst du nicht die Bäume rauschen",
+      "title_zh": "你没听见树林沙沙作响吗",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · B 大调 · 混声四部合唱，无伴奏",
+          "key": "B 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "ce1ffa37-2665-5dd2-bb0d-007bc88df68f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 2,
+          "page_end": 6
+        }
+      ]
+    },
+    {
+      "key": "c58",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 2,
+      "title_original": "Schöne Fremde",
+      "title_zh": "美丽的异乡",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · e 小调 · 混声四部合唱，无伴奏",
+          "key": "e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "33bfe0e0-0ece-5444-a436-9eefdfcd8245",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 13
+        }
+      ]
+    },
+    {
+      "key": "c59",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 3,
+      "title_original": "Im Herbste",
+      "title_zh": "在秋天",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6109e816-bbfd-50c5-8ff9-7182dede9dc6",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 13,
+          "page_end": 16
+        }
+      ]
+    },
+    {
+      "key": "c60",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 4,
+      "title_original": "Morgengruss",
+      "title_zh": "晨间的问候",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Wilhelm Hensel",
+          "name_zh": "威廉·亨塞尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · D 大调 · 混声四部合唱，无伴奏",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1b940390-f2f4-560a-93d0-1f64c9932538",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 16,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "c61",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 5,
+      "title_original": "Abendlich schon rauscht der Wald",
+      "title_zh": "森林已在暮色中作响",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Joseph von Eichendorff",
+          "name_zh": "约瑟夫·冯·艾兴多夫"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · a 小调 · 混声四部合唱，无伴奏",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "440da6d9-db93-5091-b93a-7db697d2dbbd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 20,
+          "page_end": 22
+        }
+      ]
+    },
+    {
+      "key": "c62",
+      "composer": "fanny-hensel",
+      "parent_key": "c56",
+      "sequence": 6,
+      "title_original": "Im Wald",
+      "title_zh": "在林中",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 3 No. 6",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Emanuel Geibel",
+          "name_zh": "伊曼努埃尔·盖贝尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bote & Bock版 · A 大调 · 混声四部合唱，无伴奏",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f07955c-c49f-5765-8422-1b6af32d24c5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "24a27fee-c501-5fe3-8ff1-e6235e522acc",
+          "role": "contained",
+          "page_start": 23,
+          "page_end": 28
+        }
+      ]
+    },
+    {
+      "key": "c63",
+      "composer": "robert-schumann",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jagdlieder",
+      "title_zh": "狩猎之歌",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 137",
+      "genre": "song-collection",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "c64",
+      "composer": "robert-schumann",
+      "parent_key": "c63",
+      "sequence": 1,
+      "title_original": "Zur hohen Jagd",
+      "title_zh": "去打大猎",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Frisch auf zum fröhlichen Jagen"
+      ],
+      "catalog_number": "Op. 137 No. 1",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集版 · D 大调 · 男声四部合唱、四支圆号（可省）",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2bac8d22-7305-59d2-9144-189568f016a9",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ]
+    },
+    {
+      "key": "c65",
+      "composer": "robert-schumann",
+      "parent_key": "c63",
+      "sequence": 2,
+      "title_original": "Habet Acht!",
+      "title_zh": "当心！",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": "Op. 137 No. 2",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集版 · a 小调 · 男声四部合唱、四支圆号（可省）",
+          "key": "a 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "78434b5c-8675-534c-abf6-44852a61f2a4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "contained",
+          "page_start": 3
+        }
+      ]
+    },
+    {
+      "key": "c66",
+      "composer": "robert-schumann",
+      "parent_key": "c63",
+      "sequence": 3,
+      "title_original": "Jagdmorgen",
+      "title_zh": "狩猎的早晨",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O frischer Morgen, frischer Mut"
+      ],
+      "catalog_number": "Op. 137 No. 3",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集版 · A 大调 · 男声四部合唱、四支圆号（可省）",
+          "key": "A 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c3ab7ddf-e8d3-5575-8a2f-3e8e53660013",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "contained",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ]
+    },
+    {
+      "key": "c67",
+      "composer": "robert-schumann",
+      "parent_key": "c63",
+      "sequence": 4,
+      "title_original": "Frühe",
+      "title_zh": "清晨",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Früh steht der Jäger auf"
+      ],
+      "catalog_number": "Op. 137 No. 4",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集版 · d 小调 · 男声四部合唱、四支圆号（可省）",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "aac7b4fc-5af8-5728-bc1e-cea4f0c0933f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "contained",
+          "page_start": 5,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "c68",
+      "composer": "robert-schumann",
+      "parent_key": "c63",
+      "sequence": 5,
+      "title_original": "Bei der Flasche",
+      "title_zh": "酒瓶旁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Wo gibt es wohl noch Jägerei"
+      ],
+      "catalog_number": "Op. 137 No. 5",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Heinrich Laube",
+          "name_zh": "海因里希·劳贝"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集版 · D 大调 · 男声四部合唱、四支圆号（可省）",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c410bedb-1422-57bb-bca0-2a23a199e26d",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "b854992c-629b-530b-94a9-5f7d175887a1",
+          "role": "contained",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ]
+    },
+    {
+      "key": "c69",
+      "composer": "robert-schumann",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Adventlied",
+      "title_zh": "降临节之歌",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Dein König kommt in niedern Hüllen"
+      ],
+      "catalog_number": "Op. 71",
+      "genre": "sacred-chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Friedrich Rückert",
+          "name_zh": "弗里德里希·吕克特"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "旧全集总谱 · G 大调 · 女高音独唱、混声合唱、管弦乐",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2d33f3b9-c0b5-58df-a2a5-bcf4947853ea",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c70",
+      "composer": "robert-schumann",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Das Glück von Edenhall",
+      "title_zh": "埃登哈尔的幸运杯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "The Charm of Eden-Hall"
+      ],
+      "catalog_number": "Op. 143",
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Ludwig Uhland",
+          "name_zh": "路德维希·乌兰德"
+        },
+        {
+          "name": "Richard Hasenclever",
+          "name_zh": "理查德·哈森克勒费尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "John Church版 · C 大调 · 男声独唱、男声合唱、钢琴缩编",
+          "key": "C 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9991d982-efc2-5934-99b3-e44c5bc19f00",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c71",
+      "composer": "franz-liszt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Lenore",
+      "title_zh": "莱诺蕾",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Lenore fuhr ums Morgenrot"
+      ],
+      "catalog_number": "S. 346",
+      "genre": "melodrama",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Gottfried August Bürger",
+          "name_zh": "戈特弗里德·奥古斯特·毕尔格"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Kahnt版 · 朗诵、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f478d31-3900-56c4-a32a-6adc4425a61e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c72",
+      "composer": "franz-liszt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Der traurige Mönch",
+      "title_zh": "悲伤的修士",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Schweden steht ein grauer Turm"
+      ],
+      "catalog_number": "S. 348",
+      "genre": "melodrama",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [
+        {
+          "name": "Nikolaus Lenau",
+          "name_zh": "尼古拉斯·莱瑙"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Kahnt版 · 朗诵、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e0ed12a-6428-5353-85e6-15da7dae815b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c73",
+      "composer": "franz-liszt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "A holt költő szerelme",
+      "title_zh": "已故诗人之爱",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Des toten Dichters Liebe"
+      ],
+      "catalog_number": "S. 349",
+      "genre": "melodrama",
+      "period": "romantic",
+      "languages": [
+        "hu"
+      ],
+      "text_authors": [
+        {
+          "name": "Mór Jókai",
+          "name_zh": "约卡伊·莫尔"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Táborszky版 · 朗诵、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5b89d964-08bd-5f4b-991e-c8b98233fa62",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c74",
+      "composer": "franz-liszt",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Слепой",
+      "title_zh": "盲人",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der blinde Sänger",
+        "盲歌手"
+      ],
+      "catalog_number": "S. 350",
+      "genre": "melodrama",
+      "period": "romantic",
+      "languages": [
+        "ru"
+      ],
+      "text_authors": [
+        {
+          "name": "Aleksey Konstantinovich Tolstoy",
+          "name_zh": "阿·康·托尔斯泰"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Bessel版 · 朗诵、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "1f2020d0-1104-5b87-ace7-e59d77b432e3",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "c75",
+      "composer": "engelbert-humperdinck",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Jäger und Senn'rin",
+      "title_zh": "猎人与牧牛女",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "The hunter and the shepherdess"
+      ],
+      "catalog_number": null,
+      "genre": "chorus",
+      "period": "romantic",
+      "languages": [
+        "de"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "早期版 · 降 E 大调 · 男声四部合唱，无伴奏",
+          "key": "降 E 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0f74ebff-bd38-5098-9b67-9203b2b1d905",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    }
+  ],
+  "add_versions": [],
+  "attach": []
+}

@@ -253,7 +253,7 @@ assert.equal(status('Op. 30 No. 1'), 'mismatch');
 assert.equal(status('Op. 3a No. 1'), 'mismatch');
 assert.equal(status('Op. 3 No. 1', 'Clara Beispiel、Bruno Probe'), 'mismatch');
 const data = clone(fixture);
-data.catalog[0].title = 'Gartenlieder, Op. 3a';
+data.catalog[0].title = 'Gartenbilder, Op. 3a';
 const lookup = SR.build(data, data.catalog);
 assert.deepEqual(SR.linksFor(lookup, U(1)), []);
 """)
@@ -345,7 +345,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"25ea3404-49c1-5136-b618-1d91bd088c51",  # the two volumes of Thomson's Irish airs, numbered apart from WoO 152 to 154
+        anthologies = {"456110c5-abdb-5bf0-a86d-0b4735476f9f",  # Mendelssohn's part songs from eight sets
+                       "25ea3404-49c1-5136-b618-1d91bd088c51",  # the two volumes of Thomson's Irish airs, numbered apart from WoO 152 to 154
                        "7114594a-9418-5b4d-b6f1-8acfa2ad651e",
                        "37966531-8515-595c-9220-3f16ee4850c2",  # Mendelssohn's complete songs, low and high
                        "8bcb1e64-7531-5e94-b432-65189f3154de",
@@ -373,7 +374,12 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"6f6fb40f-2780-53a2-9552-ba5eba91ad64",  # An die ferne Geliebte runs on without a break,
+        shared = {"456110c5-abdb-5bf0-a86d-0b4735476f9f",  # where several songs start below the last one, as they do
+                  "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",  # in the old complete edition of Op. 50
+                  "e7443679-5420-5d55-a649-94ebb8d4099e",  # and of Op. 76,
+                  "24a27fee-c501-5fe3-8ff1-e6235e522acc",  # in Fanny Hensel's Gartenlieder
+                  "b854992c-629b-530b-94a9-5f7d175887a1",  # and in Schumann's Op. 137,
+                  "6f6fb40f-2780-53a2-9552-ba5eba91ad64",  # An die ferne Geliebte runs on without a break,
                   "c80a0a2f-0240-55d8-a0d5-10418d2be444",  # WoO 154 No. 7 begins below the end of No. 6,
                   "37966531-8515-595c-9220-3f16ee4850c2",  # so do Nos. 29 and 51 of the low Mendelssohn volume
                   "1e0e405f-927e-56e3-be31-26dad3e4d620",  # and No. 6 of the Weber volume,

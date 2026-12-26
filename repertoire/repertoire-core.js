@@ -22,7 +22,7 @@
         'art-song': '艺术歌曲', 'solo-madrigal': '独唱牧歌', 'song-cycle': '声乐套曲', 'song-collection': '歌曲集', aria: '歌剧咏叹调',
         'opera-ensemble': '歌剧重唱', 'concert-aria': '音乐会咏叹调', 'oratorio-aria': '清唱剧与康塔塔咏叹调',
         'sacred-song': '独唱宗教歌曲', mass: '弥撒曲', requiem: '安魂曲与追思音乐', passion: '受难曲', oratorio: '清唱剧',
-        cantata: '康塔塔', motet: '经文歌', 'psalm-hymn': '诗篇、赞歌与圣母悼歌', 'sacred-chorus': '宗教合唱曲', operetta: '轻歌剧选段', 'musical-theatre': '音乐剧选段',
+        cantata: '康塔塔', motet: '经文歌', 'psalm-hymn': '诗篇、赞歌与圣母悼歌', 'sacred-chorus': '宗教合唱曲', chorus: '合唱歌曲', melodrama: '配乐朗诵', operetta: '轻歌剧选段', 'musical-theatre': '音乐剧选段',
         'folk-song-arrangement': '民歌改编',
     };
     const PERIODS = {
