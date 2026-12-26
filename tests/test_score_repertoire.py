@@ -345,7 +345,10 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"d99c92a9-7882-51fc-9b50-a2f894c100d6",  # Litolff album of 32 songs under Mozart's name
+        anthologies = {"b52fa6fb-d87c-5637-a8ea-93a029ffbe79",  # Arkwright's choice of six Purcell songs
+                       "ac5a7b72-c4c4-560b-b2cd-5abe0a5a08a3",  # Ditson's twelve Debussy songs, drawn from several sets
+                       "dde0c43a-032e-5b03-93d6-9a96c6d74704",  # and the Boston Music Company's album of them
+                       "d99c92a9-7882-51fc-9b50-a2f894c100d6",  # Litolff album of 32 songs under Mozart's name
                        "e80cfe51-ed52-581e-bb44-8096d4ccd426",  # first volume of the old Scottish songs arranged by Haydn
                        "e6b13fb9-61e7-5214-8e71-b3b435a4935e",  # Le promenoir des deux amants: No. 1 also belongs to Trois chansons de France
                        "76e3fcca-4e7c-5ebb-99c4-809773036e64",  # Fifty Songs by Hugo Wolf, drawn from many sets
@@ -363,7 +366,8 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
+        shared = {"75b73c23-9d4f-5a03-a97a-dea6b500fa87",  # Schumann's Op. 79 begins some songs on the page where the last one ends,
+                  "006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins
                   "ec74046a-851b-5097-be8c-88413a303fb1",
