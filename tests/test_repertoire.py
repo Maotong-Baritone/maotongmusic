@@ -285,7 +285,7 @@ assert.ok([...R.works.values()].every(w => w.tagLinks.length));
 assert.deepEqual(ids(S, 'q=flowers').sort(), ['rep-0002','rep-0006']);
 assert.deepEqual(ids(R, 'q=dodecaphony'), ['rep-0006']);
 // Goethe: Das Veilchen, plus Schumann's Wilhelm Meister set and its nine songs.
-assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096', 'rep-1220', 'rep-1222', 'rep-1226', 'rep-1230', 'rep-1232', 'rep-1268', 'rep-1275', 'rep-1389', 'rep-1787', 'rep-1810', 'rep-1847', 'rep-1848', 'rep-1849', 'rep-1850', 'rep-1851', 'rep-1852', 'rep-1853', 'rep-1876', 'rep-1877', 'rep-1878', 'rep-1879', 'rep-1880', 'rep-1881', ...Array.from({length: 43}, (_, i) => 'rep-' + (2010 + i)), 'rep-2298', 'rep-2372', 'rep-2411', 'rep-2576', 'rep-2589', 'rep-2590', 'rep-2611', 'rep-2624', 'rep-2835', 'rep-2836', 'rep-2837', 'rep-2838', 'rep-2839', 'rep-2840', 'rep-2841', 'rep-2959', 'rep-2960', 'rep-2961', 'rep-2962', 'rep-2972', 'rep-2973', 'rep-2974', 'rep-2975', 'rep-3004', 'rep-3032', 'rep-3035', 'rep-3488', 'rep-3551', 'rep-3556', 'rep-3607', 'rep-3613', 'rep-3614', 'rep-4154', 'rep-4155', 'rep-4156', 'rep-4157', 'rep-4158', 'rep-4159', 'rep-4188', 'rep-4189', 'rep-4190', 'rep-4191', 'rep-4192', 'rep-4193', 'rep-4194', 'rep-4195', 'rep-4196', 'rep-4197', 'rep-4198', 'rep-4199', 'rep-4200', 'rep-4377', 'rep-4378', 'rep-4379', 'rep-4380', 'rep-4381', 'rep-4382', 'rep-4383', 'rep-4384', 'rep-4385', 'rep-4386', 'rep-4387', 'rep-4388', 'rep-4389', 'rep-4390', 'rep-4391', 'rep-4392', 'rep-4393', 'rep-4394', 'rep-4395', 'rep-4396', 'rep-4397', 'rep-4398', 'rep-4399', 'rep-4401', 'rep-4402', 'rep-4403', 'rep-4404', 'rep-4405', 'rep-4406', 'rep-4407', 'rep-4408', 'rep-4409', 'rep-4410', 'rep-4400', 'rep-4800', 'rep-4816', 'rep-4823', 'rep-4926', 'rep-4990', 'rep-5093', 'rep-5094', 'rep-5121', 'rep-5123', 'rep-5186', 'rep-5190', 'rep-5196', 'rep-5204', 'rep-5205', 'rep-5207', 'rep-5211', 'rep-5213', 'rep-5215'].sort());
+assert.deepEqual(ids(R, 'q=歌德').sort(), ['rep-0002', ...Array.from({length: 10}, (_, i) => 'rep-0' + (280 + i)), 'rep-0348', 'rep-0354', 'rep-0452', 'rep-0459', 'rep-0477', 'rep-0508', 'rep-0521', 'rep-0630', 'rep-0631', 'rep-0632', 'rep-0633', 'rep-0634', 'rep-0635', 'rep-0636', 'rep-0637', 'rep-0638', 'rep-0639', 'rep-0640', 'rep-0641', 'rep-0642', 'rep-0643', 'rep-0644', 'rep-0645', 'rep-0646', 'rep-0647', 'rep-0648', 'rep-0649', 'rep-0650', 'rep-0651', 'rep-0652', 'rep-0653', 'rep-0654', 'rep-0655', 'rep-0656', 'rep-0657', 'rep-0658', 'rep-0659', 'rep-0660', 'rep-0661', 'rep-0662', 'rep-0663', 'rep-0664', 'rep-0665', 'rep-0666', 'rep-0667', 'rep-0668', 'rep-0669', 'rep-0670', 'rep-0671', 'rep-0672', 'rep-0673', 'rep-0674', 'rep-0675', 'rep-0676', 'rep-0677', 'rep-0678', 'rep-0679', 'rep-0892', 'rep-0893', 'rep-0894', 'rep-0895', 'rep-0896', 'rep-0897', 'rep-0898', 'rep-0899', 'rep-0900', 'rep-0901', 'rep-0902', 'rep-0903', 'rep-0904', 'rep-0905', 'rep-0906', 'rep-0907', 'rep-0908', 'rep-0909', 'rep-0910', 'rep-1096', 'rep-1220', 'rep-1222', 'rep-1226', 'rep-1230', 'rep-1232', 'rep-1268', 'rep-1275', 'rep-1389', 'rep-1787', 'rep-1810', 'rep-1847', 'rep-1848', 'rep-1849', 'rep-1850', 'rep-1851', 'rep-1852', 'rep-1853', 'rep-1876', 'rep-1877', 'rep-1878', 'rep-1879', 'rep-1880', 'rep-1881', ...Array.from({length: 43}, (_, i) => 'rep-' + (2010 + i)), 'rep-2298', 'rep-2372', 'rep-2411', 'rep-2576', 'rep-2589', 'rep-2590', 'rep-2611', 'rep-2624', 'rep-2835', 'rep-2836', 'rep-2837', 'rep-2838', 'rep-2839', 'rep-2840', 'rep-2841', 'rep-2959', 'rep-2960', 'rep-2961', 'rep-2962', 'rep-2972', 'rep-2973', 'rep-2974', 'rep-2975', 'rep-3004', 'rep-3032', 'rep-3035', 'rep-3488', 'rep-3551', 'rep-3556', 'rep-3607', 'rep-3613', 'rep-3614', 'rep-4154', 'rep-4155', 'rep-4156', 'rep-4157', 'rep-4158', 'rep-4159', 'rep-4188', 'rep-4189', 'rep-4190', 'rep-4191', 'rep-4192', 'rep-4193', 'rep-4194', 'rep-4195', 'rep-4196', 'rep-4197', 'rep-4198', 'rep-4199', 'rep-4200', 'rep-4377', 'rep-4378', 'rep-4379', 'rep-4380', 'rep-4381', 'rep-4382', 'rep-4383', 'rep-4384', 'rep-4385', 'rep-4386', 'rep-4387', 'rep-4388', 'rep-4389', 'rep-4390', 'rep-4391', 'rep-4392', 'rep-4393', 'rep-4394', 'rep-4395', 'rep-4396', 'rep-4397', 'rep-4398', 'rep-4399', 'rep-4401', 'rep-4402', 'rep-4403', 'rep-4404', 'rep-4405', 'rep-4406', 'rep-4407', 'rep-4408', 'rep-4409', 'rep-4410', 'rep-4400', 'rep-4800', 'rep-4816', 'rep-4823', 'rep-4926', 'rep-4990', 'rep-5093', 'rep-5094', 'rep-5121', 'rep-5123', 'rep-5186', 'rep-5190', 'rep-5196', 'rep-5204', 'rep-5205', 'rep-5207', 'rep-5211', 'rep-5213', 'rep-5215', 'rep-5379', 'rep-5380', 'rep-5381', 'rep-5382', 'rep-5383', 'rep-5384', 'rep-5385', 'rep-5386', 'rep-5387', 'rep-5388', 'rep-5400', 'rep-5401', 'rep-5402', 'rep-5403', 'rep-5404', 'rep-5405', 'rep-5406', 'rep-5407', 'rep-5408', 'rep-5409', 'rep-5410', 'rep-5411', 'rep-5412', 'rep-5413', 'rep-5414', 'rep-5415', 'rep-5473', 'rep-5474', 'rep-5591'].sort());
 assert.deepEqual(ids(R, 'q=Op.+14+No.+1').sort(), ['rep-0424', 'rep-2461', 'rep-2771', 'rep-2885', 'rep-3657', 'rep-4105', 'rep-4575']);
 assert.deepEqual(ids(R, 'q=Op14+No11'), ['rep-0004']);
 assert.deepEqual(ids(S, 'sort=composer-birth'), ['rep-0002','rep-0003','rep-0005','rep-0004','rep-0006','rep-0001']);
@@ -453,7 +453,9 @@ assert.ok(C.isEmptyCriteria(C.parseCriteria('sort=year')));
 
 SACRED_GENRES = {"mass", "requiem", "passion", "oratorio", "oratorio-aria", "cantata", "motet", "psalm-hymn",
                  "sacred-chorus", "sacred-song"}
-SECULAR_CATEGORIES = {"chorus": "合唱作品", "melodrama": "其他", "aria": "歌剧咏叹调"}
+SECULAR_CATEGORIES = {"chorus": "合唱作品", "melodrama": "其他", "aria": "歌剧咏叹调",
+                      "opera-ensemble": "歌剧重唱"}
+SECULAR_ORATORIO = "音乐会咏叹调/世俗康塔塔"  # Schumann's Peri and Faust, Beethoven's and Brahms's cantatas
 SACRED_CATEGORIES = {"宗教声乐作品", "宗教声乐作品总谱", "合唱作品"}
 # The catalogue credits one person under two spellings; js/composer-index.js joins them.
 COMPOSER_SPELLINGS = {"J.S. Bach": "Johann Sebastian Bach", "Camille Saint-Saëns": "Saint-Saëns"}
@@ -485,14 +487,16 @@ class RepertoireDataTest(unittest.TestCase):
                 if row["composer"].startswith("Johann Sebastian Bach/巴赫、"):  # the Bach/Gounod Ave Maria
                     credits = [part.split("/")[0].strip() for part in row["composer"].split("、")]
                 self.assertIn(name, [COMPOSER_SPELLINGS.get(c, c) for c in credits], row["composer"])
-                if work["genre"] in SACRED_GENRES and score["role"] in {"contained", "complete"}:  # a sacred song in a volume, or a sacred cycle
+                if row["category"] == SECULAR_ORATORIO:
+                    self.assertIn(work["genre"], {"oratorio", "oratorio-aria", "cantata", "chorus"})
+                elif work["genre"] in SACRED_GENRES and score["role"] in {"contained", "complete"}:  # a sacred song in a volume, or a sacred cycle
                     self.assertIn(row["category"], SACRED_CATEGORIES | {"声乐套曲", "乐谱书/曲集"})
                 elif work["genre"] in SACRED_GENRES:
                     self.assertIn(row["category"], SACRED_CATEGORIES)
                 elif work["genre"] in SECULAR_CATEGORIES and score["role"] == "standalone":
                     self.assertEqual(row["category"], SECULAR_CATEGORIES[work["genre"]])
                 elif row["category"] == "合唱作品" and score["role"] in {"contained", "complete"}:  # a set of part songs
-                    self.assertIn(work["genre"], {"chorus", "song-collection"})
+                    self.assertIn(work["genre"], {"chorus", "song-collection", *SECULAR_CATEGORIES})  # incidental music too
                 elif work["title_original"] == "Five Mystical Songs":
                     self.assertEqual(row["category"], "宗教声乐作品总谱")
                 elif work["id"] == "rep-1344" and row["category"] == "合唱作品":
@@ -529,8 +533,9 @@ class RepertoireDataTest(unittest.TestCase):
                     if len(work["languages"]) > 1 and row["language"] == "多语种":
                         pass
                     elif work["genre"] == "oratorio-aria" and row["language"] != names[work["languages"][0]]:
-                        # The catalogue files some of Handel's English arias as Italian and a Latin Credo aria as German.
-                        self.assertIn((row["language"], work["languages"]), [("意大利语", ["en"]), ("德语", ["la"])])
+                        # The catalogue files some of Handel's English arias as Italian and a Latin Credo aria as German;
+                        # Mendelssohn wrote Elijah to German words for an English first performance.
+                        self.assertIn((row["language"], work["languages"]), [("意大利语", ["en"]), ("德语", ["la"]), ("德语", ["en"])])
                     elif work["languages"]:  # 无词歌唱不填语言
                         self.assertEqual(row["language"], names[work["languages"][0]])
                     # Sacred scores keep their filed capitals, commas and apostrophes, and may have no Chinese title yet.

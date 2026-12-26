@@ -1,0 +1,335 @@
+﻿确认,编号,序号,原题,中文题,谱件,建议核心标签,建议次要标签,依据,改后核心标签,改后次要标签,备注
+y,l3,1,"Jehova, du mein Vater … Meine Seele ist erschüttert",耶和华，我的父……我的灵魂惊惧,1 份,受难、恐惧,信仰、呼告、圣经故事,耶稣在橄榄山上独自祷告，求父挪去苦杯,,,Ludwig van Beethoven
+y,l4,2,"Erzittre, Erde … Preist des Erlösers Güte",大地啊，战栗吧……赞美救主的慈爱,1 份,赞美、受难,信仰、爱情、圣经故事,撒拉弗宣告救主将为世人而死，与天使合唱赞美他的爱,,,Ludwig van Beethoven
+y,l5,3,"Verkündet, Seraph … So ruhe denn mit ganzer Schwere",撒拉弗，请宣告……那就让重担全压在我身上,1 份,受难、信仰,对话体、慰藉、圣经故事,耶稣接受审判的重担，撒拉弗为之动容,,,Ludwig van Beethoven
+y,l6,4,"Willkommen, Tod … Wir haben ihn gesehen",死亡，欢迎你……我们看见了他,1 份,受难、死亡,征战隐喻、圣经故事,兵士在夜里搜寻耶稣，进行曲式的合唱,,,Ludwig van Beethoven
+y,l7,5,Die mich zu fangen ausgezogen sind … Hier ist er,前来捉拿我的人……他在这里,1 份,受难、恐惧,对话体、圣经故事,兵士找到耶稣，门徒惊慌求怜悯,,,Ludwig van Beethoven
+y,l8,6,Nicht ungestraft … In meinen Adern wühlen,不可不受惩罚……怒火在我血管中翻腾,1 份,受难、慰藉,对话体、赞美、圣经故事,彼得要拔刀，耶稣教他爱仇敌；末尾接天使合唱,,,Ludwig van Beethoven
+y,l9,7,"Welten singen … Preiset ihn, ihr Engelchöre",诸世界同唱……众天使，赞美他,1 份,赞美、喜悦,信仰、圣经故事,全剧末尾的天使合唱，英语国家常作《哈利路亚》单独演唱,,,Ludwig van Beethoven
+y,l12,1,Kyrie,垂怜经,1 份,信仰、悔罪,呼告、礼仪经文,弥撒常规经第一段，祈求怜悯,,,Ludwig van Beethoven
+y,l13,2,Gloria,荣耀经,1 份,赞美、喜悦,信仰、礼仪经文,弥撒常规经第二段，颂扬天主,,,Ludwig van Beethoven
+y,l14,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,弥撒常规经第三段，宣告信仰,,,Ludwig van Beethoven
+y,l15,4,Sanctus … Benedictus,圣哉经……降福经,1 份,赞美,和平、信仰、礼仪经文,弥撒常规经第四段，含降福经的四重唱,,,Ludwig van Beethoven
+y,l16,5,Agnus Dei,羔羊经,1 份,悔罪、和平,慰藉、呼告、礼仪经文,祈求除免世罪并赐予平安，末尾转到C大调,,,Ludwig van Beethoven
+y,l19,1,Kyrie,垂怜经,1 份,信仰、悔罪,呼告、礼仪经文,弥撒常规经第一段，祈求怜悯,,,Ludwig van Beethoven
+y,l20,2,Gloria,荣耀经,1 份,赞美、喜悦,信仰、礼仪经文,弥撒常规经第二段，以赋格作结,,,Ludwig van Beethoven
+y,l21,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,弥撒常规经第三段，宣告信仰,,,Ludwig van Beethoven
+y,l22,4,Sanctus … Benedictus,圣哉经……降福经,1 份,赞美,和平、信仰、礼仪经文,弥撒常规经第四段，降福经有小提琴独奏,,,Ludwig van Beethoven
+y,l23,5,Agnus Dei,羔羊经,1 份,悔罪、和平,战争、恐惧、礼仪经文,祈求平安，中间传来战争的号角声；末尾转到D大调,,,Ludwig van Beethoven
+y,l25,,Kantate auf den Tod Kaiser Joseph des Zweiten,约瑟夫二世皇帝葬礼康塔塔,1 份,葬礼与追思、死亡,忧伤、赞美、善与恶,悼念约瑟夫二世，称颂他战胜狂热势力,,,Ludwig van Beethoven
+y,l26,,Kantate auf die Erhebung Leopold des Zweiten zur Kaiserwürde,利奥波德二世登基康塔塔,1 份,节庆与感恩、家国,喜悦、慰藉,哀悼先帝之后，庆贺新皇登基,,,Ludwig van Beethoven
+y,l27,,Der glorreiche Augenblick,光荣时刻,1 份,节庆与感恩、家国,和平、赞美,庆祝维也纳会议各国君主聚集的节庆康塔塔,,,Ludwig van Beethoven
+y,l28,,Chorfantasie,合唱幻想曲,2 份,音乐与歌唱、赞美,喜悦、和平,赞美音乐与爱、力量结合时带给人的恩惠,,,Ludwig van Beethoven
+y,l29,,Die Ruinen von Athen,雅典的废墟,1 份,幻象、家国,音乐与歌唱、赞美,一位德国艺术家来到雅典废墟，重见古希腊的精神,,,Ludwig van Beethoven
+y,l30,1,"Trümmer der herrlichen Welt, erwachet",辉煌世界的废墟，醒来吧,1 份,幻象、呼告,家国,合唱呼唤沉睡的废墟醒来,,,Ludwig van Beethoven
+y,l31,2,Ohne Verschulden Knechtschaft dulden,无辜受人奴役,1 份,忧伤、家国,劳动者、呼告,一对希腊男女悲叹故国沦亡、身受奴役,,,Ludwig van Beethoven
+y,l32,4,Hingegeben wilden Horden,落入野蛮的部族手中,1 份,忧伤、家国,绝望,两人哀叹神庙和家园落入他人之手,,,Ludwig van Beethoven
+y,l33,5,Du hast in deines Ärmels Falten,你把月亮藏在衣袖的褶皱里,1 份,信仰、异乡,舞曲节奏、月光,托钵僧狂热旋转时的男声合唱,,,Ludwig van Beethoven
+y,l34,6,Melodram,配乐朗诵,1 份,幻象,音乐与歌唱,理查·施特劳斯为改编本新写的配乐朗诵，用到贝多芬交响曲的主题,,,Ludwig van Beethoven
+y,l35,7,"Willst du, o Göttin, den höchsten Wunsch gewähren",女神啊，你可愿成全最高的心愿,1 份,信仰、呼告,希望、赞美,向女神祈求成全的男低音咏叹调,,,Ludwig van Beethoven
+y,l36,16,Marsch und Chor,进行曲与合唱,1 份,节庆与感恩、赞美,喜悦,众人装点祭坛的庆典进行曲与合唱,,,Ludwig van Beethoven
+y,l38,,Germania,日耳曼尼亚,1 份,家国、赞美,喜悦、战争,歌唱剧《好消息》的终曲，庆贺击败拿破仑,,,Ludwig van Beethoven
+y,l39,,Ihr weisen Gründer glücklicher Staaten,幸福国度的明智缔造者,1 份,家国、赞美,节庆与感恩、和平,1814年献给同盟各国君主的合唱,,,Ludwig van Beethoven
+y,l40,,Es ist vollbracht,大功告成,1 份,家国、赞美,战争、节庆与感恩,歌唱剧《荣誉之门》的终曲，庆贺攻克巴黎,,,Ludwig van Beethoven
+y,l41,,Abschiedsgesang,告别歌,1 份,离别,忧伤、希望、无伴奏合唱,三位友人在分别时刻的无伴奏三重唱,,,Ludwig van Beethoven
+y,l42,,Gesang der Mönche,修士之歌,1 份,死亡,葬礼与追思、恐惧、时光流逝、无伴奏合唱,选自席勒《威廉·退尔》，死亡来得突然，不容人准备,,,Ludwig van Beethoven
+y,l45,1,"Hilf, Herr! Willst du uns denn gar vertilgen",主啊，帮助我们,1 份,绝望、呼告,圣经故事、圣经经文,久旱成灾，百姓向上帝哀求,,,Felix Mendelssohn
+y,l46,2,Zion streckt ihre Hände aus,锡安伸出双手,1 份,忧伤、呼告,绝望、信仰、圣经经文,两个女声哀叹无人安慰，合唱祈求上帝垂听,,,Felix Mendelssohn
+y,l47,3,Zerreißet eure Herzen … So ihr mich von ganzem Herzen suchet,撕裂你们的心肠……你们若全心寻求我,1 份,信仰、希望,悔罪、慰藉、圣经经文,俄巴底劝百姓悔改，全心寻求的人必能寻见上帝,,,Felix Mendelssohn
+y,l48,5,Aber der Herr sieht es nicht,可是耶和华看不见,1 份,恐惧、信仰,绝望、悔罪、圣经经文,百姓说上帝不看顾，随后想到他忌邪也施慈爱,,,Felix Mendelssohn
+y,l49,6,Elias! gehe weg von hinnen … Denn er hat seinen Engeln befohlen,以利亚，离开这里……因他已吩咐他的使者,1 份,慰藉、信仰,希望、圣经经文,天使吩咐以利亚避到溪边，双重四重唱应许天使保护,,,Felix Mendelssohn
+y,l50,8,Was hast du an mir getan,你对我做了什么,1 份,绝望、信仰,对话体、死亡、圣经故事、圣经经文,寡妇的儿子死去，以利亚祷告使他复活,,,Felix Mendelssohn
+y,l51,9,"Wohl dem, der den Herrn fürchtet",敬畏耶和华的人有福了,1 份,信仰、赞美,慰藉、圣经经文,称颂敬畏上帝的人在黑暗中得见光明,,,Felix Mendelssohn
+y,l52,10,So wahr der Herr Zebaoth lebet,我指着永生的万军之耶和华起誓,1 份,信仰,对话体、圣经故事、圣经经文,以利亚面见亚哈王，提出与巴力先知比试,,,Felix Mendelssohn
+y,l53,11,"Baal, erhöre uns!",巴力啊，应允我们,1 份,呼告、信仰,圣经故事、圣经经文,巴力的先知呼求他们的神降火,,,Felix Mendelssohn
+y,l54,12,Rufet lauter! denn er ist ja Gott,大声呼喊吧，他是神,1 份,反讽、呼告,圣经故事、圣经经文,以利亚嘲讽巴力的先知，他们再次呼求,,,Felix Mendelssohn
+y,l55,13,Rufet lauter! er hört euch nicht,大声呼喊吧，他听不见你们,1 份,反讽、呼告,绝望、圣经故事、圣经经文,以利亚再次嘲讽，巴力始终没有回应,,,Felix Mendelssohn
+y,l56,14,"Herr Gott Abrahams, Isaaks und Israels",耶和华，亚伯拉罕、以撒、以色列的上帝,1 份,信仰、呼告,圣经故事、圣经经文,以利亚平静地求上帝显明自己,,,Felix Mendelssohn
+y,l57,15,Wirf dein Anliegen auf den Herrn,把你的重担卸给耶和华,1 份,慰藉、信仰,圣咏、圣经经文,圣咏式的四重唱，劝人把重担交给上帝,,,Felix Mendelssohn
+y,l58,16,Der du deine Diener machst zu Geistern … Das Feuer fiel herab,你使你的仆役成为灵……火降下来了,1 份,信仰、恐惧,圣经故事、善与恶、圣经经文,上帝降火，百姓归信，巴力的先知被处死,,,Felix Mendelssohn
+y,l59,17,Ist nicht des Herrn Wort wie ein Feuer,耶和华的话岂不像火,1 份,信仰、恐惧,善与恶、圣经经文,以利亚宣告上帝的话像火、像击碎磐石的大锤,,,Felix Mendelssohn
+y,l60,18,"Weh ihnen, dass sie von mir weichen",他们离弃我，有祸了,1 份,忧伤、悔罪,信仰、圣经经文,为背离上帝的人叹息,,,Felix Mendelssohn
+y,l61,19,"Hilf deinem Volk, du Mann Gottes",神人啊，求你帮助你的百姓,1 份,雨、呼告,信仰、对话体、希望、圣经经文,以利亚为百姓求雨，童子看见海上升起一小片云,,,Felix Mendelssohn
+y,l62,20,"Dank sei dir, Gott",感谢你，上帝,1 份,赞美、雨,喜悦、节庆与感恩、圣经经文,大雨降下，百姓感谢上帝，第一部分到此结束,,,Felix Mendelssohn
+y,l63,21,"Höre, Israel",以色列啊，要听,1 份,信仰、慰藉,呼告、圣经经文,第二部分开头，呼唤以色列听从，不要惧怕,,,Felix Mendelssohn
+y,l64,22,"Fürchte dich nicht, spricht unser Gott",我们的上帝说：不要惧怕,1 份,慰藉、信仰,希望、圣经经文,千人虽然仆倒，也不要惧怕,,,Felix Mendelssohn
+y,l65,23,Der Herr hat dich erhoben,耶和华从百姓中高举了你,1 份,善与恶、恐惧,对话体、圣经故事、圣经经文,以利亚斥责亚哈王，王后煽动百姓,,,Felix Mendelssohn
+y,l66,24,Wehe ihm! er muss sterben,他有祸了，他必须死,1 份,恐惧、死亡,善与恶、圣经经文,百姓受煽动，要处死以利亚,,,Felix Mendelssohn
+y,l67,25,"Du Mann Gottes, lass meine Rede etwas vor dir gelten",神人啊，请听我一言,1 份,孤独、离别,对话体、慰藉、圣经经文,俄巴底劝以利亚逃往旷野，以利亚独自离去,,,Felix Mendelssohn
+y,l69,27,"Siehe, er schläft … Hebe deine Augen auf",看，他睡着了……你要抬眼向山,1 份,慰藉、信仰,希望、无伴奏合唱、圣经经文,天使的无伴奏三重唱，帮助从耶和华而来,,,Felix Mendelssohn
+y,l70,29,"Siehe, der Hüter Israels schläft noch schlummert nicht",看，保护以色列的不打盹也不睡觉,1 份,慰藉、信仰,希望、圣经经文,上帝不打盹，在困苦中使人振作,,,Felix Mendelssohn
+y,l71,30,"Stehe auf, Elias … Sei stille dem Herrn",以利亚，起来……你当默然倚靠耶和华,1 份,慰藉、信仰,希望、圣经经文,天使劝以利亚安静等候上帝,,,Felix Mendelssohn
+y,l72,32,Wer bis an das Ende beharrt,坚持到底的人,1 份,信仰、希望,慰藉、圣经经文,坚持到底的人必得救,,,Felix Mendelssohn
+y,l73,33,"Herr, es wird Nacht um mich … Der Herr ging vorüber",主啊，黑夜围绕我……耶和华从那里经过,1 份,幻象、信仰,风、恐惧、圣经经文,烈风、地震和火过后，上帝在微小的声音里来到,,,Felix Mendelssohn
+y,l74,35,"Seraphim standen über ihm … Heilig, heilig, heilig",撒拉弗侍立在他以上……圣哉，圣哉，圣哉,1 份,赞美、信仰,幻象、圣经经文,撒拉弗彼此呼喊圣哉,,,Felix Mendelssohn
+y,l75,36,Gehe wiederum hinab,你要再下去,1 份,信仰、希望,对话体、圣经故事、圣经经文,以利亚重新得力，再次上路,,,Felix Mendelssohn
+y,l76,37,"Ja, es sollen wohl Berge weichen",大山可以挪开,1 份,信仰、慰藉,希望、圣经经文,大山可以挪开，上帝的慈爱不离开,,,Felix Mendelssohn
+y,l77,38,Und der Prophet Elias brach hervor wie ein Feuer,先知以利亚兴起如火,1 份,幻象、信仰,圣经故事、赞美、圣经经文,以利亚乘火车火马升天,,,Felix Mendelssohn
+y,l78,39,Dann werden die Gerechten leuchten,那时义人要发出光来,1 份,希望、喜悦,信仰、慰藉、圣经经文,义人在天国里像太阳发光,,,Felix Mendelssohn
+y,l79,40,Darum ward gesendet der Prophet Elias … Aber einer erwacht von Mitternacht,因此先知以利亚奉差遣……有一人从北方兴起,1 份,希望、信仰,圣经故事、圣经经文,预言将有一位从北方兴起,,,Felix Mendelssohn
+y,l80,42,"Wohlan, alle, die ihr durstig seid",来吧，一切干渴的人,1 份,慰藉、希望,信仰、圣经经文,邀请一切干渴的人来到水边,,,Felix Mendelssohn
+y,l81,43,Alsdann wird euer Licht hervorbrechen,那时你们的光必发现,1 份,赞美、希望,信仰、喜悦、圣经经文,全剧末尾的赋格合唱,,,Felix Mendelssohn
+y,l83,,Paulus,保罗,1 份,圣经故事、信仰,圣咏、悔罪、受难、赞美、圣经经文,司提反殉道、扫罗悔改和保罗传道的经过,,,Felix Mendelssohn
+y,l84,2,"Herr, der du bist der Gott",主啊，你是上帝,1 份,赞美、信仰,呼告、圣经经文,开场合唱，赞美创造天地的上帝，求他抵挡外邦的骚动,,,Felix Mendelssohn
+y,l85,3,Allein Gott in der Höh sei Ehr,荣耀唯独归于至高的上帝,1 份,赞美、圣咏,信仰、圣经经文,四声部圣咏,,,Felix Mendelssohn
+y,l86,4,Die Menge der Gläubigen war ein Herz,那许多信的人都是一心,1 份,圣经故事、善与恶,对话体、圣经经文,司提反满有信心，两个假见证人出来控告他,,,Felix Mendelssohn
+y,l87,5,Dieser Mensch hört nicht auf zu reden Lästerworte,这人不停地说亵渎的话,1 份,善与恶、恐惧,圣经故事、圣经经文,百姓控告司提反,,,Felix Mendelssohn
+y,l88,6,"Und sie sahen auf ihn alle … Weg, weg mit dem",众人都定睛看他……除掉他，除掉他,1 份,受难、信仰,对话体、圣经故事、圣经经文,司提反在公会前申诉，众人喊着要除掉他,,,Felix Mendelssohn
+y,l89,7,"Jerusalem, die du tötest die Propheten",耶路撒冷，你杀害先知,1 份,忧伤、呼告,受难、亲情、圣经经文,为杀害先知的耶路撒冷哀叹,,,Felix Mendelssohn
+y,l90,8,"Sie aber stürmten auf ihn ein … Dir, Herr, dir will ich mich ergeben",他们向他拥去……主啊，我要把自己交给你,1 份,受难、死亡,圣咏、信仰、圣经经文,众人用石头打司提反，随后是一段圣咏,,,Felix Mendelssohn
+y,l91,10,"Und die Zeugen legten ab ihre Kleider … Siehe, wir preisen selig",作见证的人把衣裳放下……看，我们称他们有福,1 份,慰藉、葬礼与追思,信仰、受难、圣经经文,司提反死后，合唱称颂忍耐到底的人,,,Felix Mendelssohn
+y,l92,12,"Vertilge sie, Herr Zebaoth",万军之耶和华，求你除灭他们,1 份,善与恶、恐惧,呼告、圣经经文,扫罗逼迫教会时的激烈咏叹调,,,Felix Mendelssohn
+y,l93,13,Doch der Herr vergisst der Seinen nicht,但主不会忘记属他的人,1 份,慰藉、信仰,希望、圣经经文,主记念属他的人，快要来临,,,Felix Mendelssohn
+y,l94,14,"Und als er auf dem Wege war … Mache dich auf, werde Licht",他正走在路上……兴起，发光,1 份,信仰、幻象,对话体、喜悦、圣经经文,扫罗在往大马士革的路上听见天上的声音,,,Felix Mendelssohn
+y,l95,16,"Wachet auf, ruft uns die Stimme",醒来吧，那声音呼唤我们,1 份,圣咏、信仰,希望、圣经经文,配有铜管间奏的圣咏,,,Felix Mendelssohn
+y,l96,17,"Gott, sei mir gnädig",上帝啊，求你怜恤我,1 份,悔罪、忧伤,呼告、诗篇、圣经经文,扫罗失明三日，痛切悔罪,,,Felix Mendelssohn
+y,l97,19,"Ich danke dir, Herr, mein Gott",主我的上帝，我感谢你,1 份,赞美、节庆与感恩,信仰、圣经经文,扫罗感谢上帝救他脱离，合唱应和,,,Felix Mendelssohn
+y,l98,21,O welch eine Tiefe des Reichtums,深哉，上帝丰富的智慧和知识,1 份,赞美、信仰,喜悦、圣经经文,保罗重见光明并受洗，第一部分到此结束,,,Felix Mendelssohn
+y,l99,23,Der Erdkreis ist nun des Herrn,世界如今属于主,1 份,赞美、信仰,喜悦、圣经经文,第二部分开头的赋格合唱,,,Felix Mendelssohn
+y,l100,24,So sind wir nun Botschafter an Christi Statt,我们作基督的使者,1 份,信仰,喜悦、圣经经文,保罗与巴拿巴受差遣传道的小二重唱,,,Felix Mendelssohn
+y,l101,26,Wie lieblich sind die Boten,报福音的使者何等佳美,1 份,赞美、和平,信仰、喜悦、圣经经文,称颂传扬和平福音的使者,,,Felix Mendelssohn
+y,l102,27,Lasst uns singen von der Gnade des Herrn,让我们歌唱主的恩惠,1 份,赞美、信仰,喜悦、圣经经文,女高音小咏叹调，歌唱主的恩惠与信实,,,Felix Mendelssohn
+y,l103,28,Da aber die Juden das Volk sahen … So spricht der Herr,但犹太人看见众人……主如此说,1 份,善与恶,圣经故事、对话体、圣经经文,众人心生嫉妒，要设计杀保罗,,,Felix Mendelssohn
+y,l104,29,"Ist das nicht der zu Jerusalem … O Jesu Christe, wahres Licht",这不就是在耶路撒冷……耶稣基督，真光,1 份,善与恶、信仰,圣咏、恐惧、圣经经文,众人质疑保罗，随后以圣咏求真光照耀,,,Felix Mendelssohn
+y,l105,30,Denn also hat uns der Herr geboten,主曾这样吩咐我们,1 份,信仰、希望,喜悦、圣经经文,保罗和巴拿巴转向外邦人传道,,,Felix Mendelssohn
+y,l106,32,Die Götter sind den Menschen gleich geworden,诸神变成了人的样子,1 份,圣经故事、幻象,赞美、圣经经文,路司得的人见瘸腿的得医治，把保罗当作神,,,Felix Mendelssohn
+y,l107,34,"Seid uns gnädig, hohe Götter",崇高的众神，请垂怜我们,1 份,赞美、呼告,圣经故事、圣经经文,外邦人向他们以为的神献祭,,,Felix Mendelssohn
+y,l108,36,Wisset ihr nicht … Aber unser Gott ist im Himmel,岂不知你们……我们的上帝在天上,1 份,信仰、圣咏,赞美、圣经经文,保罗劝众人转向创造天地的上帝，合唱中织入圣咏,,,Felix Mendelssohn
+y,l109,37,Hier ist des Herren Tempel,这里是主的殿,1 份,善与恶、恐惧,圣经故事、圣经经文,犹太人与外邦人一同起来反对保罗,,,Felix Mendelssohn
+y,l110,39,Sei getreu bis in den Tod,你务要至死忠心,1 份,信仰、慰藉,真心与忠贞、希望、圣经经文,男高音短咏叹调，大提琴独奏相伴,,,Felix Mendelssohn
+y,l111,41,Schone doch deiner selbst,求你爱惜自己,1 份,离别、泪水,对话体、信仰、圣经经文,会众哭着劝保罗不要上耶路撒冷,,,Felix Mendelssohn
+y,l112,43,"Sehet, welch eine Liebe",你看父赐给我们何等的慈爱,1 份,赞美、信仰,慰藉、亲情、圣经经文,父赐慈爱，使我们称为他的儿女,,,Felix Mendelssohn
+y,l113,44,Nicht aber ihm allein,不但赐给他,1 份,赞美、信仰,希望、喜悦、圣经经文,公义的冠冕赐给一切爱慕主显现的人，全剧结束,,,Felix Mendelssohn
+y,l115,,Lauda Sion,赞美锡安,1 份,圣体圣事、赞美,信仰、礼仪经文、慰藉,圣体节的拉丁文继抒咏,,,Felix Mendelssohn
+y,l116,1,Lauda Sion Salvatorem,锡安，赞美救主,1 份,赞美,信仰、喜悦、圣体圣事、礼仪经文,呼唤锡安以歌声赞美救主,,,Felix Mendelssohn
+y,l117,2,Laudis thema specialis,这特别的颂赞主题,1 份,赞美,信仰、圣体圣事、礼仪经文,点明所赞美的是赐生命的饼,,,Felix Mendelssohn
+y,l118,3,"Sit laus plena, sit sonora",愿颂赞圆满嘹亮,1 份,赞美、喜悦,音乐与歌唱、圣体圣事、礼仪经文,女高音领唱，合唱应答,,,Felix Mendelssohn
+y,l119,4,In hac mensa novi Regis,在这新王的筵席上,1 份,信仰,赞美、圣体圣事、礼仪经文,四重唱，新约的筵席取代了旧约,,,Felix Mendelssohn
+y,l120,5,Docti sacris institutis,我们领受圣训,1 份,信仰,赞美、圣体圣事、礼仪经文,饼酒成为基督的体血,,,Felix Mendelssohn
+y,l121,6,"Caro cibus, sanguis potus",体为食粮，血为饮品,1 份,信仰,慰藉、圣体圣事、礼仪经文,女高音独唱,,,Felix Mendelssohn
+y,l122,7,"Sumit unus, sumunt mille",一人领受，千人领受,1 份,信仰、善与恶,死亡、圣体圣事、礼仪经文,善人与恶人同领，结局却不同,,,Felix Mendelssohn
+y,l123,8,"Bone pastor, panis vere",善牧，真食粮,1 份,慰藉、信仰,呼告、希望、圣体圣事、礼仪经文,祈求善牧喂养我们，领我们进入天国,,,Felix Mendelssohn
+y,l125,,Der 42. Psalm,诗篇第四十二篇,1 份,诗篇、信仰,慰藉、忧伤、泪水、希望,灵魂渴慕上帝，在忧闷中仍存盼望,,,Felix Mendelssohn
+y,l126,1,Wie der Hirsch schreit nach frischem Wasser,如鹿渴慕溪水,1 份,信仰,河流、呼告、诗篇,灵魂渴慕上帝，如同鹿渴慕溪水,,,Felix Mendelssohn
+y,l127,2,Meine Seele dürstet nach Gott,我的心渴想上帝,1 份,信仰,忧伤、呼告、诗篇,双簧管相伴的女高音咏叹调,,,Felix Mendelssohn
+y,l128,3,Meine Tränen sind meine Speise … Denn ich wollte gern hingehen,我以眼泪为饮食……我愿与众人同去,1 份,泪水、忧伤,信仰、行走、诗篇,昼夜以泪为食，回想从前与众人同往圣殿,,,Felix Mendelssohn
+y,l129,4,"Was betrübst du dich, meine Seele",我的心哪，你为何忧闷,1 份,慰藉、希望,忧伤、诗篇,劝自己的灵魂仰望上帝,,,Felix Mendelssohn
+y,l130,5,"Mein Gott, betrübt ist meine Seele … Der Herr hat des Tages verheißen seine Güte",我的上帝，我的心忧闷……白昼耶和华应许他的慈爱,1 份,忧伤、信仰,夜晚、慰藉、诗篇,女高音与男声四重唱，哀诉与应许同时唱出,,,Felix Mendelssohn
+y,l131,7,"Was betrübst du dich, meine Seele … Preis sei dem Herrn",我的心哪，你为何忧闷……颂赞归于耶和华,1 份,赞美、希望,慰藉、信仰、诗篇,终曲大合唱，由劝慰转为颂赞,,,Felix Mendelssohn
+y,l133,,Lobgesang,颂歌,1 份,赞美、圣经经文,圣咏、信仰、喜悦、希望,三个器乐乐章之后接康塔塔，由黑夜走向光明,,,Felix Mendelssohn
+y,l134,,Die erste Walpurgisnacht,第一个瓦尔普吉斯之夜,1 份,信仰、夜晚,春天、森林、反讽、善与恶,德鲁伊教徒装成魔鬼吓退基督徒守卫，照旧举行春祭,,,Felix Mendelssohn
+y,l135,1,Es lacht der Mai,五月在欢笑,1 份,春天、喜悦,森林、赞美,冰雪消融，德鲁伊招呼众人上山献祭,,,Felix Mendelssohn
+y,l136,2,Könnt ihr so verwegen handeln,你们竟敢这样冒险,1 份,恐惧、死亡,女性叙述者,老妇警告众人，征服者会处死献祭的人,,,Felix Mendelssohn
+y,l137,3,Wer Opfer heut zu bringen scheut,今天谁不敢献祭,1 份,信仰、征战隐喻,森林,祭司斥责胆怯的人，安排守卫,,,Felix Mendelssohn
+y,l138,4,"Verteilt euch, wackre Männer, hier",勇敢的人们，分散守在这里,1 份,夜晚、森林,征战隐喻,守卫们轻声分散到林中各处,,,Felix Mendelssohn
+y,l139,5,Diese dumpfen Pfaffenchristen,这些愚昧的教士信徒,1 份,反讽、信仰,夜晚、幽默,守卫提议扮成他们自己编造的魔鬼去吓他们,,,Felix Mendelssohn
+y,l140,6,Kommt mit Zacken und mit Gabeln,带上尖叉和草叉来吧,1 份,夜晚、幽默,恐惧、舞曲节奏,众人手持火把草叉，喧闹着扮作鬼怪,,,Felix Mendelssohn
+y,l141,7,"So weit gebracht, dass wir bei Nacht",落到这般地步，只能在夜里,1 份,信仰、夜晚,赞美,祭司在夜里点燃圣火，赞颂永恒的父,,,Felix Mendelssohn
+y,l142,8,"Hilf, ach hilf mir, Kriegsgeselle",救救我，战友啊,1 份,恐惧、幻象,夜晚、幽默,基督徒守卫看见“群魔”，吓得逃走,,,Felix Mendelssohn
+y,l143,9,Die Flamme reinigt sich vom Rauch,火焰除净了烟尘,1 份,信仰、赞美,希望,火焰脱尽烟雾，信仰也得洁净,,,Felix Mendelssohn
+y,l146,,Antigone,安提戈涅,1 份,死亡、善与恶,传说、对照、婚礼,索福克勒斯悲剧的配乐，合唱队由男声担任,,,Felix Mendelssohn
+y,l147,1,"Strahl des Helios, schönstes Licht",太阳的光芒，最美的光,1 份,战争、喜悦,黎明、赞美,底比斯人在晨光中庆祝击退敌军,,,Felix Mendelssohn
+y,l148,2,Vieles Gewaltige lebt,世间奇伟之物甚多,1 份,赞美,海洋、死亡、田园景象,称颂人的智慧与能力，只有死亡无法逃脱,,,Felix Mendelssohn
+y,l149,3,"Ihr Seligen, deren Geschick nie kostet Unheil",从未尝过灾祸的人有福了,1 份,忧伤,善与恶、海洋、时光流逝,神降灾祸于一家，世代不得解脱,,,Felix Mendelssohn
+y,l150,4,"O Eros, Allsieger im Kampf",爱神，战无不胜者,1 份,爱情、爱神,征战隐喻、死亡,爱神所向无敌，随后安提戈涅走向墓室,,,Felix Mendelssohn
+y,l151,5,Noch toset des Sturmes Gewalt … Auch der Danae Reiz,风暴仍在咆哮……达那厄的美貌也曾,1 份,死亡、忧伤,传说、离别,安提戈涅作别人世，合唱列举同样被囚禁的古人,,,Felix Mendelssohn
+y,l152,6,Vielnamiger! Wonn' und Stolz der Kadmosjungfrau,拥有众多名字的神，卡德摩斯少女的喜悦与骄傲,1 份,赞美、呼告,喜悦、夜晚、舞曲节奏,呼求酒神前来护佑底比斯,,,Felix Mendelssohn
+y,l153,7,Hier kommt er ja selbst,他自己来了,1 份,死亡、绝望,亲情、悔罪,克瑞翁抱着儿子的尸体归来，悔之已晚,,,Felix Mendelssohn
+y,l155,,Oedipus in Kolonos,俄狄浦斯在科罗诺斯,1 份,死亡、和平,传说、慰藉、田园景象,索福克勒斯悲剧的配乐，合唱队由男声担任,,,Felix Mendelssohn
+y,l156,,Festgesang an die Künstler,致艺术家的节日颂歌,1 份,音乐与歌唱、赞美,呼告,人类的尊严交在艺术家手中，要他们守护,,,Felix Mendelssohn
+y,l157,,Ave Maria,圣母颂,1 份,圣母、礼仪经文,信仰、呼告、赞美,向圣母致敬并祈求代祷的八声部经文歌,,,Felix Mendelssohn
+y,l159,,Szenen aus Goethes Faust,歌德《浮士德》场景,2 份,善与恶、信仰,爱情、悔罪、幻象、死亡,选自《浮士德》两部的场景，从花园相会写到灵魂得救,,,Robert Schumann
+y,l160,1,Szene im Garten,花园场景,1 份,爱情,花卉、对话体,浮士德与格丽卿在花园里谈情，她摘花瓣占卜,,,Robert Schumann
+y,l161,2,Gretchen vor dem Bild der Mater dolorosa,格丽卿在痛苦圣母像前,1 份,忧伤、呼告,圣母、泪水、女性叙述者、恐惧,格丽卿在圣母像前求她怜悯自己的苦难,,,Robert Schumann
+y,l162,3,Szene im Dom,大教堂场景,1 份,恐惧、悔罪,善与恶、死亡、礼仪经文,恶灵在格丽卿耳边低语，合唱唱着《末日经》,,,Robert Schumann
+y,l163,4,Ariel. Sonnenaufgang,爱丽儿；日出,1 份,黎明、慰藉,田园景象、希望、幻象,精灵抚慰沉睡的浮士德，他在日出时醒来,,,Robert Schumann
+y,l164,5,Des Lebens Pulse schlagen frisch lebendig,生命的脉搏重新鲜活地跳动,1 份,黎明、希望,田园景象、色彩象征,浮士德在阿尔卑斯山间醒来，迎向日出,,,Robert Schumann
+y,l165,6,Mitternacht,午夜,1 份,恐惧、夜晚,死亡、拟人、对话体,四个灰衣女人来到浮士德门前，“忧虑”使他失明,,,Robert Schumann
+y,l166,7,Fausts Tod,浮士德之死,1 份,死亡,幻象、善与恶、劳动者、希望,失明的浮士德听着掘墓声，以为是在开拓土地,,,Robert Schumann
+y,l167,8,"Waldung, sie schwankt heran",森林摇曳着靠近,1 份,森林、信仰,田园景象,圣隐士们散居在山谷间，众声回响,,,Robert Schumann
+y,l168,9,Ewiger Wonnebrand,永恒的欢愉之火,1 份,信仰,爱火、喜悦,狂喜神父在空中飘浮，歌唱神圣之爱,,,Robert Schumann
+y,l169,10,Wie Felsenabgrund mir zu Füßen,如同我脚下的岩石深渊,1 份,信仰,森林、风、孩童,深渊神父看见自然中的爱，天使神父接引升天的男童,,,Robert Schumann
+y,l170,11,Gerettet ist das edle Glied der Geisterwelt,灵界高贵的一员已经得救,1 份,信仰、善与恶,赞美、希望、花卉,天使带着浮士德的灵魂升空，宣告他已得救,,,Robert Schumann
+y,l171,12,Hier ist die Aussicht frei,这里视野开阔,1 份,圣母、赞美,信仰、幻象,玛利亚博士仰望天上女王的独唱，竖琴与双簧管相伴,,,Robert Schumann
+y,l172,13,"Dir, der Unberührbaren",献给你，不可触及的圣母,1 份,悔罪、圣母,呼告、爱情、慰藉,几位悔罪的女子和格丽卿向圣母代求,,,Robert Schumann
+y,l173,14,Alles Vergängliche ist nur ein Gleichnis,一切无常者不过是比喻,1 份,信仰,时光流逝、赞美、希望,全剧末尾的神秘合唱,,,Robert Schumann
+y,l174,15,Alles Vergängliche ist nur ein Gleichnis,一切无常者不过是比喻,1 份,信仰,时光流逝、赞美,舒曼为终曲写的第二稿,,,Robert Schumann
+y,l177,,Der Rose Pilgerfahrt,玫瑰朝圣,2 份,花卉、爱情,死亡、春天、拟人、森林,玫瑰化作少女来到人间，经历爱与母亲的身份后牺牲自己,,,Robert Schumann
+y,l178,1,Die Frühlingslüfte bringen,春风送来,1 份,春天、花卉,风、喜悦,春风带来爱的问候，万花开放,,,Robert Schumann
+y,l179,2,Johannis war gekommen,圣约翰节已来到,1 份,夏天、花卉,爱情、忧伤,叙述者讲玫瑰感叹自己尝不到爱情,,,Robert Schumann
+y,l180,3,"Wir tanzen, wir tanzen in lieblicher Nacht",我们在美好的夜里起舞,1 份,夜晚、舞曲节奏,幻象、喜悦,精灵在月夜里绕着玫瑰跳轮舞,,,Robert Schumann
+y,l181,4,Und wie sie sangen,当她们歌唱时,1 份,花卉、爱情,对话体、幻象,玫瑰求精灵女王把她变成人间少女,,,Robert Schumann
+y,l182,5,"So sangen sie, da dämmerts schon",她们这样唱着，天已破晓,1 份,黎明、流浪者,孤独、花卉,玫瑰化作少女，在晨光中踏上旅途,,,Robert Schumann
+y,l183,6,Bin ein armes Waisenkind,我是个可怜的孤儿,1 份,孤独、流浪者,对话体、忧伤,玫瑰求宿，被老妇人拒之门外,,,Robert Schumann
+y,l184,7,Es war der Rose erster Schmerz,这是玫瑰第一次感到痛苦,1 份,孤独、忧伤,对话体、死亡、行走,玫瑰来到墓园，遇见正在掘墓的老人,,,Robert Schumann
+y,l185,8,Wie Blätter am Baum,像树上的叶子,1 份,死亡、葬礼与追思,花卉、慰藉,众人为磨坊主死去的女儿送葬,,,Robert Schumann
+y,l186,9,Die letzte Scholl' hinunterrollt,最后一块泥土滚落,1 份,葬礼与追思、慰藉,夜晚、对话体,葬礼结束，老人把无家可归的玫瑰领回家,,,Robert Schumann
+y,l187,10,"Dank, Herr, dir dort im Sternenland",感谢你，星空之上的主,1 份,夜晚、信仰,赞美、幻象、呼告,玫瑰睡前祷告，精灵的歌声唤她回去,,,Robert Schumann
+y,l188,11,Ins Haus des Totengräbers,走进掘墓人的家,1 份,慰藉、黎明,对话体、亲情,老人领玫瑰去见失去女儿的磨坊主夫妇,,,Robert Schumann
+y,l189,12,Zwischen grünen Bäumen,在绿树之间,1 份,树木、田园景象,喜悦,二重唱，描写磨坊周围的景色,,,Robert Schumann
+y,l190,13,Von dem Greis geleitet,由老人引领着,1 份,亲情、慰藉,对话体、喜悦,磨坊主夫妇收玫瑰作女儿,,,Robert Schumann
+y,l191,14,Bald hat das neue Töchterlein,新来的小女儿很快,1 份,亲情、爱情,暗恋,玫瑰赢得众人喜爱，猎人的儿子也倾心于她,,,Robert Schumann
+y,l192,15,Bist du im Wald gewandelt,你可曾在林中漫步,1 份,森林、爱情,猎人、喜悦,男声合唱配圆号，把森林比作爱人的心,,,Robert Schumann
+y,l193,16,"Im Wald, gelehnt am Stamme",在林中，倚着树干,1 份,思念、森林,爱情、孤独,猎人的儿子独自在林中思念玫瑰,,,Robert Schumann
+y,l194,17,Der Abendschlummer umarmt die Flur,黄昏的睡意拥抱原野,1 份,爱情,对话体、夜晚、喜悦,两人在黄昏时互诉爱意,,,Robert Schumann
+y,l195,18,O sel'ge Zeit,幸福的时光,1 份,爱情、喜悦,春天,四声部合唱，赞美初恋的幸福,,,Robert Schumann
+y,l196,19,Wer kommt am Sonntagsmorgen,星期日早晨是谁走来,1 份,婚礼、花卉,喜悦、黎明,男低音叙述新娘在星期日早晨走来,,,Robert Schumann
+y,l197,20,"Ei Mühle, liebe Mühle",磨坊啊，亲爱的磨坊,1 份,婚礼、拟人,喜悦、河流,两个女声唱磨坊披上节日的花环,,,Robert Schumann
+y,l198,21,Was klingen denn die Hörner,圆号为何吹响,1 份,婚礼、喜悦,音乐与歌唱、舞曲节奏,村民赶来参加婚礼,,,Robert Schumann
+y,l199,22,Im Hause des Müllers,在磨坊主的家里,1 份,婚礼、舞曲节奏,饮酒、喜悦,婚礼上欢闹的舞曲合唱,,,Robert Schumann
+y,l200,23,Und wie ein Jahr verronnen ist,一年过去之后,1 份,亲情、死亡,爱情、真心与忠贞、离别,玫瑰把护身的玫瑰放在婴孩手中，安然离世,,,Robert Schumann
+y,l201,24,Röslein!,小玫瑰！,1 份,信仰、慰藉,花卉、赞美,天使迎接玫瑰升入更高的光明,,,Robert Schumann
+y,l204,,Das Paradies und die Peri,天堂与仙子,1 份,异乡、希望,幻象、死亡、泪水、信仰,被逐出天堂的仙子三次寻找能打开天门的礼物,,,Robert Schumann
+y,l205,1,Vor Edens Tor im Morgenprangen,晨光中的伊甸门前,1 份,黎明、异乡,忧伤、幻象,仙子站在伊甸园门外哭泣,,,Robert Schumann
+y,l206,2,"Wie glücklich sie wandeln, die sel'gen Geister",幸福的灵魂行走得多么快乐,1 份,异乡、希望,花卉、忧伤,仙子羡慕天堂里的灵魂,,,Robert Schumann
+y,l207,3,"Der hehre Engel, der die Pforte",看守天门的庄严天使,1 份,希望、信仰,对话体、悔罪,天使告诉仙子，带来天上最珍视的礼物便可得赦,,,Robert Schumann
+y,l208,4,Wo find' ich sie?,我到哪里去寻找它,1 份,希望,行走、对照,仙子思量何处能找到这件礼物,,,Robert Schumann
+y,l209,5,So sann sie nach … O süßes Land,她这样思量……甜美的国度,1 份,异乡、田园景象,花卉、赞美,仙子飞到印度，四重唱描写那里的美景,,,Robert Schumann
+y,l210,6,Doch seine Ströme sind jetzt rot,如今它的河流染成血红,1 份,战争、死亡,河流、恐惧,征服者加兹纳的大军血洗印度,,,Robert Schumann
+y,l211,7,Und einsam steht ein Jüngling noch,还有一个青年独自站立,1 份,战争、家国,对话体、死亡,印度青年拒绝投降，与暴君对峙,,,Robert Schumann
+y,l212,8,"Weh, weh, er fehlte das Ziel",唉，他没有射中,1 份,死亡、战争,绝望、忧伤,青年的箭落空，被暴君杀死,,,Robert Schumann
+y,l213,9,Die Peri sah das Mal der Wunde … Denn heilig ist das Blut,仙子看见伤痕……因为那血是神圣的,1 份,家国、死亡,赞美、信仰、希望,仙子取走英雄为自由流下的最后一滴血，第一部分结束,,,Robert Schumann
+y,l214,10,Die Peri tritt mit schüchterner Gebärde,仙子神情羞怯地走来,1 份,希望、信仰,对话体、忧伤,第一件礼物不足以打开天门，第二部分开始,,,Robert Schumann
+y,l215,11,Ihr erstes Himmelshoffen schwand … Hervor aus den Wässern geschwind,她对天堂的第一个希望破灭……快从水中出来,1 份,河流、幻象,异乡、希望,仙子来到尼罗河源头，河中精灵低声歌唱,,,Robert Schumann
+y,l216,12,Fort streift von hier das Kind der Lüfte,空中之子从这里飞过,1 份,异乡、死亡,花卉、河流,仙子飞过埃及，看到瘟疫笼罩的土地,,,Robert Schumann
+y,l217,13,"Die Peri weint, von ihrer Träne scheint",仙子哭泣，泪水发出光辉,1 份,泪水、慰藉,忧伤,仙子为人间的苦难流泪,,,Robert Schumann
+y,l218,14,Im Waldesgrün am stillen See … Verlassener Jüngling,寂静湖边的绿林中……被遗弃的青年,1 份,孤独、死亡,湖泊、森林、爱情,染疫的青年独自等死，他的新娘来寻他,,,Robert Schumann
+y,l219,16,O lass mich von der Luft durchdringen,让我呼吸你呼吸过的空气,1 份,爱情、死亡,真心与忠贞,新娘甘愿与爱人同死,,,Robert Schumann
+y,l220,17,Schlaf nun und ruhe in Träumen voll Duft,如今安睡吧，在芬芳的梦里,1 份,死亡、慰藉,摇篮曲、梦境、真心与忠贞,仙子为死去的恋人唱安魂的摇篮曲，第二部分结束,,,Robert Schumann
+y,l221,18,Schmücket die Stufen zu Allahs Thron,装点通往安拉宝座的台阶,1 份,信仰、花卉,赞美、舞曲节奏、异乡,天国少女的合唱，第三部分开始,,,Robert Schumann
+y,l222,19,Dem Sang von ferne lauschend,从远处倾听这歌声,1 份,希望,信仰、忧伤,仙子再次被拒，天使说礼物要更加神圣,,,Robert Schumann
+y,l223,20,Verstoßen! Verschlossen aufs neu,被拒绝！天门再次关闭,1 份,绝望、希望,行走、信仰,仙子绝望之后，决心继续寻找,,,Robert Schumann
+y,l224,21,Jetzt sank des Abends goldner Schein,黄昏的金光落下,1 份,田园景象,花卉、色彩象征,男中音描写黄昏时的叙利亚,,,Robert Schumann
+y,l225,22,"Und wie sie niederwärts sich schwingt … Peri, ist's wahr",当她向下飞去……仙子，那是真的吗,1 份,希望,对话体、幻象,四位仙子问她是否真要进入天堂,,,Robert Schumann
+y,l226,23,Hinab zu jenem Sonnentempel,飞向那座太阳神庙,1 份,孩童、善与恶,花卉、泪水、对话体,罪人看见男孩跪地祈祷，想起自己失去的纯真,,,Robert Schumann
+y,l227,24,O heil'ge Tränen inn'ger Reue,真心悔改的圣洁泪水,1 份,悔罪、泪水,信仰、慰藉,称颂悔罪的眼泪能赎罪,,,Robert Schumann
+y,l228,25,Es fällt ein Tropfen aufs Land,一滴水落在大地上,1 份,悔罪、泪水,慰藉、希望,罪人与男孩一同祈祷，仙子收下悔罪的眼泪,,,Robert Schumann
+y,l229,26,"Freud', ew'ge Freude, mein Werk ist getan",喜悦，永恒的喜悦，我的使命完成了,1 份,喜悦、希望,信仰、赞美,天门打开，仙子得救，全剧结束,,,Robert Schumann
+y,l231,,"Romanzen und Balladen, Heft II",浪漫曲与叙事曲，第二册,1 份,死亡、森林,猎人、民歌歌词、无伴奏合唱,五首混声合唱，写死神、森林与猎人,,,Robert Schumann
+y,l232,6,Schnitter Tod,收割者死神,1 份,死亡、花卉,拟人、民歌歌词、信仰,死神像割草人一样割倒百花,,,Robert Schumann
+y,l233,7,Im Walde,在林中,1 份,森林、孤独,婚礼、时光流逝、夜晚,婚礼队伍走过山边，喧闹过后只剩寂静的森林,,,Robert Schumann
+y,l234,8,Der traurige Jäger,悲伤的猎人,1 份,猎人、死亡,森林、忧伤、失恋,爱人下葬后，猎人独自在林中吹号至死,,,Robert Schumann
+y,l235,9,Der Rekrut,新兵,1 份,战争、离别,爱情、民歌歌词,姑娘唱从军的约翰,,,Robert Schumann
+y,l236,10,Vom verwundeten Knaben,受伤的少年,1 份,死亡、爱情,民歌歌词、森林、忧伤,姑娘清晨在林中找到受伤的少年,,,Robert Schumann
+y,l239,,Rinaldo,里纳尔多,2 份,爱情、离别,海洋、对话体、幻象、希望,骑士里纳尔多摆脱阿尔米达的迷恋，随同伴返航,,,Johannes Brahms
+y,l240,1,Auf dem Meere: Segel schwellen,海上：风帆鼓满,1 份,海洋、希望,风、喜悦、行走,众骑士扬帆返航，全剧末尾的合唱,,,Johannes Brahms
+y,l243,,Christus,基督,1 份,信仰、圣经经文,圣诞、受难、复活、礼仪经文,从降生、传道到受难复活的三部清唱剧,,,Franz Liszt
+y,l244,2,Pastorale und Verkündigung des Engels,田园曲与天使报喜,1 份,圣诞、喜悦,田园景象、圣经经文,天使向牧人报告救主降生,,,Franz Liszt
+y,l245,3,Stabat mater speciosa,美丽的圣母伫立,1 份,圣母、圣诞,喜悦、亲情、圣经经文,拉丁文圣诞赞美诗，圣母在马槽旁喜乐,,,Franz Liszt
+y,l246,6,Die Seligkeiten,八福,1 份,信仰、慰藉,希望、和平、圣经经文,男中音唱耶稣的八福教训，合唱逐句应答,,,Franz Liszt
+y,l247,7,Das Gebet: Pater noster,祈祷：主祷文,1 份,信仰、呼告,礼仪经文、圣经经文,主祷文,,,Franz Liszt
+y,l248,8,Die Gründung der Kirche,教会的建立,1 份,信仰,赞美、爱情、圣经经文,耶稣对彼得说的话，教会建立在磐石上,,,Franz Liszt
+y,l249,9,Das Wunder,神迹,1 份,海洋、恐惧,信仰、慰藉、风、圣经经文,海上风暴中门徒呼救，耶稣平静风浪,,,Franz Liszt
+y,l250,10,Der Einzug in Jerusalem,进入耶路撒冷,1 份,赞美、喜悦,信仰、节庆与感恩、圣经经文,耶稣进入耶路撒冷，众人欢呼和散那,,,Franz Liszt
+y,l251,11,Tristis est anima mea,我的心忧伤得要死,1 份,受难、忧伤,恐惧、呼告、圣经经文,耶稣在客西马尼园独自祷告,,,Franz Liszt
+y,l252,12,Stabat mater dolorosa,圣母悼歌,1 份,受难、圣母,忧伤、泪水、圣经经文,圣母站在十字架旁哀恸,,,Franz Liszt
+y,l253,13,O filii et filiae,众子女啊,1 份,复活、喜悦,圣咏、圣经经文,远处传来的复活节古老赞美诗,,,Franz Liszt
+y,l254,14,Resurrexit,他复活了,1 份,复活、赞美,喜悦、信仰、圣经经文,宣告基督复活得胜，全剧结束,,,Franz Liszt
+y,l256,,Cantico del sol di San Francesco d'Assisi,阿西西的圣方济各太阳颂,1 份,赞美,信仰、田园景象、拟人、死亡,圣方济各感谢上帝创造太阳、月亮与万物,,,Franz Liszt
+y,l257,,Chöre zu Herders Entfesseltem Prometheus,赫尔德《解放了的普罗米修斯》合唱曲,1 份,传说、劳动者,海洋、森林、赞美,为赫尔德的神话剧写的八首合唱,,,Franz Liszt
+y,l258,1,Chor der Oceaniden,大洋神女合唱,1 份,海洋、忧伤,传说、呼告,海中神女怨普罗米修斯惊扰了大海的宁静,,,Franz Liszt
+y,l259,2,Chor der Tritonen,特里同合唱,1 份,海洋、喜悦,传说、赞美,海神之子们欢庆人类与海洋和解,,,Franz Liszt
+y,l260,3,Chor der Dryaden,树精合唱,1 份,森林、忧伤,树木、传说,林中树精向普罗米修斯发出哀叹,,,Franz Liszt
+y,l261,4,Chor der Schnitter,收割者合唱,1 份,劳动者、田园景象,节庆与感恩、喜悦,收割者庆祝丰收,,,Franz Liszt
+y,l262,5,Chor der Winzer,葡萄农合唱,1 份,饮酒、劳动者,喜悦、节庆与感恩,葡萄农赞颂酒与欢乐,,,Franz Liszt
+y,l263,6,Chor der Unterirdischen,冥界合唱,1 份,死亡、恐惧,传说、幻象,大地裂开，冥界传来惊扰亡灵的声音,,,Franz Liszt
+y,l264,7,Chor der Unsichtbaren,隐形者合唱,1 份,善与恶,幻象、赞美,看不见的声音感叹人的谋算徒然,,,Franz Liszt
+y,l265,8,Schlusschor: Chor der Musen,终曲：缪斯合唱,1 份,音乐与歌唱、赞美,传说、希望,缪斯们歌唱降临人间的天赐之物,,,Franz Liszt
+y,l267,,An die Künstler,致艺术家,1 份,音乐与歌唱、赞美,呼告,人类的尊严交在艺术家手中，要他们守护,,,Franz Liszt
+y,l268,,Vereinslied,协会之歌,1 份,音乐与歌唱、喜悦,赞美、真心与忠贞、无伴奏合唱,为新魏玛协会写的男声合唱,,,Franz Liszt
+y,l269,,Wir sind nicht Mumien,我们不是木乃伊,1 份,音乐与歌唱、幽默,反讽、喜悦、无伴奏合唱,为新魏玛协会写的男声合唱，嘲笑守旧的人,,,Franz Liszt
+y,l272,1,Requiem aeternam … Kyrie,永恒的安息……垂怜经,1 份,死亡,信仰、呼告、礼仪经文、葬礼与追思,进堂咏与垂怜经，祈求亡者安息,,,Wolfgang Amadeus Mozart
+y,l273,2,Dies irae,震怒之日,1 份,恐惧,死亡、礼仪经文、葬礼与追思,末日审判的惊惧,,,Wolfgang Amadeus Mozart
+y,l274,3,Tuba mirum,号角奇妙的声音,1 份,死亡,恐惧、幻象、礼仪经文、葬礼与追思,末日号角唤醒亡者，长号独奏引出四位独唱,,,Wolfgang Amadeus Mozart
+y,l275,4,Rex tremendae,威严的君王,1 份,恐惧,呼告、信仰、礼仪经文、葬礼与追思,向威严的君王求救,,,Wolfgang Amadeus Mozart
+y,l276,5,Recordare,求你垂念,1 份,慰藉,悔罪、呼告、礼仪经文、葬礼与追思,四重唱，求耶稣记念并宽恕,,,Wolfgang Amadeus Mozart
+y,l277,6,Confutatis,恶人受惩罚时,1 份,恐惧,悔罪、对照、呼告、礼仪经文、葬礼与追思,男声的狂暴与女声的恳求互相对照,,,Wolfgang Amadeus Mozart
+y,l279,8,Domine Jesu,主耶稣基督,1 份,死亡,信仰、恐惧、呼告、礼仪经文、葬礼与追思,奉献经，求主救亡者脱离深渊,,,Wolfgang Amadeus Mozart
+y,l280,9,Hostias,牺牲与祈祷,1 份,信仰,赞美、慰藉、礼仪经文、葬礼与追思,献上祭品与祈祷,,,Wolfgang Amadeus Mozart
+y,l281,10,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文、葬礼与追思,颂扬万军的上主,,,Wolfgang Amadeus Mozart
+y,l282,11,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文、葬礼与追思,四重唱，奉主名而来的当受赞美,,,Wolfgang Amadeus Mozart
+y,l283,12,Agnus Dei … Lux aeterna,羔羊经……永恒之光,1 份,慰藉,悔罪、死亡、礼仪经文、葬礼与追思,求羔羊赐亡者永恒安息，末尾再现开头的赋格,,,Wolfgang Amadeus Mozart
+y,l286,1,Kyrie,垂怜经,1 份,悔罪,信仰、呼告、礼仪经文,弥撒开篇，中段“基督怜悯”为女高音独唱,,,Wolfgang Amadeus Mozart
+y,l287,2,Gloria in excelsis Deo,在至高之处荣耀归于上帝,1 份,赞美、喜悦,和平、礼仪经文,荣耀经开头的合唱,,,Wolfgang Amadeus Mozart
+y,l288,3,Laudamus te,我们赞美你,1 份,赞美,喜悦、礼仪经文,花腔华丽的女声咏叹调,,,Wolfgang Amadeus Mozart
+y,l289,4,Gratias agimus tibi,我们感谢你,1 份,赞美,信仰、礼仪经文,五声部合唱,,,Wolfgang Amadeus Mozart
+y,l290,5,Domine Deus,主上帝,1 份,赞美,呼告、礼仪经文,两个女高音的二重唱,,,Wolfgang Amadeus Mozart
+y,l291,6,Qui tollis,除免世罪者,1 份,悔罪、受难,呼告、恐惧、礼仪经文,八声部双重合唱，祈求怜悯,,,Wolfgang Amadeus Mozart
+y,l292,7,Quoniam tu solus sanctus,因为唯独你是圣的,1 份,赞美,信仰、礼仪经文,两个女高音与男高音三重唱,,,Wolfgang Amadeus Mozart
+y,l293,8,Jesu Christe … Cum Sancto Spiritu,耶稣基督……与圣灵同在,1 份,赞美,信仰、喜悦、礼仪经文,荣耀经末尾的大赋格,,,Wolfgang Amadeus Mozart
+y,l294,9,Credo in unum Deum,我信独一的上帝,1 份,信仰,赞美、礼仪经文,信经开头的合唱,,,Wolfgang Amadeus Mozart
+y,l295,10,Et incarnatus est,他道成肉身,1 份,圣诞、圣母,信仰、赞美、礼仪经文,女高音与木管独奏相伴的田园式咏叹调,,,Wolfgang Amadeus Mozart
+y,l296,11,Crucifixus,他被钉十字架,1 份,受难,死亡、忧伤、礼仪经文,补全本加入的部分,,,Wolfgang Amadeus Mozart
+y,l297,12,Et resurrexit,他复活了,1 份,复活、喜悦,信仰、礼仪经文,补全本加入的部分,,,Wolfgang Amadeus Mozart
+y,l298,13,Et in Spiritum Sanctum,我信圣灵,1 份,信仰,赞美、礼仪经文,补全本加入的部分,,,Wolfgang Amadeus Mozart
+y,l299,14,Credo in unam sanctam,我信唯一至圣的教会,1 份,信仰,赞美、礼仪经文,补全本加入的部分,,,Wolfgang Amadeus Mozart
+y,l300,15,Et vitam venturi saeculi,并来世的生命,1 份,信仰、希望,赞美、礼仪经文,补全本加入的部分,,,Wolfgang Amadeus Mozart
+y,l301,16,Sanctus … Osanna,圣哉经……和散那,1 份,赞美,喜悦、信仰、礼仪经文,庄严的圣哉经，接双重赋格,,,Wolfgang Amadeus Mozart
+y,l302,17,Benedictus,降福经,1 份,赞美,信仰、礼仪经文,四重唱，末尾重现和散那,,,Wolfgang Amadeus Mozart
+y,l303,18,Agnus Dei,羔羊经,1 份,悔罪、和平,慰藉、呼告、礼仪经文,补全本用开头《垂怜经》的音乐配成,,,Wolfgang Amadeus Mozart
+y,l307,1,Kyrie eleison I,上主怜悯（一）,1 份,悔罪,呼告、信仰、礼仪经文,五声部赋格合唱，祈求怜悯,,,Johann Sebastian Bach
+y,l308,2,Christe eleison,基督怜悯,1 份,悔罪,慰藉、呼告、礼仪经文,两个女声的二重唱,,,Johann Sebastian Bach
+y,l309,3,Kyrie eleison II,上主怜悯（二）,1 份,悔罪,呼告、信仰、礼仪经文,古风的四声部合唱,,,Johann Sebastian Bach
+y,l310,4,Gloria in excelsis Deo … Et in terra pax,在至高之处荣耀归于上帝……在地上平安,1 份,赞美、和平,喜悦、礼仪经文,小号与定音鼓相伴的荣耀经开头,,,Johann Sebastian Bach
+y,l311,5,Laudamus te,我们赞美你,1 份,赞美,喜悦、礼仪经文,小提琴独奏相伴的女声咏叹调,,,Johann Sebastian Bach
+y,l312,6,Gratias agimus tibi,我们感谢你,1 份,赞美,节庆与感恩、礼仪经文,四声部合唱，音乐后来在末尾再现,,,Johann Sebastian Bach
+y,l313,7,Domine Deus,主上帝,1 份,赞美,信仰、礼仪经文,长笛相伴的二重唱,,,Johann Sebastian Bach
+y,l314,8,Qui tollis peccata mundi,除免世罪者,1 份,悔罪,受难、呼告、礼仪经文,四声部合唱，祈求怜悯,,,Johann Sebastian Bach
+y,l315,9,Qui sedes ad dextram Patris,坐在圣父右边的,1 份,悔罪,呼告、信仰、礼仪经文,双簧管相伴的女低音咏叹调,,,Johann Sebastian Bach
+y,l316,10,Quoniam tu solus sanctus,因为唯独你是圣的,1 份,赞美,信仰、礼仪经文,圆号与大管相伴的男低音咏叹调,,,Johann Sebastian Bach
+y,l317,11,Cum Sancto Spiritu,与圣灵同在,1 份,赞美、喜悦,信仰、礼仪经文,荣耀经末尾的五声部合唱,,,Johann Sebastian Bach
+y,l318,12,Credo in unum Deum,我信独一的上帝,1 份,信仰,圣咏、礼仪经文,以格里高利圣咏为主题的合唱,,,Johann Sebastian Bach
+y,l319,13,Patrem omnipotentem,全能的父,1 份,信仰,赞美、礼仪经文,四声部合唱，颂扬创造天地的父,,,Johann Sebastian Bach
+y,l320,14,Et in unum Dominum,我信独一的主,1 份,信仰,对话体、礼仪经文,两声部以卡农写成，象征父与子,,,Johann Sebastian Bach
+y,l321,15,Et incarnatus est,他道成肉身,1 份,圣诞,信仰、圣母、礼仪经文,五声部合唱，旋律逐句下行,,,Johann Sebastian Bach
+y,l322,16,Crucifixus,他被钉十字架,1 份,受难,死亡、忧伤、礼仪经文,固定低音上的合唱,,,Johann Sebastian Bach
+y,l323,17,Et resurrexit,他复活了,1 份,复活、喜悦,信仰、赞美、礼仪经文,小号齐鸣的五声部合唱,,,Johann Sebastian Bach
+y,l325,19,Confiteor,我承认,1 份,信仰、希望,复活、喜悦、礼仪经文,五声部合唱，后段期待死者复活,,,Johann Sebastian Bach
+y,l326,20,Sanctus,圣哉经,1 份,赞美,信仰、喜悦、礼仪经文,六声部合唱,,,Johann Sebastian Bach
+y,l327,21,Osanna in excelsis,和散那归于至高之处,1 份,赞美、喜悦,信仰、礼仪经文,八声部双重合唱,,,Johann Sebastian Bach
+y,l328,22,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,独奏乐器相伴的男高音咏叹调,,,Johann Sebastian Bach
+y,l329,23,Agnus Dei,羔羊经,1 份,悔罪、受难,呼告、忧伤、礼仪经文,小提琴相伴的女低音咏叹调,,,Johann Sebastian Bach
+y,l330,24,Dona nobis pacem,赐我们平安,1 份,和平,信仰、希望、礼仪经文,全曲末尾，用《我们感谢你》的音乐,,,Johann Sebastian Bach
+y,l331,25,Et in unum Dominum,我信独一的主,1 份,信仰,对话体、礼仪经文,同名二重唱的另一种歌词配法，印在附录,,,Johann Sebastian Bach
+y,l333,,Magnificat,尊主颂,1 份,赞美、圣母,信仰、圣经经文、节庆与感恩,圣母马利亚探访伊利莎白时所唱的颂歌,,,Johann Sebastian Bach
+y,l334,1,Magnificat anima mea,我心尊主为大,1 份,赞美、喜悦,信仰、圣母、圣经经文,小号齐鸣的开场合唱,,,Johann Sebastian Bach
+y,l335,2,Et exsultavit spiritus meus,我灵以救主为乐,1 份,喜悦、赞美,信仰、圣母、圣经经文,第二女高音咏叹调,,,Johann Sebastian Bach
+y,l336,3,Quia respexit humilitatem,因他顾念使女的卑微,1 份,圣母、信仰,慰藉、圣经经文,双簧管相伴的女高音咏叹调，直接连到下一首,,,Johann Sebastian Bach
+y,l337,4,Omnes generationes,万代的人,1 份,赞美,圣母、信仰、圣经经文,接着上一首最后两个词展开的合唱,,,Johann Sebastian Bach
+y,l338,5,Quia fecit mihi magna,那有权能的为我成就了大事,1 份,赞美、信仰,圣母、圣经经文,固定低音伴奏的男低音咏叹调,,,Johann Sebastian Bach
+y,l339,6,Et misericordia,他怜悯敬畏他的人,1 份,慰藉、信仰,赞美、圣经经文,长笛与弱音弦乐相伴的二重唱,,,Johann Sebastian Bach
+y,l340,7,Fecit potentiam,他用膀臂施展大能,1 份,赞美、信仰,善与恶、圣经经文,力量强劲的合唱,,,Johann Sebastian Bach
+y,l341,8,Deposuit potentes,他叫有权柄的失位,1 份,善与恶,信仰、对照、圣经经文,旋律急速下行，描写权贵被推下宝座,,,Johann Sebastian Bach
+y,l342,9,Esurientes implevit bonis,他叫饥饿的得饱美食,1 份,慰藉、信仰,对照、圣经经文,两支长笛相伴的女低音咏叹调,,,Johann Sebastian Bach
+y,l343,10,Suscepit Israel,他扶助了以色列,1 份,慰藉、圣咏,信仰、圣经经文,女声三重唱，双簧管奏出古老圣咏,,,Johann Sebastian Bach
+y,l344,11,Sicut locutus est,正如他所说的,1 份,信仰,赞美、圣经经文,古风的五声部赋格,,,Johann Sebastian Bach
+y,l345,12,Gloria Patri,荣耀归于圣父,1 份,赞美,信仰、喜悦、圣经经文,荣耀颂，末尾重现开场音乐,,,Johann Sebastian Bach
+y,l347,,"Wachet auf, ruft uns die Stimme",醒来吧，那声音呼唤我们,1 份,信仰、圣咏,婚礼、夜晚、爱情、希望,以十个童女等候新郎的比喻写成的圣咏康塔塔,,,Johann Sebastian Bach
+y,l348,1,"Wachet auf, ruft uns die Stimme",醒来吧，那声音呼唤我们,1 份,圣咏、希望,夜晚、信仰,午夜守望者呼唤童女们醒来迎接新郎,,,Johann Sebastian Bach
+y,l349,2,"Er kommt, er kommt … Wann kommst du, mein Heil",他来了，他来了……我的救主，你何时来,1 份,希望、爱情,对话体、信仰、婚礼、圣咏,灵魂与基督的二重唱，高音小提琴相伴,,,Johann Sebastian Bach
+y,l350,4,Zion hört die Wächter singen,锡安听见守望者歌唱,1 份,圣咏、喜悦,信仰、希望,男高音唱圣咏旋律，弦乐奏出著名的对应主题,,,Johann Sebastian Bach
+y,l351,5,So geh herein zu mir … Mein Freund ist mein,那就到我这里来……我的良人属我,1 份,爱情、婚礼,对话体、信仰、喜悦、圣咏,灵魂与基督结合的爱情二重唱,,,Johann Sebastian Bach
+y,l352,7,Gloria sei dir gesungen,愿荣耀歌声归于你,1 份,赞美、圣咏,喜悦,末尾的四声部圣咏,,,Johann Sebastian Bach
+y,l354,,Meinen Jesum lass ich nicht,我不离开我的耶稣,1 份,信仰、真心与忠贞,圣咏、死亡、慰藉,信徒立誓永远不离开耶稣,,,Johann Sebastian Bach
+y,l355,1,Meinen Jesum lass ich nicht,我不离开我的耶稣,1 份,信仰、圣咏,真心与忠贞,双簧管相伴的圣咏合唱,,,Johann Sebastian Bach
+y,l356,2,Solange sich ein Tropfen Blut … Und wenn der harte Todesschlag,只要血管里还有一滴血……当死亡的重击,1 份,死亡、恐惧,信仰、慰藉、圣咏,男高音咏叹调，死亡的恐惧中仍倚靠耶稣,,,Johann Sebastian Bach
+y,l357,4,"Doch ach, welch schweres Ungemach … Entziehe dich eilends, mein Herze, der Welt",唉，何等沉重的苦难……我的心，快离开这世界,1 份,希望、信仰,喜悦、舞曲节奏、圣咏,女高音与女低音轻快的二重唱,,,Johann Sebastian Bach
+y,l358,6,Jesum lass ich nicht von mir,我不让耶稣离开我,1 份,信仰、圣咏,真心与忠贞,末尾的四声部圣咏,,,Johann Sebastian Bach
+y,l360,,"Was soll ich aus dir machen, Ephraim",以法莲，我该如何待你,1 份,悔罪、善与恶,恐惧、信仰、圣经经文、慰藉、圣咏,上帝的审判与怜悯，劝人悔改,,,Johann Sebastian Bach
+y,l361,1,"Was soll ich aus dir machen, Ephraim",以法莲，我该如何待你,1 份,悔罪,信仰、圣经经文、慰藉、圣咏,上帝对背离的百姓既忿怒又怜悯,,,Johann Sebastian Bach
+y,l362,2,"Ja, freilich sollte Gott … Ein unbarmherziges Gerichte",上帝固然应当……无情的审判,1 份,善与恶、恐惧,悔罪、圣咏,不肯怜悯人的，也要受无情的审判,,,Johann Sebastian Bach
+y,l363,4,"Wohlan, mein Herze … Gerechter Gott, ach, rechnest du",来吧，我的心……公义的上帝，你若计较,1 份,悔罪、慰藉,信仰、舞曲节奏、圣咏,双簧管相伴的女高音咏叹调，倚靠耶稣的血,,,Johann Sebastian Bach
+y,l364,6,Mir mangelt zwar sehr viel,我固然缺乏许多,1 份,信仰、圣咏,慰藉,末尾的四声部圣咏,,,Johann Sebastian Bach
+y,l366,,Es reifet euch ein schrecklich Ende,可怕的结局为你们成熟,1 份,善与恶、恐惧,悔罪、信仰、慰藉、圣咏,警告不悔改的罪人，也安慰忠信的人,,,Johann Sebastian Bach
+y,l367,1,Es reifet euch ein schrecklich Ende,可怕的结局为你们成熟,1 份,善与恶、恐惧,悔罪、圣咏,激烈的男高音咏叹调，警告轻慢审判的罪人,,,Johann Sebastian Bach
+y,l368,2,Des Höchsten Güte … So löschet im Eifer der rächende Richter,至高者的慈爱……施报的审判者怒中熄灭,1 份,善与恶、恐惧,信仰、圣咏,小号相伴的男低音咏叹调，描写审判者的忿怒,,,Johann Sebastian Bach
+y,l369,5,Leit uns mit deiner rechten Hand,用你的右手引领我们,1 份,信仰、圣咏,慰藉、呼告,末尾的四声部圣咏,,,Johann Sebastian Bach
+y,l371,,Non sa che sia dolore,不知悲伤为何物,1 份,离别,忧伤、海洋、赞美,送别一位即将返乡的学者,,,Johann Sebastian Bach
+y,l372,,"Zerreißet, zersprenget, zertrümmert die Gruft",撕裂、炸开、击碎那洞穴,1 份,风、赞美,传说、对话体、喜悦,风神应众神请求收起狂风，好让庆典顺利举行,,,Johann Sebastian Bach
+y,l373,,Der Geist hilft unser Schwachheit auf,圣灵扶助我们的软弱,1 份,信仰、慰藉,葬礼与追思、圣经经文、圣咏、双合唱,为托马斯学校校长葬礼写的双合唱经文歌,,,Johann Sebastian Bach
+y,l374,,"Jesus schläft, was soll ich hoffen",耶稣安睡，我还有何指望,1 份,恐惧、信仰,海洋、死亡、呼告,门徒在风浪中见耶稣沉睡的惊惶,,,Johann Sebastian Bach
+y,l376,,Das Liebesmahl der Apostel,使徒的爱宴,1 份,信仰、圣经故事,恐惧、慰藉、赞美,使徒受逼迫时聚集，圣灵降临使他们刚强,,,Richard Wagner
+y,l378,,Symphonie Nr. 8,第八交响曲,1 份,信仰、爱情,赞美、圣母、善与恶、希望,第一部分用拉丁文圣灵降临赞美诗，第二部分用《浮士德》终场,,,Gustav Mahler
+y,l380,,Enoch Arden,伊诺克·阿登,1 份,离别、真心与忠贞,海洋、孤独、死亡、婚礼,水手遇难多年后归来，发现妻子已经改嫁，便默默离去,,,Richard Strauss
+y,l382,,Die Wallfahrt nach Kevlaar,凯弗拉尔朝圣,1 份,信仰、死亡,亲情、圣母、失恋、慰藉,母亲带着心碎的儿子去凯弗拉尔朝圣，圣母夜里来治愈他,,,Engelbert Humperdinck
+y,x0,,Das klagende Lied,悲叹之歌,1 份,死亡、传说,亲情、善与恶、婚礼、叙事诗,弟弟被兄长杀害，用他的骨头做的笛子唱出真相,,,Gustav Mahler

@@ -374,7 +374,18 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"456110c5-abdb-5bf0-a86d-0b4735476f9f",  # where several songs start below the last one, as they do
+        shared = {"673359e5-2ab8-5f4a-b8f6-7b3ae787691c",  # Requiem
+                  "9a7807e9-84ad-5119-aa0d-4a6f5f516693",  # Elias
+                  "3bba1442-fd67-58fc-9bfe-495e9c95c467",  # Messe in C-Dur
+                  "b25277e3-0cfe-5a79-82f3-7a12f180cd8a",  # Paulus
+                  "a2b82b8e-a9db-53cd-9eff-877c3ea01c88",  # Die erste Walpurgisnacht
+                  "b392c97d-e6db-5fd7-acbb-25b9851c520d",  # Das Paradies und die Peri
+                  "be2299c8-c58e-586f-8832-4b85ff77960f",  # Große Messe in c-Moll
+                  "1b58af23-7dc1-5f79-8a4d-744bceb09477",  # Magnificat
+                  "e71bfecc-7e29-5708-8c56-b110c47328ec",  # Wachet auf, ruft uns die Stimme
+                  "d962d9c2-906e-5e98-bde6-005ab397b8e1",  # Was soll ich aus dir machen, Ephraim
+                  "c2f28b27-b580-5c18-b4e3-5da2b7810960",  # Es reifet euch ein schrecklich Ende
+                  "456110c5-abdb-5bf0-a86d-0b4735476f9f",  # where several songs start below the last one, as they do
                   "1f8260e0-abfc-57c4-9fa2-fc8b04a04adf",  # in the old complete edition of Op. 50
                   "e7443679-5420-5d55-a649-94ebb8d4099e",  # and of Op. 76,
                   "24a27fee-c501-5fe3-8ff1-e6235e522acc",  # in Fanny Hensel's Gartenlieder
