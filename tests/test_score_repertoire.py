@@ -345,7 +345,14 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"b52fa6fb-d87c-5637-a8ea-93a029ffbe79",  # Arkwright's choice of six Purcell songs
+        anthologies = {"25ea3404-49c1-5136-b618-1d91bd088c51",  # the two volumes of Thomson's Irish airs, numbered apart from WoO 152 to 154
+                       "7114594a-9418-5b4d-b6f1-8acfa2ad651e",
+                       "37966531-8515-595c-9220-3f16ee4850c2",  # Mendelssohn's complete songs, low and high
+                       "8bcb1e64-7531-5e94-b432-65189f3154de",
+                       "d37473cf-45f8-5fb3-80de-74634751da10",  # and his two-part songs, from several sets
+                       "1e0e405f-927e-56e3-be31-26dad3e4d620",  # Weber songs chosen by Peters
+                       "150c235b-b7e7-5c32-803f-f3825f6bb190",  # three separate Humperdinck songs under one cover
+                       "b52fa6fb-d87c-5637-a8ea-93a029ffbe79",  # Arkwright's choice of six Purcell songs
                        "ac5a7b72-c4c4-560b-b2cd-5abe0a5a08a3",  # Ditson's twelve Debussy songs, drawn from several sets
                        "dde0c43a-032e-5b03-93d6-9a96c6d74704",  # and the Boston Music Company's album of them
                        "d99c92a9-7882-51fc-9b50-a2f894c100d6",  # Litolff album of 32 songs under Mozart's name
@@ -366,7 +373,11 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"75b73c23-9d4f-5a03-a97a-dea6b500fa87",  # Schumann's Op. 79 begins some songs on the page where the last one ends,
+        shared = {"6f6fb40f-2780-53a2-9552-ba5eba91ad64",  # An die ferne Geliebte runs on without a break,
+                  "c80a0a2f-0240-55d8-a0d5-10418d2be444",  # WoO 154 No. 7 begins below the end of No. 6,
+                  "37966531-8515-595c-9220-3f16ee4850c2",  # so do Nos. 29 and 51 of the low Mendelssohn volume
+                  "1e0e405f-927e-56e3-be31-26dad3e4d620",  # and No. 6 of the Weber volume,
+                  "75b73c23-9d4f-5a03-a97a-dea6b500fa87",  # Schumann's Op. 79 begins some songs on the page where the last one ends,
                   "006d48ed-d109-4305-9fb6-fcbbd91372f2",  # WoO 32 prints two songs on a page,
                   "95575014-0080-5706-8e34-c2cad2f8cfa8",  # Op. 38 is scanned two printed pages to a PDF page,
                   "b665c7c4-2c66-53c0-9853-ad5b472fec33",  # one song of these volumes ends on the page where the next begins

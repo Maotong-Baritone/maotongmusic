@@ -204,6 +204,8 @@
     {"id": "composer-0200", "name": "Benjamin Godard", "name_zh": "本雅明·戈达尔", "route_key": "benjamin-godard", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0201", "name": "Émile Pessard", "name_zh": "埃米尔·佩萨尔", "route_key": "emile-pessard", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0202", "name": "Gabriel Pierné", "name_zh": "加布里埃尔·皮埃尔内", "route_key": "gabriel-pierne", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0203", "name": "Charles-Marie Widor", "name_zh": "夏尔-玛丽·维多尔", "route_key": "charles-marie-widor", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0203", "name": "Charles-Marie Widor", "name_zh": "夏尔-玛丽·维多尔", "route_key": "charles-marie-widor", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0204", "name": "Carl Maria von Weber", "name_zh": "韦伯", "route_key": "carl-maria-von-weber", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0205", "name": "Engelbert Humperdinck", "name_zh": "洪佩尔丁克", "route_key": "engelbert-humperdinck", "birth_year": null, "birth_year_source": null}
   ]
 }
