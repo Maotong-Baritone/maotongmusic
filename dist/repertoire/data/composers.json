@@ -242,6 +242,27 @@
     {"id": "composer-0238", "name": "Francesco Supriani", "name_zh": "苏普里亚尼", "route_key": "francesco-supriani", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0239", "name": "Salomone Rossi", "name_zh": "萨洛莫内·罗西", "route_key": "salomone-rossi", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0240", "name": "Marco Marazzoli", "name_zh": "马拉佐利", "route_key": "marco-marazzoli", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0241", "name": "Christoph Willibald Gluck", "name_zh": "格鲁克", "route_key": "christoph-willibald-gluck", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0241", "name": "Christoph Willibald Gluck", "name_zh": "格鲁克", "route_key": "christoph-willibald-gluck", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0242", "name": "Ottorino Respighi", "name_zh": "奥托里诺·雷斯庇基", "route_key": "ottorino-respighi", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0243", "name": "Giuseppe Martucci", "name_zh": "朱塞佩·马尔图奇", "route_key": "giuseppe-martucci", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0244", "name": "Alfredo Casella", "name_zh": "阿尔弗雷多·卡塞拉", "route_key": "alfredo-casella", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0245", "name": "Alfredo Catalani", "name_zh": "阿尔弗雷多·卡塔拉尼", "route_key": "alfredo-catalani", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0246", "name": "Arrigo Boito", "name_zh": "阿里戈·博伊托", "route_key": "arrigo-boito", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0247", "name": "Riccardo Zandonai", "name_zh": "里卡尔多·赞多纳伊", "route_key": "riccardo-zandonai", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0248", "name": "Saverio Mercadante", "name_zh": "萨韦里奥·梅尔卡丹特", "route_key": "saverio-mercadante", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0249", "name": "Luigi Gordigiani", "name_zh": "路易吉·戈尔迪贾尼", "route_key": "luigi-gordigiani", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0250", "name": "Filippo Marchetti", "name_zh": "菲利波·马尔凯蒂", "route_key": "filippo-marchetti", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0251", "name": "Fabio Campana", "name_zh": "法比奥·坎帕纳", "route_key": "fabio-campana", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0252", "name": "Luigi Arditi", "name_zh": "路易吉·阿尔迪蒂", "route_key": "luigi-arditi", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0253", "name": "Ciro Pinsuti", "name_zh": "奇罗·平苏蒂", "route_key": "ciro-pinsuti", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0254", "name": "Renato Brogi", "name_zh": "雷纳托·布罗吉", "route_key": "renato-brogi", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0255", "name": "Pier Adolfo Tirindelli", "name_zh": "皮耶尔·阿道夫·蒂林代利", "route_key": "pier-adolfo-tirindelli", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0256", "name": "Luigi Cherubini", "name_zh": "路易吉·凯鲁比尼", "route_key": "luigi-cherubini", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0257", "name": "Giovanni Sgambati", "name_zh": "乔瓦尼·斯甘巴蒂", "route_key": "giovanni-sgambati", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0258", "name": "Marco Enrico Bossi", "name_zh": "马尔科·恩里科·博西", "route_key": "marco-enrico-bossi", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0259", "name": "Lorenzo Perosi", "name_zh": "洛伦佐·佩罗西", "route_key": "lorenzo-perosi", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0260", "name": "Ermanno Wolf-Ferrari", "name_zh": "埃尔曼诺·沃尔夫-费拉里", "route_key": "ermanno-wolf-ferrari", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0261", "name": "Pietro Cimara", "name_zh": "彼得罗·奇马拉", "route_key": "pietro-cimara", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0262", "name": "Ildebrando Pizzetti", "name_zh": "伊尔德布兰多·皮泽蒂", "route_key": "ildebrando-pizzetti", "birth_year": null, "birth_year_source": null}
   ]
 }

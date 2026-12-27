@@ -374,7 +374,11 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"8a9fb63c-1213-559c-8973-fb5984c7e3df",  # Esther
+        shared = {"5d0dd73a-b62f-5f23-ba35-b6b8d28cccce",  # Petite messe solennelle
+                  "93758c26-1cbb-5392-ad65-6171c23b6132",  # Messa da Requiem
+                  "aa88d82f-eebc-5d07-8f38-0b10ae671fb9",  # Requiem in c-Moll
+                  "1403ab46-234e-5a0e-91a5-411e3d3762e1",  # Krönungsmesse in A-Dur
+                  "8a9fb63c-1213-559c-8973-fb5984c7e3df",  # Esther
                   "817dd020-5f89-56a3-8d49-fbc6c65c1e31",  # Esther
                   "25664d4e-efe1-52d3-968e-e32c003f0080",  # Jephtha
                   "90fc4299-5d13-5ce9-9124-a4187c48c624",  # Joshua
