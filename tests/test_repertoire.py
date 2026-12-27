@@ -139,10 +139,10 @@ assert.equal(S.works.size, 6);
 assert.equal(new Set([...S.works.values()].map(w => w.composer_id)).size, 6);
 assert.deepEqual([...new Set([...S.works.values()].flatMap(w => w.languages))].sort(), ['de','en','fr','it','ru','zh']);
 const scores = [...S.works.values()].flatMap(w => w.scoreLinks.map(s => s.public_id));
-assert.equal(scores.length, 11);
-assert.equal(new Set(scores).size, 11);
+assert.equal(scores.length, 14);
+assert.equal(new Set(scores).size, 14);
 assert.deepEqual(S.works.get('rep-0001').scoreLinks.map(s => s.role).sort(),
-    ['contained', 'standalone', 'standalone', 'standalone']);
+    ['contained', ...Array(6).fill('standalone')]);
 // Route keys must equal the site's composer IDs from the handoff.
 assert.deepEqual(formal.composers.slice(0, 6).map(c => C.routeKey(c.name)), ['giulio-caccini','wolfgang-amadeus-mozart',
     'gabriel-faure','sergei-rachmaninoff','ralph-vaughan-williams','罗忠镕']);

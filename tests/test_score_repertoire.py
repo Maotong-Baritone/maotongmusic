@@ -102,7 +102,7 @@ class ScoreReverseIndexTest(unittest.TestCase):
 
     def test_formal_relations_and_acceptance_table(self):
         self.js(r"""
-assert.equal(L.scoreCount, 11);
+assert.equal(L.scoreCount, 14);
 assert.equal(L.workCount, 6);
 const french = rows.filter(r => r.language === '法语');
 const cases = [
@@ -145,7 +145,7 @@ assert.notEqual(SR.linksFor(L2, F1)[0].version.id, SR.linksFor(L2, E1)[0].versio
 // Scores without a relation are untouched.
 const unlinked = rows.find(r => !SR.linksFor(L, r.public_id).length);
 assert.deepEqual(SR.linksFor(L, unlinked.public_id), []);
-assert.equal(L.byScore.size, 11);
+assert.equal(L.byScore.size, 14);
 """)
 
     def test_tag_counts_are_distinct_scores_and_search_covers_names(self):
