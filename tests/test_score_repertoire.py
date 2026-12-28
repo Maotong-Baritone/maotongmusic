@@ -345,7 +345,13 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"456110c5-abdb-5bf0-a86d-0b4735476f9f",  # Mendelssohn's part songs from eight sets
+        anthologies = {"7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
+                       "ec47ef6d-75fb-5bab-8b39-a76b13845c5f",  # Lyra Britannica
+                       "b1f57268-501c-5902-9c21-403f6b2042fa",  # Song Album: 17 Songs for Alto or Baritone
+                       "db613a20-c41f-594e-8fdc-c744b662e0ab",  # When Little Boys Sing
+                       "f693a77e-b896-5e14-a014-8107698c6e87",  # Folk-Songs from Various Counties
+                       "e4b419f5-3605-5d64-8ea5-8cad59869e22",  # Sea Tangle: Some More Songs of the Hebrides
+                       "456110c5-abdb-5bf0-a86d-0b4735476f9f",  # Mendelssohn's part songs from eight sets
                        "25ea3404-49c1-5136-b618-1d91bd088c51",  # the two volumes of Thomson's Irish airs, numbered apart from WoO 152 to 154
                        "7114594a-9418-5b4d-b6f1-8acfa2ad651e",
                        "37966531-8515-595c-9220-3f16ee4850c2",  # Mendelssohn's complete songs, low and high
@@ -374,7 +380,14 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"7b52ee26-5de7-59de-a502-724901127397",  # Giovanna d'Arco
+        shared = {"7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
+                  "ec47ef6d-75fb-5bab-8b39-a76b13845c5f",  # Lyra Britannica
+                  "35d04706-d2c0-5363-b82d-2670b234e395",  # Songs for the Lute, Viol and Voice
+                  "7cd54ec8-7c0b-5645-81f7-841868b45bfa",  # Four Songs for Voice and Violin
+                  "7d5433d4-e0b7-59b8-979e-d166108d8539",  # In a Persian Garden
+                  "08b2c087-d739-597e-a512-b0a4f97291f5",  # Songs from Mother Goose
+                  "073e8dd3-bcd8-5490-adb2-8fb0c66c08cf",  # English Folk-Chanteys
+                  "7b52ee26-5de7-59de-a502-724901127397",  # Giovanna d'Arco
                   "5d0dd73a-b62f-5f23-ba35-b6b8d28cccce",  # Petite messe solennelle
                   "93758c26-1cbb-5392-ad65-6171c23b6132",  # Messa da Requiem
                   "aa88d82f-eebc-5d07-8f38-0b10ae671fb9",  # Requiem in c-Moll
