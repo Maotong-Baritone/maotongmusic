@@ -249,7 +249,8 @@ class EncyclopediaTests(unittest.TestCase):
         with patch.object(build_pages, "OUTPUT", output), redirect_stdout(io.StringIO()):
             build_pages.build()
         validate_public_directory(output / "encyclopedia")
-        for filename in ("index.html", "data.json", "literature.html", "literature.json",
+        self.assertEqual(read_json(output / "data.json"), read_json(build_pages.ROOT / "data.json"))
+        for filename in ("index.html", "literature.html", "literature.json",
                          "js/app.js", "js/catalog-source.js", "js/literature.js", "js/score-comments.js",
                          "js/composer-index.js", "js/encyclopedia-composer-works.js",
                          "encyclopedia/mind-map.css", "encyclopedia/mind-map.js"):

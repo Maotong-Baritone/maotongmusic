@@ -6,6 +6,7 @@ backups.  Those files are deliberately excluded: public PDFs are served from R2.
 
 from __future__ import annotations
 
+import json
 import shutil
 from pathlib import Path
 
@@ -69,6 +70,11 @@ def build() -> None:
         destination = OUTPUT / relative_path
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
+        if relative_path == "data.json" and source.stat().st_size > PAGES_FILE_SIZE_LIMIT:
+            # 缩进约占两成体积；超限时只去掉缩进，内容不变。
+            records = json.loads(source.read_text(encoding="utf-8-sig"))
+            destination.write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n",
+                                   encoding="utf-8", newline="\n")
 
     for relative_path in PUBLIC_DIRECTORIES:
         source = ROOT / relative_path

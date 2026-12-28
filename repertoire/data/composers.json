@@ -263,6 +263,7 @@
     {"id": "composer-0259", "name": "Lorenzo Perosi", "name_zh": "洛伦佐·佩罗西", "route_key": "lorenzo-perosi", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0260", "name": "Ermanno Wolf-Ferrari", "name_zh": "埃尔曼诺·沃尔夫-费拉里", "route_key": "ermanno-wolf-ferrari", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0261", "name": "Pietro Cimara", "name_zh": "彼得罗·奇马拉", "route_key": "pietro-cimara", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0262", "name": "Ildebrando Pizzetti", "name_zh": "伊尔德布兰多·皮泽蒂", "route_key": "ildebrando-pizzetti", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0262", "name": "Ildebrando Pizzetti", "name_zh": "伊尔德布兰多·皮泽蒂", "route_key": "ildebrando-pizzetti", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0263", "name": "Gaspare Spontini", "name_zh": "加斯帕雷·斯蓬蒂尼", "route_key": "gaspare-spontini", "birth_year": null, "birth_year_source": null}
   ]
 }

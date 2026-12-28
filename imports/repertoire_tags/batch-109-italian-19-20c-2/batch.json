@@ -1,0 +1,542 @@
+{
+  "batch_id": "batch-109-italian-19-20c-2",
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0258",
+      "name": "Marco Enrico Bossi",
+      "route_key": "marco-enrico-bossi"
+    },
+    {
+      "status": "new",
+      "name": "Gaspare Spontini",
+      "name_zh": "加斯帕雷·斯蓬蒂尼",
+      "route_key": "gaspare-spontini"
+    }
+  ],
+  "works": [
+    {
+      "key": "l2",
+      "composer": "marco-enrico-bossi",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Giovanna d'Arco",
+      "title_zh": "圣女贞德",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Johanna d'Arc",
+        "Jeanne d'Arc"
+      ],
+      "catalog_number": "Op. 135",
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [
+        {
+          "name": "Luigi Orsini",
+          "name_zh": "路易吉·奥尔西尼"
+        }
+      ],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l3",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 1,
+      "title_original": "Paesaggio (Domremy)",
+      "title_zh": "风景（栋雷米）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Pastorale"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · G 大调 · 女高音独唱、混声合唱、钢琴",
+          "key": "G 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "02eacbd0-8240-5e40-b371-02265b4e3a9e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "l4",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 2,
+      "title_original": "Voci dal cielo",
+      "title_zh": "来自天上的声音",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Stimmen vom Himmel"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 两位女高音与女低音三重唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "25de44b1-ba55-53b9-8b54-40065544fee1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 26
+        }
+      ]
+    },
+    {
+      "key": "l5",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 3,
+      "title_original": "Intorno all'albero delle Fate",
+      "title_zh": "在仙女树旁",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Beim Baum der Feen"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 女高音独唱、混声合唱、童声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "9e0ffbf7-c69c-534f-b388-85e65c880fb8",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 26,
+          "page_end": 51
+        }
+      ]
+    },
+    {
+      "key": "l6",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 4,
+      "title_original": "La visione di S. Michele",
+      "title_zh": "圣弥额尔显现",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Erscheinung des Erzengels Michael"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 女高音独唱、男高音独唱、混声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f4c8d33a-cfc2-5e3f-96bf-fd723d8100b5",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 52,
+          "page_end": 65
+        }
+      ]
+    },
+    {
+      "key": "l7",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 5,
+      "title_original": "L'appello a Blois",
+      "title_zh": "布卢瓦的召集",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der Heerbann in Blois"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 女高音独唱、男声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "18f0f222-3e8e-5935-9fc4-6df9ae37550e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 66,
+          "page_end": 73
+        }
+      ]
+    },
+    {
+      "key": "l8",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 6,
+      "title_original": "Trionfale ingresso di Giovanna in Orléans",
+      "title_zh": "贞德凯旋进入奥尔良",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Feierlicher Einzug Johannas in Orléans"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 女高音独唱、混声合唱、男声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "0bb93434-5200-5f07-b3c1-5f0bb46c34da",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 74,
+          "page_end": 98
+        }
+      ]
+    },
+    {
+      "key": "l9",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 7,
+      "title_original": "La Cavalcata su Reims",
+      "title_zh": "策马奔向兰斯",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Der Ritt nach Reims"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · d 小调 · 女高音独唱、混声合唱、男声合唱、钢琴",
+          "key": "d 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c0557159-a11b-5776-b611-4a4311ab4805",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 99,
+          "page_end": 119
+        }
+      ]
+    },
+    {
+      "key": "l10",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 8,
+      "title_original": "L'Incoronazione di Re Carlo nella Cattedrale di Reims",
+      "title_zh": "查理国王在兰斯大教堂加冕",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Krönung König Karls in der Kathedrale zu Reims"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · D 大调 · 女高音独唱、男高音独唱、男低音独唱、混声合唱、童声合唱、钢琴",
+          "key": "D 大调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "2fa68ce0-d309-57f0-9af3-8cd5f4ec74cb",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 120,
+          "page_end": 151
+        }
+      ]
+    },
+    {
+      "key": "l11",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 10,
+      "title_original": "L'annuncio della cattura",
+      "title_zh": "被俘的消息",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Die Kunde von der Gefangennahme"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 男高音独唱、混声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dbbc7d8f-d2e8-5c12-9973-522fceb40799",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 166,
+          "page_end": 174
+        }
+      ]
+    },
+    {
+      "key": "l12",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 11,
+      "title_original": "Scena della prigione",
+      "title_zh": "狱中一场",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Im Gefängnis"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 女高音独唱、女低音独唱、男声合唱、钢琴",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "08dc26c9-35df-543c-93c4-e72f6054bfe1",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 174,
+          "page_end": 199
+        }
+      ]
+    },
+    {
+      "key": "l13",
+      "composer": "marco-enrico-bossi",
+      "parent_key": "l2",
+      "sequence": 12,
+      "title_original": "Martirio ed Apoteosi",
+      "title_zh": "殉难与升天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Tod und Verklärung"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "it"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《圣女贞德》，Leuckart版 · 降 e 小调 · 女高音独唱、男高音独唱、男低音独唱、混声合唱、童声合唱、钢琴",
+          "key": "降 e 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "01053146-d07f-55eb-8a43-9cc4246b2cac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "7b52ee26-5de7-59de-a502-724901127397",
+          "role": "contained",
+          "page_start": 200,
+          "page_end": 233
+        }
+      ]
+    },
+    {
+      "key": "l16",
+      "composer": "gaspare-spontini",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Tout deuil",
+      "title_zh": "一片哀伤",
+      "title_zh_status": "provisional",
+      "aliases": [],
+      "catalog_number": null,
+      "genre": "art-song",
+      "period": "romantic",
+      "languages": [
+        "fr"
+      ],
+      "text_authors": [
+        {
+          "name": "Comte Delagarde",
+          "name_zh": "德拉加德伯爵"
+        }
+      ],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "1820年版 · g 小调 · 独唱与钢琴",
+          "key": "g 小调",
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "68a57f8f-9417-5127-bcaa-e7de9f7c08a2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    }
+  ],
+  "add_versions": [],
+  "attach": []
+}
