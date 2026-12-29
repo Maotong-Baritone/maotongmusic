@@ -380,7 +380,21 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
+        shared = {"3b2a3d60-1307-5a11-b477-4d5e2e223043",  # Caractacus
+                  "d5d81681-4c4c-56cc-ba47-4d10815a0f88",  # The Banner of Saint George
+                  "00be299c-ed64-59a0-b0dc-f48ef76e008f",  # Job
+                  "834cbb66-bff9-523e-b803-2313a23c5683",  # King Saul
+                  "df727008-8f1b-572d-8272-60a875d33d97",  # Invocation to Music
+                  "f0044929-86bc-51d8-86c8-471c5a100b96",  # L'Allegro ed il Pensieroso
+                  "ac517b27-df14-51f7-9a62-f0a5f7a457a4",  # The Lotos-Eaters
+                  "92343d0e-fa96-5852-aab6-391f584d6f0d",  # Te Deum
+                  "70d6e2c5-7685-58c6-bf9d-f49d41f4d2fd",  # Mass in G major
+                  "5c6383e9-1c1c-5416-8149-4c69affd7aa8",  # The Voyage of Maeldune
+                  "4bfe4502-cf2f-591b-b135-0a217249e0e7",  # Eden
+                  "02109188-0b26-5863-b669-fb2208850c25",  # Scenes from The Song of Hiawatha
+                  "f8b9aaf1-51a4-5b68-8861-870035121478",  # Solomon
+                  "5bf9cf88-ad31-5c8d-8db2-57a810e329b4",  # The Holy Child
+                  "7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
                   "ec47ef6d-75fb-5bab-8b39-a76b13845c5f",  # Lyra Britannica
                   "35d04706-d2c0-5363-b82d-2670b234e395",  # Songs for the Lute, Viol and Voice
                   "7cd54ec8-7c0b-5645-81f7-841868b45bfa",  # Four Songs for Voice and Violin

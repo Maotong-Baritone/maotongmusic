@@ -394,6 +394,9 @@
     {"id": "composer-0390", "name": "Cecil Sharp", "name_zh": "塞西尔·夏普", "route_key": "cecil-sharp", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0391", "name": "Ernest John Moeran", "name_zh": "欧内斯特·约翰·莫兰", "route_key": "ernest-john-moeran", "birth_year": null, "birth_year_source": null},
     {"id": "composer-0392", "name": "Frederic Edward Weatherly", "name_zh": "弗雷德里克·爱德华·韦瑟利", "route_key": "frederic-edward-weatherly", "birth_year": null, "birth_year_source": null},
-    {"id": "composer-0393", "name": "Marjory Kennedy-Fraser", "name_zh": "玛乔丽·肯尼迪-弗雷泽", "route_key": "marjory-kennedy-fraser", "birth_year": null, "birth_year_source": null}
+    {"id": "composer-0393", "name": "Marjory Kennedy-Fraser", "name_zh": "玛乔丽·肯尼迪-弗雷泽", "route_key": "marjory-kennedy-fraser", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0394", "name": "William Byrd", "name_zh": "威廉·伯德", "route_key": "william-byrd", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0395", "name": "Arthur Sullivan", "name_zh": "阿瑟·沙利文", "route_key": "arthur-sullivan", "birth_year": null, "birth_year_source": null},
+    {"id": "composer-0396", "name": "Horatio Parker", "name_zh": "霍雷肖·帕克", "route_key": "horatio-parker", "birth_year": null, "birth_year_source": null}
   ]
 }
