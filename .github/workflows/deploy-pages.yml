@@ -40,6 +40,7 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import re
           from pathlib import Path
 
           root = Path('dist')
@@ -65,7 +66,7 @@ jobs:
           allowed_files = {'index.html', 'contact.html', 'resources.html',
                            'literature.html', 'literature.json', 'data.json', 'logs.json', 'site-config.json',
                            'score-comment.html'}
-          allowed_directories = {'css', 'js', 'img', 'lyrics', 'encyclopedia', 'repertoire'}
+          allowed_directories = {'css', 'js', 'img', 'lyrics', 'encyclopedia', 'repertoire', 'data'}
           paths = list(root.rglob('*'))
           for path in paths:
               relative = path.relative_to(root)
@@ -75,6 +76,8 @@ jobs:
                   allowed = allowed_directories if path.is_dir() else allowed_files
                   if path.name not in allowed:
                       raise SystemExit(f'Unexpected public path: {relative}')
+              elif relative.parts[0] == 'data' and not re.fullmatch(r'data/scores-\d{3,}\.json', relative.as_posix()):
+                  raise SystemExit(f'Unexpected catalogue path: {relative}')
               elif relative.parts[0] == 'encyclopedia' and relative.as_posix() not in encyclopedia_files:
                   raise SystemExit(f'Unexpected encyclopedia path: {relative}')
               elif relative.parts[0] == 'repertoire':

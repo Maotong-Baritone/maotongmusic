@@ -122,5 +122,23 @@
         }
         return Object.assign(data, {commentScoreIds});
     }
-    root.WebsiteCatalog = {load};
+
+    // The copy beside the page, used only without a published catalogue. A large one is an index of smaller files.
+    async function loadLocal(base = '') {
+        const read = async name => {
+            const response = await fetch(base + name, {cache: 'no-cache'});
+            if (!response.ok) throw new Error('无法读取乐谱目录');
+            return response.json();
+        };
+        const catalog = await read('data.json');
+        if (Array.isArray(catalog)) return catalog;
+        if (!catalog || catalog.schema_version !== 1 || !Array.isArray(catalog.parts) ||
+            !catalog.parts.every(name => /^data\/scores-\d{3,}\.json$/.test(name))) throw new Error('乐谱目录格式无效');
+        const parts = await Promise.all(catalog.parts.map(read));
+        if (!parts.every(Array.isArray)) throw new Error('乐谱目录格式无效');
+        const rows = parts.flat();
+        if (rows.length !== catalog.score_count) throw new Error('乐谱目录不完整');
+        return rows;
+    }
+    root.WebsiteCatalog = {load, loadLocal};
 })(window);

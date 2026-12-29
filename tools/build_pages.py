@@ -50,6 +50,40 @@ PUBLIC_FILES = (
 )
 PUBLIC_DIRECTORIES = ("css", "js", "img", "lyrics")
 PAGES_FILE_SIZE_LIMIT = 25 * 1024 * 1024
+CATALOG_PART_SIZE = 8 * 1024 * 1024
+
+
+def write_catalog(source: Path, output: Path) -> None:
+    """Copy data.json. Past the size limit, data.json becomes an index of smaller files with the same rows."""
+    if source.stat().st_size <= PAGES_FILE_SIZE_LIMIT:
+        shutil.copy2(source, output / "data.json")
+        return
+    records = json.loads(source.read_text(encoding="utf-8-sig"))
+    parts, size = [[]], 0
+    for record in records:
+        line = json.dumps(record, ensure_ascii=False, separators=(",", ":"))
+        length = len(line.encode("utf-8")) + 2
+        if parts[-1] and size + length > CATALOG_PART_SIZE:
+            parts.append([])
+            size = 0
+        parts[-1].append(line)
+        size += length
+    (output / "data").mkdir()
+    names = []
+    for number, lines in enumerate(parts, 1):
+        name = f"data/scores-{number:03d}.json"
+        (output / name).write_text("[" + ",\n".join(lines) + "]\n", encoding="utf-8", newline="\n")
+        names.append(name)
+    index = {"schema_version": 1, "score_count": len(records), "parts": names}
+    (output / "data.json").write_text(json.dumps(index) + "\n", encoding="utf-8", newline="\n")
+
+
+def read_catalog(output: Path) -> list:
+    """Read a built catalogue back, whole or in parts."""
+    catalog = json.loads((output / "data.json").read_text(encoding="utf-8-sig"))
+    if isinstance(catalog, list):
+        return catalog
+    return [row for name in catalog["parts"] for row in json.loads((output / name).read_text(encoding="utf-8"))]
 
 
 def build() -> None:
@@ -69,12 +103,10 @@ def build() -> None:
             raise FileNotFoundError(f"Required public file is missing: {relative_path}")
         destination = OUTPUT / relative_path
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, destination)
-        if relative_path == "data.json" and source.stat().st_size > PAGES_FILE_SIZE_LIMIT:
-            # 缩进约占两成体积；超限时只去掉缩进，内容不变。
-            records = json.loads(source.read_text(encoding="utf-8-sig"))
-            destination.write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n",
-                                   encoding="utf-8", newline="\n")
+        if relative_path == "data.json":
+            write_catalog(source, OUTPUT)
+        else:
+            shutil.copy2(source, destination)
 
     for relative_path in PUBLIC_DIRECTORIES:
         source = ROOT / relative_path

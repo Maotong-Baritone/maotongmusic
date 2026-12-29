@@ -36,6 +36,26 @@ vm.createContext(context);vm.runInContext(fs.readFileSync('js/catalog-source.js'
 })().catch(error=>{console.error(error);process.exitCode=1;});
 """)
 
+    def test_local_copy_is_read_whole_or_in_parts_and_never_partly(self):
+        self.run_js(r"""
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+let files={};const calls=[];
+const context={window:{},URL,Date,fetch:async(url,options)=>{calls.push(url);assert.equal(options.cache,'no-cache');
+  return {ok:url in files,json:async()=>files[url]};}};
+vm.createContext(context);vm.runInContext(fs.readFileSync('js/catalog-source.js','utf8'),context);
+const load=context.window.WebsiteCatalog.loadLocal,same=(a,b)=>assert.equal(JSON.stringify(a),JSON.stringify(b));
+const evaluate=code=>vm.runInContext(code,context);
+(async()=>{
+ files={'data.json':evaluate('[{id:1}]')};same(await load(),[{id:1}]);
+ const index=evaluate('({schema_version:1,score_count:3,parts:["data/scores-001.json","data/scores-002.json"]})');
+ files={'../data.json':index,'../data/scores-001.json':evaluate('[{id:3},{id:2}]'),'../data/scores-002.json':evaluate('[{id:1}]')};
+ same(await load('../'),[{id:3},{id:2},{id:1}]);
+ index.score_count=4;await assert.rejects(load('../'),/不完整/);index.score_count=3;
+ delete files['../data/scores-002.json'];await assert.rejects(load('../'),/无法读取/);
+ index.parts=['https://example.test/data/scores-001.json'];calls.length=0;await assert.rejects(load('../'),/格式无效/);same(calls,['../data.json']);
+})().catch(error=>{console.error(error);process.exitCode=1;});
+""")
+
     def test_score_page_does_not_resurrect_static_records_when_live_source_fails(self):
         self.run_js(PRELUDE+r"""
 const calls=[];context.console={...console,error(){}};

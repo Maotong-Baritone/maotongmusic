@@ -1,3 +1,4 @@
+import json
 import struct
 import subprocess
 import sys
@@ -35,6 +36,29 @@ class PagesBuildTest(unittest.TestCase):
                 nav = (output / name).read_text(encoding="utf-8").split("</nav>", 1)[0]
                 prefix = "../" if name.startswith("encyclopedia/") else ""
                 self.assertIn(f'href="{prefix}repertoire/index.html">声乐曲目库</a>', nav)
+
+    def test_catalogue_is_copied_until_it_is_too_large_then_split_without_loss(self):
+        rows = [{"id": number, "title": f"Lied {number} / 歌曲", "description": "说明" * 20} for number in range(300)]
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            source = folder / "source.json"
+            source.write_text(json.dumps(rows, ensure_ascii=False, indent=4), encoding="utf-8")
+            whole, split = folder / "whole", folder / "split"
+            whole.mkdir()
+            split.mkdir()
+            build_pages.write_catalog(source, whole)
+            self.assertEqual((whole / "data.json").read_bytes(), source.read_bytes())
+            self.assertEqual([p.name for p in whole.iterdir()], ["data.json"])
+            with patch.object(build_pages, "PAGES_FILE_SIZE_LIMIT", 20_000), \
+                    patch.object(build_pages, "CATALOG_PART_SIZE", 10_000):
+                build_pages.write_catalog(source, split)
+            index = json.loads((split / "data.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["score_count"], 300)
+            self.assertGreater(len(index["parts"]), 3)
+            self.assertEqual(sorted(p.relative_to(split).as_posix() for p in (split / "data").iterdir()), index["parts"])
+            self.assertTrue(all((split / name).stat().st_size <= 10_000 for name in index["parts"]))
+            self.assertEqual(build_pages.read_catalog(split), rows)
+            self.assertEqual(build_pages.read_catalog(whole), rows)
 
 
 def check_public_assets(output):

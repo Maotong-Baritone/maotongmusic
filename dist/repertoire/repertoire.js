@@ -106,11 +106,7 @@
         if (!config.ok) throw new Error('无法读取网站配置');
         const published = await root.WebsiteCatalog.load(await config.json(), {parts: ['scores']});
         if (published) return published.scores;
-        const local = await fetch('../data.json', {cache: 'no-cache'});
-        if (!local.ok) throw new Error('无法读取乐谱目录');
-        const rows = await local.json();
-        if (!Array.isArray(rows)) throw new Error('乐谱目录格式无效');
-        return rows;
+        return root.WebsiteCatalog.loadLocal('../');
     }
     function rebuild() {
         let catalog = null;

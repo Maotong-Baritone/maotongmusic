@@ -445,12 +445,11 @@ async function loadData() {
             changeLog = published.logs;
             publishedLyrics = published.lyrics || published.loadLyrics;
         } else {
-            const [dataRes, logRes] = await Promise.all([
-                fetch('data.json', { cache: 'no-cache' }),
+            const [localScores, logRes] = await Promise.all([
+                WebsiteCatalog.loadLocal(),
                 fetch('logs.json', { cache: 'no-cache' })
             ]);
-            if (!dataRes.ok) throw new Error('无法加载乐谱数据');
-            musicData = await dataRes.json();
+            musicData = localScores;
             if (logRes.ok) changeLog = await logRes.json();
             publishedLyrics = null;
         }
