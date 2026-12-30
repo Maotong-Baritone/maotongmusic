@@ -102,14 +102,14 @@ class ScoreReverseIndexTest(unittest.TestCase):
 
     def test_formal_relations_and_acceptance_table(self):
         self.js(r"""
-assert.equal(L.scoreCount, 14);
+assert.equal(L.scoreCount, 15);
 assert.equal(L.workCount, 6);
 const french = rows.filter(r => r.language === '法语');
 const cases = [
   [['tag-flowers'], 'all', null, 3], [['tag-longing'], 'all', null, 3],
   [['tag-flowers', 'tag-longing'], 'all', null, 1], [['tag-flowers', 'tag-longing'], 'any', null, 5],
   [['tag-longing'], 'all', french, 2], [['tag-emergence-english-pastoralism', 'tag-walking'], 'all', null, 1],
-  [['tag-late-romanticism'], 'all', null, 1], [['tag-post-wagnerianism'], 'all', null, 0]];
+  [['tag-late-romanticism'], 'all', null, 2], [['tag-post-wagnerianism'], 'all', null, 0]];
 for (const [tags, mode, items, n] of cases) assert.equal(run(tags, mode, items).items.length, n, tags.join('+') + ' ' + mode);
 assert.deepEqual(new Set(run(['tag-flowers', 'tag-longing'], 'all').items.map(r => r.public_id)), new Set(['6c16e1ac-815b-57c1-9913-a999df3fe2fd']));
 assert(titles(run(['tag-emergence-english-pastoralism', 'tag-walking'], 'all').items)[0].includes('vagabond'));
@@ -145,7 +145,7 @@ assert.notEqual(SR.linksFor(L2, F1)[0].version.id, SR.linksFor(L2, E1)[0].versio
 // Scores without a relation are untouched.
 const unlinked = rows.find(r => !SR.linksFor(L, r.public_id).length);
 assert.deepEqual(SR.linksFor(L, unlinked.public_id), []);
-assert.equal(L.byScore.size, 14);
+assert.equal(L.byScore.size, 15);
 """)
 
     def test_tag_counts_are_distinct_scores_and_search_covers_names(self):
@@ -383,7 +383,13 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"21a96118-d4ba-549b-a97e-befd562aa733",  # Chansons et rondes enfantines
+        shared = {"1240634b-a2aa-5c3a-9447-56c166e4ede6",  # 50 песен русского народа для мужского хора
+                  "cc7e89a2-1c71-5eb4-bd9d-31a6713756cd",  # Naše písně
+                  "6edf1295-d3d5-5a58-8939-db0fde19ee3d",  # Литургия св. Иоанна Златоуста
+                  "1b7c2797-8bd5-56bb-821c-374eedd2b40e",  # Пение церковных служб, выпуск I: Святой Великий пост
+                  "d3ae7cae-3ed8-517f-820b-89c5684ba64b",  # Пение церковных служб, выпуск VII: Ирмосы
+                  "5217485e-9e15-567e-a26c-bff3ec70f3a0",  # Пение церковных служб, выпуск VIII
+                  "21a96118-d4ba-549b-a97e-befd562aa733",  # Chansons et rondes enfantines
                   "fe256274-75b3-5426-a9ba-e6a7e1468add",  # Motets, livre premier
                   "8d0a12fa-9bc1-511f-b156-39d28a06be6c",  # Motets, livre troisième
                   "1a4622f2-3962-54cb-82ac-3a4245b9ef4e",  # The Promised Land
