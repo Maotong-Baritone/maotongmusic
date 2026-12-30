@@ -345,7 +345,10 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
+        anthologies = {"b742399a-df6c-5dfd-965e-82727ecaad02",  # Soprano Album
+                       "76a5e738-1bbe-5e6a-8cfc-afaaae31bc0a",  # Chansons de France pour les petits Français
+                       "21a96118-d4ba-549b-a97e-befd562aa733",  # Chansons et rondes enfantines
+                       "7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
                        "ec47ef6d-75fb-5bab-8b39-a76b13845c5f",  # Lyra Britannica
                        "b1f57268-501c-5902-9c21-403f6b2042fa",  # Song Album: 17 Songs for Alto or Baritone
                        "db613a20-c41f-594e-8fdc-c744b662e0ab",  # When Little Boys Sing
@@ -380,7 +383,15 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"3b2a3d60-1307-5a11-b477-4d5e2e223043",  # Caractacus
+        shared = {"21a96118-d4ba-549b-a97e-befd562aa733",  # Chansons et rondes enfantines
+                  "fe256274-75b3-5426-a9ba-e6a7e1468add",  # Motets, livre premier
+                  "8d0a12fa-9bc1-511f-b156-39d28a06be6c",  # Motets, livre troisième
+                  "1a4622f2-3962-54cb-82ac-3a4245b9ef4e",  # The Promised Land
+                  "ef1b26d8-33d3-5215-9cb2-8d3f9b3149ef",  # Les saintes Maries de la mer
+                  "fa60e03e-814c-55c0-a079-41535acfbdc1",  # Les elfes
+                  "6110c0fa-b996-5cf0-ad7c-b41465970d48",  # Balthazar
+                  "49b86af0-fb53-5b35-bb73-97e7cc01dee2",  # La gloire de Corneille
+                  "3b2a3d60-1307-5a11-b477-4d5e2e223043",  # Caractacus
                   "d5d81681-4c4c-56cc-ba47-4d10815a0f88",  # The Banner of Saint George
                   "00be299c-ed64-59a0-b0dc-f48ef76e008f",  # Job
                   "834cbb66-bff9-523e-b803-2313a23c5683",  # King Saul

@@ -1,0 +1,590 @@
+﻿确认,编号,序号,原题,中文题,谱件,建议核心标签,建议次要标签,依据,改后核心标签,改后次要标签,备注
+y,l2,,Leçons de Ténèbres,黑暗中的诵读,1 份,悔罪,忧伤、圣经经文、礼仪经文、通奏低音,圣周夜祷用的耶利米哀歌，三课,,,François Couperin
+y,l3,1,Première Leçon à une voix,第一课（独唱）,1 份,悔罪,忧伤、圣经经文、礼仪经文、通奏低音,哀叹耶路撒冷荒凉，劝人归向上主,,,François Couperin
+y,l4,2,Seconde Leçon à une voix,第二课（独唱）,1 份,悔罪,忧伤、圣经经文、礼仪经文、通奏低音,耶路撒冷追想昔日，痛悔罪过,,,François Couperin
+y,l5,3,Troisième Leçon à deux voix,第三课（二重唱）,1 份,忧伤,悔罪、圣经经文、礼仪经文、通奏低音,两个声部交织的哀歌，呼唤归向上主,,,François Couperin
+y,l8,,"Motets, livre premier",经文歌第一卷,1 份,信仰,赞美、圣经经文、通奏低音,一至三声部的拉丁经文歌十四首,,,André Campra
+y,l9,1,Paratum cor meum Deus,神啊，我心坚定,1 份,赞美,信仰、诗篇、音乐与歌唱、通奏低音,诗人心志坚定，要歌唱称颂上主,,,André Campra
+y,l10,2,O sacrum convivium,神圣的筵席,1 份,圣体圣事,信仰、赞美、礼仪经文、通奏低音,颂扬圣体圣事的筵席,,,André Campra
+y,l11,3,Quemadmodum desiderat cervus,如鹿切慕溪水,1 份,思念,信仰、诗篇、河流、通奏低音,灵魂渴慕上主，如鹿渴慕溪水,,,André Campra
+y,l12,4,Salve Regina,又圣母经,1 份,圣母,呼告、慰藉、礼仪经文、通奏低音,流泪谷中向圣母呼求,,,André Campra
+y,l13,5,Laudate Dominum in sanctis ejus,在圣所赞美上主,1 份,赞美,音乐与歌唱、信仰、诗篇、通奏低音,以各样乐器赞美上主,,,André Campra
+y,l14,6,Insere Domine pectori meo,主啊，求你将爱植入我心,1 份,爱火,信仰、呼告、通奏低音,祈求上主之爱充满内心,,,André Campra
+y,l15,7,Exurge Domine in adjutorium mihi,主啊，起来帮助我,1 份,呼告,信仰、征战隐喻、通奏低音,危难中呼求上主奋起救助,,,André Campra
+y,l16,8,Laudabit usque ad mortem,至死赞美,1 份,赞美,信仰、死亡、通奏低音,灵魂至死不停赞美上主,,,André Campra
+y,l17,9,Diligam te Domine fortitudo mea,主啊，我的力量，我爱你,1 份,信仰,赞美、诗篇、通奏低音,上主是我的力量与磐石,,,André Campra
+y,l18,10,In Domino gaudebo,我要因主喜乐,1 份,喜悦,信仰、赞美、通奏低音,因上主而欢欣,,,André Campra
+y,l19,11,Tota pulchra es amica mea,我的爱人，你全然美丽,1 份,圣母,圣经经文、赞美、春天、通奏低音,取自雅歌的赞美,,,André Campra
+y,l20,12,In te Domine spes unica mea,主啊，你是我唯一的盼望,1 份,希望,信仰、呼告、通奏低音,将唯一的盼望寄于上主,,,André Campra
+y,l21,13,Dissipa Domine,主啊，求你驱散,1 份,呼告,信仰、战争、和平、通奏低音,求上主驱散敌人，赐下平安,,,André Campra
+y,l22,14,Quam dilecta tabernacula tua,你的居所何等可爱,1 份,信仰,思念、诗篇、慰藉、通奏低音,渴慕住在上主的殿中,,,André Campra
+y,l24,,"Motets, livre second",经文歌第二卷,1 份,信仰,赞美、诗篇、通奏低音,一至三声部的拉丁经文歌十二首,,,André Campra
+y,l25,1,Jubilate Deo omnis terra,普天下当向神欢呼,1 份,喜悦,赞美、信仰、诗篇、通奏低音,普天下向上主欢呼,,,André Campra
+y,l26,2,"Ubi es, Deus meus, ubi es?",我的神，你在哪里？,1 份,思念,呼告、孤独、信仰、通奏低音,灵魂四处寻找隐藏的上主,,,André Campra
+y,l27,3,Ave Regina caelorum,天后，万福,1 份,圣母,赞美、礼仪经文、通奏低音,向天上母后致敬,,,André Campra
+y,l28,4,Ecce quam bonum,看哪，何等美善,1 份,和平,亲情、诗篇、慰藉、通奏低音,弟兄和睦同居何等美善,,,André Campra
+y,l29,5,Florete prata,草原啊，开花吧,1 份,春天,花卉、喜悦、赞美、通奏低音,召唤草原开花，同声欢庆,,,André Campra
+y,l30,6,Laudate Dominum de caelis,从天上赞美上主,1 份,赞美,信仰、诗篇、喜悦、通奏低音,天地万物齐声赞美,,,André Campra
+y,l31,7,Cantate Domino canticum novum,向主唱新歌,1 份,赞美,音乐与歌唱、喜悦、诗篇、通奏低音,向上主唱一首新歌,,,André Campra
+y,l32,8,Cum invocarem,我呼求的时候,1 份,慰藉,信仰、呼告、诗篇、夜晚、通奏低音,困苦中呼求，得以安然入睡,,,André Campra
+y,l33,9,Omnes gentes plaudite manibus,万民哪，你们要拍掌,1 份,喜悦,赞美、信仰、诗篇、通奏低音,万民拍掌向上主欢呼,,,André Campra
+y,l34,10,O Jesu amantissime,至爱的耶稣啊,1 份,爱火,信仰、呼告、通奏低音,向至爱的耶稣倾诉爱慕,,,André Campra
+y,l35,11,"Immensus es, Domine",主啊，你无边无量,1 份,赞美,信仰、通奏低音,颂扬上主的无限伟大,,,André Campra
+y,l36,12,Deus in adjutorium meum intende,神啊，求你快快救我,1 份,呼告,信仰、诗篇、通奏低音,急难中求上主速来救助,,,André Campra
+y,l38,,"Motets, livre troisième",经文歌第三卷,1 份,信仰,赞美、诗篇、通奏低音,独唱、二重唱与一首大合唱经文歌，共十一首,,,André Campra
+y,l39,1,Confitemini Domino,你们要称谢主,1 份,赞美,信仰、节庆与感恩、诗篇、通奏低音,称谢上主，因他的慈爱长存,,,André Campra
+y,l40,2,Benedicam Dominum,我要称颂主,1 份,赞美,信仰、诗篇、通奏低音,时时称颂上主,,,André Campra
+y,l41,3,O dulcis amor,甜蜜的爱啊,1 份,爱火,信仰、呼告、通奏低音,向甜蜜的神圣之爱倾诉,,,André Campra
+y,l42,4,Sub tuum praesidium,在你的护佑下,1 份,圣母,呼告、慰藉、礼仪经文、通奏低音,投靠圣母，求她护佑,,,André Campra
+y,l43,5,Deus misereatur nostri,愿神怜悯我们,1 份,信仰,呼告、赞美、诗篇、通奏低音,求上主怜悯赐福,,,André Campra
+y,l44,6,Pange lingua,歌颂吧，我的舌,1 份,圣体圣事,信仰、赞美、礼仪经文、通奏低音,歌颂圣体奥迹的赞美诗,,,André Campra
+y,l45,7,Cari Zephiri volate,亲爱的西风，飞吧,1 份,风,春天、花卉、喜悦、通奏低音,召唤西风吹拂，迎接喜乐,,,André Campra
+y,l46,8,"Cantemus, exultemus",让我们歌唱欢欣,1 份,喜悦,音乐与歌唱、赞美、通奏低音,两个声部同声欢唱,,,André Campra
+y,l47,9,Dominus regnavit,主作王,1 份,赞美,信仰、诗篇、海洋、通奏低音,上主作王，威严胜过大水之声,,,André Campra
+y,l48,10,In convertendo Dominus,当主使我们归回,1 份,喜悦,希望、泪水、诗篇、家国,流泪撒种的，必欢呼收割,,,André Campra
+y,l49,11,Quis ego Domine,主啊，我是谁,1 份,悔罪,信仰、呼告、通奏低音,人在上主面前自问卑微,,,André Campra
+y,l52,,Laboravi clamans,我因呼求困乏,1 份,绝望,呼告、信仰、诗篇、泪水,呼求到声嘶力竭，仍盼望上主,,,Jean-Philippe Rameau
+y,l54,,Grande Messe des morts,亡灵大弥撒,1 份,葬礼与追思,死亡、恐惧、信仰、礼仪经文,为阵亡将士而作的宏大安魂弥撒,,,Hector Berlioz
+y,l55,1,Requiem et Kyrie,永恒的安息与垂怜经,1 份,葬礼与追思,慰藉、死亡、信仰、礼仪经文,祈求亡者永得安息,,,Hector Berlioz
+y,l56,2,Dies irae,震怒之日,1 份,恐惧,死亡、善与恶、礼仪经文,末日审判来临的震怒景象,,,Hector Berlioz
+y,l57,3,Tuba mirum,号角奇妙的声音,1 份,死亡,恐惧、复活、礼仪经文,号角声中亡者复起受审,,,Hector Berlioz
+y,l58,4,Quid sum miser,可怜的我将说什么,1 份,悔罪,恐惧、死亡、孤独、礼仪经文,罪人面对审判无言以对,,,Hector Berlioz
+y,l59,5,Rex tremendae,威严的君王,1 份,恐惧,呼告、信仰、礼仪经文,向威严的君王呼求拯救,,,Hector Berlioz
+y,l60,6,Quaerens me,你为寻找我,1 份,悔罪,受难、呼告、无伴奏合唱、礼仪经文,基督为寻找罪人而受苦,,,Hector Berlioz
+y,l61,7,Lacrymosa,流泪之日,1 份,泪水,死亡、忧伤、葬礼与追思、礼仪经文,流泪的日子，亡者从尘土起来受审,,,Hector Berlioz
+y,l62,8,Domine Jesu Christe,主耶稣基督,1 份,葬礼与追思,信仰、呼告、死亡、礼仪经文,求主释放亡者灵魂,,,Hector Berlioz
+y,l63,9,Hostias,牺牲与祈祷,1 份,葬礼与追思,信仰、慰藉、礼仪经文,为亡者献上祭品与祈祷,,,Hector Berlioz
+y,l64,10,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Hector Berlioz
+y,l65,11,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Hector Berlioz
+y,l67,,Te Deum,感恩赞,1 份,赞美,信仰、节庆与感恩、礼仪经文,规模宏大的感恩颂歌，用三个合唱队,,,Hector Berlioz
+y,l68,1,Te Deum laudamus,天主，我们赞美你,1 份,赞美,信仰、节庆与感恩、礼仪经文,合唱与管风琴宏大对答的开场,,,Hector Berlioz
+y,l69,2,Tibi omnes,众天使向你欢呼,1 份,赞美,信仰、礼仪经文,天使与诸圣齐声称颂,,,Hector Berlioz
+y,l70,3,Dignare Domine,主啊，求你恩准,1 份,悔罪,信仰、呼告、礼仪经文,祈求这一日免于罪过,,,Hector Berlioz
+y,l71,4,"Christe, rex gloriae",基督，荣耀的君王,1 份,赞美,信仰、复活、礼仪经文,称颂战胜死亡的基督,,,Hector Berlioz
+y,l72,5,Te ergo quaesumus,因此我们恳求你,1 份,信仰,呼告、慰藉、礼仪经文,求主救助他宝血所赎的仆人,,,Hector Berlioz
+y,l73,6,Judex crederis,我们信你必来审判,1 份,恐惧,信仰、希望、礼仪经文,末日审判的宏伟终曲,,,Hector Berlioz
+y,l75,,L'enfance du Christ,基督的童年,1 份,圣诞,圣经故事、圣母、亲情、摇篮曲,希律王的噩梦、圣家逃往埃及与抵达赛伊斯,,,Hector Berlioz
+y,l76,,Tantum ergo,如此伟大的圣事,1 份,圣体圣事,信仰、赞美、礼仪经文,朝拜圣体的赞美诗,,,Hector Berlioz
+y,l78,,Messe du Sacré-Cœur de Jésus,圣心弥撒,1 份,信仰,赞美、礼仪经文、慰藉,献给耶稣圣心的弥撒,,,Charles Gounod
+y,l79,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l80,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l81,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l82,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l83,5,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,称颂奉主名而来的,,,Charles Gounod
+y,l84,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l86,,Messe solennelle de Sainte Cécile,圣塞西莉亚庄严弥撒,1 份,信仰,赞美、礼仪经文、音乐与歌唱,献给音乐主保圣塞西莉亚的弥撒,,,Charles Gounod
+y,l87,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l88,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l89,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l90,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l91,5,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,称颂奉主名而来的,,,Charles Gounod
+y,l92,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l93,7,Domine salvum,主啊，求你护佑,1 份,家国,信仰、呼告、礼仪经文,为国家与君主祈福,,,Charles Gounod
+y,l95,,"Troisième messe solennelle, dite de Pâques",第三庄严弥撒（复活节弥撒）,1 份,信仰,赞美、复活、礼仪经文,为复活节而作的庄严弥撒,,,Charles Gounod
+y,l96,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l97,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l98,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l99,4,Sanctus et Benedictus,圣哉经与降福经,1 份,赞美,信仰、喜悦、礼仪经文,颂唱圣哉，称颂奉主名而来的,,,Charles Gounod
+y,l100,5,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l102,,Messe chorale,圣咏弥撒,1 份,信仰,圣咏、赞美、礼仪经文,以天主教圣咏曲调为主题的弥撒,,,Charles Gounod
+y,l103,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l104,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l105,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l106,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l107,5,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,称颂奉主名而来的,,,Charles Gounod
+y,l108,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l110,,Messe dite de Clovis,克洛维弥撒,1 份,信仰,圣咏、赞美、礼仪经文,用格里高利圣咏写成，纪念克洛维受洗,,,Charles Gounod
+y,l111,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l112,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l113,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l114,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l115,5,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,称颂奉主名而来的,,,Charles Gounod
+y,l116,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l118,,Messe n° 2 aux sociétés chorales,第二弥撒（献给合唱团）,1 份,信仰,赞美、礼仪经文,为男声合唱团写的弥撒,,,Charles Gounod
+y,l119,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Charles Gounod
+y,l120,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,Charles Gounod
+y,l121,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,Charles Gounod
+y,l122,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l123,5,O salutaris,哦，救赎的祭品,1 份,圣体圣事,呼告、信仰、礼仪经文,向圣体祈求力量与帮助,,,Charles Gounod
+y,l124,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l125,7,Domine salvum,主啊，求你护佑,1 份,家国,信仰、呼告、礼仪经文,为国家与君主祈福,,,Charles Gounod
+y,l127,,"Chants sacrés, premier volume",圣歌集第一卷,1 份,信仰,圣体圣事、圣母、礼仪经文,独唱、二重唱与三重唱的拉丁圣歌二十首,,,Charles Gounod
+y,l128,1,O salutaris (n° 1),哦，救赎的祭品（第1首）,1 份,圣体圣事,呼告、信仰、礼仪经文,向圣体祈求力量与帮助,,,Charles Gounod
+y,l129,2,O salutaris (n° 2),哦，救赎的祭品（第2首）,2 份,圣体圣事,呼告、信仰、礼仪经文,向圣体祈求力量与帮助,,,Charles Gounod
+y,l130,3,O salutaris (n° 3),哦，救赎的祭品（第3首）,1 份,圣体圣事,呼告、信仰、礼仪经文,向圣体祈求力量与帮助,,,Charles Gounod
+y,l131,4,O salutaris (n° 4),哦，救赎的祭品（第4首）,1 份,圣体圣事,呼告、信仰、礼仪经文,向圣体祈求力量与帮助,,,Charles Gounod
+y,l132,5,Ave verum (n° 5),圣体颂（第5首）,1 份,圣体圣事,受难、信仰、礼仪经文,敬拜为世人受难的圣体,,,Charles Gounod
+y,l133,6,Ave verum (n° 6),圣体颂（第6首）,1 份,圣体圣事,受难、信仰、礼仪经文,敬拜为世人受难的圣体,,,Charles Gounod
+y,l134,7,Ave verum (n° 7),圣体颂（第7首）,1 份,圣体圣事,受难、信仰、礼仪经文,敬拜为世人受难的圣体,,,Charles Gounod
+y,l135,8,Ave verum (n° 8),圣体颂（第8首）,1 份,圣体圣事,受难、信仰、礼仪经文,敬拜为世人受难的圣体,,,Charles Gounod
+y,l136,9,Pie Jesu,慈悲的耶稣,1 份,葬礼与追思,慰藉、死亡、信仰、礼仪经文,祈求主赐亡者安息,,,Charles Gounod
+y,l137,10,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,Charles Gounod
+y,l138,11,Benedictus,降福经,1 份,赞美,慰藉、信仰、礼仪经文,称颂奉主名而来的,,,Charles Gounod
+y,l139,12,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,Charles Gounod
+y,l141,14,Ave verum (n° 14),圣体颂（第14首）,1 份,圣体圣事,受难、信仰、礼仪经文,敬拜为世人受难的圣体,,,Charles Gounod
+y,l142,15,Sub tuum praesidium,在你的护佑下,1 份,圣母,呼告、慰藉、礼仪经文,投靠圣母，求她护佑,,,Charles Gounod
+y,l143,16,Ave Regina caelorum,天后，万福,1 份,圣母,赞美、呼告、礼仪经文,向天上母后致敬,,,Charles Gounod
+y,l144,17,Regina cœli,天上的母后，欢乐吧,1 份,圣母,复活、喜悦、礼仪经文,复活期向圣母道贺,,,Charles Gounod
+y,l145,18,Laudate Dominum,万民，请赞美主,1 份,赞美,信仰、喜悦、诗篇,召唤万民赞美上主,,,Charles Gounod
+y,l146,19,Tota pulchra es,你全然美丽,1 份,圣母,赞美、礼仪经文,赞颂无玷的圣母,,,Charles Gounod
+y,l147,20,Da pacem,主啊，求你赐下和平,1 份,和平,信仰、呼告、礼仪经文,祈求主在我们的日子赐下和平,,,Charles Gounod
+y,l149,,Gallia,高卢,1 份,家国,战争、忧伤、圣经经文、悔罪,借耶利米哀歌哀悼普法战争中的法国,,,Charles Gounod
+y,l150,1,Quomodo sedet sola,何竟独坐,1 份,忧伤,家国、孤独、圣经经文,昔日繁华之城如今独坐如寡妇,,,Charles Gounod
+y,l151,2,Viae Sion lugent,锡安的道路悲伤,1 份,忧伤,家国、泪水、圣经经文,锡安道路荒凉，无人赴节,,,Charles Gounod
+y,l152,3,O vos omnes qui transitis per viam,你们一切过路的人啊,1 份,忧伤,呼告、圣经经文、受难,向过路人倾诉无比的痛苦,,,Charles Gounod
+y,l153,4,Jerusalem! Jerusalem!,耶路撒冷！耶路撒冷！,1 份,悔罪,呼告、信仰、希望、圣经经文,呼唤耶路撒冷归向上主,,,Charles Gounod
+y,l155,,Tobie,多比,1 份,亲情,圣经故事、信仰、慰藉、赞美,少年多比在天使带领下归来，治好父亲的眼睛,,,Charles Gounod
+y,l156,1,Introduction,引子,1 份,思念,亲情、圣经故事、忧伤,老多比夫妇哀叹儿子未归,,,Charles Gounod
+y,l157,2,Air et chœur: Ils ont dit,咏叹调与合唱：他们说,1 份,信仰,圣经故事、慰藉、对话体,老多比在众人面前坚持信仰,,,Charles Gounod
+y,l158,3,Récit et chœur,宣叙调与合唱,1 份,慰藉,信仰、圣经故事,众人与亚拿的对答,,,Charles Gounod
+y,l159,4,Récit et air,宣叙调与咏叹调,1 份,喜悦,亲情、圣经故事、对话体,天使领着少年多比归来,,,Charles Gounod
+y,l160,5,Récit et quatuor,宣叙调与四重唱,1 份,亲情,喜悦、圣经故事、对话体,一家人重逢,,,Charles Gounod
+y,l161,7,Récit et quatuor (n° 7),宣叙调与四重唱（第7首）,1 份,喜悦,圣经故事、信仰、赞美,父亲重见光明,,,Charles Gounod
+y,l162,8,Air de Raphaël: Bénissez Dieu,拉斐尔的咏叹调：你们要赞美神,1 份,赞美,信仰、圣经故事,天使拉斐尔劝人称谢上主,,,Charles Gounod
+y,l163,9,Final: Gloire à Dieu,终曲：荣耀归于神,1 份,赞美,喜悦、信仰、节庆与感恩,全体颂扬上主的大能,,,Charles Gounod
+y,l165,,La Rédemption,救赎,1 份,受难,圣经故事、复活、信仰、赞美,神圣三部曲，从创世、受难写到复活与五旬节,,,Charles Gounod
+y,l166,1,Prologue: The Creation,序幕：创世,1 份,圣经故事,信仰、黎明,混沌初开，上帝造出光,,,Charles Gounod
+y,l167,2,The Fall,堕落,1 份,善与恶,圣经故事、悔罪,人类受诱惑而堕落,,,Charles Gounod
+y,l168,3,Promise of Redemption,救赎的应许,1 份,希望,圣母、信仰、圣经故事,应许救主降临，天使报喜,,,Charles Gounod
+y,l169,4,The March to Calvary,走向各各他,1 份,受难,圣经故事、忧伤、行走、圣咏,耶稣被定罪，背负十字架上山,,,Charles Gounod
+y,l170,5,The Crucifixion,钉十字架,1 份,受难,圣经故事、悔罪、慰藉、对话体,耶稣被钉十字架，为众人求赦免,,,Charles Gounod
+y,l171,6,Mary at the Foot of the Cross,圣母在十字架下,1 份,圣母,受难、泪水、忧伤、圣经故事,耶稣把母亲托付给约翰,,,Charles Gounod
+y,l172,7,The Two Thieves,两个强盗,1 份,悔罪,受难、慰藉、圣经故事、对话体,悔改的强盗得到乐园的应许,,,Charles Gounod
+y,l173,8,The Death of Jesus,耶稣之死,1 份,受难,死亡、恐惧、圣经故事,天昏地暗，耶稣断气,,,Charles Gounod
+y,l174,9,The Centurion,百夫长,1 份,信仰,受难、圣经故事、赞美,百夫长承认耶稣是神的儿子,,,Charles Gounod
+y,l175,10,Mystic Chorus,神秘合唱,1 份,复活,赞美、喜悦、信仰,歌唱基督复活,,,Charles Gounod
+y,l176,11,The Holy Women at the Sepulchre,坟前的圣妇,1 份,复活,圣经故事、黎明、慰藉,清晨圣妇来到空坟,,,Charles Gounod
+y,l177,12,Jesus Appearing to the Holy Women,耶稣向圣妇显现,1 份,复活,圣经故事、喜悦、慰藉,复活的耶稣安慰圣妇,,,Charles Gounod
+y,l178,13,The Sanhedrim,公会,1 份,善与恶,圣经故事、对话体、反讽,祭司长收买兵丁散布谎言,,,Charles Gounod
+y,l179,14,The Holy Women before the Apostles,圣妇见使徒,1 份,喜悦,复活、圣经故事、信仰,圣妇报告复活的消息,,,Charles Gounod
+y,l180,15,Jesus Appearing to the Apostles: The Ascension,耶稣向使徒显现与升天,1 份,复活,赞美、圣经故事、信仰,耶稣差遣使徒，升入天上,,,Charles Gounod
+y,l181,16,Prophecy of the Pentecost,五旬节的预言,1 份,和平,希望、赞美、信仰,预言和平与爱的时代,,,Charles Gounod
+y,l182,17,The Descent of the Holy Ghost,圣灵降临,1 份,信仰,圣经故事、风、幻象,圣灵如火舌降在使徒身上,,,Charles Gounod
+y,l183,18,Hymn of the Apostles,使徒颂歌,1 份,赞美,信仰、圣咏、节庆与感恩,使徒宣告信仰，全曲终场,,,Charles Gounod
+y,l185,,Les sept paroles de Notre-Seigneur Jésus-Christ sur la croix,基督在十字架上的七言,2 份,受难,圣经经文、信仰、无伴奏合唱、慰藉,基督在十字架上的七句话,,,Charles Gounod
+y,l186,1,Prologue: Filiae Jerusalem,序曲：耶路撒冷的女子,2 份,受难,圣经经文、泪水、无伴奏合唱,劝耶路撒冷的女子不要为他哭,,,Charles Gounod
+y,l187,2,"Pater, dimitte illis",父啊，赦免他们,2 份,受难,悔罪、圣经经文、无伴奏合唱,第一言，为钉他的人求赦免,,,Charles Gounod
+y,l188,3,Hodie mecum eris in paradiso,今日你要同我在乐园里了,2 份,慰藉,受难、希望、圣经经文、无伴奏合唱,第二言，应许悔改的强盗,,,Charles Gounod
+y,l189,4,"Mulier, ecce filius tuus",母亲，看你的儿子,2 份,亲情,受难、圣母、圣经经文、无伴奏合唱,第三言，把母亲托付给门徒,,,Charles Gounod
+y,l190,5,"Deus meus, ut quid dereliquisti me",我的神，为什么离弃我,2 份,绝望,受难、孤独、圣经经文、无伴奏合唱,第四言，黑暗中的呼喊,,,Charles Gounod
+y,l191,6,Sitio,我渴了,2 份,受难,忧伤、圣经经文、无伴奏合唱,第五言，说他渴了,,,Charles Gounod
+y,l192,7,Consummatum est,成了,2 份,受难,死亡、圣经经文、无伴奏合唱,第六言，尝了醋后说成了,,,Charles Gounod
+y,l193,8,"Pater, in manus tuas",父啊，我将灵魂交在你手里,2 份,受难,死亡、信仰、圣经经文、无伴奏合唱,第七言，把灵魂交托给父,,,Charles Gounod
+y,l205,,Jérusalem,耶路撒冷,1 份,家国,忧伤、呼告、信仰,从《高卢》选段改成的独唱曲，哀叹荒凉的圣城,,,Charles Gounod
+y,l206,,Le ciel a visité la terre,天国降临大地,1 份,圣体圣事,信仰、爱火、慰藉,领圣体后感谢上主降临心中,,,Charles Gounod
+y,l207,,Bethléem,伯利恒,1 份,圣诞,圣经故事、赞美、田园景象,牧人朝拜马厩里的圣婴,,,Charles Gounod
+y,l209,,Les Béatitudes,八福,1 份,信仰,圣经故事、慰藉、善与恶、希望,据登山宝训写成的清唱剧，八段分述八种福,,,César Franck
+y,l210,1,Prologue,序幕,1 份,希望,信仰、圣经故事、慰藉,世人困苦，听见来自加利利的声音,,,César Franck
+y,l211,2,Bienheureux les pauvres d'esprit,虚心的人有福了,1 份,信仰,善与恶、圣经经文、慰藉,追求财富的人与基督的教导对照,,,César Franck
+y,l212,3,Bienheureux ceux qui sont doux,温柔的人有福了,1 份,慰藉,信仰、忧伤、圣经经文,大地悲叹，天上声音给予安慰,,,César Franck
+y,l213,4,Bienheureux ceux qui pleurent,哀恸的人有福了,1 份,泪水,慰藉、死亡、亲情、圣经经文,丧亲者与受奴役者的哀歌,,,César Franck
+y,l214,5,Bienheureux ceux qui ont faim et soif de la justice,饥渴慕义的人有福了,1 份,希望,信仰、善与恶、圣经经文,渴慕公义的男高音独唱与基督的回应,,,César Franck
+y,l215,6,Heureux les miséricordieux,怜恤人的人有福了,1 份,慰藉,善与恶、战争、圣经经文,受压迫者要复仇，天使劝人宽恕,,,César Franck
+y,l216,7,Bienheureux ceux qui ont le cœur pur,清心的人有福了,1 份,信仰,善与恶、对照、圣经经文,异教妇女、法利赛人与基督的教导,,,César Franck
+y,l217,8,Bienheureux les pacifiques,使人和睦的人有福了,1 份,和平,善与恶、战争、圣经经文,撒旦煽动仇恨，和平使者终得胜,,,César Franck
+y,l218,9,Bienheureux ceux qui souffrent persécution pour la justice,为义受逼迫的人有福了,1 份,信仰,善与恶、圣母、受难、圣经经文,撒旦最后的挑战与和散那的终场,,,César Franck
+y,l220,,Messe à trois voix,三声部弥撒,1 份,信仰,赞美、礼仪经文、慰藉,含著名的《天使的食粮》,,,César Franck
+y,l221,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,César Franck
+y,l222,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文,颂扬天上的荣耀,,,César Franck
+y,l223,3,Credo,信经,1 份,信仰,受难、复活、礼仪经文,宣认基督信仰,,,César Franck
+y,l224,4,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文,天使与众人齐颂圣哉,,,César Franck
+y,l225,5,Panis angelicus,天使的食粮,2 份,圣体圣事,信仰、赞美、礼仪经文,天使之粮成为世人之粮,,,César Franck
+y,l226,6,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯，赐下平安,,,César Franck
+y,l228,,Rébecca,利百加,1 份,爱情,圣经故事、田园景象、异乡、信仰,亚伯拉罕的仆人在井边为以撒选中利百加,,,César Franck
+y,l229,1,Sous l'ombre fraîche des palmiers,在棕榈的清凉树荫下,1 份,田园景象,夏天、女性叙述者、圣经故事,利百加的女伴在井边歇息,,,César Franck
+y,l230,2,Encore un jour qui fuit,又一天流逝了,1 份,时光流逝,女性叙述者、思念、圣经故事,利百加感叹时光，女伴应和,,,César Franck
+y,l231,3,Chœur des chameliers,骆驼夫合唱,1 份,行走,异乡、黎明、角色歌,骆驼商队唱着歌走过沙漠,,,César Franck
+y,l232,4,Ô Seigneur Dieu,主神啊,1 份,信仰,呼告、圣经故事,仆人以利以谢祈求指引,,,César Franck
+y,l233,5,"Seigneur, vous paraissez avoir fait longue route",先生，你似乎走了很远的路,1 份,对话体,圣经故事、婚礼、信仰,井边对答，仆人认出利百加,,,César Franck
+y,l234,6,Bien loin de nous tu vas partir,你将远离我们,1 份,离别,婚礼、异乡、圣经故事、希望,女伴与商队送别利百加,,,César Franck
+y,l236,,"Domine, non secundum",主啊，不要按我们的罪,1 份,悔罪,信仰、呼告、礼仪经文,求上主不要按罪过对待我们,,,César Franck
+y,l238,,O salutaris,哦，救赎的祭品,1 份,圣体圣事,信仰、呼告、礼仪经文,向圣体祈求力量与帮助,,,César Franck
+y,l240,,Marie-Magdeleine,抹大拉的马利亚,1 份,受难,圣经故事、悔罪、复活、爱火,抹大拉的马利亚悔改，见证受难与复活,,,Jules Massenet
+y,l241,1,Le soleil effleure la plaine,阳光轻抚平原,1 份,黎明,田园景象、圣经故事,马格达拉泉边清晨的众声,,,Jules Massenet
+y,l242,2,Méryem la Magdaléenne,抹大拉的梅丽昂,1 份,悔罪,女性叙述者、泪水、圣经故事,梅丽昂在泉边倾诉悔恨,,,Jules Massenet
+y,l243,3,"Écoute, Méryem",听着，梅丽昂,1 份,善与恶,圣经故事、角色歌,犹大劝梅丽昂回到享乐中,,,Jules Massenet
+y,l244,4,Raillez ma douleur,嘲笑我的痛苦吧,1 份,泪水,善与恶、圣经故事、对话体,众人羞辱梅丽昂,,,Jules Massenet
+y,l245,5,Vous qui flétrissez les erreurs des autres,你们这些谴责他人过错的人,1 份,慰藉,悔罪、圣经故事、对话体,耶稣斥责众人，安慰梅丽昂,,,Jules Massenet
+y,l246,6,"Va, sois illuminée",去吧，愿你得蒙光照,1 份,信仰,悔罪、赞美、圣经故事,第一幕终场，耶稣赦免梅丽昂,,,Jules Massenet
+y,l247,7,Le seuil est paré de fleurs rares,门前装点着奇花,1 份,花卉,喜悦、圣经故事,女仆们装扮屋子迎接耶稣,,,Jules Massenet
+y,l248,8,"Marthe, on m'a dit",马大，有人告诉我,1 份,对话体,善与恶、圣经故事,犹大试探马大,,,Jules Massenet
+y,l249,9,Voici que le soleil descend,太阳西沉,1 份,夜晚,赞美、信仰、圣经故事,姐妹迎接耶稣，同唱哈利路亚,,,Jules Massenet
+y,l250,10,"Marthe, va, fais préparer le festin",马大，去预备筵席,1 份,信仰,爱火、圣经故事、对话体,梅丽昂与耶稣的二重唱,,,Jules Massenet
+y,l251,11,"Maître, ah! combien tu nous causes d'alarmes",主啊，你让我们多么担忧,1 份,信仰,离别、圣经故事、慰藉,最后的晚餐，耶稣与门徒祈祷,,,Jules Massenet
+y,l252,12,Celui-là c'est Jésus,那就是耶稣,1 份,受难,圣经故事、善与恶,各各他山上众人的喧嚷,,,Jules Massenet
+y,l253,13,"Femme, éloigne-toi",妇人，走开,1 份,受难,泪水、死亡、圣经故事、女性叙述者,梅丽昂在十字架下,,,Jules Massenet
+y,l254,14,Qu'elle est lente à venir la douloureuse aurore,悲痛的黎明来得多么迟,1 份,黎明,葬礼与追思、泪水、圣经故事,梅丽昂与圣妇在坟前守候,,,Jules Massenet
+y,l255,15,Apparition et chœur des chrétiens,显现与基督徒合唱,1 份,复活,赞美、信仰、喜悦,复活的耶稣显现，信徒欢呼,,,Jules Massenet
+y,l257,,Ève,夏娃,1 份,圣经故事,爱情、善与恶、夜晚,从女人诞生写到堕落与诅咒,,,Jules Massenet
+y,l258,1,L'homme sommeille sous les palmes,人在棕榈树下沉睡,1 份,圣经故事,梦境、田园景象、信仰,天上的声音宣告女人诞生,,,Jules Massenet
+y,l259,2,"Homme, tu n'es plus seul",男人，你不再孤单,1 份,爱情,圣经故事、喜悦、对话体,亚当与夏娃初次相见,,,Jules Massenet
+y,l260,3,Ignorants de la vie,他们不懂人生,1 份,青春,圣经故事,叙述者讲述二人天真无知,,,Jules Massenet
+y,l261,4,Au premier sourire d'Ève,夏娃初次微笑时,1 份,喜悦,春天、花卉、圣经故事,万物因夏娃的微笑而欢欣,,,Jules Massenet
+y,l262,5,Femme qui viens écouter le silence,来倾听寂静的女人,1 份,夜晚,孤独、幻象、善与恶,黑夜的声音引诱夏娃,,,Jules Massenet
+y,l263,6,"Ô nuit, douce nuit",夜啊，温柔的夜,1 份,夜晚,孤独、女性叙述者、暗恋,夏娃在静夜中沉醉,,,Jules Massenet
+y,l264,7,Loin de l'homme endormi,远离沉睡的男人,1 份,善与恶,夜晚、幻象、圣经故事,夏娃听见智慧之树的召唤,,,Jules Massenet
+y,l265,8,Femme! tu n'as point versé de larmes,女人！你未曾流泪,1 份,泪水,善与恶、圣经故事,叙述者讲述夏娃摘下禁果,,,Jules Massenet
+y,l266,9,Aimons-nous! c'est vivre,相爱吧，这就是活着,1 份,爱情,爱火、善与恶、圣经故事,亚当夏娃沉醉于爱情,,,Jules Massenet
+y,l267,10,"Mais soudain, au milieu des extases",忽然，在狂喜之中,1 份,恐惧,圣经故事、善与恶,叙述者讲述诅咒来临,,,Jules Massenet
+y,l268,11,Pour avoir écouté les esprits de l'abîme,因你们听从深渊的灵,1 份,恐惧,善与恶、悔罪、圣经故事,天上的声音降下诅咒,,,Jules Massenet
+y,l270,,La Vierge,圣母,1 份,圣母,圣经故事、受难、赞美、亲情,圣母一生的四个场景：报喜、迦拿婚宴、受难日、升天,,,Jules Massenet
+y,l271,2,Le sommeil n'a pas quitté notre maison,睡意未离开我们的家,1 份,圣母,信仰、黎明、女性叙述者,马利亚清晨祈祷,,,Jules Massenet
+y,l272,3,Le Messager du Roi des Rois,万王之王的使者,1 份,赞美,圣母、圣经故事,天使合唱宣告使者来临,,,Jules Massenet
+y,l273,4,Je viens te saluer,我来向你致敬,1 份,圣母,圣经故事、对话体、信仰,天使加百列向马利亚报喜,,,Jules Massenet
+y,l274,5,Ah! quel somptueux festin,啊，多么丰盛的筵席,1 份,饮酒,婚礼、喜悦、圣经故事,迦拿婚宴上宾客欢唱,,,Jules Massenet
+y,l275,6,Simple comme un enfant,像孩子一样单纯,1 份,婚礼,青春、喜悦、女性叙述者,加利利少女歌唱新娘,,,Jules Massenet
+y,l276,7,Beaux danseurs de la Galilée,加利利的俊美舞者,1 份,舞曲节奏,婚礼、圣经故事,主人召唤舞者，接加利利舞曲,,,Jules Massenet
+y,l277,8,Miracle! J'en frémis encore,奇迹！我仍在战栗,1 份,信仰,圣经故事、饮酒、赞美,众人惊叹水变成酒,,,Jules Massenet
+y,l278,9,Ô mon fils! On t'acclame,我的儿！人们向你欢呼,1 份,亲情,圣母、恐惧、女性叙述者,众人欢呼时，圣母预感不幸,,,Jules Massenet
+y,l279,10,Gloire au Maître des Cités,荣耀归于众城之主,1 份,赞美,信仰、喜悦、圣经故事,迦拿一场的合唱终曲,,,Jules Massenet
+y,l280,11,Là-bas du côté du prétoire,在那边，衙门的方向,1 份,受难,圣母、泪水、圣经故事、恐惧,受难日圣母与众妇人听着远处喧嚷,,,Jules Massenet
+y,l281,12,Dans nos cœurs quelle douleur profonde,我们心中何等悲痛,1 份,离别,圣母、葬礼与追思、忧伤,使徒与圣母诀别,,,Jules Massenet
+y,l282,13,Éveille-toi du grand sommeil,从长眠中醒来吧,1 份,复活,圣母、赞美、圣经故事,天使唤醒圣母,,,Jules Massenet
+y,l283,14,Rêve infini! Divine extase!,无尽的梦！神圣的狂喜！,1 份,信仰,圣母、幻象、喜悦,圣母升天前的狂喜,,,Jules Massenet
+y,l284,15,Magnificat anima mea Dominum,我心尊主为大,1 份,赞美,圣母、信仰、喜悦,圣母升天，全曲终场,,,Jules Massenet
+y,l287,,Oratorio de Noël,圣诞清唱剧,2 份,圣诞,圣经经文、赞美、礼仪经文、信仰,用拉丁经文写的十段圣诞清唱剧,,,Saint-Saëns
+y,l288,2,Et pastores erant,有牧羊的人,1 份,圣诞,圣经故事、田园景象、圣经经文,天使向牧羊人报喜，众天使颂赞,,,Saint-Saëns
+y,l289,3,Expectans expectavi Dominum,我曾耐心等候上主,1 份,希望,信仰、诗篇、慰藉,耐心等候上主的独唱,,,Saint-Saëns
+y,l290,4,"Domine, ego credidi",主啊，我已相信,1 份,信仰,圣经经文、赞美,宣告基督是永生神的儿子,,,Saint-Saëns
+y,l291,5,Benedictus qui venit,奉主名来的当受赞美,1 份,赞美,信仰、诗篇、圣诞,迎接奉主名而来的,,,Saint-Saëns
+y,l292,6,Quare fremuerunt gentes,外邦为什么争闹,1 份,战争,善与恶、信仰、诗篇,万民骚动，终归荣耀于父,,,Saint-Saëns
+y,l293,7,Tecum principium,统治之权与你同在,1 份,赞美,信仰、圣诞、诗篇,三个独唱声部与竖琴的颂唱,,,Saint-Saëns
+y,l294,8,Laudate cœli,诸天啊，赞美吧,1 份,赞美,喜悦、慰藉、圣经经文,哈利路亚，天地同声欢乐,,,Saint-Saëns
+y,l295,9,"Consurge, filia Sion",锡安的女子，兴起吧,1 份,希望,喜悦、圣经经文、赞美,召唤锡安在夜里赞美,,,Saint-Saëns
+y,l296,10,Tollite hostias,献上祭物,1 份,赞美,信仰、喜悦、诗篇,全体齐唱的终曲,,,Saint-Saëns
+y,l299,,Le Déluge,洪水,1 份,善与恶,圣经故事、恐惧、海洋、和平,挪亚方舟与洪水的故事,,,Saint-Saëns
+y,l300,,The Promised Land,应许之地,1 份,信仰,圣经故事、圣经经文、家国、死亡,摩西带领以色列人走向应许之地,,,Saint-Saëns
+y,l301,1,Now the man Moses was very meek,摩西为人极其谦和,1 份,圣经故事,圣经经文、希望、双合唱,上帝差遣摩西带领百姓,,,Saint-Saëns
+y,l302,2,Then came the children of Israel,以色列人来到,1 份,圣经故事,善与恶、圣经经文,旷野缺水，百姓抱怨,,,Saint-Saëns
+y,l303,3,And the Lord spake unto Moses,上主对摩西说,1 份,圣经故事,圣经经文、信仰,上主命摩西吩咐磐石出水,,,Saint-Saëns
+y,l304,4,"Hear now, ye rebels",你们这些悖逆的人，听着,1 份,善与恶,圣经故事、圣经经文、角色歌,摩西斥责百姓,,,Saint-Saëns
+y,l305,5,And Moses lifted up his hand,摩西举起手,1 份,圣经故事,圣经经文、泪水、河流,磐石涌出水来,,,Saint-Saëns
+y,l306,6,Ill went it with Moses,摩西为他们受了亏损,1 份,悔罪,圣经故事、圣经经文,叙述摩西的过失与上主的怒气,,,Saint-Saëns
+y,l307,7,And the Lord spake unto Moses and Aaron,上主对摩西亚伦说,1 份,圣经故事,圣经经文、忧伤,上主不许二人进入应许之地,,,Saint-Saëns
+y,l308,8,Woe unto us that we have sinned,我们有祸了，因为犯了罪,1 份,悔罪,呼告、圣经故事,摩西与亚伦祈求怜悯,,,Saint-Saëns
+y,l309,9,Who knoweth the power of Thine anger,谁晓得你怒气的权势,1 份,恐惧,时光流逝、圣经经文、信仰,人在上主怒气前的敬畏,,,Saint-Saëns
+y,l310,10,The Lord will not always chide,上主不长久责备,1 份,慰藉,信仰、圣经经文、无伴奏合唱、双合唱,上主的慈爱永远长存,,,Saint-Saëns
+y,l311,11,And the Lord said unto Moses,上主对摩西说：你的死期近了,1 份,死亡,圣经故事、圣经经文,上主命摩西写下歌,,,Saint-Saëns
+y,l312,12,The Song of Moses,摩西之歌,1 份,赞美,圣经经文、信仰、呼告,摩西教导百姓的长歌,,,Saint-Saëns
+y,l313,13,"And the Lord said unto Moses, Get thee up",上主对摩西说：你上这山去,1 份,离别,死亡、圣经故事、慰藉,摩西在山上远望应许之地,,,Saint-Saëns
+y,l314,14,So Moses died,摩西死了,1 份,葬礼与追思,死亡、圣经故事、忧伤,摩西之死与百姓的哀悼,,,Saint-Saëns
+y,l315,15,His glory is great,他大有荣耀,1 份,赞美,信仰、喜悦、圣经经文,终场四重唱与合唱,,,Saint-Saëns
+y,l317,,Le feu céleste,天火,1 份,赞美,音乐与歌唱、幻象、夜晚,为1900年巴黎世博会作的康塔塔，歌颂电的光明,,,Saint-Saëns
+y,l318,,Ave Maria,圣母颂,1 份,圣母,信仰、赞美、礼仪经文,四声部合唱的圣母祷文,,,Saint-Saëns
+y,l319,,Ave Maria,圣母颂,1 份,圣母,信仰、赞美、礼仪经文,两个同声部的圣母祷文,,,Saint-Saëns
+y,l320,,Ave verum,圣体颂,1 份,圣体圣事,信仰、受难、礼仪经文,敬拜圣体的经文歌，女声四部,,,Saint-Saëns
+y,l321,,Deus Abraham,亚伯拉罕的上帝,1 份,婚礼,信仰、慰藉、礼仪经文,婚礼弥撒中的祝福,,,Saint-Saëns
+y,l323,,La légende de sainte Cécile,圣塞西莉亚传奇,1 份,信仰,音乐与歌唱、死亡、婚礼、赞美,为布绍尔的木偶诗剧写的配乐，讲圣塞西莉亚殉道,,,Ernest Chausson
+y,l324,2,Sur toi veillent les fils du Ciel,天国之子守护着你,1 份,慰藉,信仰、赞美,天使合唱守护塞西莉亚,,,Ernest Chausson
+y,l325,6,"Entends nos voix, Valérien",听我们的声音，瓦莱里安,1 份,信仰,呼告、幻象,天使向瓦莱里安歌唱,,,Ernest Chausson
+y,l326,7,Que d'étoiles dans vos cheveux,你们发间有多少星辰,1 份,信仰,夜晚、赞美、女性叙述者,塞西莉亚向天使歌唱,,,Ernest Chausson
+y,l327,10,"Ô Vierge, ta gloire est prochaine",贞女啊，你的荣耀近了,1 份,死亡,信仰、慰藉、赞美,天使预告殉道的荣耀,,,Ernest Chausson
+y,l328,11,Ô douloureuse fiancée,忧伤的新娘啊,1 份,忧伤,信仰、慰藉、婚礼,天使安慰受难的塞西莉亚,,,Ernest Chausson
+y,l329,12,Nous te déposerons,我们将安放你,1 份,葬礼与追思,慰藉、花卉、信仰,天使为她预备安息之所,,,Ernest Chausson
+y,l330,13,Mort du roi,国王之死,1 份,死亡,善与恶、信仰,国王死去的一场，朗诵与合唱,,,Ernest Chausson
+y,l331,15,Apparition de sainte Cécile,圣塞西莉亚显现,1 份,赞美,幻象、音乐与歌唱、信仰,圣塞西莉亚在荣光中显现,,,Ernest Chausson
+y,l333,,Tota pulchra es,你全然美丽,1 份,圣母,赞美、信仰、礼仪经文,赞颂无玷圣母的独唱经文歌,,,Ernest Chausson
+y,l334,,Pater noster,主祷文,1 份,信仰,呼告、圣经经文、礼仪经文,主祷文独唱,,,Ernest Chausson
+y,l336,,Pie Jesu,慈悲的耶稣,1 份,葬礼与追思,死亡、慰藉、信仰、礼仪经文,作曲家病榻上口述的绝笔，祈求永息,,,Lili Boulanger
+y,l338,,Messe des pauvres,穷人弥撒,1 份,信仰,圣咏、礼仪经文、悔罪,为自创教会写的弥撒，合唱与管风琴,,,Erik Satie
+y,l339,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文,恳求上主垂怜,,,Erik Satie
+y,l342,,Cantate Domino,你们当向主歌唱,1 份,赞美,信仰、音乐与歌唱、诗篇,向上主唱新歌的三声部颂歌,,,Vincent d'Indy
+y,l343,,Deus Israel,以色列的神,1 份,婚礼,信仰、无伴奏合唱、慰藉、礼仪经文,婚礼祝福的经文歌，分两段,,,Vincent d'Indy
+y,l345,,Messe à trois voix,三声部弥撒,1 份,信仰,礼仪经文、无伴奏合唱、调式写法、法国印象主义音乐,为女声写的无伴奏弥撒，没有信经,,,André Caplet
+y,l346,1,Kyrie,垂怜经,1 份,悔罪,呼告、信仰、礼仪经文、无伴奏合唱、法国印象主义音乐,恳求上主垂怜,,,André Caplet
+y,l347,2,Gloria,荣耀经,1 份,赞美,信仰、节庆与感恩、礼仪经文、无伴奏合唱、法国印象主义音乐,颂扬天上的荣耀,,,André Caplet
+y,l348,3,Sanctus,圣哉经,1 份,赞美,信仰、礼仪经文、无伴奏合唱、法国印象主义音乐,天使与众人齐颂圣哉,,,André Caplet
+y,l349,4,Agnus Dei,羔羊经,1 份,悔罪,和平、信仰、礼仪经文、无伴奏合唱、法国印象主义音乐,求神的羔羊怜悯，赐下平安,,,André Caplet
+y,l350,5,O salutaris,哦，救赎的祭品,1 份,圣体圣事,呼告、信仰、礼仪经文、无伴奏合唱、法国印象主义音乐,向圣体祈求力量与帮助,,,André Caplet
+y,l353,,Psaume LXXX,诗篇第80篇,1 份,信仰,呼告、家国、诗篇、希望,求上主使人民回转,,,Albert Roussel
+y,l355,,Cantique de Pâques,复活节颂歌,1 份,复活,喜悦、赞美、信仰,妇女在空墓前欢呼复活,,,Arthur Honegger
+y,l357,,Saint François d'Assise,阿西西的圣方济各,1 份,信仰,鸟、田园景象、赞美、慰藉,圣方济各从青年到去世的六个场景,,,Gabriel Pierné
+y,l358,1,La jeunesse de saint François,圣方济各的青年时代,1 份,青春,喜悦、舞曲节奏、传说,方济各与青年友人的欢乐时光,,,Gabriel Pierné
+y,l359,2,François et la Dame Pauvreté,方济各与贫穷夫人,1 份,信仰,对话体、幻象、拟人,贫穷夫人呼唤方济各,,,Gabriel Pierné
+y,l360,3,Le lépreux,麻风病人,1 份,慰藉,信仰、对话体、忧伤,方济各亲吻麻风病人,,,Gabriel Pierné
+y,l361,4,Sœur Claire,佳兰修女,1 份,信仰,对话体、慰藉、喜悦,方济各与佳兰相会,,,Gabriel Pierné
+y,l362,5,Les oiseaux,群鸟,1 份,鸟,赞美、春天、田园景象,方济各向群鸟讲道,,,Gabriel Pierné
+y,l363,6,Les stigmates,圣伤,1 份,受难,幻象、信仰、爱火,方济各在山上领受圣伤,,,Gabriel Pierné
+y,l364,7,Le cantique du soleil,太阳颂,1 份,赞美,信仰、田园景象、呼告,方济各唱出造物的赞歌,,,Gabriel Pierné
+y,l365,8,La mort de saint François,圣方济各之死,1 份,死亡,慰藉、信仰、鸟、赞美,方济各在弟兄中安然离世,,,Gabriel Pierné
+y,l367,,La croisade des enfants,儿童十字军,1 份,信仰,孩童、海洋、行走、死亡,中世纪孩子们走向耶路撒冷，遇难于海上,,,Gabriel Pierné
+y,l368,1,Le départ,出发,1 份,离别,孩童、夜晚、信仰、亲情,孩子们听到声音，离家上路,,,Gabriel Pierné
+y,l369,2,La grand'route,大路,1 份,行走,孩童、喜悦、春天、信仰,孩子们沿大路歌唱前行,,,Gabriel Pierné
+y,l370,3,La mer,大海,1 份,海洋,孩童、喜悦、希望,孩子们初见大海,,,Gabriel Pierné
+y,l371,4,Le Sauveur dans la tempête,风暴中的救主,1 份,死亡,海洋、恐惧、信仰、幻象,海上风暴，救主接纳孩子们,,,Gabriel Pierné
+y,l373,,Les enfants à Bethléem,伯利恒的孩子们,1 份,圣诞,孩童、田园景象、圣母、圣经故事,牧童跟随星星找到马厩里的圣婴,,,Gabriel Pierné
+y,l374,1,La plaine,平原,1 份,圣诞,孩童、田园景象、冬天、夜晚,牧童在平原上看见星光,,,Gabriel Pierné
+y,l375,2,L'étable,马厩,1 份,圣诞,孩童、圣母、喜悦、摇篮曲,孩子们在马厩朝拜圣婴,,,Gabriel Pierné
+y,l378,,Les sept paroles du Christ,基督临终七言,1 份,受难,圣经经文、死亡、信仰、慰藉,基督在十字架上的七句话，独唱与合唱,,,Théodore Dubois
+y,l379,1,O vos omnes,你们众人啊,1 份,忧伤,受难、圣母、圣经经文,引子，女高音哀叹无比的痛苦,,,Théodore Dubois
+y,l380,2,"Pater, dimitte illis",父啊，赦免他们,1 份,受难,悔罪、圣经经文、对话体,第一言，为钉他的人求赦免,,,Théodore Dubois
+y,l381,3,Hodie mecum eris in paradiso,今日你要同我在乐园里了,1 份,慰藉,受难、希望、圣经经文,第二言，应许悔改的强盗,,,Théodore Dubois
+y,l382,4,"Mulier, ecce filius tuus",母亲，看你的儿子,1 份,亲情,受难、圣母、泪水、圣经经文,第三言，把母亲托付给门徒,,,Théodore Dubois
+y,l383,5,"Deus meus, ut quid dereliquisti me",我的神，为什么离弃我,1 份,绝望,受难、孤独、圣经经文,第四言，被离弃的呼喊,,,Théodore Dubois
+y,l384,6,Sitio,我渴了,1 份,受难,善与恶、圣经经文,第五言，众人的嘲弄,,,Théodore Dubois
+y,l385,7,"Pater, in manus tuas",父啊，我将灵魂交在你手里,1 份,信仰,受难、死亡、圣经经文,第六言，把灵魂交托给父,,,Théodore Dubois
+y,l386,8,Consummatum est,成了,1 份,受难,死亡、恐惧、信仰、圣经经文,第七言与地震，末尾合唱敬拜基督,,,Théodore Dubois
+y,l388,,Le paradis perdu,失乐园,1 份,善与恶,圣经故事、战争、爱情、悔罪,据弥尔顿写撒旦反叛、人类堕落与审判,,,Théodore Dubois
+y,l389,1,In azure deeps of creation,在创世的蔚蓝深处,1 份,赞美,信仰、圣经故事,撒拉弗合唱与大天使,,,Théodore Dubois
+y,l390,2,"Sing on, ye servile minions",唱吧，卑贱的奴仆,1 份,善与恶,圣经故事、角色歌,撒旦的反叛之歌,,,Théodore Dubois
+y,l391,3,Of old thine angels adoring,昔日天使崇拜你,1 份,善与恶,战争、圣经故事,叛军的合唱,,,Théodore Dubois
+y,l392,4,"See, O Lord, these menacing masses",主啊，看这些逼近的大军,1 份,战争,善与恶、双合唱、圣经故事,叛军与忠诚天使交战,,,Théodore Dubois
+y,l393,5,"Yon gulf, O fallen foes",堕落的仇敌，那深渊,1 份,战争,善与恶、赞美、圣经故事,叛军坠入深渊，忠诚者欢呼,,,Théodore Dubois
+y,l394,6,In the fire everlasting,在永恒的烈火中,1 份,绝望,善与恶、恐惧,地狱中沉沦者的合唱,,,Théodore Dubois
+y,l395,7,"Thou, for whom we fell",我们为你而堕落,1 份,善与恶,对话体、绝望,群魔与撒旦商议,,,Théodore Dubois
+y,l396,8,Since the day whereon our host aspiring,自我军奋起之日,1 份,善与恶,征战隐喻、角色歌,撒旦立誓毁掉上帝的造物,,,Théodore Dubois
+y,l397,9,For a task wily and wilful,为一件狡诈的任务,1 份,善与恶,对话体、绝望,撒旦出发前往人间,,,Théodore Dubois
+y,l398,10,Fair the dawn appears,晨光显得多么美,1 份,黎明,田园景象、喜悦、圣经故事,乐园清晨，众灵歌唱,,,Théodore Dubois
+y,l399,11,"Father and Lord, to Whom we owe",父啊，主啊，我们蒙受你恩,1 份,信仰,赞美、黎明、圣经故事,亚当与夏娃晨祷，撒旦在旁窥听,,,Théodore Dubois
+y,l400,12,"When thou art passing, the roses",你走过时，玫瑰,1 份,爱情,花卉、田园景象、圣经故事,亚当与夏娃的二重唱,,,Théodore Dubois
+y,l401,13,"Truly, my heart in longing",真的，我心渴望,1 份,善与恶,圣经故事、对话体、孤独,夏娃独处，撒旦以声音引诱,,,Théodore Dubois
+y,l402,14,Here we have met at last,我们终于在此相会,1 份,善与恶,爱情、对话体、圣经故事,亚当夏娃受诱惑，与撒旦的重唱,,,Théodore Dubois
+y,l403,15,Ah! thou day so long awaited,啊，等待已久的日子,1 份,善与恶,角色歌、圣经故事,撒旦得胜的咏叹调,,,Théodore Dubois
+y,l404,16,Heav'nward from mournful voices,哀声升向天上,1 份,悔罪,忧伤、圣经故事,撒拉弗哀叹人类堕落,,,Théodore Dubois
+y,l405,17,Pardon the woman,宽恕这女人吧,1 份,悔罪,恐惧、爱情、圣经故事,雷电中亚当夏娃互相求情,,,Théodore Dubois
+y,l406,18,See yonder plain forbidding,看那荒凉的平原,1 份,恐惧,劳动者、圣经故事,大天使预言人间苦难,,,Théodore Dubois
+y,l407,19,O God avenging and righteous,施报而公义的神啊,1 份,悔罪,呼告、希望、圣经故事,众人祈求上主怜悯,,,Théodore Dubois
+y,l408,20,O man! O woman! take heart,男人啊，女人啊，振作吧,1 份,希望,慰藉、赞美、信仰、圣经故事,圣子应许救赎，合唱终场,,,Théodore Dubois
+y,l410,,Ave Maria (n° 1),圣母颂（第1首）,1 份,圣母,信仰、赞美、礼仪经文,向圣母致敬祈求的独唱,,,Théodore Dubois
+y,l411,,Ave Maria (n° 2),圣母颂（第2首）,1 份,圣母,信仰、赞美、礼仪经文,向圣母致敬祈求的男高音独唱,,,Théodore Dubois
+y,l412,,Agnus Dei (n° 5),羔羊经（第5首）,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯赐平安,,,Théodore Dubois
+y,l413,,Agnus Dei (n° 10),羔羊经（第10首）,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯赐平安,,,Théodore Dubois
+y,l415,,Les saintes Maries de la mer,海边圣马利亚,1 份,信仰,海洋、传说、异乡、赞美,三位马利亚渡海来到普罗旺斯传教的传说,,,Émile Paladilhe
+y,l416,1,"Hâtons-nous, hâtons-nous",快些，快些,1 份,葬礼与追思,黎明、圣经故事、女性叙述者,三位马利亚赶往坟墓,,,Émile Paladilhe
+y,l417,2,Ne pleurez pas,不要哭泣,1 份,复活,慰藉、圣经故事,天使在坟前的话,,,Émile Paladilhe
+y,l418,3,Jésus va par les chemins,耶稣走在路上,1 份,复活,赞美、圣经故事,天上的童声合唱,,,Émile Paladilhe
+y,l419,4,Le Seigneur est ressuscité,主复活了,1 份,复活,信仰、喜悦、对话体,使徒约翰与信徒宣告复活,,,Émile Paladilhe
+y,l420,5,Et maintenant il faut nous dire adieu,如今我们该道别了,1 份,离别,信仰、异乡、圣经故事,彼得与众人话别，分赴各地,,,Émile Paladilhe
+y,l421,6,Alléluia,哈利路亚,1 份,赞美,喜悦、信仰,使徒与信徒的合唱,,,Émile Paladilhe
+y,l422,7,Parmi les fleurs et les palmes,在鲜花与棕榈之间,1 份,信仰,花卉、思念、赞美,三位马利亚与众人的祈祷,,,Émile Paladilhe
+y,l423,8,Ah! les Pharisiens,啊，法利赛人,1 份,恐惧,善与恶、圣经故事,兵丁与法利赛人闯入,,,Émile Paladilhe
+y,l424,9,Nous subirons vos fureurs,我们愿承受你们的狂怒,1 份,信仰,受难、真心与忠贞,三位马利亚坚定不移,,,Émile Paladilhe
+y,l425,10,Que dès l'aube prochaine,明日天一亮,1 份,善与恶,离别、海洋,法利赛首领判众人流放海上,,,Émile Paladilhe
+y,l426,11,La faim est sans horreur,饥饿并不可怕,1 份,信仰,死亡、真心与忠贞、希望,基督徒甘愿受苦,,,Émile Paladilhe
+y,l427,12,En vain sur la mer sans bornes,徒然在无边的海上,1 份,海洋,绝望、异乡、信仰,基督徒被弃于海上,,,Émile Paladilhe
+y,l428,13,La mer est douce et le ciel pur,海面温柔，天空清澈,1 份,海洋,夜晚、慰藉、女性叙述者,抹大拉的马利亚在静夜歌唱,,,Émile Paladilhe
+y,l429,14,Celui qui croit en moi,信我的人,1 份,慰藉,信仰、海洋、幻象,耶稣的灵在风暴中安慰众人,,,Émile Paladilhe
+y,l430,15,Le Seigneur a parlé,主说话了,1 份,信仰,海洋、希望、赞美,基督徒重获信心,,,Émile Paladilhe
+y,l431,16,Dans la vigne où vont les grives,在斑鸫飞往的葡萄园,1 份,田园景象,鸟、喜悦、饮酒,普罗旺斯少男少女的节庆合唱,,,Émile Paladilhe
+y,l432,17,Qui craint les cornes du taureau,谁怕公牛的角,1 份,舞曲节奏,节庆与感恩、喜悦、田园景象,轮舞与狂欢合唱,,,Émile Paladilhe
+y,l433,18,Gloire à Dieu,荣耀归于神,1 份,赞美,海洋、信仰,海上传来基督徒的歌声,,,Émile Paladilhe
+y,l434,19,"Étrangers, parlez-nous",异乡人，请告诉我们,1 份,异乡,对话体、信仰,拉撒路回答当地人的询问,,,Émile Paladilhe
+y,l435,20,Frappé d'une mort terrible,遭受可怕的死,1 份,受难,圣经故事、忧伤,撒罗米讲述基督受难,,,Émile Paladilhe
+y,l436,21,L'anathème pesait sur moi,诅咒曾压在我身上,1 份,悔罪,慰藉、女性叙述者、信仰,抹大拉的马利亚自述得救,,,Émile Paladilhe
+y,l437,22,Vers ses bourreaux,面向行刑者,1 份,受难,慰藉、信仰、圣经故事,雅各的母亲马利亚与众人的述说,,,Émile Paladilhe
+y,l438,23,Ô prodige,奇迹啊,1 份,信仰,赞美、泪水、传说,泉水涌出，众人惊叹,,,Émile Paladilhe
+y,l439,24,Dites comme nous,跟我们同说,1 份,赞美,信仰、喜悦,全剧终场，众人归信,,,Émile Paladilhe
+y,l441,,Premier miracle de Jésus,耶稣的第一个奇迹,1 份,圣经故事,孩童、鸟、信仰,童年耶稣行的奇迹,,,Émile Paladilhe
+y,l443,,Les elfes,小精灵,1 份,传说,爱情、幻象、夜晚、真心与忠贞,苏格兰高地上，精灵与恶灵拆散一对恋人,,,Gabriel Pierné
+y,l444,2,Sur les vertes bruyères,在青翠的石南地上,1 份,舞曲节奏,喜悦、田园景象,苏格兰青年男女起舞,,,Gabriel Pierné
+y,l445,3,"Viens! viens, ô ma fiancée",来吧，来吧，我的新娘,1 份,爱情,夜晚、婚礼、行走,帕特里克与简的二重唱,,,Gabriel Pierné
+y,l446,4,"Tu m'appartiens, ô ma conquête",你属于我，我的猎物,1 份,善与恶,角色歌、河流,恶灵奥尔穆德得意的咏叹调,,,Gabriel Pierné
+y,l447,5,"Qui que tu sois, dont le rire infernal",不论你是谁，发出地狱般的笑,1 份,恐惧,对话体、善与恶,帕特里克与简面对恶灵,,,Gabriel Pierné
+y,l448,6,"Elle est à nous, la vierge blonde",她归我们了，金发的姑娘,1 份,善与恶,恐惧、幻象,恶灵们的合唱,,,Gabriel Pierné
+y,l449,7,Ah! ne te verrai-je plus,啊，我再也见不到你了吗,1 份,绝望,离别、思念,帕特里克失去简的哀叹,,,Gabriel Pierné
+y,l450,8,"Venez, follets moqueurs",来吧，爱捉弄人的小精灵,1 份,舞曲节奏,幻象、喜悦,精灵们的合唱,,,Gabriel Pierné
+y,l451,9,Je maudis ma puissance,我诅咒自己的力量,1 份,孤独,女性叙述者、忧伤,精灵女王厌倦永生的咏叹调,,,Gabriel Pierné
+y,l452,10,"Enfants, bondissez d'allégresse",孩子们，欢跳吧,1 份,喜悦,舞曲节奏、角色歌,恶灵召唤众灵欢舞,,,Gabriel Pierné
+y,l453,11,Ce séjour enchanté,这迷人的居所,1 份,对话体,幻象、孤独,精灵女王与简的二重唱,,,Gabriel Pierné
+y,l454,12,Scène et chœur,场景与合唱,1 份,幻象,对话体、传说,第二部中的场景与合唱,,,Gabriel Pierné
+y,l455,13,"Ô Patrick, ô mon fiancé",帕特里克，我的未婚夫,1 份,真心与忠贞,思念、女性叙述者,简思念恋人,,,Gabriel Pierné
+y,l456,14,Ô honte! ô désespoir suprême,耻辱啊，极度的绝望,1 份,嫉妒,绝望、角色歌,奥尔穆德求爱遭拒的愤怒,,,Gabriel Pierné
+y,l457,15,Redoutables génies,可怕的精灵们,1 份,战争,善与恶、双合唱、恐惧,恶灵与精灵的双合唱,,,Gabriel Pierné
+y,l458,16,Que l'aube naît limpide,黎明多么清澈,1 份,黎明,孤独、田园景象、时光流逝,第三部开场，山中隐居处的清晨,,,Gabriel Pierné
+y,l459,17,"Oui, je retrouve sa tendresse",是的，我重获她的柔情,1 份,爱情,喜悦、真心与忠贞,恋人重逢的二重唱,,,Gabriel Pierné
+y,l460,18,Chœur final,终场合唱,1 份,爱情,喜悦、真心与忠贞、赞美,精灵为忠贞的爱人加冕,,,Gabriel Pierné
+y,l463,,"Noël, ou Le mystère de la Nativité",圣诞，或耶稣降生的奥迹,1 份,圣诞,圣经故事、圣母、摇篮曲、赞美,为布绍尔的木偶诗剧写的圣诞配乐,,,Paul Vidal
+y,l464,8,Chœur des anges,天使合唱,1 份,圣诞,赞美、夜晚,天使歌唱圣诞,,,Paul Vidal
+y,l465,9,Chanson de Marjolaine,马若兰之歌,1 份,角色歌,女性叙述者、田园景象,剧中牧女马若兰的歌,,,Paul Vidal
+y,l466,14,Berceuse de la Sainte Vierge,圣母摇篮曲,1 份,摇篮曲,圣母、圣诞、亲情,圣母哄圣婴入睡,,,Paul Vidal
+y,l467,15,Chœur d'anges invisibles,隐身天使合唱,1 份,赞美,圣诞、幻象,看不见的天使合唱，全剧终场,,,Paul Vidal
+y,l470,,Psaume XXIII: Domini est terra,诗篇第23篇：大地属于上主,1 份,赞美,信仰、诗篇,大地属于上主，迎接荣耀的君王,,,Charles Lefebvre
+y,l472,,Balthazar,伯沙撒,1 份,善与恶,圣经故事、饮酒、恐惧、战争,伯沙撒王宴饮渎神，但以理解读墙上的字,,,Alexandre Guilmant
+y,l473,1,Chœur des courtisans et des favorites,廷臣与宠姬合唱,1 份,饮酒,节庆与感恩、善与恶、圣经故事,王宫夜宴上的欢歌,,,Alexandre Guilmant
+y,l474,2,Air de Balthazar,伯沙撒的咏叹调,1 份,善与恶,饮酒、圣经故事、角色歌,伯沙撒下令取来圣殿的器皿,,,Alexandre Guilmant
+y,l475,3,Prenez garde!,当心！,1 份,恐惧,圣经故事、善与恶,但以理警告众人,,,Alexandre Guilmant
+y,l476,4,Qui vient troubler notre fête,谁来扰乱我们的宴席,1 份,恐惧,饮酒、圣经故事,廷臣惊讶于不速之客,,,Alexandre Guilmant
+y,l477,5,Malgré notre audace,尽管我们大胆,1 份,恐惧,善与恶、圣经故事,墙上现字，众人战栗,,,Alexandre Guilmant
+y,l478,6,Récit et air de Daniel,但以理的宣叙调与咏叹调,1 份,善与恶,圣经故事、恐惧、信仰,但以理宣告王国将亡,,,Alexandre Guilmant
+y,l479,7,Malgré notre audace (reprise),尽管我们大胆（再现）,1 份,恐惧,善与恶、圣经故事,众人战栗的合唱再现,,,Alexandre Guilmant
+y,l480,8,Chant des guerriers mèdes et chœur final,米底战士之歌与终曲合唱,1 份,战争,赞美、圣经故事、信仰,米底军攻入，全曲终场,,,Alexandre Guilmant
+y,l482,,Échos du mois de Marie,圣母月的回声,1 份,圣母,赞美、信仰、花卉,献给圣母月的法语圣歌十首,,,Alexandre Guilmant
+y,l483,1,Reine du ciel,天上的母后,1 份,圣母,赞美、信仰,向天上的母后致敬,,,Alexandre Guilmant
+y,l484,2,À l'ombre de vos ailes,在你羽翼的荫庇下,1 份,慰藉,圣母、信仰,投靠圣母的荫庇,,,Alexandre Guilmant
+y,l485,3,Les gloires de Marie,马利亚的荣耀,1 份,赞美,圣母、信仰,颂扬圣母的荣耀,,,Alexandre Guilmant
+y,l486,4,Ô Vierge immaculée,无玷的童贞女啊,1 份,圣母,呼告、信仰,向无玷圣母祈求,,,Alexandre Guilmant
+y,l487,5,"Salut, ô Marie",马利亚，向你致敬,1 份,圣母,赞美、信仰,向圣母致敬,,,Alexandre Guilmant
+y,l488,6,Mère du Rédempteur,救主之母,1 份,圣母,呼告、慰藉、信仰,向救主之母祈求,,,Alexandre Guilmant
+y,l489,7,Sancta Maria,圣马利亚,1 份,圣母,呼告、信仰,呼求圣马利亚代祷,,,Alexandre Guilmant
+y,l490,8,Les emblèmes de Marie,马利亚的象征,1 份,圣母,赞美、花卉,用种种象征赞美圣母,,,Alexandre Guilmant
+y,l491,9,La royauté de Marie,马利亚为后,1 份,圣母,赞美、信仰,颂扬圣母为后,,,Alexandre Guilmant
+y,l492,10,"Salut, ô douce étoile",温柔的星，向你致敬,1 份,圣母,赞美、慰藉、海洋,把圣母比作指路的星,,,Alexandre Guilmant
+y,l495,,Cantique de Noël,啊，圣善夜,1 份,圣诞,信仰、夜晚、希望、赞美,子夜迎接救主降生,,,Adolphe Adam
+y,l497,,Crucifix,十字架,1 份,慰藉,信仰、受难、泪水,受苦的人都可来到十字架前,,,Jean-Baptiste Faure
+y,l498,,O salutaris,哦，救赎的祭品,1 份,圣体圣事,信仰、呼告、礼仪经文,向圣体祈求力量与帮助,,,Jean-Baptiste Faure
+y,l499,,O salutaris et Pie Jesu,哦，救赎的祭品与慈悲的耶稣,1 份,圣体圣事,信仰、慰藉、礼仪经文,同一旋律配两段拉丁经文,,,Jean-Baptiste Faure
+y,l500,,Agnus Dei (n° 3),羔羊经（第3首）,1 份,悔罪,和平、信仰、礼仪经文,求神的羔羊怜悯赐平安,,,Jean-Baptiste Faure
+y,l501,,Tantum ergo (n° 2),如此伟大的圣事（第2首）,1 份,圣体圣事,信仰、赞美、礼仪经文,朝拜圣体的赞美诗,,,Jean-Baptiste Faure
+y,l502,,Alleluia d'amour,爱的哈利路亚,1 份,爱情,春天、喜悦、赞美,把爱情唱成哈利路亚,,,Jean-Baptiste Faure
+y,l504,,O salutaris (mi majeur),哦，救赎的祭品（E大调）,1 份,圣体圣事,信仰、呼告、礼仪经文,向圣体祈求力量与帮助,,,Louis Niedermeyer
+y,l505,,O salutaris (sol mineur),哦，救赎的祭品（g小调）,1 份,圣体圣事,信仰、呼告、礼仪经文,向圣体祈求力量与帮助,,,Louis Niedermeyer
+y,l507,,Ave Maria,圣母颂,1 份,圣母,信仰、赞美、礼仪经文,向圣母致敬祈求,,,Fromental Halévy
+y,l509,,O salutaris,哦，救赎的祭品,1 份,圣体圣事,信仰、呼告、无伴奏合唱、礼仪经文,向圣体祈求力量与帮助,,,Daniel-François-Esprit Auber
+y,l511,,Cantates françaises,法语康塔塔集,1 份,爱情,传说、田园景象、爱神、通奏低音,八首独唱或二重唱的世俗康塔塔,,,Jean-Philippe Rameau
+y,l512,1,Les amants trahis,被背叛的情人,1 份,失恋,对话体、幽默、对照、通奏低音,两个失恋者，一个哭一个笑,,,Jean-Philippe Rameau
+y,l513,2,Aquilon et Orithie,北风与俄瑞堤亚,1 份,风,传说、爱情、善与恶、通奏低音,北风神以暴力夺走心爱的公主,,,Jean-Philippe Rameau
+y,l514,3,Le berger fidèle,忠实的牧人,1 份,真心与忠贞,田园景象、爱情、传说、通奏低音,牧人愿替心上人赴死,,,Jean-Philippe Rameau
+y,l515,4,L'impatience,焦急,1 份,爱情,黎明、鸟、田园景象、通奏低音,清晨焦急等候心上人,,,Jean-Philippe Rameau
+y,l516,5,La musette,风笛,1 份,音乐与歌唱,爱情、田园景象、通奏低音,牧人以风笛声求爱,,,Jean-Philippe Rameau
+y,l517,6,Orphée,俄耳甫斯,1 份,传说,爱情、音乐与歌唱、绝望、通奏低音,俄耳甫斯因回头而失去爱妻,,,Jean-Philippe Rameau
+y,l518,7,Thétis,忒提斯,1 份,传说,海洋、爱情、战争、通奏低音,海神与天神为忒提斯相争,,,Jean-Philippe Rameau
+y,l519,8,Diane et Actéon,狄安娜与阿克泰翁,1 份,传说,爱情、猎人、爱神、通奏低音,阿克泰翁窥见狄安娜沐浴的故事,,,Jean-Philippe Rameau
+y,l522,,"Cantates françaises, livre premier",法语康塔塔第一卷,1 份,爱情,传说、爱神、通奏低音,六首独唱康塔塔,,,André Campra
+y,l523,1,Hébé,赫柏,1 份,青春,传说、爱神、爱情、通奏低音,以青春女神赫柏为题,,,André Campra
+y,l524,2,L'heureux jaloux,幸福的嫉妒者,1 份,嫉妒,爱情、对照、通奏低音,嫉妒的恋人终得安心,,,André Campra
+y,l525,3,Didon,狄多,1 份,绝望,爱情、离别、传说、海洋、通奏低音,被埃涅阿斯抛弃的狄多,,,André Campra
+y,l526,4,Daphné,达芙妮,1 份,传说,爱情、爱神、树木、通奏低音,阿波罗追求达芙妮，她化作月桂,,,André Campra
+y,l527,5,Arion,阿里翁,1 份,音乐与歌唱,海洋、传说、通奏低音,歌手阿里翁落海后被海豚救起,,,André Campra
+y,l528,6,Les femmes,女人们,1 份,反讽,幽默、爱情、通奏低音,抱怨女人，誓言不再恋爱,,,André Campra
+y,l531,,La damnation de Faust,浮士德的天谴,1 份,善与恶,爱情、孤独、田园景象、幻象,浮士德与魔鬼订约，终堕地狱的戏剧传奇,,,Hector Berlioz
+y,l532,1,Le vieil hiver a fait place au printemps,残冬已让位给春天,1 份,春天,孤独、田园景象、鸟,浮士德独自在匈牙利平原迎接春晨,,,Hector Berlioz
+y,l533,2,Ronde de paysans,农民轮舞,1 份,舞曲节奏,喜悦、田园景象,农民歌舞，浮士德旁观,,,Hector Berlioz
+y,l534,3,Mais d'un éclat guerrier,但战争的光芒,1 份,战争,孤独,浮士德在《匈牙利进行曲》前的宣叙调,,,Hector Berlioz
+y,l535,4,Sans regrets j'ai quitté les riantes campagnes,我毫无留恋地离开明媚的田野,1 份,孤独,绝望、夜晚、死亡,浮士德在书斋中想要服毒,,,Hector Berlioz
+y,l536,5,Chant de la fête de Pâques,复活节之歌,1 份,复活,信仰、慰藉、童年,复活节歌声唤回浮士德,,,Hector Berlioz
+y,l537,6,Chœur de buveurs,酒徒合唱,1 份,饮酒,幽默、喜悦,奥尔巴赫酒窖里的酒徒,,,Hector Berlioz
+y,l538,7,"Certain rat, dans une cuisine",厨房里有只老鼠,1 份,幽默,反讽、死亡、角色歌,布兰德尔唱的老鼠之歌,,,Hector Berlioz
+y,l539,8,Fugue sur le thème de la chanson de Brander,布兰德尔之歌主题赋格,1 份,反讽,幽默、死亡,酒徒为老鼠唱的“阿门”赋格,,,Hector Berlioz
+y,l540,9,Une puce gentille,一只可爱的跳蚤,1 份,反讽,幽默、角色歌、叙事诗,梅菲斯特的跳蚤之歌,,,Hector Berlioz
+y,l541,10,Voici des roses,这里有玫瑰,1 份,花卉,幻象、夜晚、梦境,梅菲斯特在易北河畔催浮士德入眠,,,Hector Berlioz
+y,l542,11,Chœur de gnomes et de sylphes,地精与仙女合唱,1 份,梦境,幻象、爱情、夜晚,精灵催眠，浮士德梦见玛格丽特,,,Hector Berlioz
+y,l543,12,Chœur de soldats et chanson d'étudiants,士兵合唱与学生之歌,1 份,战争,青春、喜悦、爱情,士兵与学生的歌先后唱出，再叠在一起,,,Hector Berlioz
+y,l544,13,"Merci, doux crépuscule",谢谢你，温柔的暮色,1 份,夜晚,爱情、喜悦,浮士德在玛格丽特的闺房中,,,Hector Berlioz
+y,l545,14,Que l'air est étouffant,空气多么闷热,1 份,女性叙述者,夜晚、梦境,玛格丽特回房的宣叙调,,,Hector Berlioz
+y,l546,15,Autrefois un roi de Thulé,从前图勒有位国王,1 份,真心与忠贞,死亡、饮酒、叙事诗,玛格丽特边编发辫边唱的哥特歌谣,,,Hector Berlioz
+y,l547,16,Évocation,召唤,1 份,幻象,善与恶、舞曲节奏,梅菲斯特召来鬼火,,,Hector Berlioz
+y,l548,17,Devant la maison,在情人的门前,1 份,小夜曲,反讽、爱情、幽默,梅菲斯特带着鬼火唱嘲弄的小夜曲,,,Hector Berlioz
+y,l549,18,Ange adoré,可爱的天使,1 份,爱情,喜悦、对话体、夜晚,浮士德与玛格丽特的二重唱,,,Hector Berlioz
+y,l550,19,Trio et chœur,三重唱与合唱,1 份,离别,爱情、恐惧、反讽,梅菲斯特闯入，邻人喧嚷，恋人分别,,,Hector Berlioz
+y,l551,20,D'amour l'ardente flamme,爱情的炽热火焰,1 份,爱火,思念、孤独、女性叙述者,玛格丽特独自等候浮士德,,,Hector Berlioz
+y,l552,21,"Nature immense, impénétrable et fière",辽阔而深不可测的大自然,1 份,孤独,森林、呼告、风,浮士德向大自然倾诉,,,Hector Berlioz
+y,l553,22,Récitatif et chasse,宣叙调与狩猎,1 份,猎人,善与恶、对话体,梅菲斯特骗浮士德签约,,,Hector Berlioz
+y,l554,23,La course à l'abîme,奔向深渊,1 份,恐惧,绝望、善与恶、行走,二人骑黑马奔向地狱,,,Hector Berlioz
+y,l555,24,Pandæmonium,群魔殿,1 份,恐惧,善与恶、幻象,群魔用自造的语言迎接浮士德,,,Hector Berlioz
+y,l556,25,Épilogue: Sur la terre,尾声：在人间,1 份,恐惧,善与恶、叙事诗,人间讲述地狱归于沉寂,,,Hector Berlioz
+y,l557,26,Dans le ciel: Apothéose de Marguerite,在天上：玛格丽特升天,1 份,慰藉,信仰、爱情、赞美,天使迎接玛格丽特,,,Hector Berlioz
+y,l559,,Hymne à la France,法兰西颂,1 份,家国,赞美、战争,歌颂祖国并祈求神佑,,,Hector Berlioz
+y,l560,,La menace des Francs,法兰克人的威胁,1 份,战争,家国,人民警告君王的进行曲合唱,,,Hector Berlioz
+y,l561,,Sara la baigneuse,浴女萨拉,1 份,河流,夏天、青春、梦境,萨拉在水边吊床上荡着秋千,,,Hector Berlioz
+y,l562,,Méditation religieuse,宗教沉思,1 份,信仰,死亡、时光流逝、慰藉,尘世如影，唯有天国真实,,,Hector Berlioz
+y,l563,,Chant des chemins de fer,铁路之歌,1 份,赞美,劳动者、和平、节庆与感恩,庆祝北方铁路通车的康塔塔,,,Hector Berlioz
+y,l564,,Quartetto e coro dei Maggi,三博士四重唱与合唱,1 份,圣诞,圣经故事、赞美、信仰,三博士欢庆救主降生,,,Hector Berlioz
+y,l565,,Chant sacré,圣歌,1 份,赞美,信仰、田园景象、夜晚,从天地万物中看见上帝的荣光,,,Hector Berlioz
+y,l566,,Cléopâtre,克娄巴特拉之死,1 份,死亡,绝望、家国、女性叙述者,克娄巴特拉自尽前的独白,,,Hector Berlioz
+y,l567,,Herminie,埃尔米尼,1 份,暗恋,战争、恐惧、女性叙述者,公主暗恋敌将，在爱与惧之间挣扎,,,Hector Berlioz
+y,l569,,Psyché,普绪克,1 份,爱情,传说、爱神、梦境、慰藉,普绪克与爱神的故事，乐队与合唱,,,César Franck
+y,l571,,L'enfant prodigue,浪子,1 份,亲情,圣经故事、忧伤、思念、喜悦,浪子归家，父母宽恕,,,Claude Debussy
+y,l572,,Le martyre de saint Sébastien,圣塞巴斯蒂安的殉难,1 份,受难,信仰、死亡、赞美、音乐中的象征主义,邓南遮神秘剧的配乐，写圣塞巴斯蒂安殉道,,,Claude Debussy
+y,l573,1,La cour des lys,百合之庭,1 份,信仰,花卉、受难、音乐中的象征主义,孪生兄弟受难，塞巴斯蒂安踏火起舞,,,Claude Debussy
+y,l574,2,La chambre magique,魔法之室,1 份,幻象,信仰、善与恶、音乐中的象征主义,占星室中天上的歌声,,,Claude Debussy
+y,l575,3,Le concile des faux dieux,伪神的会议,1 份,善与恶,受难、音乐与歌唱、音乐中的象征主义,皇帝要将塞巴斯蒂安奉为神,,,Claude Debussy
+y,l576,4,Le laurier blessé,受伤的月桂,1 份,死亡,受难、树木、葬礼与追思、音乐中的象征主义,塞巴斯蒂安被乱箭射死,,,Claude Debussy
+y,l577,5,Le paradis,天堂,1 份,赞美,信仰、喜悦、音乐中的象征主义,圣人灵魂升入天堂,,,Claude Debussy
+y,l580,,Faust et Hélène,浮士德与海伦,1 份,爱情,幻象、死亡、恐惧、法国印象主义音乐,浮士德召来海伦的幻影，帕里斯前来复仇,,,Lili Boulanger
+y,l582,,Trois chansons,歌曲三首,1 份,无伴奏合唱,反讽、战争、传说、森林,战时自撰歌词的三首无伴奏合唱,,,Maurice Ravel
+y,l583,1,Nicolette,尼科莱特,1 份,反讽,幽默、无伴奏合唱、叙事诗、花卉,少女拒绝狼和侍童，却跟了有钱的老爷,,,Maurice Ravel
+y,l584,2,Trois beaux oiseaux du paradis,天堂的三只美丽的鸟,1 份,战争,鸟、离别、死亡、无伴奏合唱、色彩象征,三只鸟带来战场爱人的死讯,,,Maurice Ravel
+y,l585,3,Ronde,轮舞,1 份,幽默,森林、传说、反讽、无伴奏合唱,老人警告年轻人林中有妖怪,,,Maurice Ravel
+y,l588,,Chant nuptial,婚礼之歌,1 份,婚礼,赞美、花卉、爱情,为新娘而唱的女声合唱,,,Ernest Chausson
+y,l589,,Hymne védique,吠陀颂歌,1 份,赞美,信仰、黎明、呼告,向火神献上的吠陀颂歌,,,Ernest Chausson
+y,l590,,Jeanne d'Arc,圣女贞德,1 份,家国,战争、信仰、离别、女性叙述者,贞德离乡、听见召唤的抒情场景,,,Ernest Chausson
+y,l591,2,Hélas! il est donc vrai,唉，原来是真的,1 份,忧伤,家国、战争,哀叹国王遭人抛弃,,,Ernest Chausson
+y,l592,3,Le soleil s'est levé sur la verte colline,太阳升起在青翠的山丘上,1 份,黎明,田园景象、信仰,清晨的山丘,,,Ernest Chausson
+y,l593,4,"Adieu, champs qu'elle aimait",再见了，她爱过的田野,1 份,离别,田园景象、忧伤,众人向她爱过的田野道别,,,Ernest Chausson
+y,l594,5,Sa tombe est dans nos cœurs,她的坟墓在我们心中,1 份,葬礼与追思,赞美、家国,追念贞德的终曲,,,Ernest Chausson
+y,l597,,La Sulamite,书拉密女,1 份,爱情,思念、女性叙述者、喜悦、花卉,书拉密女等待爱人归来,,,Emmanuel Chabrier
+y,l598,,À la musique,致音乐,1 份,音乐与歌唱,赞美、慰藉,颂赞音乐，为友人新居而作,,,Emmanuel Chabrier
+y,l600,,Narcisse,那喀索斯,1 份,传说,爱情、河流、花卉、死亡,美少年那喀索斯爱上自己的倒影,,,Jules Massenet
+y,l601,,Biblis,彼布利斯,1 份,传说,爱情、泪水、绝望、河流,彼布利斯因无望的爱化作泉水,,,Jules Massenet
+y,l603,,La lyre et la harpe,里拉与竖琴,1 份,对照,音乐与歌唱、信仰、时光流逝、爱情,异教的里拉与基督教的竖琴轮流向诗人歌唱,,,Saint-Saëns
+y,l604,1,"Dors, ô fils d'Apollon",睡吧，阿波罗之子,1 份,梦境,音乐与歌唱、赞美,里拉劝诗人安睡享乐,,,Saint-Saëns
+y,l605,2,"Éveille-toi, jeune homme",醒来吧，年轻人,1 份,对照,信仰、青春,竖琴唤醒诗人,,,Saint-Saëns
+y,l606,3,Ton jeune âge est cher à la gloire,你的青春受荣耀眷顾,1 份,青春,赞美、音乐与歌唱,里拉许诺诗人以荣耀,,,Saint-Saëns
+y,l607,4,"Homme, une femme fut ta mère",人啊，你的母亲是女子,1 份,信仰,亲情、对照、死亡,竖琴提醒人生而受苦,,,Saint-Saëns
+y,l608,5,Chante! Jupiter règne,歌唱吧，朱庇特主宰,1 份,传说,赞美、音乐与歌唱,里拉歌颂奥林匹斯众神,,,Saint-Saëns
+y,l609,6,"Dieu, par qui tout forfait s'expie",神啊，罪过因你得赎,1 份,信仰,悔罪、慰藉,竖琴歌颂唯一的神,,,Saint-Saëns
+y,l610,7,L'aigle est l'oiseau du dieu,鹰是神的鸟,1 份,鸟,对照、信仰、和平,鹰与鸽的对照,,,Saint-Saëns
+y,l611,8,L'amour,爱情,1 份,爱情,爱神、喜悦、女性叙述者,里拉劝人享受爱情,,,Saint-Saëns
+y,l612,9,L'amour divin,神圣之爱,1 份,信仰,爱火、对照、慰藉,竖琴歌唱胜过仇恨的爱,,,Saint-Saëns
+y,l613,10,Jouis! c'est au fleuve des ombres,享乐吧，人生流向冥河,1 份,时光流逝,死亡、饮酒、喜悦,里拉劝人及时行乐,,,Saint-Saëns
+y,l614,11,Soutiens ton frère,扶持你的弟兄,1 份,慰藉,信仰、善与恶、亲情,竖琴劝人行善,,,Saint-Saëns
+y,l615,12,Épilogue,尾声,1 份,对照,音乐与歌唱、信仰、赞美,两种声音在诗人心中和解,,,Saint-Saëns
+y,l617,,La gloire de Corneille,高乃依的荣耀,1 份,赞美,战争、爱情、信仰、家国,高乃依诞辰三百周年的康塔塔，嵌入其剧作片段,,,Saint-Saëns
+y,l618,2,Solo de ténor et chœur,男高音独唱与合唱,1 份,赞美,家国、音乐与歌唱,朗诵者与合唱颂扬高乃依,,,Saint-Saëns
+y,l619,3,Auguste,奥古斯都,1 份,慰藉,善与恶、角色歌、古典诗词,取自《西拿》，奥古斯都的宽恕,,,Saint-Saëns
+y,l620,4,Rodrigue et Chimène,罗德里格与施梅娜,1 份,爱情,离别、对话体、古典诗词,取自《熙德》的恋人对话,,,Saint-Saëns
+y,l621,5,Polyeucte et Néarque,波利厄克特与尼阿克,1 份,信仰,对话体、死亡、古典诗词,取自《波利厄克特》，两位信徒决意殉道,,,Saint-Saëns
+y,l622,6,Camille,卡米尔,1 份,绝望,战争、家国、女性叙述者、古典诗词,取自《贺拉斯》，卡米尔诅咒罗马,,,Saint-Saëns
+y,l623,7,Solo de baryton et chœur,男中音独唱与合唱,1 份,赞美,家国、节庆与感恩,终场颂歌,,,Saint-Saëns
+y,l625,,La nuit,夜,1 份,夜晚,慰藉、鸟、梦境、花卉,宁静夏夜的女声合唱，女高音独唱与长笛助奏,,,Saint-Saëns
+y,l626,,Des pas dans l'allée,小径上的脚步,1 份,秋天,思念、时光流逝、爱情,落叶小径上的回忆,,,Saint-Saëns
+y,l627,,Calme des nuits,静夜,1 份,夜晚,慰藉、音乐与歌唱,诗人偏爱静夜的安宁,,,Saint-Saëns
+y,l628,,Les fleurs et les arbres,花与树,1 份,花卉,树木、慰藉、音乐与歌唱,自然与艺术安慰人心,,,Saint-Saëns
+y,l629,,Trinquons,干杯,1 份,饮酒,喜悦、幽默,举杯同饮的合唱,,,Saint-Saëns
+y,l631,,Le chant de la cloche,钟之歌,1 份,时光流逝,爱情、死亡、劳动者、音乐与歌唱,铸钟匠威廉的一生，据席勒同名诗,,,Vincent d'Indy
+y,l632,1,Prologue,序幕,1 份,劳动者,时光流逝、夜晚,老铸钟匠威廉准备浇铸大钟,,,Vincent d'Indy
+y,l633,2,Le baptême,洗礼,1 份,信仰,孩童、节庆与感恩,钟声中的洗礼,,,Vincent d'Indy
+y,l634,3,L'amour,爱情,1 份,爱情,夜晚、春天、喜悦,威廉与莱诺尔的二重唱,,,Vincent d'Indy
+y,l635,4,La fête,节日,1 份,节庆与感恩,喜悦、舞曲节奏、劳动者,行会游行与市集歌舞,,,Vincent d'Indy
+y,l636,5,Vision,幻象,1 份,幻象,夜晚、死亡、梦境,威廉在钟楼上看见亡妻的幻影,,,Vincent d'Indy
+y,l637,6,L'incendie,火灾,1 份,恐惧,战争、夜晚,夜半火警，众人惊惶,,,Vincent d'Indy
+y,l638,7,La mort,死亡,1 份,死亡,劳动者、慰藉、希望,威廉在大钟铸成时死去,,,Vincent d'Indy
+y,l639,8,Triomphe,凯旋,1 份,赞美,喜悦、节庆与感恩、音乐与歌唱,大钟自鸣，众人欢呼,,,Vincent d'Indy
+y,l641,,Clair de lune,月光,1 份,月光,海洋、恐惧、异乡、夜晚,月下后宫，海上传来沉重的声响,,,Vincent d'Indy
+y,l642,,Sur la mer,海上,1 份,海洋,黎明、色彩象征,薄雾散去的海面,,,Vincent d'Indy
+y,l644,,Les nymphes des bois,林中仙女,1 份,森林,传说、舞曲节奏、喜悦,林中仙女的女声合唱,,,Léo Delibes
+y,l645,,Les Norvégiennes,挪威女郎,1 份,冬天,喜悦、女性叙述者,雪橇滑过冰面的女声合唱,,,Léo Delibes
+y,l646,,La mort d'Orphée,俄耳甫斯之死,1 份,传说,死亡、音乐与歌唱、忧伤、森林,俄耳甫斯被酒神狂女杀害,,,Léo Delibes
+y,l647,1,Air d'Orphée,俄耳甫斯的咏叹调,1 份,忧伤,音乐与歌唱、思念、传说,俄耳甫斯追念亡妻,,,Léo Delibes
+y,l648,2,Chœur des ménades,酒神狂女合唱,1 份,恐惧,饮酒、舞曲节奏、传说,狂女们的喧嚣,,,Léo Delibes
+y,l649,3,Scène,场景,1 份,死亡,传说、对话体,俄耳甫斯遭袭身亡的一场,,,Léo Delibes
+y,l650,4,Chœur de nymphes et de faunes,仙女与牧神合唱,1 份,葬礼与追思,忧伤、传说、森林,仙女与牧神哀悼俄耳甫斯,,,Léo Delibes
+y,l653,,Diane,狄安娜,1 份,传说,猎人、森林、死亡、爱情,狩猎女神狄安娜惩罚阿克泰翁,,,Benjamin Godard
+y,l654,2,Chœur de nymphes,仙女合唱,1 份,森林,传说、喜悦,随侍狄安娜的仙女,,,Benjamin Godard
+y,l655,3,"Oui, mes chastes compagnes",是的，我贞洁的同伴,1 份,女性叙述者,森林、传说,狄安娜对众仙女歌唱,,,Benjamin Godard
+y,l656,4,Chœur de chasseurs,猎人合唱,1 份,猎人,森林、喜悦,阿克泰翁的猎人同伴,,,Benjamin Godard
+y,l657,5,"Actéon, quel outrage",阿克泰翁，何等冒犯,1 份,恐惧,传说、呼告,狄安娜受窥，发出诅咒,,,Benjamin Godard
+y,l658,6,Ô cieux! un voile obscur,天啊，一片黑幕,1 份,死亡,恐惧、传说,阿克泰翁化作鹿时的咏叹调,,,Benjamin Godard
+y,l659,7,Actéon! Actéon!,阿克泰翁！阿克泰翁！,1 份,死亡,猎人、传说、恐惧,众猎人寻找阿克泰翁，全曲终场,,,Benjamin Godard
+y,l662,,L'enlèvement de Proserpine,普罗塞耳皮娜被劫,1 份,传说,花卉、春天、恐惧,冥王普路托劫走采花的普罗塞耳皮娜,,,Théodore Dubois
+y,l663,1,Chœur et entrée de Proserpine,合唱与普罗塞耳皮娜登场,1 份,春天,花卉、喜悦、传说,仙女们在草地上采花,,,Théodore Dubois
+y,l664,2,Ô tranquille printemps,宁静的春天啊,1 份,春天,花卉、慰藉、女性叙述者,普罗塞耳皮娜的抒情歌,,,Théodore Dubois
+y,l665,3,Scène de Pluton,普路托的场景,1 份,善与恶,恐惧、传说,冥王与地府众神出现,,,Théodore Dubois
+y,l666,4,Duetto,二重唱,1 份,恐惧,爱情、传说、对话体,冥王向普罗塞耳皮娜求爱,,,Théodore Dubois
+y,l667,5,Final: Pitié! laissez-nous,终曲：可怜我们，放开我们,1 份,恐惧,呼告、传说,仙女哀求，冥王劫走普罗塞耳皮娜,,,Théodore Dubois
+y,l672,,"J'espère et crains, je me tais et supplie",我希望又恐惧，沉默又哀求,1 份,爱情,对照、十四行诗、无伴奏合唱,恋人在希望与恐惧间反复,,,Pierre Certon
+y,l674,,"Hau, hau, hau le boys!",嚯，嚯，嚯，干杯！,1 份,饮酒,幽默、喜悦、无伴奏合唱,呼朋饮酒的欢歌,,,Claudin de Sermisy
+y,l675,,Puisqu'en amour a si grand passe-temps,既然爱情中有这样大的乐趣,1 份,爱情,喜悦、无伴奏合唱,歌唱爱情的乐趣,,,Claudin de Sermisy
+y,l677,,"Mignonne, allons voir si la rose",心爱的，去看看那玫瑰,1 份,时光流逝,花卉、青春、无伴奏合唱,以玫瑰凋谢劝人珍惜青春,,,Guillaume Costeley
+y,l678,,Puisque ce beau mois,既然这美好的月份,1 份,春天,爱情、喜悦、无伴奏合唱,美好五月里歌唱爱情,,,Guillaume Costeley
+y,l679,,Si c'est un grief tourment que d'aimer sans merci,若无望的爱是沉重的折磨,1 份,失恋,忧伤、对照、无伴奏合唱,得不到回应的爱是折磨,,,Guillaume Costeley
+y,l680,,"Allons gay, gay, bergères",快快乐乐走吧，牧羊女,1 份,圣诞,喜悦、田园景象、行走、无伴奏合唱,牧羊女欢喜地去看圣婴,,,Guillaume Costeley
+y,l682,,Je ne sauroys chanter ni rire,我无法唱也无法笑,1 份,忧伤,孤独、无伴奏合唱,忧愁中唱不出也笑不出,,,Mathieu Gascongne
+y,l684,,Au joly jeu du pousse-avant,在推来推去的欢乐游戏里,1 份,幽默,喜悦、爱情、无伴奏合唱,调笑的爱情游戏,,,Clément Janequin
+y,l685,,"Ce moys de may, ma verte cotte vestiray",这五月，我要穿上绿裙,1 份,春天,色彩象征、喜悦、女性叙述者、无伴奏合唱,姑娘在五月穿上绿裙,,,Clément Janequin
+y,l686,,Petite nymphe folastre,顽皮的小仙女,1 份,爱情,喜悦、呼告、无伴奏合唱,向顽皮的恋人索吻,,,Clément Janequin
+y,l688,,"Bonjour mon cœur, bonjour ma douce vie",早安，我的心，早安，我甜蜜的生命,1 份,爱情,鸟、喜悦、呼告、无伴奏合唱,用一串爱称问候恋人,,,Orlando di Lasso
+y,l689,,Ce faux amour d'arc et de flèches s'arme,这虚伪的爱神以弓箭武装,1 份,爱神,征战隐喻、反讽、无伴奏合唱,爱神带着弓箭作战,,,Orlando di Lasso
+y,l690,,Fuyons tous d'amour le jeu,我们都来逃离爱情的游戏,1 份,反讽,爱火、幽默、无伴奏合唱,劝人像避火一样躲开爱情,,,Orlando di Lasso
+y,l691,,La nuict froide et sombre,寒冷幽暗的夜,1 份,夜晚,黎明、慰藉、色彩象征、无伴奏合唱,黑夜降临，黎明又为世界着色,,,Orlando di Lasso
+y,l692,,Las voulez-vous qu'une personne chante,唉，你们竟要一个人歌唱,1 份,忧伤,音乐与歌唱、对照、无伴奏合唱,心中叹息的人怎能歌唱,,,Orlando di Lasso
+y,l693,,L'heureux amour qui eslève et honore,使人高尚的幸福爱情,1 份,爱情,赞美、无伴奏合唱,称颂使人高尚的爱,,,Orlando di Lasso
+y,l694,,Or sus filles que l'on me donne,来吧，姑娘们，给我,1 份,幽默,花卉、喜悦、无伴奏合唱,向姑娘们打趣,,,Orlando di Lasso
+y,l695,,Quand mon mary vient de dehors,当我丈夫从外面回来,1 份,幽默,女性叙述者、反讽、恐惧、无伴奏合唱,妻子抱怨粗暴的丈夫,,,Orlando di Lasso
+y,l696,,Si le long temps à moy trop rigoureux,若那对我太过严酷的漫长时光,1 份,时光流逝,爱情、忧伤、无伴奏合唱,埋怨时光漫长严酷,,,Orlando di Lasso
+y,l697,,Si vous n'êtes en bon point,如果你身体不适,1 份,幽默,反讽、无伴奏合唱,打趣的短歌,,,Orlando di Lasso
+y,l698,,Soyons joyeux sur la plaisante verdure,在宜人的绿草上欢乐吧,1 份,喜悦,春天、田园景象、无伴奏合唱,在草地上欢乐,,,Orlando di Lasso
+y,l699,,Un jour vis un foulon qui fouloit,一天我看见漂洗工在踩布,1 份,幽默,劳动者、叙事诗、无伴奏合唱,漂洗工的俏皮故事,,,Orlando di Lasso
+y,l700,,"Sauter, danser, faire des tours",跳跃、舞蹈、转圈,1 份,舞曲节奏,饮酒、喜悦、无伴奏合唱,歌舞畅饮的欢乐,,,Orlando di Lasso
+y,l702,,Voici du gay Printems,看这欢乐的春天,1 份,春天,喜悦、花卉、无伴奏合唱,迎接欢乐春天的到来,,,Claude Le Jeune
+y,l704,,La naissance de Vénus,维纳斯的诞生,1 份,传说,海洋、爱神、赞美、黎明,维纳斯从海浪中诞生，朱庇特预言她的力量,,,Gabriel Fauré
