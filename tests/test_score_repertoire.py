@@ -345,7 +345,10 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
         versions = json.loads((ROOT / "repertoire/data/versions.json").read_text(encoding="utf-8"))["versions"]
         self.assertFalse([v["id"] for v in versions for s in v["scores"] if "page_start" in s])
         plain = lambda text: re.sub(r"[\W_]+", "", text).lower()
-        anthologies = {"b742399a-df6c-5dfd-965e-82727ecaad02",  # Soprano Album
+        anthologies = {"fb03956d-a087-5e28-998c-b8e679027042",  # Album for Mandssang
+                       "7fce6eff-bd12-508e-9e2a-7d4fdf0fc29d",  # Romancer og Sange
+                       "86e3f915-9bd5-595a-a260-46bf9bbb9940",  # Bacchi Ordenskapitel samt Fredmans Testamente
+                       "b742399a-df6c-5dfd-965e-82727ecaad02",  # Soprano Album
                        "76a5e738-1bbe-5e6a-8cfc-afaaae31bc0a",  # Chansons de France pour les petits Français
                        "21a96118-d4ba-549b-a97e-befd562aa733",  # Chansons et rondes enfantines
                        "7cf2e062-12a8-5cd0-98c2-6bd26642693d",  # The Masque of Comus
@@ -383,7 +386,27 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"1240634b-a2aa-5c3a-9447-56c166e4ede6",  # 50 песен русского народа для мужского хора
+        shared = {"fb03956d-a087-5e28-998c-b8e679027042",  # Album for Mandssang
+                  "2df0d379-3847-54b0-85dd-8cbd9f32df7e",  # Fire Sange af Bjørnstjerne Bjørnsons Arne
+                  "399a4efd-a7ac-506b-a2af-55803342a29b",  # 24 Romancer og Sange
+                  "7fce6eff-bd12-508e-9e2a-7d4fdf0fc29d",  # Romancer og Sange
+                  "98dcb4c0-ea0b-5276-b120-086e907ba0de",  # Otte Melodier til Ingemanns Morgensange for Børn
+                  "934aaa4a-da89-543d-bc96-bca997ca681c",  # Sei canzoni
+                  "f2a85fdf-e57e-5f69-952d-b4c48097172b",  # 24 sånger ur B. C. Rodhes Abc- och läsebok
+                  "53a86983-90ae-5638-9cc0-ee57f2904644",  # Alþýðu-sönglög
+                  "d2f01ade-95c2-580e-bd5a-ad79ea9d6ac3",  # Alþýðu-sönglög II: 17 íslensk þjóðlög
+                  "f6e9f1eb-486c-5a15-bae5-0c3badbf92e5",  # Fünf Gesänge für Männerchor
+                  "9668c4d8-8d99-50cd-99ad-c2630810268e",  # Fünf Gesänge für Männerchor
+                  "8f88e0f9-408d-5f72-b835-6c76a14b49f0",  # Baldurs Drøm
+                  "f2762e39-accf-5200-bd51-0d7f905c259b",  # Erlkönigs Tochter
+                  "1f2a7e6d-2033-545d-82c9-4e89dd1dddd7",  # Die Kreuzfahrer
+                  "40d1160e-bc34-569f-8f66-4aa1f3d0fd11",  # Reformations-Kantate
+                  "5c5be466-5c77-5566-834f-1a159ffe7fdd",  # Kantate ved Hundredaarsfesten for Stavnsbaandets Løsning
+                  "209c71bc-e433-50c5-941b-c2cd19d057e3",  # Kyvala
+                  "39cec04c-00e9-5d33-a332-160c37af0791",  # Hymnus amoris
+                  "0b1e2d0d-4011-532b-ac66-dc2fcdd31c6b",  # Dronning Margrethe
+                  "66f8bb88-310b-5eaf-9292-df6012bb343c",  # David och Saul
+                  "1240634b-a2aa-5c3a-9447-56c166e4ede6",  # 50 песен русского народа для мужского хора
                   "cc7e89a2-1c71-5eb4-bd9d-31a6713756cd",  # Naše písně
                   "6edf1295-d3d5-5a58-8939-db0fde19ee3d",  # Литургия св. Иоанна Златоуста
                   "1b7c2797-8bd5-56bb-821c-374eedd2b40e",  # Пение церковных служб, выпуск I: Святой Великий пост
