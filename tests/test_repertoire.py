@@ -526,7 +526,7 @@ class RepertoireDataTest(unittest.TestCase):
                  "hu": "匈牙利语", "da": "丹麦语", "no": "挪威语", "sv": "瑞典语", "es": "西班牙语",
                  "pl": "波兰语", "nl": "荷兰语", "fi": "芬兰语", "el": "希腊语", "oc": "奥克语", "arc": "阿拉米语",
                  "yi": "意第绪语", "gcf": "克里奥尔语", "wya": "休伦语",
-                 "uk": "乌克兰语", "cu": "教会斯拉夫语", "is": "冰岛语"}
+                 "uk": "乌克兰语", "cu": "教会斯拉夫语", "is": "冰岛语", "ca": "加泰罗尼亚语", "gl": "加利西亚语", "eu": "巴斯克语", "pt": "葡萄牙语"}
         for version in self.data["versions"]:
             work = works[version["work_id"]]
             for score in version["scores"]:

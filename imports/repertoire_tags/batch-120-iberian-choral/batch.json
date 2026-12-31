@@ -1,0 +1,763 @@
+{
+  "batch_id": "batch-120-iberian-choral",
+  "composers": [
+    {
+      "status": "existing",
+      "id": "composer-0647",
+      "name": "Felipe Pedrell",
+      "route_key": "felipe-pedrell"
+    },
+    {
+      "status": "new",
+      "name": "Tomás Luis de Victoria",
+      "name_zh": "托马斯·路易斯·德·维多利亚",
+      "route_key": "tomas-luis-de-victoria"
+    }
+  ],
+  "works": [
+    {
+      "key": "l2",
+      "composer": "felipe-pedrell",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Misa de Requiem",
+      "title_zh": "安魂弥撒（四声部与合唱）",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Requiem Mass",
+        "Requiem",
+        "Misa de Réquiem a cuatro voces y coro"
+      ],
+      "catalog_number": null,
+      "genre": "oratorio",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "complete"
+        }
+      ]
+    },
+    {
+      "key": "l3",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 1,
+      "title_original": "Introitus",
+      "title_zh": "进堂咏：主，请赐永恒的安息",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Requiem aeternam"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "dc7b5117-6ffe-5f1c-b454-0f36575afd92",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ]
+    },
+    {
+      "key": "l4",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 2,
+      "title_original": "Kyrie",
+      "title_zh": "垂怜经",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "慈悲经",
+        "求主怜悯"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "13ef9a27-4988-5da4-97a9-e47860b5a7ab",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 3,
+          "page_end": 5
+        }
+      ]
+    },
+    {
+      "key": "l5",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 3,
+      "title_original": "Graduale",
+      "title_zh": "升阶经：永恒的安息",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Requiem aeternam (Graduale)"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "00a1d3f8-5d35-57f8-86cd-f2f255f7d2d7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ]
+    },
+    {
+      "key": "l6",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 4,
+      "title_original": "Dies irae",
+      "title_zh": "末日经",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Sequentia"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "548ce148-5aba-5181-9dde-fe5b9d772373",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 7,
+          "page_end": 14
+        }
+      ]
+    },
+    {
+      "key": "l7",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 5,
+      "title_original": "Domine Jesu Christe",
+      "title_zh": "奉献经：主耶稣基督",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Offertorium"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "769f0b03-f8b7-5522-99c7-f5b663c91512",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 14,
+          "page_end": 17
+        }
+      ]
+    },
+    {
+      "key": "l8",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 6,
+      "title_original": "Sanctus",
+      "title_zh": "圣哉经",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "三圣颂"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "4f4dec0b-58ff-5afa-9998-f294a705c0f7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 17,
+          "page_end": 18
+        }
+      ]
+    },
+    {
+      "key": "l9",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 7,
+      "title_original": "Benedictus",
+      "title_zh": "降福经",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "迎主曲"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "11feb407-a70c-5f0a-88bd-88ea235c7e8b",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ]
+    },
+    {
+      "key": "l10",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 8,
+      "title_original": "Agnus Dei",
+      "title_zh": "羔羊经",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "神的羔羊"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "21ede151-83ec-50ae-b4d3-cbe68ffdccac",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 19,
+          "page_end": 20
+        }
+      ]
+    },
+    {
+      "key": "l11",
+      "composer": "felipe-pedrell",
+      "parent_key": "l2",
+      "sequence": 9,
+      "title_original": "Libera me",
+      "title_zh": "求你拯救我",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Responsorium"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "late-romantic",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "《安魂弥撒（四声部与合唱）》，Ildefonso Alier版 · 双合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "6002b980-b77d-5765-a5ae-4ffe9ee3207e",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "public_id": "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",
+          "role": "contained",
+          "page_start": 21,
+          "page_end": 22
+        }
+      ]
+    },
+    {
+      "key": "l14",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Ascendens Christus in altum",
+      "title_zh": "基督升上高天",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Ascensione Domini"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声五部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f24ad05d-ca95-55e7-aea7-4a34e1afd972",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l15",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Domine, non sum dignus",
+      "title_zh": "主啊，我不配",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Communione"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 四部合唱（等声部），无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "43386c91-f524-5b83-9d37-64cc66a04cc7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l16",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O decus apostolicum",
+      "title_zh": "哦，使徒的荣光",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Festo Sancti Thomae Apostoli"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "c1d71e8f-deae-5c2d-a459-684121f29b7f",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l17",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Quam pulchri sunt gressus tui",
+      "title_zh": "你的脚步何等优美",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Conceptione Beatae Mariae"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "f1584a07-f751-543e-a4de-ae061274f0b4",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l18",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Magi viderunt stellam",
+      "title_zh": "三博士看见了星",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Epiphania Domini"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "98689c62-c4ca-54e9-bda4-6eb1d261e66a",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l19",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Gaude Maria Virgo",
+      "title_zh": "欢喜吧，童贞玛利亚",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "De Beata Virgine"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声五部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "784c132e-36dd-521c-a2d2-7a20e03cb042",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l20",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Nigra sum sed formosa",
+      "title_zh": "我虽黑却秀美",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "De Beata Virgine",
+        "Nigra sum"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Breitkopf版 · 混声六部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "18d163cb-f7af-5ed3-aac4-354380493c60",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l21",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "O magnum mysterium",
+      "title_zh": "伟大的奥秘",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "O great mystery"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pustet版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "e76b15a1-ae53-530b-801f-9a8a12e1d9c2",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l22",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Popule meus",
+      "title_zh": "我的百姓",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "Improperia",
+        "责备曲"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pustet版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5e07dc98-65b5-5249-91c0-c19d7a9d03a7",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    },
+    {
+      "key": "l23",
+      "composer": "tomas-luis-de-victoria",
+      "parent_key": null,
+      "sequence": null,
+      "title_original": "Doctor bonus, amicus Dei Andreas",
+      "title_zh": "良师，天主之友安德肋",
+      "title_zh_status": "provisional",
+      "aliases": [
+        "In Festo Sancti Andreae Apostoli",
+        "Doctor bonus"
+      ],
+      "catalog_number": null,
+      "genre": "sacred-chorus",
+      "period": "renaissance",
+      "languages": [
+        "la"
+      ],
+      "text_authors": [],
+      "collection_title": null,
+      "versions": [
+        {
+          "label": "Pustet版 · 混声四部合唱，无伴奏",
+          "key": null,
+          "voices": [],
+          "scores": [
+            {
+              "public_id": "5060e799-9022-59bb-9eb1-a0f9faee05fd",
+              "role": "standalone"
+            }
+          ]
+        }
+      ],
+      "scores": []
+    }
+  ],
+  "add_versions": [],
+  "attach": []
+}

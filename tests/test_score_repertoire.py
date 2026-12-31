@@ -386,7 +386,10 @@ bad(d => { a(d).role = 'constructor'; }, /未知谱件类型/);
                        "849efea1-4056-54a6-bf16-a139fe5fd0b3",
                        "fda4ce9d-f6fe-5b04-86bd-503001eeeb04",
                        "7e18085a-18d5-51c9-9086-d129ff184886"}  # volumes of the collected Loewe edition
-        shared = {"fb03956d-a087-5e28-998c-b8e679027042",  # Album for Mandssang
+        shared = {"aa1a40b4-9133-573f-9cf7-4b749958b987",  # Dodici canzonette italiane
+                  "e56bb3f0-8cdf-58af-a835-4d184267dae5",  # Dodici canoni italiani
+                  "9b1dc2a6-9c91-5338-8d69-6c168cde89f1",  # Misa de Requiem
+                  "fb03956d-a087-5e28-998c-b8e679027042",  # Album for Mandssang
                   "2df0d379-3847-54b0-85dd-8cbd9f32df7e",  # Fire Sange af Bjørnstjerne Bjørnsons Arne
                   "399a4efd-a7ac-506b-a2af-55803342a29b",  # 24 Romancer og Sange
                   "7fce6eff-bd12-508e-9e2a-7d4fdf0fc29d",  # Romancer og Sange
